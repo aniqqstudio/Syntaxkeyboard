@@ -1,0 +1,142 @@
+
+name: Rename WM Keyboard Branding to Syntax
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_apk:
+        description: "Build APK after branding changes"
+        required: true
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  rename-branding:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Safely update visible branding
+        shell: bash
+        run: |
+          python <<'PY'
+          from pathlib import Path
+          import re
+
+          root = Path(".")
+          changed = []
+
+          # Only Android manifest and string resource files.
+          allowed_names = {"AndroidManifest.xml", "strings.xml"}
+
+          # Never inspect or modify sensitive or generated directories.
+          blocked_dirs = {
+              ".git", ".github", ".gradle", "build",
+              ".idea", "captures", "node_modules",
+              "keystore", "secrets", "credentials"
+          }
+
+          replacements = [
+              (re.compile(r"WM Keyboard", re.IGNORECASE), "Syntax"),
+          ]
+
+          for path in root.rglob("*"):
+              if not path.is_file():
+                  continue
+
+              if path.name not in allowed_names:
+                  continue
+
+              if any(part.lower() in blocked_dirs for part in path.parts):
+                  continue
+
+              # Only process Android source resource/manifest locations.
+              if "src" not in path.parts or "main" not in path.parts:
+                  continue
+
+              if path.name == "strings.xml":
+                  if "res" not in path.parts or "values" not in path.parts:
+                      continue
+
+              try:
+                  original = path.read_text(encoding="utf-8")
+              except (UnicodeDecodeError, OSError):
+                  continue
+
+              updated = original
+
+              for pattern, replacement in replacements:
+                  updated = pattern.sub(replacement, updated)
+
+              if updated != original:
+                  path.write_text(updated, encoding="utf-8")
+                  changed.append(str(path))
+
+          print("Changed branding files:")
+          for item in changed:
+              print(" -", item)
+
+          print(f"Total files changed: {len(changed)}")
+          PY
+
+      - name: Verify changes
+        run: |
+          git diff --check
+          git diff --stat
+          git diff -- '*.xml'
+
+      - name: Commit branding changes
+        run: |
+          if git diff --quiet; then
+            echo "No branding changes required."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- '*/src/main/AndroidManifest.xml' '*/src/main/res/values*/strings.xml'
+          git commit -m "Rebrand WM Keyboard to Syntax"
+          git push
+
+      - name: Set up Java
+        if: ${{ inputs.build_apk }}
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Build debug APK
+        if: ${{ inputs.build_apk }}
+        shell: bash
+        run: |
+          if [ ! -f "./gradlew" ]; then
+            echo "Gradle wrapper not found."
+            exit 1
+          fi
+
+          chmod +x ./gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Upload APK
+        if: ${{ inputs.build_apk }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: Syntax-Debug-APK
+          path: |
+            **/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 7
+          
