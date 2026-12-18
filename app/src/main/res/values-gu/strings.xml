@@ -159,7 +159,7 @@
     <string name="about_follow_title">WM કીબોર્ડને અનુસરો</string>
     <string name="about_free_software_body">WM કીબોર્ડ એક ફ્રી સોફ્ટવેર છે. તમે તેનો ઉપયોગ કરી શકો છો, તેને બદલી શકો છો અને અન્ય લોકોને આપી શકો છો. તમારે તેની સાથે કોપીરાઈટ નોટિસ અને લાયસન્સ ટેક્સ્ટ રાખવી આવશ્યક છે.</string>
     <string name="about_launcher_name_info">આ ફક્ત તમારા એપ ડ્રોઅર અને હોમ સ્ક્રીન પર આઇકન હેઠળના નામમાં ફેરફાર કરે છે. અન્ય બધી જગ્યાએ, જેમ કે એન્ડ્રોઇડ એપ સેટિંગ્સ, કીબોર્ડ લિસ્ટ અને એપ સ્ટોર્સમાં, એપ તેનું પૂરું નામ જાળવી રાખે છે. જો તમે એપને તેના આઇકન પરથી ખોલી હોય, તો જ્યારે તમે નામ બદલો છો ત્યારે આ સ્ક્રીન ફરીથી ખુલે છે. તમારા લૉન્ચરને નવું નામ બતાવવામાં થોડી સેકન્ડો લાગી શકે છે. જો આઇકન તમારી હોમ સ્ક્રીન પરથી જતું રહે, તો તેને એપ ડ્રોઅરથી ફરીથી ઉમેરો.</string>
-    <string name="about_launcher_name_subtitle">એપ આઇકન હેઠળ \"WMK\" બતાવો, \"WM Keyboard\" નહીં</string>
+    <string name="about_launcher_name_subtitle">એપ આઇકન હેઠળ \"WMK\" બતાવો, \"Syntax\" નહીં</string>
     <string name="about_launcher_name_title">ટૂંકું એપ નામ</string>
     <string name="about_launcher_shown_info">આઇકનને દૂર કરવા માટે આને બંધ કરો. કીબોર્ડ કામ કરવાનું ચાલુ રાખશે, અને આ સેટિંગ્સ હજુ પણ એક ટેપ દૂર છે: કીબોર્ડ પરનું સેટિંગ્સ કી, એન્ડ્રોઇડના કીબોર્ડ સેટિંગ્સમાં કીબોર્ડની એન્ટ્રી, અથવા સેટિંગ્સ લિંક. આઇકન પરના લોંગ-પ્રેસ શૉર્ટકટ્સ પણ તેની સાથે જશે. એન્ડ્રોઇડ 10 અને તેનાથી નવા વર્ઝન પર, એન્ડ્રોઇડ કદાચ તેના બદલે એપ માહિતી પેજ ખોલતું આઇકન પાછું મૂકી શકે છે, કારણ કે તે પોતાના આઇકન વગરની દરેક ઇન્સ્ટોલ કરેલી એપ માટે આવું કરે છે. ફક્ત ફોન સાથે આવેલી એપ્સ જ આમાંથી બચે છે. દરેક એપ માટે આને રોકવા માટે, કમ્પ્યુટરથી adb shell settings put global show_hidden_icon_apps_enabled 0 રન કરો.</string>
     <string name="about_launcher_shown_subtitle">તમારા એપ ડ્રોઅરમાં અને તમારી હોમ સ્ક્રીન પર એપ આઇકન</string>
@@ -600,7 +600,7 @@
     <string name="animations_wobble_label">વોબલ</string>
     <string name="animations_zoom_label">ઝૂમ કરો</string>
     <string name="animations_zoom_pop_label">ઝૂમ પૉપ</string>
-    <string name="app_name">WM કીબોર્ડ</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">એક સાધન પસંદ કરો, પછી પુષ્ટિ કરો કે તમારું લોન્ચર તેને ક્યાં મૂકે છે</string>
     <string name="app_shortcuts_home_add_title">હોમ સ્ક્રીન પર એક સાધન ઉમેરો</string>
     <string name="app_shortcuts_home_group">હોમ સ્ક્રીન</string>
@@ -1560,8 +1560,8 @@
     <string name="backup_nas_own_cert_info">હોમ નેટવર્ક પરના મોટાભાગના NAS બૉક્સ તેમનું પોતાનું સુરક્ષા પ્રમાણપત્ર બનાવે છે, જેને કોઈ સત્તાાધિકારીએ હસ્તાક્ષર કર્યા નથી. આ ચાલુ હોવાથી, ઍપ તે પ્રમાણપત્ર સ્વીકારે છે, પ્રથમ કનેક્શનમાંથી યાદ રાખે છે અને પછીથી બીજાને અસ્વીકાર કરે છે. હસ્તાક્ષરિત પ્રમાણપત્ર ધરાવતા સર્વર માટે આ બંધ રાખો.</string>
     <string name="backup_nas_own_cert_subtitle">ઘરના નેટવર્ક પરના મોટાભાગના NAS બૉક્સ એવા પ્રમાણપત્રનો ઉપયોગ કરે છે જે તેમણે જાતે બનાવ્યા છે. એપ્લિકેશન પ્રથમ કનેક્શનના પ્રમાણપત્રને યાદ રાખે છે અને પછીથી અલગ પ્રમાણપત્રને અસ્વીકાર કરે છે.</string>
     <string name="backup_nas_own_cert_title">NAS નું પ્રમાણપત્ર સ્વીકારો</string>
-    <string name="backup_nas_path_hint_qnap">NAS ની ટોચ પરથી, શેર કરેલ ફોલ્ડરથી શરૂ કરીને, ઉદાહરણ તરીકે /Public/WM Keyboard. એપ્લિકેશન શેરની નીચે ફોલ્ડર્સ બનાવે છે.</string>
-    <string name="backup_nas_path_hint_synology">NAS ની ટોચ પરથી. /home/Drive એ તમારી Synology Drive છે, તેથી /home/Drive/WM Keyboard ત્યાં બેકઅપ મૂકે છે. જો ફોલ્ડર્સ ત્યાં ન હોય તો એપ્લિકેશન છેલ્લા ફોલ્ડર્સ બનાવે છે.</string>
+    <string name="backup_nas_path_hint_qnap">NAS ની ટોચ પરથી, શેર કરેલ ફોલ્ડરથી શરૂ કરીને, ઉદાહરણ તરીકે /Public/Syntax. એપ્લિકેશન શેરની નીચે ફોલ્ડર્સ બનાવે છે.</string>
+    <string name="backup_nas_path_hint_synology">NAS ની ટોચ પરથી. /home/Drive એ તમારી Synology Drive છે, તેથી /home/Drive/Syntax ત્યાં બેકઅપ મૂકે છે. જો ફોલ્ડર્સ ત્યાં ન હોય તો એપ્લિકેશન છેલ્લા ફોલ્ડર્સ બનાવે છે.</string>
     <string name="backup_nas_server_hint_qnap">ઉદાહરણ તરીકે, nas.local અથવા 192.168.1.20. જો તમે કોઈ પોર્ટ ટાઈપ નહીં કરો તો એપ પોર્ટ 443 પર HTTPS નો ઉપયોગ કરે છે. myQNAPcloud લિંક્સ કામ કરતી નથી.</string>
     <string name="backup_nas_server_hint_synology">ઉદાહરણ તરીકે, nas.local અથવા 192.168.1.20:5001. જો તમે કોઈ પોર્ટ ટાઈપ નહીં કરો તો એપ પોર્ટ 5001 પર HTTPS વાપરે છે. ક્વિકકનેક્ટ સરનામાં કામ કરતા નથી.</string>
     <string name="backup_nas_server_label">સરનામું</string>
@@ -3482,7 +3482,7 @@
     <string name="feedback_screenshot_info">જ્યારે તમે આ એપ્લિકેશનનો સ્ક્રીનશોટ લો છો, ત્યારે તે સ્ક્રીનશોટ જોડેલ પ્રતિસાદ ફોર્મ ખુલે છે, મોકલવા માટે તૈયાર છે. જ્યાં સુધી તમે મોકલો દબાવો નહીં ત્યાં સુધી કંઈપણ મોકલવામાં આવતું નથી. આ સેટિંગ મૂળભૂત રીતે બંધ છે.</string>
     <string name="feedback_screenshot_needs_14">Android 14 અથવા પછીનું સંસ્કરણ જરૂરી છે, જે ઍપને જણાવે છે કે તે સ્ક્રીનશૉટમાં છે</string>
     <string name="feedback_screenshot_not_saved">આ એન્ડ્રોઇડ સંસ્કરણ પર સ્ક્રીન સાચવી શકાઈ નથી. તેને જાતે જોડવા માટે સ્ક્રીનશૉટ લો.</string>
-    <string name="feedback_screenshot_saved">સ્ક્રીન તમારી ગેલેરીમાં Pictures ′ WM Keyboard માં સાચવવામાં આવી છે. ત્યાંથી સમસ્યા સાથે તેને જોડો.</string>
+    <string name="feedback_screenshot_saved">સ્ક્રીન તમારી ગેલેરીમાં Pictures ′ Syntax માં સાચવવામાં આવી છે. ત્યાંથી સમસ્યા સાથે તેને જોડો.</string>
     <string name="feedback_screenshot_subtitle">આ એપ્લિકેશનનો સ્ક્રીનશૉટ લેવાથી તે સ્ક્રીન સાથે ફિડબેક ફોર્મ ખુલે છે</string>
     <string name="feedback_screenshot_title">પ્રતિસાદ મોકલવા માટે સ્ક્રીનશોટ</string>
     <string name="feedback_send_email">ઇમેઇલ</string>
@@ -3503,7 +3503,7 @@
     <string name="feedback_text_label">તમે અમને શું જણાવવા માંગો છો?</string>
     <string name="feedback_title">પ્રતિસાદ મોકલો</string>
     <string name="feedback_topic_copied">તમારો રિપોર્ટ કૉપિ થઈ ગયો છે. તેને ખૂલતા ટૉપિકમાં પેસ્ટ કરો.</string>
-    <string name="feedback_topic_copied_with_picture">તમારો રિપોર્ટ કૉપિ થઈ ગયો છે, અને સ્ક્રીન Pictures › WM Keyboard માં છે. ખુલેલા વિષયમાં લખાણ પેસ્ટ કરો, અને ચિત્ર જોડો.</string>
+    <string name="feedback_topic_copied_with_picture">તમારો રિપોર્ટ કૉપિ થઈ ગયો છે, અને સ્ક્રીન Pictures › Syntax માં છે. ખુલેલા વિષયમાં લખાણ પેસ્ટ કરો, અને ચિત્ર જોડો.</string>
     <string name="field_name_clipboard_entities">કોપી કરેલા ટુકડાઓ</string>
     <string name="field_name_clipboard_list">ક્લિપબોર્ડ ઇતિહાસ</string>
     <string name="field_name_clipboard_search">ક્લિપબોર્ડ શોધ</string>
@@ -9049,7 +9049,7 @@
     <string name="onboarding_persona_title">તેને તમારું બનાવો</string>
     <string name="onboarding_recommended_badge">ભલામણ કરેલ</string>
     <string name="onboarding_restore_action">બેકઅપ પુનઃસ્થાપિત કરો</string>
-    <string name="onboarding_restore_info">બીજા ફોન કે કીબોર્ડ પરથી આવી રહ્યા છો? WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys અથવા AnySoftKeyboard માંથી બેકઅપ બધું સેટ કરી દે છે, અને એપ પ્રશ્નો છોડી દે છે.</string>
+    <string name="onboarding_restore_info">બીજા ફોન કે કીબોર્ડ પરથી આવી રહ્યા છો? Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys અથવા AnySoftKeyboard માંથી બેકઅપ બધું સેટ કરી દે છે, અને એપ પ્રશ્નો છોડી દે છે.</string>
     <string name="onboarding_restored_info">તમારો બેકઅપ રિસ્ટોર થઈ ગયો છે. ઉપરનું કીબોર્ડ ચાલુ કરો, પછી ફિનિશ દબાવો.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">ઝડપી સ્વાઇપ કર્સરને ખસેડે છે. પ્રેસ અને હોલ્ડ કરો, પછી ભાષા બદલવા માટે સ્વાઇપ કરો</string>
     <string name="onboarding_spacebar_cursor_language_title">કર્સર અને ભાષા</string>
@@ -14428,7 +14428,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">વ્યુફાઇન્ડરમાં રહેલા ભાગને બદલે સંપૂર્ણ 4:3 ચિત્ર રાખો</string>
     <string name="tooldetail_camera_fullframe_title">આખો ફોટો મોકલો</string>
     <string name="tooldetail_camera_gallery_info">આ સેટિંગ ડિફોલ્ટ રૂપે બંધ છે, કારણ કે તમે અહીં જે ફોટા લો છો તે સામાન્ય રીતે એકવાર મોકલવા માટે હોય છે અને રાખવા માટેના ફોટા નથી હોતા. ચાલુ: કીબોર્ડ દરેક ફોટાને ગેલેરીમાં કોપી કરે છે અને તેને મોકલે પણ છે.</string>
-    <string name="tooldetail_camera_gallery_subtitle">ફોટાઓને Pictures/WM Keyboard માં પણ રાખો</string>
+    <string name="tooldetail_camera_gallery_subtitle">ફોટાઓને Pictures/Syntax માં પણ રાખો</string>
     <string name="tooldetail_camera_gallery_title">ગેલેરીમાં સેવ કરો</string>
     <string name="tooldetail_camera_haptics_title">હેપ્ટિક્સ</string>
     <string name="tooldetail_camera_info">કીબોર્ડ ફોટાઓને વ્યૂફાઇન્ડરમાં દેખાતા ભાગ સુધી કાપે છે, તેમને એપના ખાનગી સ્ટોરેજમાં સાચવે છે અને ચેટમાં મોકલે છે. તમારી ગેલેરીમાં કંઈ જતું નથી, અને કેમેરા ફક્ત ત્યારે જ ચાલે છે જ્યારે ટૂલ ખુલ્લું હોય.\n\n      જો તમારે વ્યૂફાઇન્ડરના ભાગને બદલે સંપૂર્ણ 4:3 ચિત્ર જોઈતું હોય, તો “આખો ફોટો મોકલો” ચાલુ કરો.</string>
@@ -14609,8 +14609,8 @@
     <string name="tooldetail_doc_scan_builtin_info">આ કીબોર્ડનું પોતાનું ડોક્યુમેન્ટ સ્કેનર ખોલે છે. તે કેમેરાના ચિત્ર અથવા ફોટામાં પેજ શોધે છે, તમને તેના ખૂણા ખસેડવા દે છે, તેને સપાટ કરે છે અને તેને રંગીન, ગ્રે અથવા બ્લેક એન્ડ વ્હાઇટમાં સફેદ કાગળ જેવું સાફ કરી શકે છે. સ્કેન કરેલા પેજ ઈમેજ તરીકે પાછા આવે છે. જ્યારે તે ફરીથી ખુલે છે ત્યારે કીબોર્ડ તેને કેમેરાના ફોટાની જેમ ચેટમાં મૂકે છે. બધું તમારા ઉપકરણ પર ચાલે છે, ગૂગલ પ્લે સેવાઓ વિના.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Google ના સ્કેનરને બદલે કીબોર્ડના પોતાના સ્કેનર વડે સ્કેન કરો</string>
     <string name="tooldetail_doc_scan_builtin_title">બિલ્ટ-ઇન સ્કેનરનો ઉપયોગ કરો</string>
-    <string name="tooldetail_doc_scan_gallery_info">દરેક સ્કેન કરેલા પૃષ્ઠને Pictures/WM Keyboard પર પણ સાચવે છે, જેથી મોકલ્યા પછી તમારી પાસે નકલ રહે. આ સેટિંગ ડિફૉલ્ટ રૂપે બંધ છે.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">સ્કેન કરેલા પેજને Pictures/WM Keyboard માં પણ રાખો</string>
+    <string name="tooldetail_doc_scan_gallery_info">દરેક સ્કેન કરેલા પૃષ્ઠને Pictures/Syntax પર પણ સાચવે છે, જેથી મોકલ્યા પછી તમારી પાસે નકલ રહે. આ સેટિંગ ડિફૉલ્ટ રૂપે બંધ છે.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">સ્કેન કરેલા પેજને Pictures/Syntax માં પણ રાખો</string>
     <string name="tooldetail_doc_scan_gallery_title">ગેલેરીમાં સેવ કરો</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">બિલ્ટ-ઇન સ્કેનર ટેક્સ્ટ સ્કેનરની જેમ કીની જગ્યાએ ખુલે છે, અને એપ્લિકેશન તેની ઉપર દૃશ્યમાન રહે છે. આ બંધ હોવાથી, સ્કેનર પૂર્ણ સ્ક્રીન પર ખુલે છે. આ સેટિંગ ડિફૉલ્ટ રૂપે ચાલુ છે.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">બિલ્ટ-ઇન સ્કેનર કીના સ્થાને ખુલે છે, જેમ કે ટેક્સ્ટ સ્કેનર. બંધ: પૂર્ણ સ્ક્રીન</string>
@@ -15319,8 +15319,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">ક્ષતિગ્રસ્ત કોડના લગભગ 7% રિપેર કરે છે. સૌથી વધુ ટેક્સ્ટ ધરાવે છે</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">આશરે 15% રિપેર કરે છે. સ્ક્રીન પરના કોડ માટે સારું</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">આશરે 25% રિપેર કરે છે. તમે પ્રિન્ટ કરો તેવા કોડ માટે સારું</string>
-    <string name="tooldetail_qr_gen_gallery_info">Pictures/WM Keyboard માં તમે બનાવેલ દરેક કોડને પણ સેવ કરે છે. આ સેટિંગ ડિફૉલ્ટ રૂપે બંધ છે.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">જનરેટ કરેલા કોડ્સને Pictures/WM Keyboard માં પણ રાખો</string>
+    <string name="tooldetail_qr_gen_gallery_info">Pictures/Syntax માં તમે બનાવેલ દરેક કોડને પણ સેવ કરે છે. આ સેટિંગ ડિફૉલ્ટ રૂપે બંધ છે.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">જનરેટ કરેલા કોડ્સને Pictures/Syntax માં પણ રાખો</string>
     <string name="tooldetail_qr_gen_gallery_title">ગેલેરીમાં સાચવો</string>
     <string name="tooldetail_qr_gen_send_image_desc">હંમેશા એક સાદી છબી, જે દરેક એપ સ્વીકારે છે</string>
     <string name="tooldetail_qr_gen_send_info">કેટલીક ચેટ એપ્સ બબલ વગર સાદી ઇનકમિંગ ઇમેજ દોરે છે. તે સ્ટીકર જેવું દેખાઈ શકે છે, ભલે તે ઇમેજ તરીકે મોકલવામાં આવ્યું હોય. સ્ટીકર મોડ તેના બદલે WhatsApp સ્ટીકર પ્રકાર ઓફર કરે છે, જ્યાં એપ તેને સપોર્ટ કરે છે.</string>
@@ -15540,8 +15540,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">સૂચિ મેળવી શકાઈ નથી. સેટઅપ હેઠળ સર્વરનું સરનામું ટાઇપ કરો.</string>
     <string name="tooldetail_speed_run_group">રન</string>
     <string name="tooldetail_speed_run_info">રન સર્વરને દસ વખત પિંગ કરે છે, પછી અહીં સેટ કરેલા સમય માટે ડાઉનલોડ કરે છે અને તેટલા જ સમય માટે અપલોડ કરે છે. હેડલાઇન નંબરો દરેક ટ્રાન્સફરનો પ્રથમ પાંચમો ભાગ બાદ કરે છે, જ્યાં કનેક્શન્સ હજુ પણ ઓપન થઈ રહ્યા હોય છે.</string>
-    <string name="tooldetail_speed_save_gallery_info">તમે મોકલેલ દરેક કાર્ડની એક નકલ Pictures/WM Keyboard માં સાચવવામાં આવે છે. પૅનલ પરનું સેવ બટન આ ચાલુ હોય કે ન હોય, કાર્ડ સાચવે છે. આ સેટિંગ મૂળભૂત રીતે બંધ છે.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">તમે મોકલેલા દરેક કાર્ડની એક નકલ Pictures/WM Keyboard માં જાય છે. પેનલનું સેવ બટન આ ચાલુ હોય કે ન હોય તો પણ એક કાર્ડ સેવ કરે છે.</string>
+    <string name="tooldetail_speed_save_gallery_info">તમે મોકલેલ દરેક કાર્ડની એક નકલ Pictures/Syntax માં સાચવવામાં આવે છે. પૅનલ પરનું સેવ બટન આ ચાલુ હોય કે ન હોય, કાર્ડ સાચવે છે. આ સેટિંગ મૂળભૂત રીતે બંધ છે.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">તમે મોકલેલા દરેક કાર્ડની એક નકલ Pictures/Syntax માં જાય છે. પેનલનું સેવ બટન આ ચાલુ હોય કે ન હોય તો પણ એક કાર્ડ સેવ કરે છે.</string>
     <string name="tooldetail_speed_save_gallery_title">મોકલેલા કાર્ડ્સને ગેલેરીમાં સાચવો</string>
     <string name="tooldetail_speed_send_mode_image">ચિત્ર</string>
     <string name="tooldetail_speed_send_mode_info">સ્ટીકર કદનું કાર્ડ કેવી રીતે મોકલવામાં આવે છે. સ્ટીકર સ્ટીકર સ્વીકારતી એપ્લિકેશન્સમાં સ્પષ્ટ પૃષ્ઠભૂમિ સાથે મોટું દેખાય છે. ચિત્ર દરેક એપ્લિકેશનમાં કામ કરે છે. અન્ય કદના કાર્ડ હંમેશા ચિત્રો તરીકે મોકલવામાં આવે છે.</string>
@@ -16000,7 +16000,7 @@
     <string name="tooldetail_wmcalendar_share_title">WM કેલેન્ડર સાથે AI શેર કરો</string>
     <string name="tooldetail_wmchroma_get_subtitle">તોલ સોશિયાલ</string>
     <string name="tooldetail_wmchroma_get_title">WM Chroma મેળવો</string>
-    <string name="tooldetail_wmchroma_open_subtitle">પેલેટ્સ, તાજેતરના રંગો અને સ્ક્રીન પિક્સ WM Chroma માંથી આવે છે. \'સેટિંગ્સ\', \'સિસ્ટમ\' હેઠળ તેની \'Work with WM Keyboard\' સ્વીચ લિંકને ચાલુ અને બંધ કરે છે</string>
+    <string name="tooldetail_wmchroma_open_subtitle">પેલેટ્સ, તાજેતરના રંગો અને સ્ક્રીન પિક્સ WM Chroma માંથી આવે છે. \'સેટિંગ્સ\', \'સિસ્ટમ\' હેઠળ તેની \'Work with Syntax\' સ્વીચ લિંકને ચાલુ અને બંધ કરે છે</string>
     <string name="tooldetail_wmchroma_open_title">WM Chroma ખોલો</string>
     <string name="tooldetail_wmnotes_missing">WM Notes ઇન્સ્ટોલ કરેલ નથી. તેની સાથે, આ નોંધો WM Notes માં પણ વાંચી અને બદલી શકાય છે.</string>
     <string name="tooldetail_wmnotes_share_follow">સાથે કદમ મલાવીને ચાલો</string>
@@ -17143,7 +17143,7 @@
     <string name="typing_smart_chips_info">જ્યારે કોઈ ટૂલ તમે ટાઈપ કરેલા ટેક્સ્ટનો જવાબ આપી શકે, ત્યારે સૂચન પટ્ટી શબ્દ ઉમેદવારોને બદલે જવાબ આપે છે. પરિણામ ટાઈપ કરવા માટે જવાબ દબાવો. તેમાં સમાન નંબરો સાથે સંપૂર્ણ ટૂલ ખોલવા માટે તેની જમણી બાજુનું બટન દબાવો. કીબોર્ડ તમારા ઉપકરણ પરની દરેક વસ્તુને ઓળખે છે. તે ફક્ત વિનિમય દરો ડાઉનલોડ કરે છે, અને તે પણ તમે ચલણમાં રકમ ટાઈપ કર્યા પછી જ.</string>
     <string name="typing_smart_chips_subtitle">સૂચન પટ્ટીમાં સરવાળા, રૂપાંતરણો અને ટૂલ કીવર્ડ્સના જવાબ આપો</string>
     <string name="typing_smart_chips_title">સ્માર્ટ ચિપ્સ</string>
-    <string name="typing_smart_colours_info"># સાથેનો હેક્સ કોડ, અથવા rgb() કે oklch() જેવો CSS કલર, જે તમે લખેલું હોય તેની અંતમાં ટાઇપ કરવામાં આવે છે, તે WM Chroma પર મોકલવામાં આવે છે, જે તેને નામ આપે છે અને તમે ત્યાં પસંદ કરેલા ફોર્મેટમાં લખે છે. એક ટૅપ કોડના સ્થાને પ્રથમ એક ટાઇપ કરે છે, અને દબાવી રાખવાથી આગામી દેખાય છે. માત્ર અક્ષરોથી બનેલા હેક્સ, જેમ કે #bad અથવા #cafe, હેશટાગ તરીકે વંચાય છે. WM Chroma ઇન્સ્ટોલ કર્યા વગર અને તેનું Work with WM Keyboard સ્વિચ ચાલુ કર્યા વગર કંઈ થતું નથી.</string>
+    <string name="typing_smart_colours_info"># સાથેનો હેક્સ કોડ, અથવા rgb() કે oklch() જેવો CSS કલર, જે તમે લખેલું હોય તેની અંતમાં ટાઇપ કરવામાં આવે છે, તે WM Chroma પર મોકલવામાં આવે છે, જે તેને નામ આપે છે અને તમે ત્યાં પસંદ કરેલા ફોર્મેટમાં લખે છે. એક ટૅપ કોડના સ્થાને પ્રથમ એક ટાઇપ કરે છે, અને દબાવી રાખવાથી આગામી દેખાય છે. માત્ર અક્ષરોથી બનેલા હેક્સ, જેમ કે #bad અથવા #cafe, હેશટાગ તરીકે વંચાય છે. WM Chroma ઇન્સ્ટોલ કર્યા વગર અને તેનું Work with Syntax સ્વિચ ચાલુ કર્યા વગર કંઈ થતું નથી.</string>
     <string name="typing_smart_colours_subtitle">Type #3b82f6 and the strip offers it in another format, named. Needs WM Chroma</string>
     <string name="typing_smart_colours_title">રંગ કોડ કન્વર્ટ કરો</string>
     <string name="typing_smart_contact_message_ask">દર વખતે પૂછો</string>

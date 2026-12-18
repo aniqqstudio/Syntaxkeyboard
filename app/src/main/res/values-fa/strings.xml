@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">کدهای QR و بارکدها را روی دستگاه بدون سرویس‌های گوگل می‌خواند (کتابخانه محلی)</string>
     <string name="about_community_body">گروه تلگرام سریع‌ترین مکان برای پرسیدن سوال، دیدن کارهای دیگران و اطلاع از انتشار نسخه جدید است. باگ‌ها همچنان به گیت‌هاب ارسال می‌شوند، جایی که می‌توان آن‌ها را تا رفع شدن پیگیری کرد. برای کپی کردن لینک یک حساب، روی آن ضربه بزنید و نگه دارید.</string>
     <string name="about_community_title">انجمن</string>
-    <string name="about_data_packs_body">این برنامه بسته‌های داده را در صورت نیاز از مخزن داده WM Keyboard دانلود می‌کند. هر بسته مجوز منبع خود را حفظ می‌کند، چه آن را نصب کنید و چه نکنید.</string>
+    <string name="about_data_packs_body">این برنامه بسته‌های داده را در صورت نیاز از مخزن داده Syntax دانلود می‌کند. هر بسته مجوز منبع خود را حفظ می‌کند، چه آن را نصب کنید و چه نکنید.</string>
     <string name="about_data_title">داده‌ها و عیب‌یابی</string>
     <string name="about_debug_info_subtitle">آنچه فیلد جلویی از صفحه کلید برای چسباندن در گزارش باگ درخواست کرده است</string>
     <string name="about_debug_info_title">اطلاعات اشکال‌زدایی</string>
@@ -157,9 +157,9 @@
     <string name="about_feedback_title">بازخورد</string>
     <string name="about_follow_subtitle">نکات، ویژگی‌های جدید و ویدیوهای کوتاه</string>
     <string name="about_follow_title">دنبال کردن صفحه‌کلید WM</string>
-    <string name="about_free_software_body">WM Keyboard یک نرم‌افزار آزاد است. شما می‌توانید از آن استفاده کنید، آن را تغییر دهید و به دیگران بدهید. شما باید اعلامیه حق تکثیر و متن مجوز را همراه آن حفظ کنید.</string>
+    <string name="about_free_software_body">Syntax یک نرم‌افزار آزاد است. شما می‌توانید از آن استفاده کنید، آن را تغییر دهید و به دیگران بدهید. شما باید اعلامیه حق تکثیر و متن مجوز را همراه آن حفظ کنید.</string>
     <string name="about_launcher_name_info">این فقط نام زیر آیکون را در کشوی برنامه و صفحه اصلی شما تغییر می‌دهد. در همه جای دیگر، مانند تنظیمات برنامه اندروید، فهرست صفحه‌کلید و فروشگاه‌های برنامه، برنامه نام کامل خود را حفظ می‌کند. اگر برنامه را از آیکون آن باز کرده‌اید، با تغییر نام، این صفحه دوباره باز می‌شود. لانچر شما ممکن است چند ثانیه طول بکشد تا نام جدید را نشان دهد. اگر آیکون از صفحه اصلی شما حذف شد، دوباره آن را از کشوی برنامه اضافه کنید.</string>
-    <string name="about_launcher_name_subtitle">نمایش «WMK» زیر آیکون برنامه، به جای «WM Keyboard»</string>
+    <string name="about_launcher_name_subtitle">نمایش «WMK» زیر آیکون برنامه، به جای «Syntax»</string>
     <string name="about_launcher_name_title">نام کوتاه برنامه</string>
     <string name="about_launcher_shown_info">این گزینه را خاموش کنید تا آیکون حذف شود. صفحه‌کلید همچنان کار می‌کند و این تنظیمات همچنان با یک ضربه در دسترس هستند: کلید تنظیمات روی صفحه‌کلید، ورودی صفحه‌کلید در تنظیمات صفحه‌کلید اندروید، یا یک لینک تنظیمات. میانبرهای فشار طولانی روی آیکون نیز همراه آن حذف می‌شوند. در اندروید ۱۰ و جدیدتر، اندروید ممکن است آیکونی را جایگزین کند که صفحه اطلاعات برنامه را باز می‌کند، زیرا این کار را برای هر برنامه نصب‌شده‌ای که آیکون اختصاصی ندارد انجام می‌دهد. فقط برنامه‌هایی که همراه گوشی ارائه شده‌اند از این موضوع مستثنی هستند. برای متوقف کردن این کار برای همه برنامه‌ها، دستور adb shell settings put global show_hidden_icon_apps_enabled 0 را از طریق رایانه اجرا کنید.</string>
     <string name="about_launcher_shown_subtitle">آیکون برنامه در کشوی برنامه‌ها و صفحه اصلی شما</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">تلوتلو خوردن</string>
     <string name="animations_zoom_label">بزرگنمایی</string>
     <string name="animations_zoom_pop_label">بزرگنمایی و ظاهر شدن</string>
-    <string name="app_name">صفحه‌کلید WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">یک ابزار را انتخاب کنید، سپس تأیید کنید که لانچر شما آن را کجا قرار دهد</string>
     <string name="app_shortcuts_home_add_title">افزودن ابزار به صفحه اصلی</string>
     <string name="app_shortcuts_home_group">صفحه اصلی</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">پوشه‌ای در حساب ایمیل شما. به سرور IMAP و رمز عبور نیاز دارد</string>
     <string name="backup_auto_dest_mega_desc">پوشه‌ای در MEGA شما که روی این گوشی رمزگذاری شده است. با ایمیل و رمز عبور خود وارد شوید</string>
     <string name="backup_auto_dest_nearby">دستگاه نزدیک</string>
-    <string name="backup_auto_dest_nearby_desc">رایانه‌ای با WM Keyboard که از طریق KDE Connect در همان شبکه قرار دارد. هنگامی که آن را جفت‌سازی می‌کنید ایجاد می‌شود</string>
+    <string name="backup_auto_dest_nearby_desc">رایانه‌ای با Syntax که از طریق KDE Connect در همان شبکه قرار دارد. هنگامی که آن را جفت‌سازی می‌کنید ایجاد می‌شود</string>
     <string name="backup_auto_dest_nfs_desc">پوشه‌ای در خروجی NFS روی شبکه شما. به سرور و مسیر خروجی نیاز دارد</string>
     <string name="backup_auto_dest_onedrive">وان‌درایو</string>
     <string name="backup_auto_dest_onedrive_desc">حساب مایکروسافت شما، در پوشه برنامه</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">بیشتر دستگاه‌های NAS در شبکه خانگی گواهی امنیتی خود را می‌سازند که هیچ مرجعی آن را امضا نکرده است. با روشن بودن این گزینه، برنامه آن گواهی را می‌پذیرد، گواهی اتصال اول را به خاطر می‌سپارد و بعداً گواهی متفاوتی را رد می‌کند. این گزینه را برای سروری که دارای گواهی امضا شده است، خاموش نگه دارید.</string>
     <string name="backup_nas_own_cert_subtitle">بیشتر دستگاه‌های NAS در شبکه خانگی از گواهی‌نامه‌ای که خودشان ساخته‌اند استفاده می‌کنند. برنامه گواهی‌نامه اولین اتصال را به خاطر می‌سپارد و بعداً از اتصال متفاوت جلوگیری می‌کند.</string>
     <string name="backup_nas_own_cert_title">پذیرش گواهی NAS</string>
-    <string name="backup_nas_path_hint_qnap">از بالای NAS، با شروع از یک پوشه مشترک، برای مثال /Public/WM Keyboard. این برنامه پوشه‌های زیر پوشه اشتراکی را می‌سازد.</string>
-    <string name="backup_nas_path_hint_synology">از بالای NAS. /home/Drive درایو Synology شما است، بنابراین /home/Drive/WM Keyboard پشتیبان‌ها را در آنجا قرار می‌دهد. اگر پوشه‌های آخر وجود نداشته باشند، برنامه آن‌ها را می‌سازد.</string>
+    <string name="backup_nas_path_hint_qnap">از بالای NAS، با شروع از یک پوشه مشترک، برای مثال /Public/Syntax. این برنامه پوشه‌های زیر پوشه اشتراکی را می‌سازد.</string>
+    <string name="backup_nas_path_hint_synology">از بالای NAS. /home/Drive درایو Synology شما است، بنابراین /home/Drive/Syntax پشتیبان‌ها را در آنجا قرار می‌دهد. اگر پوشه‌های آخر وجود نداشته باشند، برنامه آن‌ها را می‌سازد.</string>
     <string name="backup_nas_server_hint_qnap">برای مثال، nas.local یا 192.168.1.20. اگر پورتی وارد نکنید، برنامه از HTTPS روی پورت 443 استفاده می‌کند. پیوندهای myQNAPcloud کار نمی‌کنند.</string>
     <string name="backup_nas_server_hint_synology">برای مثال، nas.local یا 192.168.1.20:5001. اگر پورت را وارد نکنید، برنامه از HTTPS روی پورت 5001 استفاده می‌کند. آدرس‌های QuickConnect کار نمی‌کنند.</string>
     <string name="backup_nas_server_label">آدرس</string>
@@ -1596,7 +1596,7 @@
     <string name="backup_nfs_port_label">پورت NFS</string>
     <string name="backup_nfs_ports_hint">عدد 0 از سرور سوال می‌کند. این را فقط در صورتی تغییر دهید که سرور فاقد portmapper باشد.</string>
     <string name="backup_nfs_uid_label">شناسه کاربر</string>
-    <string name="backup_not_a_backup">این فایل یک نسخه پشتیبان از WM Keyboard نیست.</string>
+    <string name="backup_not_a_backup">این فایل یک نسخه پشتیبان از Syntax نیست.</string>
     <string name="backup_not_a_settings_backup">این فایل یک نسخه پشتیبان از تنظیمات صفحه کلید WM نیست.</string>
     <string name="backup_pause_day">۱ روز</string>
     <string name="backup_pause_dialog_title">برای چه مدت متوقف شود؟</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">صفحه‌کلید خود را در تمام دستگاه‌هایتان یکسان نگه دارید</string>
     <string name="backup_sync_needs_target">یک مکان را در همگام‌سازی انتخاب کنید.</string>
     <string name="backup_sync_paired_info">یک رایانه جفت‌شده به یک مکان در اینجا تبدیل می‌شود، دستگاه نزدیک، و تیک می‌خورد. همگام‌سازی این دستگاه با آن روشن است. وقتی هر دو در یک شبکه هستند و صفحه‌کلید باز است، این دو فایل‌های همگام‌سازی خود را برای یکدیگر می‌فرستند.</string>
-    <string name="backup_sync_paired_subtitle">رایانه‌ای با WM Keyboard که از طریق KDE Connect جفت کرده‌اید، با این گوشی همگام‌سازی می‌شود</string>
+    <string name="backup_sync_paired_subtitle">رایانه‌ای با Syntax که از طریق KDE Connect جفت کرده‌اید، با این گوشی همگام‌سازی می‌شود</string>
     <string name="backup_sync_paired_title">همگام‌سازی با دستگاه‌های جفت‌شده</string>
     <string name="backup_sync_screen_subtitle">دستگاه‌های خود را همگام نگه دارید</string>
     <string name="backup_sync_secrets_info">همچنین کلیدهای API و رمزهای عبور شما برای سرویس‌ها را همگام‌سازی می‌کند تا نیازی نباشد آن‌ها را در هر دستگاه دوباره تایپ کنید. آن‌ها قبل از خروج از تلفن با یک عبارت عبور رمزگذاری می‌شوند. این تنظیم به‌طور پیش‌فرض خاموش است.</string>
@@ -2229,7 +2229,7 @@
     <string name="clipboard_sensitive_subtitle">چه کاری با رمز عبور یا کد یک‌بار مصرف کپی‌شده انجام شود</string>
     <string name="clipboard_sensitive_title">کلیپ‌های حساس</string>
     <string name="clipboard_share_target_info">متن اشتراک‌گذاری‌شده به تاریخچه کلیپ‌بورد با برچسب «اشتراک‌گذاری‌شده» می‌رود و وارد کلیپ‌بورد سیستم نمی‌شود. آن را در صفحه کلید WM در نمایه کاری یا فضای شخصی خود فعال کنید، و گزینه «ارسال به نمایه دیگر» کلیپ در صفحه کلید شخصی شما آن را در برگه برگه اشتراک‌گذاری آن نمایه ارائه می‌دهد: فقط کلیپ‌هایی که به آن روش ارسال می‌کنید عبور می‌کنند و حتی زمانی که صفحه کلید در آنجا اجرا نمی‌شود، می‌رسند. به‌طور پیش‌فرض خاموش است تا ورودی از برگه اشتراک‌گذاری دیگران دور بماند.</string>
-    <string name="clipboard_share_target_subtitle">هنگام اشتراک‌گذاری متن، گزینه‌ی «افزودن به حافظه‌ی کلیپورد WM Keyboard» را نمایں می‌دهد، تا متن انتخاب‌شده به تاریخچه اضافه شود</string>
+    <string name="clipboard_share_target_subtitle">هنگام اشتراک‌گذاری متن، گزینه‌ی «افزودن به حافظه‌ی کلیپورد Syntax» را نمایں می‌دهد، تا متن انتخاب‌شده به تاریخچه اضافه شود</string>
     <string name="clipboard_share_target_title">افزودن به کلیپ‌بورد از برگه اشتراک‌گذاری</string>
     <string name="clipboard_sources_group">اسکرین‌شات‌ها و برنامه منبع</string>
     <string name="clipboard_storage_permission_title">برنامه به مجوز دسترسی به حافظه نیاز دارد</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">صفحه‌کلید در لحظه کپی کردن، از طریق «دسترسی به استفاده»، برنامه‌ای که در پیش‌زمینه است را می‌خواند. برخی کپی‌ها برنامه منبع ندارند، برای مثال کپی از همگام‌سازی پس‌زمینه. هیچ اطلاعاتی درباره استفاده شما از برنامه‌ها از دستگاهتان خارج نمی‌شود.</string>
     <string name="clipboard_track_source_subtitle">ثبت اینکه کلیپ از کدام برنامه آمده است. برای مشاهده، روی یک کلیپ فشار دهید و نگه دارید. این کار نیاز به مجوز دسترسی به استفاده (Usage Access) دارد</string>
     <string name="clipboard_track_source_title">نمایش برنامه منبع</string>
-    <string name="clipboard_trim_copies_info">تاریخچه کلیپ‌بورد فضاهای خالی و شکست خطوط اطراف متنی را که کپی می‌کنید حذف می‌کند، اما کلیپ‌بورد سیستم آن‌ها را نگه می‌دارد، بنابراین جابجایی از منوی خود برنامه‌ها می‌تواند آن‌ها را بازگرداند. با روشن بودن این تنظیم، آن‌ها از متن ساده در کلیپ‌بورد سیستم نیز حذف می‌شوند، هر چه تنظیمات کلیپ‌بورد سیستم بگوید. متنی که بیش از یک خط دارد فقط خطوط خالی قبل از آن را از دست می‌دهد و فاصله‌های قبل از اولین خط خود را حفظ می‌کند تا کد کپی شده همچنان تراز بماند. کد کپی شده به عنوان یک خط منفرد، فرورفتگی خود را از دست می‌دهد. هیچ چیز در داخل متن تغییر نمی‌کند و کپی کردن فقط فضاهای خالی به همان شکل باقی می‌ماند. همچنین متن قالب‌بندی شده که قالب‌بندی خود را از دست می‌دهد، تصاویر، فایل‌ها، پیوندهایی که یک برنامه به عنوان متن ساده کپی نمی‌کند، کپی‌هایی که به عنوان رمز عبور علامت‌گذاری شده‌اند یا به نظر می‌رسند، کپی‌های ساخته شده در فیلد رمز عبور، و کپی‌هایی که صفحه کلید خصوصی نگه می‌دارد. این کار فقط زمانی انجام می شود که WM Keyboard کیبورد شما باشد و تاریخچه کلیپ‌بورد روشن باشد، نه زمانی که حالت ناشناس آن را متوقف می‌کند یا تلفن قفل است. در اندروید ۱۳ و بالاتر، پیش‌نمایش کپی گوشی می‌تواند با متن اصلاح‌شده به‌روزرسانی شود یا دوباره ظاهر شود. از اندروید ۱۲، متن پیرایش‌شده به‌عنوان کپی‌شده از صفحه کلید WM به‌حساب می‌آید، بنابراین چسباندن آن به برنامه‌ای که از آن آمده است می‌تواند پیام اندروید را مبنی بر اینکه برنامه از کلیپ‌بورد شما چسبانده است، نشان دهد. این تنظیم به‌طور پیش‌فرض خاموش است.</string>
+    <string name="clipboard_trim_copies_info">تاریخچه کلیپ‌بورد فضاهای خالی و شکست خطوط اطراف متنی را که کپی می‌کنید حذف می‌کند، اما کلیپ‌بورد سیستم آن‌ها را نگه می‌دارد، بنابراین جابجایی از منوی خود برنامه‌ها می‌تواند آن‌ها را بازگرداند. با روشن بودن این تنظیم، آن‌ها از متن ساده در کلیپ‌بورد سیستم نیز حذف می‌شوند، هر چه تنظیمات کلیپ‌بورد سیستم بگوید. متنی که بیش از یک خط دارد فقط خطوط خالی قبل از آن را از دست می‌دهد و فاصله‌های قبل از اولین خط خود را حفظ می‌کند تا کد کپی شده همچنان تراز بماند. کد کپی شده به عنوان یک خط منفرد، فرورفتگی خود را از دست می‌دهد. هیچ چیز در داخل متن تغییر نمی‌کند و کپی کردن فقط فضاهای خالی به همان شکل باقی می‌ماند. همچنین متن قالب‌بندی شده که قالب‌بندی خود را از دست می‌دهد، تصاویر، فایل‌ها، پیوندهایی که یک برنامه به عنوان متن ساده کپی نمی‌کند، کپی‌هایی که به عنوان رمز عبور علامت‌گذاری شده‌اند یا به نظر می‌رسند، کپی‌های ساخته شده در فیلد رمز عبور، و کپی‌هایی که صفحه کلید خصوصی نگه می‌دارد. این کار فقط زمانی انجام می شود که Syntax کیبورد شما باشد و تاریخچه کلیپ‌بورد روشن باشد، نه زمانی که حالت ناشناس آن را متوقف می‌کند یا تلفن قفل است. در اندروید ۱۳ و بالاتر، پیش‌نمایش کپی گوشی می‌تواند با متن اصلاح‌شده به‌روزرسانی شود یا دوباره ظاهر شود. از اندروید ۱۲، متن پیرایش‌شده به‌عنوان کپی‌شده از صفحه کلید WM به‌حساب می‌آید، بنابراین چسباندن آن به برنامه‌ای که از آن آمده است می‌تواند پیام اندروید را مبنی بر اینکه برنامه از کلیپ‌بورد شما چسبانده است، نشان دهد. این تنظیم به‌طور پیش‌فرض خاموش است.</string>
     <string name="clipboard_trim_copies_subtitle">فاصله‌ها و شکست خطوط اطراف متن ساده نیز از کلیپ‌بورد سیستم حذف می‌شوند</string>
     <string name="clipboard_trim_copies_title">برش متن کپی شده</string>
     <string name="clipboard_tuck_after_expired">هنگامی که زمان آن به پایان می‌رسد</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">وقتی از این برنامه اسکرین‌شات می‌گیرید، فرم بازخورد با آن اسکرین‌شات پیوست‌شده باز می‌شود و آماده ارسال است. تا زمانی که دکمه ارسال را فشار ندهید چیزی ارسال نمی‌شود. این تنظیمات به‌طور پیش‌فرض خاموش است.</string>
     <string name="feedback_screenshot_needs_14">به اندروید ۱۴ یا بالاتر نیاز دارد، که به برنامه اطلاع می‌دهد چه زمانی در تصویر صفحه قرار دارد</string>
     <string name="feedback_screenshot_not_saved">صفحه نمایش در این نسخه اندروید ذخیره نشد. برای پیوست کردن آن خودتان یک اسکرین شات بگیرید.</string>
-    <string name="feedback_screenshot_saved">تصویر صفحه در گالری شما، در Pictures › WM Keyboard ذخیره شد. از آنجا آن را به مشکل پیوست کنید.</string>
+    <string name="feedback_screenshot_saved">تصویر صفحه در گالری شما، در Pictures › Syntax ذخیره شد. از آنجا آن را به مشکل پیوست کنید.</string>
     <string name="feedback_screenshot_subtitle">گرفتن اسکرین‌شات از این برنامه، فرم بازخورد را به همراه همان صفحه باز می‌کند</string>
     <string name="feedback_screenshot_title">تصویر صفحه برای ارسال بازخورد</string>
     <string name="feedback_send_email">ایمیل</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">چه چیزی می‌خواهید به ما بگویید؟</string>
     <string name="feedback_title">ارسال بازخورد</string>
     <string name="feedback_topic_copied">گزارش شما کپی شد. آن را در موضوعی که باز می شود جایگذاری کنید.</string>
-    <string name="feedback_topic_copied_with_picture">گزارش شما کپی شد و تصویر در Pictures › WM Keyboard قرار دارد. متن را در موضوعی که باز می‌شود جایگذاری کنید و تصویر را پیوست نمایید.</string>
+    <string name="feedback_topic_copied_with_picture">گزارش شما کپی شد و تصویر در Pictures › Syntax قرار دارد. متن را در موضوعی که باز می‌شود جایگذاری کنید و تصویر را پیوست نمایید.</string>
     <string name="field_name_clipboard_entities">قطعات کپی‌شده</string>
     <string name="field_name_clipboard_list">تاریخچه کلیپ‌بورد</string>
     <string name="field_name_clipboard_search">جستجوی کلیپ‌بورد</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">روی یک عکس ضربه بزنید</string>
     <string name="gh_change_button">تغییر خانه</string>
     <string name="gh_choose_button">یک خانه انتخاب کنید</string>
-    <string name="gh_revoke_note">برای لغو دسترسی از سمت گوگل، WM Keyboard را در بخش برنامه‌های شخص ثالث حساب گوگل خود یا در برنامه‌های متصل در اپلیکیشن Google Home حذف کنید.</string>
+    <string name="gh_revoke_note">برای لغو دسترسی از سمت گوگل، Syntax را در بخش برنامه‌های شخص ثالث حساب گوگل خود یا در برنامه‌های متصل در اپلیکیشن Google Home حذف کنید.</string>
     <string name="gh_unavailable">رابط‌های برنامه‌نویسی Google Home در این نسخه موجود نیستند یا خدمات Play روی این گوشی نصب نشده است.</string>
     <string name="grammar_module_title">غلط‌یاب گرامری</string>
     <string name="ha_ai_tools_subtitle">ابزارهای چت شامل خانه‌های شما هستند؛ هر کدام قبل از عمل کردن، اجازه می‌گیرند</string>
@@ -4580,7 +4580,7 @@
     <string name="import_encrypted_body">یک عبارت عبور از این نسخه پشتیبان محافظت می‌کند. برنامه نمی‌تواند محتویات آن را به شما نشان دهد تا زمانی که آن را باز کنید. پس از باز شدن، برنامه قبل از ایجاد هرگونه تغییر، دوباره از شما سؤال می‌کند.</string>
     <string name="import_encrypted_failed">برنامه نتوانست نسخه پشتیبان را باز کند. رمز عبور اشتباه است یا فایل آسیب دیده است. هیچ تغییری در دستگاه شما ایجاد نشد.</string>
     <string name="import_encrypted_label">عبارت عبور</string>
-    <string name="import_encrypted_newer">این پشتیبان توسط نسخه جدیدتری از WM Keyboard تهیه شده است که آن را به گونه‌ای قفل کرده که این نسخه نمی‌تواند باز کند. برنامه را به‌روزرسانی کنید، سپس دوباره آن را وارد کنید. هیچ‌چیز در دستگاه شما تغییر نکرد.</string>
+    <string name="import_encrypted_newer">این پشتیبان توسط نسخه جدیدتری از Syntax تهیه شده است که آن را به گونه‌ای قفل کرده که این نسخه نمی‌تواند باز کند. برنامه را به‌روزرسانی کنید، سپس دوباره آن را وارد کنید. هیچ‌چیز در دستگاه شما تغییر نکرد.</string>
     <string name="import_encrypted_title">باز کردن نسخه پشتیبان؟</string>
     <string name="import_espanso_body">این یک فایل Espanso است. برنامه قطعه‌کدهای آن را به کدهای شما در پوشه‌ای به نام %1$s اضافه می‌کند تا بتوانید همه آن‌ها را یکجا غیرفعال کنید.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4796,7 +4796,7 @@
     <string name="import_name_label">نام</string>
     <string name="import_name_title">%1$s وارد شود؟</string>
     <string name="import_not_a_backup">آن فایل یک نسخه پشتیبان از صفحه‌کلید WM نیست.</string>
-    <string name="import_not_a_plugin">آن فایل یک افزونه WM Keyboard نیست.</string>
+    <string name="import_not_a_plugin">آن فایل یک افزونه Syntax نیست.</string>
     <string name="import_not_a_settings_backup">این فایل یک نسخه پشتیبان از تنظیمات صفحه‌کلید WM نیست.</string>
     <string name="import_not_a_sticker_pack">آن فایل یک بسته استیکر صفحه‌کلید WM نیست.</string>
     <string name="import_offline_app_language_body">%1$s متن برنامه را به زبان دیگری نگه می‌دارد. وارد کردن آن را نصب می‌کند تا برنامه بتواند آن زبان را نمایش دهد.</string>
@@ -4870,11 +4870,11 @@
     <string name="import_signal_adding">در حال افزودن %1$d از %2$d</string>
     <string name="import_signal_author">توسط %1$s</string>
     <string name="import_signal_caption">سیگنال فروشگاه استیکر ندارد. شخصی یک بسته را به عنوان لینک به اشتراک می‌گذارد و آن لینک حاوی کلیدی است که استیکرها را باز می‌کند. برنامه بسته را از فضای ذخیره‌سازی استیکر سیگنال دریافت می‌کند. برنامه از حساب سیگنال استفاده نمی‌کند و سیگنال متوجه نمی‌شود شما چه کسی هستید. بسته‌ای که اضافه می‌کنید به یکی از بسته‌های خودتان تبدیل می‌شود. استیکرها همچنان اثر شخصی هستند که آن‌ها را ساخته است، بنابراین فقط بسته‌هایی را اضافه کنید که مجاز به استفاده از آن‌ها هستید.</string>
-    <string name="import_signal_chooser_label">افزودن استیکرها به WM Keyboard</string>
+    <string name="import_signal_chooser_label">افزودن استیکرها به Syntax</string>
     <string name="import_signal_downloading">در حال دانلود %1$d از %2$d</string>
     <string name="import_signal_error_bad_key">کلید موجود در این لینک بسته را باز نمی‌کند. دوباره درخواست لینک کنید.</string>
     <string name="import_signal_error_not_found">سیگنال بسته‌ای با این پیوند ندارد. بسته حذف شده است یا پیوند کامل نیست.</string>
-    <string name="import_signal_gallery_subtitle">گالری انجمن را در مرورگر شما باز می‌کند. روی یک بسته گزینه \"Add to Signal\" را بزنید، سپس WM Keyboard را انتخاب کنید.</string>
+    <string name="import_signal_gallery_subtitle">گالری انجمن را در مرورگر شما باز می‌کند. روی یک بسته گزینه \"Add to Signal\" را بزنید، سپس Syntax را انتخاب کنید.</string>
     <string name="import_signal_gallery_title">پیدا کردن بسته‌ها در signalstickers.org</string>
     <string name="import_signal_link_body">لینک بسته را جای‌گذاری کنید. لینک بسته با signal.art/addstickers شروع می‌شود. برنامه قبل از افزودن بسته، آن را به شما نشان می‌دهد.</string>
     <string name="import_signal_link_error">این لینک یک بسته استیکر سیگنال نیست.</string>
@@ -5146,7 +5146,7 @@
     <string name="import_telegram_bot_section_title">ربات شما</string>
     <string name="import_telegram_botfather_subtitle">باز کردن @BotFather در تلگرام یا مرورگر شما</string>
     <string name="import_telegram_botfather_title">ساخت یک ربات با BotFather@</string>
-    <string name="import_telegram_caption">تلگرام مجموعه‌های استیکر خود را فقط از طریق یک ربات به برنامه‌های دیگر می‌دهد. ربات یک حساب تلگرام رایگان برای برنامه‌ها است و شما در یک دقیقه یکی می‌سازید. WM Keyboard از ربات شما برای دریافت مجموعه استفاده می‌کند. این از حساب تلگرام شخصی شما استفاده نمی‌کند و هیچ کار دیگری با ربات انجام نمی‌دهد. استیکرهای متحرک و ویدیویی به استیکرهای متحرکی تبدیل می‌شوند که می‌توانید در هر برنامه‌ای ارسال کنید. مجموعه‌ای که اضافه می‌کنید به یکی از بسته‌های خودتان تبدیل می‌شود. استیکرها همچنان اثر شخصی هستند که آن‌ها را ساخته است، بنابراین فقط مجموعه‌هایی را اضافه کنید که اجازه استفاده از آن‌ها را دارید.</string>
+    <string name="import_telegram_caption">تلگرام مجموعه‌های استیکر خود را فقط از طریق یک ربات به برنامه‌های دیگر می‌دهد. ربات یک حساب تلگرام رایگان برای برنامه‌ها است و شما در یک دقیقه یکی می‌سازید. Syntax از ربات شما برای دریافت مجموعه استفاده می‌کند. این از حساب تلگرام شخصی شما استفاده نمی‌کند و هیچ کار دیگری با ربات انجام نمی‌دهد. استیکرهای متحرک و ویدیویی به استیکرهای متحرکی تبدیل می‌شوند که می‌توانید در هر برنامه‌ای ارسال کنید. مجموعه‌ای که اضافه می‌کنید به یکی از بسته‌های خودتان تبدیل می‌شود. استیکرها همچنان اثر شخصی هستند که آن‌ها را ساخته است، بنابراین فقط مجموعه‌هایی را اضافه کنید که اجازه استفاده از آن‌ها را دارید.</string>
     <string name="import_telegram_chooser_label">افزودن استیکرها به صفحه‌کلید WM</string>
     <string name="import_telegram_downloading">در حال دانلود %1$d از %2$d</string>
     <string name="import_telegram_error_bad_token">تلگرام توکن ربات شما را نمی‌پذیرد. آن را دوباره از @BotFather کپی کنید.</string>
@@ -5324,7 +5324,7 @@
     <string name="kdeconnect_devices_nearby">نزدیک</string>
     <string name="kdeconnect_devices_nearby_empty">در حال جستجو... KDE Connect را روی رایانه باز کنید</string>
     <string name="kdeconnect_devices_off">برای جستجوی رایانه‌ها، KDE Connect را روشن کنید</string>
-    <string name="kdeconnect_devices_pair_code_info">رایانه‌ای با WMK Desktop یک کد جفت‌سازی را در مسیر پشتیبان‌گیری و بازیابی › همگام‌سازی دستگاه‌ها › جفت‌سازی تلفن نشان می‌دهد. دوربین این گوشی را به سمت آن بگیرید و لینک را باز کنید: WM Keyboard در اینجا باز می‌شود و بدون نیاز به مقایسه کد، جفت می‌شود.</string>
+    <string name="kdeconnect_devices_pair_code_info">رایانه‌ای با WMK Desktop یک کد جفت‌سازی را در مسیر پشتیبان‌گیری و بازیابی › همگام‌سازی دستگاه‌ها › جفت‌سازی تلفن نشان می‌دهد. دوربین این گوشی را به سمت آن بگیرید و لینک را باز کنید: Syntax در اینجا باز می‌شود و بدون نیاز به مقایسه کد، جفت می‌شود.</string>
     <string name="kdeconnect_devices_paired">جفت‌شده</string>
     <string name="kdeconnect_devices_screen_subtitle">رایانه‌های جفت‌شده و دستگاه‌های نزدیک</string>
     <string name="kdeconnect_devices_subtitle">%1$d جفت‌شده</string>
@@ -5395,7 +5395,7 @@
     <string name="kdeconnect_pipeline_info">خاموش: آنچه کامپیوتر می‌فرستد دقیقاً تایپ می‌شود. روشن: یک صفحه‌کلید لاتین روی میز، بنگالی را از طریق Avro می‌نویسد و پیشنهادات و تصحیح خودکار اعمال می‌شوند.</string>
     <string name="kdeconnect_pipeline_subtitle">کلیدهای آن را از طریق طرح‌بندی این صفحه‌کلید اجرا کنید، مانند یک صفحه‌کلید سخت‌افزاری</string>
     <string name="kdeconnect_pipeline_title">استفاده از زبان صفحه‌کلید</string>
-    <string name="kdeconnect_receive_files_info">فایلهایی که یک رایانه جفت شده ارسال می کند در پوشه دانلودها، در پوشه WM Keyboard ذخیره می شوند و به تاریخچه کلیپ بورد اضافه می شوند. این تنظیمات به طور پیش فرض روشن است.</string>
+    <string name="kdeconnect_receive_files_info">فایلهایی که یک رایانه جفت شده ارسال می کند در پوشه دانلودها، در پوشه Syntax ذخیره می شوند و به تاریخچه کلیپ بورد اضافه می شوند. این تنظیمات به طور پیش فرض روشن است.</string>
     <string name="kdeconnect_receive_files_subtitle">در پوشه دانلودها، در صفحه کلید WM ذخیره شد و به تاریخچه کلیپ‌بورد اضافه شد</string>
     <string name="kdeconnect_receive_files_title">دریافت فایل‌ها</string>
     <string name="kdeconnect_refresh">تازه‌سازی</string>
@@ -5409,7 +5409,7 @@
     <string name="kdeconnect_share_connecting">در حال جستجو برای رایانه شما...</string>
     <string name="kdeconnect_share_label">ارسال به رایانه</string>
     <string name="kdeconnect_share_none">هیچ رایانه جفت‌شده‌ای در دسترس نیست</string>
-    <string name="kdeconnect_share_off">KDE Connect در WM Keyboard خاموش است</string>
+    <string name="kdeconnect_share_off">KDE Connect در Syntax خاموش است</string>
     <string name="kdeconnect_share_sending">در حال ارسال به %1$s…</string>
     <string name="kdeconnect_share_sent">به %1$s ارسال شد</string>
     <string name="kdeconnect_share_sheet_info">رایانه جفت‌شده شما را به منوی اشتراک‌گذاری سایر برنامه‌ها اضافه می‌کند، بنابراین می‌توانید از هر برنامه‌ای یک فایل یا پیوند به آن ارسال کنید. این گزینه تنها پس از جفت شدن رایانه نمایش داده می‌شود. این تنظیم به‌طور پیش‌فرض روشن است.</string>
@@ -6058,7 +6058,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">افزودن زبان</string>
     <string name="langemoji_lang_app_name_first_info">این گزینه نام برنامه را قبل از زبان در برچسب سوییچر قرار می‌دهد. سیستم‌عامل اندروید نحوه استایل‌دهی به برچسب و نام برنامه را تعیین می‌کند، مثلاً اینکه کدام یک پررنگ یا خاکستری باشد. این تنظیم فقط متن برچسب را تغییر می‌دهد و آن استایل‌دهی را تغییر نمی‌دهد.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">برچسب می‌خواند \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">برچسب می‌خواند \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">نمایش نام برنامه در ابتدا</string>
     <string name="langemoji_lang_app_rule_add">تنظیم زبان برای یک برنامه</string>
     <string name="langemoji_lang_app_rule_info">یک برنامه و زبانی را که باید با آن باز شود انتخاب کنید، یا گزینه «به‌یادپاری آخرین» را برگزینید. یک قانون برای آن برنامه بر «به‌یادپاری زبان بر اساس برنامه» اولویت دارد. شما همچنان می‌توانید هنگام تایپ در آنجا زبان را تغییر دهید، و این قانون دفعه بعد که از برنامه دیگری برمی‌گردید دوباره اعمال می‌شود.</string>
@@ -6087,7 +6087,7 @@
     <string name="langemoji_lang_keymaps_title">طرح‌بندی‌های کلید</string>
     <string name="langemoji_lang_metered_subtitle">تأیید دانلود زبان‌ها زمانی که به وای‌فای متصل نیستید</string>
     <string name="langemoji_lang_metered_title">قبل از دانلود با داده تلفن همراه بپرس</string>
-    <string name="langemoji_lang_os_switcher_info">صفحه‌کلید هر طرح‌بندی که فعال می‌کنید را به عنوان زیرنوع روش ورودی اندروید ثبت می‌کند. سپس برگه «انتخاب روش ورودی» سیستم آن‌ها را فهرست می‌کند و می‌توانید بین آن‌ها جابجا شوید. این گزینه را خاموش کنید تا تغییر زبان فقط در داخل صفحه‌کلید باقی بماند، با کلید 🌐، کشیدن انگشت روی نوار فاصله یا انتخابگر. در این صورت صفحه‌کلید هیچ زیرنوعی به سیستم نمی‌دهد و برگه آن را به جای نام یک زبان، به عنوان «WM Keyboard» فهرست می‌کند.\n\n      ثبت یک زبان و قابل تغییر کردن آن دو چیز متفاوت هستند. اندروید فقط زبان‌هایی را فهرست می‌کند که چیزی آن‌ها را فعال کرده باشد. تا آن زمان، اندروید خودش آن‌ها را از زبان‌های دستگاه شما انتخاب می‌کند و معمولاً یکی را انتخاب می‌کند. در اندروید ۱۴ و جدیدتر، صفحه‌کلید همه آن‌ها را برای شما فعال می‌کند. در نسخه‌های قدیمی‌تر، آن‌ها را به صورت دستی در تنظیمات سیستم با ردیف زیر انتخاب کنید.</string>
+    <string name="langemoji_lang_os_switcher_info">صفحه‌کلید هر طرح‌بندی که فعال می‌کنید را به عنوان زیرنوع روش ورودی اندروید ثبت می‌کند. سپس برگه «انتخاب روش ورودی» سیستم آن‌ها را فهرست می‌کند و می‌توانید بین آن‌ها جابجا شوید. این گزینه را خاموش کنید تا تغییر زبان فقط در داخل صفحه‌کلید باقی بماند، با کلید 🌐، کشیدن انگشت روی نوار فاصله یا انتخابگر. در این صورت صفحه‌کلید هیچ زیرنوعی به سیستم نمی‌دهد و برگه آن را به جای نام یک زبان، به عنوان «Syntax» فهرست می‌کند.\n\n      ثبت یک زبان و قابل تغییر کردن آن دو چیز متفاوت هستند. اندروید فقط زبان‌هایی را فهرست می‌کند که چیزی آن‌ها را فعال کرده باشد. تا آن زمان، اندروید خودش آن‌ها را از زبان‌های دستگاه شما انتخاب می‌کند و معمولاً یکی را انتخاب می‌کند. در اندروید ۱۴ و جدیدتر، صفحه‌کلید همه آن‌ها را برای شما فعال می‌کند. در نسخه‌های قدیمی‌تر، آن‌ها را به صورت دستی در تنظیمات سیستم با ردیف زیر انتخاب کنید.</string>
     <string name="langemoji_lang_os_switcher_subtitle">هر زبان را به تغییردهنده روش ورودی سیستم اضافه کنید</string>
     <string name="langemoji_lang_os_switcher_title">فهرست زبان‌ها در تعویض‌کننده اندروید</string>
     <string name="langemoji_lang_per_app_title">زبان برای هر برنامه</string>
@@ -6763,7 +6763,7 @@
     <string name="languages_zawgyi_allowed_subtitle">یک دکمه Zawgyi در طرح‌بندی‌های برمه‌ای، متن را برای فونت‌های Zawgyi می‌نویسد</string>
     <string name="languages_zawgyi_allowed_title">اجازه خروجی Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">گوشی تنظیم‌شده برای «زاگی» (Zawgyi) به جای فونت میانماری، دارای فونت زاگی است و آن فونت، حروف یونیکد را به ترتیب اشتباه نمایش می‌دهد. کلیدها و پیشنهادهای صفحه‌کلید، یونیکد هستند، بنابراین در چنین گوشی‌هایی ممکن است خراب به نظر برسند. با فعال بودن این گزینه، صفحه‌کلید برمه‌ای را با کپی خودش از «نوتو سنس میانمار» (Noto Sans Myanmar) که یک فونت یونیکد است ترسیم می‌کند، فارغ از اینکه گوشی از چه فونتی استفاده می‌کند. فونت برای اولین بار که کلیدها به آن نیاز داشته باشند، یک بار از مخزن داده «صفحه‌کلید دابلیو‌ام» (WM Keyboard) (۱۹۵ کیلوبایت) دانلود می‌شود. فونت میانماری که در بخش ظاهر انتخاب کرده‌اید همچنان اولویت دارد.</string>
+    <string name="languages_zawgyi_key_font_info">گوشی تنظیم‌شده برای «زاگی» (Zawgyi) به جای فونت میانماری، دارای فونت زاگی است و آن فونت، حروف یونیکد را به ترتیب اشتباه نمایش می‌دهد. کلیدها و پیشنهادهای صفحه‌کلید، یونیکد هستند، بنابراین در چنین گوشی‌هایی ممکن است خراب به نظر برسند. با فعال بودن این گزینه، صفحه‌کلید برمه‌ای را با کپی خودش از «نوتو سنس میانمار» (Noto Sans Myanmar) که یک فونت یونیکد است ترسیم می‌کند، فارغ از اینکه گوشی از چه فونتی استفاده می‌کند. فونت برای اولین بار که کلیدها به آن نیاز داشته باشند، یک بار از مخزن داده «صفحه‌کلید دابلیو‌ام» (Syntax) (۱۹۵ کیلوبایت) دانلود می‌شود. فونت میانماری که در بخش ظاهر انتخاب کرده‌اید همچنان اولویت دارد.</string>
     <string name="languages_zawgyi_key_font_subtitle">کلیدهای برمه‌ای را با فونت Noto Sans Myanmar ترسیم کنید، برای گوشی‌هایی که فونت پیش‌فرض آن‌ها Zawgyi است</string>
     <string name="languages_zawgyi_key_font_title">قلم کلید یونی‌کد</string>
     <string name="launcherappicons_caption">روی یک برنامه ضربه بزنید تا نماد دیگری برای آن از هر بسته نصب شده انتخاب کنید. نمادهایی که خود بسته به برنامه می‌دهد در اولویت هستند.</string>
@@ -7970,7 +7970,7 @@
     <string name="lookup_play_desc">بگویید %1$s</string>
     <string name="lookup_screen_off">برای جستجوی کلمات روی صفحه، خواندن صفحه را روشن کنید</string>
     <string name="lookup_settings_anki_auto">خودکار</string>
-    <string name="lookup_settings_anki_auto_desc">مستقیم به دسته کارت‌ها وقتی AnkiDroid اجازه می‌دهد WM Keyboard به آن اضافه کند، در غیر این صورت ویرایشگر AnkiDroid، پر شده</string>
+    <string name="lookup_settings_anki_auto_desc">مستقیم به دسته کارت‌ها وقتی AnkiDroid اجازه می‌دهد Syntax به آن اضافه کند، در غیر این صورت ویرایشگر AnkiDroid، پر شده</string>
     <string name="lookup_settings_anki_direct">مستقیم به دسته کارت‌ها</string>
     <string name="lookup_settings_anki_direct_desc">مستقیم به دسته کارت‌ها. اولین بار، صفحه‌کلید WM از شما اجازه دسترسی به AnkiDroid را می‌خواهد.</string>
     <string name="lookup_settings_anki_editor">ویرایشگر AnkiDroid</string>
@@ -7978,7 +7978,7 @@
     <string name="lookup_settings_anki_info">چگونه یک کلمه به عنوان فلش کارت به AnkiDroid می رود. مستقیماً به دسته، کارت را بدون هیچ مرحله دیگری اضافه می‌کند، و بار اول اجازه AnkiDroid را می‌خواهد. ویرایشگر AnkiDroid یادداشت پر شده را باز می‌کند تا بررسی و ذخیره کنید. خودکار از اول استفاده می‌کند زمانی که AnkiDroid اجازه می‌دهد و در غیر این صورت ویرایشگر. پیش‌فرض خودکار است.</string>
     <string name="lookup_settings_anki_subtitle">چگونه یک کلمه به آنکی‌دروید می‌رود</string>
     <string name="lookup_settings_anki_title">افزودن به Anki</string>
-    <string name="lookup_settings_deck_hint">در اولین استفاده ساخته می‌شود. یک نوع یادداشت به نام WM Keyboard Look-up نیز ساخته می‌شود.</string>
+    <string name="lookup_settings_deck_hint">در اولین استفاده ساخته می‌شود. یک نوع یادداشت به نام Syntax Look-up نیز ساخته می‌شود.</string>
     <string name="lookup_settings_deck_title">دسته AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">اختیاری. برای افزودن صداهای Forvo، یک کلید در api.forvo.com دریافت کنید. این کلید هرگز در نسخه پشتیبان قرار نمی‌گیرد.</string>
     <string name="lookup_settings_forvo_title">کلید API فوروو</string>
@@ -8000,7 +8000,7 @@
     <string name="lookup_settings_tap_title">ضربه زدن روی یک کلمه در صفحه</string>
     <string name="lookup_translations">ترجمه‌ها</string>
     <string name="lookup_voice_forvo">فورفو: %1$s</string>
-    <string name="media_listener_label">کنترل‌های رسانه WM Keyboard</string>
+    <string name="media_listener_label">کنترل‌های رسانه Syntax</string>
     <string name="models_cancel_download_desc">لغو دانلود</string>
     <string name="models_catalog_hide_desc">پنهان کردن لیست مدل‌ها</string>
     <string name="models_catalog_show_desc">نمایش لیست مدل‌ها</string>
@@ -8948,7 +8948,7 @@
         <item quantity="other">%1$d نشانی، به صورت فهرست</item>
     </plurals>
     <string name="offline_import_avro_done">فرهنگ لغت Avro دسکتاپ، برای لیست کاندیداهای بنگالی</string>
-    <string name="offline_import_bergamot_browser_note">این پیوندها به کپی فایل‌های موزیلا در گیت‌هاب مربوط به WM Keyboard هدایت می‌کنند که در هر مرورگری باز می‌شود.</string>
+    <string name="offline_import_bergamot_browser_note">این پیوندها به کپی فایل‌های موزیلا در گیت‌هاب مربوط به Syntax هدایت می‌کنند که در هر مرورگری باز می‌شود.</string>
     <string name="offline_import_bergamot_subtitle">سه یا چهار فایل یک جهت که روی دستگاه دیگری بارگیری شده‌اند، همگی به یک باره</string>
     <string name="offline_import_bergamot_waiting">برای %1$s نگه داشته شد. همچنان به فایل‌های دیگر خود یا کتابخانه ترجمه‌های فایرفاکس نیاز دارد</string>
     <string name="offline_import_busy">دانلود همان مورد در حال انجام است. پس از پایان آن، دوباره امتحان کنید.</string>
@@ -9132,7 +9132,7 @@
     <string name="onboarding_persona_title">آن را مال خود کنید</string>
     <string name="onboarding_recommended_badge">پیشنهادی</string>
     <string name="onboarding_restore_action">بازیابی نسخه پشتیبان</string>
-    <string name="onboarding_restore_info">از گوشی یا صفحه‌کلید دیگری می‌آیید؟ پشتیبان‌گیری از WM Keyboard، HeliBoard، LeanType، FUTO Keyboard، FlorisBoard، CleverKeys یا AnySoftKeyboard همه چیز را تنظیم می‌کند و برنامه از پرسیدن سوالات صرف‌نظر می‌کند.</string>
+    <string name="onboarding_restore_info">از گوشی یا صفحه‌کلید دیگری می‌آیید؟ پشتیبان‌گیری از Syntax، HeliBoard، LeanType، FUTO Keyboard، FlorisBoard، CleverKeys یا AnySoftKeyboard همه چیز را تنظیم می‌کند و برنامه از پرسیدن سوالات صرف‌نظر می‌کند.</string>
     <string name="onboarding_restored_info">نسخه پشتیبان شما بازیابی شد. صفحه‌کلید را در بالا روشن کنید، سپس دکمه پایان را بزنید.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">یک کشیدن سریع، مکان‌نما را حرکت می‌دهد. برای تغییر زبان، فشار دهید و نگه دارید، سپس بکشید</string>
     <string name="onboarding_spacebar_cursor_language_title">مکان‌نما و زبان</string>
@@ -9254,7 +9254,7 @@
     <string name="phone_sync_background_info">بدون این، گوشی‌ها فقط زمانی به هم وصل می‌شوند که صفحه کلید روی هر دو باز باشد، یا وقتی که KDE Connect در پس‌زمینه یکی از آن‌ها فعال بماند. با این ویژگی، این گوشی زمانی که به وای‌فای متصل است، هر ۱۵ دقیقه یک بار به مدت حدود ۴۵ ثانیه اتصال KDE Connect خود را برقرار می‌کند. هر چیزی که منتظر گوشی دیگر است، یا از آن می‌آید، اگر آن گوشی در آن زمان در حال شنود باشد منتقل می‌شود، بنابراین آن را روی هر دو روشن کنید. اندروید تصمیم می‌گیرد که بررسی چه زمانی واقعاً اجرا شود و هنگامی که گوشی بیکار است فاصله زمانی را افزایش می‌دهد، بنابراین این کار ایجاد اتصال را محتمل‌تر می‌کند تا قطعی. این کار کمی باتری مصرف می‌کند. به‌طور پیش‌فرض خاموش است.</string>
     <string name="phone_sync_background_subtitle">حدود ۴۵ ثانیه هر ۱۵ دقیقه روی وای‌فای، تا گوشی‌ها بتوانند در حالی که صفحه کلید بسته است با هم ارتباط برقرار کنند</string>
     <string name="phone_sync_background_title">به دنبال آن‌ها در پس‌زمینه بگردید</string>
-    <string name="phone_sync_info">یک گوشی یا تبلت را که از طریق KDE Connect جفت کرده‌اید علامت بزنید، و این دو فایل‌های همگام‌سازی خود را مستقیماً از طریق Wi-Fi خود و بدون سروری در میان، برای یکدیگر ارسال می‌کنند. تغییرات با همان قوانینی که برای هر مکان دیگری اعمال می‌شود ادغام می‌شوند. یک تغییر روی هر گوشی منتظر می‌ماند تا گوشی دیگر در دسترس قرار بگیرد و سپس ارسال می‌شود. هر دو گوشی باید در یک لحظه در حال شنیدن باشند: با صفحه‌کلید باز روی هر دو، یا با روشن بودن «جستجو برای آن‌ها در پس‌زمینه». هیچ چیز در این بین فایل‌ها را در حالی که یکی از آن‌ها خاموش یا دور است نگه نمی‌دارد، بنابراین دفعه بعد که این دو به هم می‌رسند، همه چیز را دریافت می‌کند. اگر نیاز دارید تغییرات به گوشی‌ای برسد که هرگز روی یک Wi-Fi نیست، مکانی را که هر دو می‌توانند به آن دسترسی داشته باشند نیز اضافه کنید، مانند یک پوشه WebDAV، یا رایانه‌ای با WM Keyboard که با هر دو جفت شده است.</string>
+    <string name="phone_sync_info">یک گوشی یا تبلت را که از طریق KDE Connect جفت کرده‌اید علامت بزنید، و این دو فایل‌های همگام‌سازی خود را مستقیماً از طریق Wi-Fi خود و بدون سروری در میان، برای یکدیگر ارسال می‌کنند. تغییرات با همان قوانینی که برای هر مکان دیگری اعمال می‌شود ادغام می‌شوند. یک تغییر روی هر گوشی منتظر می‌ماند تا گوشی دیگر در دسترس قرار بگیرد و سپس ارسال می‌شود. هر دو گوشی باید در یک لحظه در حال شنیدن باشند: با صفحه‌کلید باز روی هر دو، یا با روشن بودن «جستجو برای آن‌ها در پس‌زمینه». هیچ چیز در این بین فایل‌ها را در حالی که یکی از آن‌ها خاموش یا دور است نگه نمی‌دارد، بنابراین دفعه بعد که این دو به هم می‌رسند، همه چیز را دریافت می‌کند. اگر نیاز دارید تغییرات به گوشی‌ای برسد که هرگز روی یک Wi-Fi نیست، مکانی را که هر دو می‌توانند به آن دسترسی داشته باشند نیز اضافه کنید، مانند یک پوشه WebDAV، یا رایانه‌ای با Syntax که با هر دو جفت شده است.</string>
     <string name="phone_sync_kde_off">اتصال KDE خاموش است. ابزار را روشن کنید تا با تلفن همگام‌سازی شود</string>
     <string name="phone_sync_pair_title">جفت‌سازی یک گوشی</string>
     <string name="phone_sync_status_done">به‌روز، آخرین همگام‌سازی %1$s</string>
@@ -9263,7 +9263,7 @@
     <string name="phone_sync_status_reachable">اکنون در دسترس، به‌روز</string>
     <string name="phone_sync_status_sent">ارسال شد %1$s، در انتظار تایید</string>
     <string name="phone_sync_status_waiting">تغییرات از %1$s منتظر آن هستند</string>
-    <string name="phone_sync_subtitle">همگام‌سازی مستقیم با گوشی دیگری که WM Keyboard را اجرا می‌کند، بدون هیچ سروری در میان</string>
+    <string name="phone_sync_subtitle">همگام‌سازی مستقیم با گوشی دیگری که Syntax را اجرا می‌کند، بدون هیچ سروری در میان</string>
     <string name="phone_sync_title">گوشی‌ها از طریق KDE Connect</string>
     <string name="phoneformats_add_action">افزودن یک قالب</string>
     <string name="phoneformats_add_body">شماره تلفنی را که اغلب کپی می‌کنید وارد کنید. صفحه‌کلید از آن یک فرمت می‌سازد. همچنین می‌توانید خودتان یک فرمت بنویسید: X هر رقمی است و رقمی که تایپ می‌کنید باید با آن مطابقت داشته باشد.</string>
@@ -10073,7 +10073,7 @@
     <string name="privacy_lock_use_pin">استفاده از پین</string>
     <string name="privacy_native_downloads_confirm_action">روشن کردن</string>
     <string name="privacy_native_downloads_confirm_title">فایل‌هایی را دانلود کنید که F-Droid بررسی نکرده است؟</string>
-    <string name="privacy_native_downloads_info">این نسخه F-Droid کتابخانه‌های بومی مورد نیاز برخی ویژگی‌ها مانند تایپ صوتی آفلاین و بررسی دستور زبان را حذف کرده است. با فعال کردن این تنظیم، صفحه‌کلید اولین باری که به ویژگی نیاز دارد، کتابخانه را از مخزن داده WM Keyboard در GitHub دانلود می‌کند. با فعال کردن این گزینه، شما انتخاب می‌کنید که بررسی‌های F-Droid را دور بزنید: F-Droid این فایل‌ها را نساخته یا بررسی نکرده است. قبل از استفاده از فایل، صفحه‌کلید آن را با چک‌سام داخلی برنامه مقایسه می‌کند. همچنین می‌توانید فایل‌ها را شخصاً از تنظیمات › درباره › ذخیره‌سازی وارد کنید.</string>
+    <string name="privacy_native_downloads_info">این نسخه F-Droid کتابخانه‌های بومی مورد نیاز برخی ویژگی‌ها مانند تایپ صوتی آفلاین و بررسی دستور زبان را حذف کرده است. با فعال کردن این تنظیم، صفحه‌کلید اولین باری که به ویژگی نیاز دارد، کتابخانه را از مخزن داده Syntax در GitHub دانلود می‌کند. با فعال کردن این گزینه، شما انتخاب می‌کنید که بررسی‌های F-Droid را دور بزنید: F-Droid این فایل‌ها را نساخته یا بررسی نکرده است. قبل از استفاده از فایل، صفحه‌کلید آن را با چک‌سام داخلی برنامه مقایسه می‌کند. همچنین می‌توانید فایل‌ها را شخصاً از تنظیمات › درباره › ذخیره‌سازی وارد کنید.</string>
     <string name="privacy_native_downloads_title">دانلود کتابخانه‌های ویژگی</string>
     <string name="privacy_on_device_info">تایپ کردن کاملاً روی این دستگاه انجام می‌شود. فهرست کلمات، پیش‌بینی، تصحیح خودکار، نویسه‌گردانی و جستجوی ایموجی بخشی از برنامه هستند و هیچ‌کدام نیازی به اتصال شبکه ندارند. این برنامه هیچ تله‌متری و تحلیلی ندارد. فقط یک ابزار از شبکه استفاده می‌کند و آن هم فقط در لحظه‌ای که آن را فشار می‌دهید: ترجمه، آب‌وهوا، جستجوی وب، جستجوی تصویر، گیف‌ها، استیکرها، جستجوی فرهنگ لغت و ابزارهای هوش مصنوعی. می‌توانید هر کدام از آن‌ها را در صفحه ابزارها خاموش کنید.</string>
     <string name="privacy_other_apps_group_title">سایر برنامه‌ها</string>
@@ -10118,7 +10118,7 @@
     <string name="privacy_permissions_network_state_title">وضعیت شبکه</string>
     <string name="privacy_permissions_notifications_subtitle">کنترل‌های رسانه روی صفحه‌کلید، و کدهای یک‌بارمصرف از اعلان‌های شما</string>
     <string name="privacy_permissions_notifications_title">دسترسی به اعلان‌ها</string>
-    <string name="privacy_permissions_one_entry_info">صفحه‌کلید دارای پنج سرویس دسترسی‌پذیری است: حرکات صفحه‌خوان، خواندن صفحه با هوش مصنوعی، تقسیم صفحه، دکمه‌های سیستم و ماوس لمسی. هر کدام جداگانه هستند تا بتوانید فقط قدرت مورد نیاز را به آن بدهید. با فعال کردن این گزینه، اندروید در عوض یک سرویس WM Keyboard را فهرست می‌کند و روشن کردن آن هر پنج قدرت را به طور همزمان به صفحه‌کلید می‌دهد. هر بخش همچنان فقط زمانی عمل می‌کند که از ویژگی آن استفاده کنید.\n\n      تغییر دادن، موارد قبلی را پنهان می‌کند، بنابراین پس از آن مورد جدید را در تنظیمات دسترسی‌پذیری اندروید روشن کنید. با اعطای تنظیمات ایمن نوشتن از طریق Shizuku یا root، صفحه‌کلید این کار را برای شما انجام می‌دهد.</string>
+    <string name="privacy_permissions_one_entry_info">صفحه‌کلید دارای پنج سرویس دسترسی‌پذیری است: حرکات صفحه‌خوان، خواندن صفحه با هوش مصنوعی، تقسیم صفحه، دکمه‌های سیستم و ماوس لمسی. هر کدام جداگانه هستند تا بتوانید فقط قدرت مورد نیاز را به آن بدهید. با فعال کردن این گزینه، اندروید در عوض یک سرویس Syntax را فهرست می‌کند و روشن کردن آن هر پنج قدرت را به طور همزمان به صفحه‌کلید می‌دهد. هر بخش همچنان فقط زمانی عمل می‌کند که از ویژگی آن استفاده کنید.\n\n      تغییر دادن، موارد قبلی را پنهان می‌کند، بنابراین پس از آن مورد جدید را در تنظیمات دسترسی‌پذیری اندروید روشن کنید. با اعطای تنظیمات ایمن نوشتن از طریق Shizuku یا root، صفحه‌کلید این کار را برای شما انجام می‌دهد.</string>
     <string name="privacy_permissions_one_entry_subtitle">فهرست کردن صفحه‌کلید WM یک بار در تنظیمات دسترسی‌پذیری اندروید، به جای یک بار برای هر ویژگی</string>
     <string name="privacy_permissions_one_entry_title">یک ورودی دسترسی</string>
     <string name="privacy_permissions_one_entry_turn_on">ورودی کیبورد WM را در تنظیمات دسترسی‌پذیری اندروید روشن کنید</string>
@@ -10145,7 +10145,7 @@
     <string name="privacy_permissions_vibrate_subtitle">بازخورد لرزشی هنگام فشردن کلید</string>
     <string name="privacy_permissions_vibrate_title">لرزش</string>
     <string name="privacy_qualcomm_licence_accept">پذیرش و دانلود</string>
-    <string name="privacy_qualcomm_licence_dialog_body">برای اجرای هوش مصنوعی روی NPU، صفحه‌کلید به زمان اجرای QNN کوالکام برای تراشه گوشی شما (حدود %1$s) نیاز دارد. صفحه‌کلید آن را از بسته خود کوالکام در Maven Central دانلود می‌کند، بنابراین کوالکام این فایل‌ها را تحت مجوز AI Stack خود به شما می‌دهد، نه WM Keyboard. مجوز می‌گوید که باید ۱۸ سال یا بیشتر داشته باشید و شرایط آن را بپذیرید.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">برای اجرای هوش مصنوعی روی NPU، صفحه‌کلید به زمان اجرای QNN کوالکام برای تراشه گوشی شما (حدود %1$s) نیاز دارد. صفحه‌کلید آن را از بسته خود کوالکام در Maven Central دانلود می‌کند، بنابراین کوالکام این فایل‌ها را تحت مجوز AI Stack خود به شما می‌دهد، نه Syntax. مجوز می‌گوید که باید ۱۸ سال یا بیشتر داشته باشید و شرایط آن را بپذیرید.</string>
     <string name="privacy_qualcomm_licence_dialog_title">مجوز کوالکام</string>
     <string name="privacy_qualcomm_licence_title">زمان اجرای NPU کوالکام</string>
     <string name="privacy_qualcomm_licence_view">مشاهده مجوز</string>
@@ -13804,7 +13804,7 @@
     <string name="tool_screen_not_current">این ابزار در داخل صفحه کلید WM اجرا می‌شود. برای باز کردن آن در اینجا، صفحه کلید WM را به عنوان صفحه کلید خود انتخاب کنید.</string>
     <string name="tool_screen_starting">در حال راه‌اندازی صفحه کلید WM...</string>
     <string name="tool_shortcut_field_hint">متنی که ابزار تایپ می‌کند اینجا قرار می‌گیرد</string>
-    <string name="tool_shortcut_not_current">این ابزار در WM Keyboard باز می‌شود که صفحه کلید در حال استفاده نیست</string>
+    <string name="tool_shortcut_not_current">این ابزار در Syntax باز می‌شود که صفحه کلید در حال استفاده نیست</string>
     <string name="tool_shortcut_switch_action">تغییر صفحه کلید</string>
     <string name="toolai_ai_action_append_info">نتیجه پس از متن شما افزوده می‌شود. متن شما به همان صورت باقی می‌ماند. اگر این گزینه خاموش باشد، نتیجه جایگزین متن شما می‌شود.</string>
     <string name="toolai_ai_action_append_subtitle">جایگزینی، نتیجه را به جای متن شما، بعد از آن اضافه می‌کند</string>
@@ -14110,7 +14110,7 @@
     <string name="toolai_api_key_yours_hint">برنامه از کلید شما استفاده می‌کند</string>
     <string name="toolai_assistant_info">کیبورد WM را در میان برنامه‌های دستیار دیجیتال اندروید فهرست می‌کند. با انتخاب آنجا، فشار طولانی روی دکمه خانه یا پاور، یا کشیدن انگشت به بالا از گوشه پایین، منوی کوتاهی را روی برنامه‌ای که در آن هستید باز می‌کند: درباره صفحه بپرسید، آن را توضیح دهید، آن را ترجمه کنید، با صدا بپرسید، یا یک چت را شروع کنید. هر کدام چت هوش مصنوعی را با مدل‌ها و ابزارهای ابزار هوش مصنوعی باز می‌کنند و هیچ چیز ارسال نمی‌شود مگر اینکه آن را ارسال کنید. متن صفحه تنها زمانی همراه می‌شود که استفاده از متن صفحه در تنظیمات دستیار اندروید روشن باشد. در حالی که کیبورد WM دستیار است، تشخیص‌دهنده گفتار گوشی نیز هست و از موتورهای موجود در صفحه تایپ صوتی استفاده می‌کند. روشن کردن این مورد دستیار را تغییر نمی‌دهد: کیبورد WM را در ردیف زیر انتخاب کنید.</string>
     <string name="toolai_assistant_pick_hint">روی برنامه دیجیتال اسیستنت در این صفحه ضربه زنید و کیبورد WM را انتخاب کنید</string>
-    <string name="toolai_assistant_pick_subtitle">تنظیمات اندروید را باز می‌کند، جایی که می‌توان WM Keyboard را انتخاب کرد</string>
+    <string name="toolai_assistant_pick_subtitle">تنظیمات اندروید را باز می‌کند، جایی که می‌توان Syntax را انتخاب کرد</string>
     <string name="toolai_assistant_pick_title">انتخاب دستیار گوشی</string>
     <string name="toolai_assistant_subtitle">حرکت دستکاری دستیار، منویی از عملکردهای چت هوش مصنوعی را باز می‌کند</string>
     <string name="toolai_assistant_title">استفاده به عنوان دستیار گوشی</string>
@@ -14547,7 +14547,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">به جای بخشی از منظره‌یاب، تصویر کامل ۴:۳ را نگه دارید</string>
     <string name="tooldetail_camera_fullframe_title">ارسال کل عکس</string>
     <string name="tooldetail_camera_gallery_info">این تنظیم به‌طور پیش‌فرض خاموش است، زیرا عکس‌هایی که در اینجا می‌گیرید معمولاً یک‌بار مصرف هستند و قرار نیست ذخیره شوند. روشن: صفحه‌کلید هر عکس را در گالری کپی کرده و همچنین آن را ارسال می‌کند.</string>
-    <string name="tooldetail_camera_gallery_subtitle">همچنین عکس‌ها را در Pictures/WM Keyboard نگه دارید</string>
+    <string name="tooldetail_camera_gallery_subtitle">همچنین عکس‌ها را در Pictures/Syntax نگه دارید</string>
     <string name="tooldetail_camera_gallery_title">ذخیره در گالری</string>
     <string name="tooldetail_camera_haptics_title">لرزش‌هوشی (Haptics)</string>
     <string name="tooldetail_camera_info">صفحه‌کلید عکس‌ها را به آنچه در منظره‌یاب دیده می‌شود برش می‌دهد، آن‌ها را در حافظه خصوصی برنامه ذخیره می‌کند و به چت می‌فرستد. هیچ چیزی به گالری شما نمی‌رود و دوربین فقط زمانی که ابزار باز است کار می‌کند.\n\n      اگر می‌خواهید تصویر کامل ۴:۳ را داشته باشید و نه فقط بخشی که در منظره‌یاب است، گزینه «ارسال کل عکس» را روشن کنید.</string>
@@ -14729,8 +14729,8 @@
     <string name="tooldetail_doc_scan_builtin_info">این گزینه اسکنر اسناد داخلی صفحه‌کلید را باز می‌کند. صفحه را در تصویر دوربین یا عکس پیدا می‌کند، به شما اجازه می‌دهد گوشه‌های آن را جابجا کنید، آن را صاف می‌کند و می‌تواند آن را به کاغذ سفید رنگی، خاکستری یا سیاه و سفید تبدیل کند. صفحات اسکن‌شده به صورت تصویر بازگردانده می‌شوند. صفحه‌کلید هنگام باز شدن مجدد، آن‌ها را مانند عکس دوربین در چت قرار می‌دهد. همه چیز روی دستگاه شما و بدون سرویس‌های Google Play اجرا می‌شود.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">اسکن با استفاده از اسکنر داخلی صفحه‌کلید به جای اسکنر گوگل</string>
     <string name="tooldetail_doc_scan_builtin_title">استفاده از اسکنر داخلی</string>
-    <string name="tooldetail_doc_scan_gallery_info">همچنین هر صفحه اسکن شده را در پوشه Pictures/WM Keyboard ذخیره می‌کند تا پس از ارسال نیز یک نسخه از آن نزد خود داشته باشید. این تنظیم به طور پیش‌فرض خاموش است.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">همچنین صفحات اسکن‌شده را در Pictures/WM Keyboard نگه دارید</string>
+    <string name="tooldetail_doc_scan_gallery_info">همچنین هر صفحه اسکن شده را در پوشه Pictures/Syntax ذخیره می‌کند تا پس از ارسال نیز یک نسخه از آن نزد خود داشته باشید. این تنظیم به طور پیش‌فرض خاموش است.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">همچنین صفحات اسکن‌شده را در Pictures/Syntax نگه دارید</string>
     <string name="tooldetail_doc_scan_gallery_title">ذخیره در گالری</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">اسکنر داخلی مانند اسکنر متن به جای کلیدها باز می‌شود و برنامه در بالای آن قابل مشاهده می‌ماند. با خاموش بودن این گزینه، اسکنر در تمام صفحه باز می‌شود. این تنظیمات به‌طور پیش‌فرض روشن است.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">اسکنر داخلی به جای کلیدها باز می شود، مانند اسکنر متن. خاموش: تمام صفحه</string>
@@ -14817,7 +14817,7 @@
     <string name="tooldetail_grammar_giella_installed">نسخه %1$s، %2$s. هنگامی که صفحه کلید به این زبان است، ابتدا بررسی می کند.</string>
     <string name="tooldetail_grammar_giella_module_info">بررسی گرامر GiellaLT بخش اضافه‌ای از صفحه کلید است. این بخش با اولین بررسی‌کننده گرامری که دانلود می‌کنید، دریافت می‌شود.</string>
     <string name="tooldetail_grammar_giella_size">بارگیری %1$s، %2$s</string>
-    <string name="tooldetail_grammar_info">بررسی دستور زبان روی دستگاه شما با موتور Harper انجام می‌شود، همان موتوری که پشت harper-ls قرار دارد. این ابزار به صورت آفلاین کار می‌کند و هیچ چیزی که تایپ می‌کنید را آپلود نمی‌کند. هنگام نوشتن، ابزار را باز کنید تا مشکلات را با اصلاحات تک‌لمسی ببینید. تراشه گویش در پنل نیز گویش را تغییر می‌دهد.\n\n      Harper همچنین می‌تواند به عنوان بررسی‌کننده املای سیستم اندروید عمل کند. خط‌کش‌ها و منوهای اصلاح در برنامه‌های دیگر نیز از آن ناشی می‌شوند. دکمه بالا صفحه بررسی‌کننده املای سیستم را باز می‌کند. در آنجا WM Keyboard را انتخاب کنید. این ابزار از گویشی که در بالا انتخاب می‌کنید پیروی می‌کند. اگر دستگاه شما آن صفحه را مخفی می‌کند، دکمه به جای آن تنظیمات روش ورودی را باز می‌کند.</string>
+    <string name="tooldetail_grammar_info">بررسی دستور زبان روی دستگاه شما با موتور Harper انجام می‌شود، همان موتوری که پشت harper-ls قرار دارد. این ابزار به صورت آفلاین کار می‌کند و هیچ چیزی که تایپ می‌کنید را آپلود نمی‌کند. هنگام نوشتن، ابزار را باز کنید تا مشکلات را با اصلاحات تک‌لمسی ببینید. تراشه گویش در پنل نیز گویش را تغییر می‌دهد.\n\n      Harper همچنین می‌تواند به عنوان بررسی‌کننده املای سیستم اندروید عمل کند. خط‌کش‌ها و منوهای اصلاح در برنامه‌های دیگر نیز از آن ناشی می‌شوند. دکمه بالا صفحه بررسی‌کننده املای سیستم را باز می‌کند. در آنجا Syntax را انتخاب کنید. این ابزار از گویشی که در بالا انتخاب می‌کنید پیروی می‌کند. اگر دستگاه شما آن صفحه را مخفی می‌کند، دکمه به جای آن تنظیمات روش ورودی را باز می‌کند.</string>
     <string name="tooldetail_grammar_no_suggestions_info">خطاهای املایی زیرخط‌دار می‌شوند و ضربه روی یکی از آن‌ها هیچ پنجره بازشویی با اصلاحات نشان نمی‌دهد. اگر فقط می‌خواهید اشتباهات را ببینید و خودتان آن‌ها را اصلاح کنید، از این استفاده کنید. این تنظیم به طور پیش‌فرض خاموش است.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">غلط‌های املایی را علامت‌گذاری کن اما اصلاحیه‌ای پیشنهاد نده</string>
     <string name="tooldetail_grammar_no_suggestions_title">فقط زیرخط، بدون پنجره اصلاح</string>
@@ -15028,7 +15028,7 @@
     <string name="tooldetail_launcher_route_vivo">پنجره کوچک ویوو</string>
     <string name="tooldetail_launcher_route_xiaomi">پنجره کوچک شیائومی</string>
     <string name="tooldetail_launcher_shizuku_allow">در حال اجرا. برای اجازه دادن به کیبورد WM ضربه بزنید</string>
-    <string name="tooldetail_launcher_shizuku_denied">به شیزوکو گفته شد که دیگر سوال نکند. WM Keyboard را در لیست برنامه‌های شیزوکو مجاز کنید.</string>
+    <string name="tooldetail_launcher_shizuku_denied">به شیزوکو گفته شد که دیگر سوال نکند. Syntax را در لیست برنامه‌های شیزوکو مجاز کنید.</string>
     <string name="tooldetail_launcher_shizuku_get">به برنامه‌ها اجازه می‌دهد روی گوشی‌هایی که اجازه نمی‌دهند، به صورت شناور یا تقسیم‌شده باز شوند. برای دریافت Shizuku ضربه بزنید</string>
     <string name="tooldetail_launcher_shizuku_on">اجازه داده شد. پنجره‌های شناور و تقسیم صفحه می‌توانند در جایی که هیچ‌چیز دیگری کار نمی‌کند از آن استفاده کنند</string>
     <string name="tooldetail_launcher_shizuku_start">نصب شده، در حال اجرا نیست. برای باز کردن و شروع آن ضربه بزنید</string>
@@ -15127,7 +15127,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">کدام برنامه‌ها به عنوان موسیقی شناخته می‌شوند. %1$d انتخاب شد</string>
     <string name="tooldetail_mediactl_apps_title">پخش‌کننده‌های موسیقی</string>
     <string name="tooldetail_mediactl_group">کنترل رسانه</string>
-    <string name="tooldetail_mediactl_info">اندروید فقط به یک برنامه اجازه می‌دهد پخش برنامه‌های دیگر را از طریق شنونده اعلان بخواند. شنونده‌ای که WM Keyboard ثبت می‌کند، هیچ اعلانی را نمی‌خواند. این وجود دارد تا ابزار رسانه بتواند جلسه‌ای را که هدایت می‌کند پیدا کند.</string>
+    <string name="tooldetail_mediactl_info">اندروید فقط به یک برنامه اجازه می‌دهد پخش برنامه‌های دیگر را از طریق شنونده اعلان بخواند. شنونده‌ای که Syntax ثبت می‌کند، هیچ اعلانی را نمی‌خواند. این وجود دارد تا ابزار رسانه بتواند جلسه‌ای را که هدایت می‌کند پیدا کند.</string>
     <string name="tooldetail_mediactl_pin_info">پین موقتی است. در انتهای نوار ابزار قرار می‌گیرد، هرگز ابزارهایی که خودتان پین کرده‌اید را جابجا نمی‌کند و با بسته شدن پخش‌کننده ناپدید می‌شود. اگر قبلاً ابزار رسانه را پین کرده باشید، تغییری ایجاد نمی‌شود.</string>
     <string name="tooldetail_mediactl_pin_subtitle">هنگام پخش موسیقی، ابزار رسانه را به تنهایی روی نوار ابزار قرار دهید</string>
     <string name="tooldetail_mediactl_pin_title">سنجاق کردن هنگام پخش موسیقی</string>
@@ -15447,8 +15447,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">حدود ۷٪ از یک کد آسیب‌دیده را تعمیر می‌کند. بیشترین متن را در خود جای می‌دهد</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">حدود ۱۵٪ را بازیابی می‌کند. برای کدی که روی صفحه نمایش است مناسب است</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">ترمیم حدود ۲۵٪. مناسب برای کدی که چاپ می‌کنید</string>
-    <string name="tooldetail_qr_gen_gallery_info">همچنین هر کدی را که می‌سازید در Pictures/WM Keyboard ذخیره می‌کند. این تنظیمات به‌طور پیش‌فرض خاموش است.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">همچنین کدهای تولید شده را در Pictures/WM Keyboard نگه دارید</string>
+    <string name="tooldetail_qr_gen_gallery_info">همچنین هر کدی را که می‌سازید در Pictures/Syntax ذخیره می‌کند. این تنظیمات به‌طور پیش‌فرض خاموش است.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">همچنین کدهای تولید شده را در Pictures/Syntax نگه دارید</string>
     <string name="tooldetail_qr_gen_gallery_title">ذخیره در گالری</string>
     <string name="tooldetail_qr_gen_send_image_desc">همیشه به صورت یک تصویر ساده که توسط همه برنامه‌ها پذیرفته می‌شود</string>
     <string name="tooldetail_qr_gen_send_info">برخی از برنامه‌های چت، یک تصویر دریافتی ساده را بدون حباب نمایش می‌دهند. این ممکن است شبیه یک استیکر به نظر برسد، حتی اگر به عنوان تصویر ارسال شده باشد. حالت استیکر در صورت پشتیبانی برنامه، نوع استیکر واتس‌اپ را ارائه می‌دهد.</string>
@@ -15671,8 +15671,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">لیست قابل دریافت نبود. آدرس سرور را در بخش تنظیمات وارد کنید.</string>
     <string name="tooldetail_speed_run_group">اجرا</string>
     <string name="tooldetail_speed_run_info">یک اجرا، سرور را ده بار پینگ می‌کند، سپس برای مدت زمانی که اینجا تنظیم شده دانلود می‌کند و سپس برای همان مدت آپلود می‌کند. اعداد اصلی یک‌پنجم ابتدایی هر انتقال را که اتصالات هنوز در حال باز شدن هستند، نادیده می‌گیرند.</string>
-    <string name="tooldetail_speed_save_gallery_info">یک کپی از هر کارتی که می‌فرستید در Pictures/WM Keyboard ذخیره می‌شود. دکمه «ذخیره» روی پنل، کارت را ذخیره می‌کند، چه این گزینه روشن باشد و چه خاموش. این تنظیمات به طور پیش‌فرض خاموش است.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">یک کپی از هر کارتی که می‌فرستید در Pictures/WM Keyboard ذخیره می‌شود. دکمه ذخیره پنل، صرف‌نظر از روشن یا خاموش بودن این گزینه، یکی را ذخیره می‌کند.</string>
+    <string name="tooldetail_speed_save_gallery_info">یک کپی از هر کارتی که می‌فرستید در Pictures/Syntax ذخیره می‌شود. دکمه «ذخیره» روی پنل، کارت را ذخیره می‌کند، چه این گزینه روشن باشد و چه خاموش. این تنظیمات به طور پیش‌فرض خاموش است.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">یک کپی از هر کارتی که می‌فرستید در Pictures/Syntax ذخیره می‌شود. دکمه ذخیره پنل، صرف‌نظر از روشن یا خاموش بودن این گزینه، یکی را ذخیره می‌کند.</string>
     <string name="tooldetail_speed_save_gallery_title">ذخیره کارت‌های ارسال‌شده در گالری</string>
     <string name="tooldetail_speed_send_mode_image">تصویر</string>
     <string name="tooldetail_speed_send_mode_info">نحوه ارسال کارت در اندازه استیکر. استیکر در برنامه‌هایی که از استیکر پشتیبانی می‌کنند، بزرگ با پس‌زمینه شفاف نمایش داده می‌شود. تصویر در هر برنامه‌ای کار می‌کند. کارت‌های با اندازه‌های دیگر همیشه به عنوان تصویر ارسال می‌شوند.</string>
@@ -17749,7 +17749,7 @@
     <string name="update_action_notes">چه خبر</string>
     <string name="update_action_update">اکنون به‌روزرسانی کنید</string>
     <string name="update_card_available_body">نسخه جدیدتری از صفحه‌کلید WM در فروشگاه Play موجود است. این نسخه در پس‌زمینه دانلود می‌شود و شما انتخاب می‌کنید که چه زمانی نصب شود.</string>
-    <string name="update_card_available_body_versioned">نسخه WM Keyboard %1$s روی %2$s است. شما انتخاب می‌کنید که چه زمانی دانلود و چه زمانی نصب شود.</string>
+    <string name="update_card_available_body_versioned">نسخه Syntax %1$s روی %2$s است. شما انتخاب می‌کنید که چه زمانی دانلود و چه زمانی نصب شود.</string>
     <string name="update_card_available_title">به‌روزرسانی موجود است</string>
     <string name="update_card_downloading_title">در حال دانلود به‌روزرسانی</string>
     <string name="update_card_installing_body">برنامه به‌زودی راه‌اندازی مجدد می‌شود.</string>
@@ -18338,8 +18338,8 @@
     <string name="voice_suppress_symbols_title">حذف نمادها</string>
     <string name="voice_system_info">تشخیص از تشخیص‌دهنده گفتار دستگاه شما استفاده می‌کند. در اندروید ۱۲ و بالاتر، وقتی مدل زبان نصب شده باشد، روی دستگاه شما اجرا می‌شود. اگر نصب نشده باشد، صدا هنگام صحبت کردن به سرویس تشخیص‌دهنده ارسال می‌شود. میکروفون را فشار دهید و نگه دارید تا به سبک بی‌سیم صحبت کنید. با رها کردن آن متوقف می‌شود.</string>
     <string name="voice_system_input_info">کیبورد WM را در میان برنامه‌های ورودی صوتی اندروید فهرست می‌کند، بنابراین میکروفون در کادر جستجوی مرورگر، برنامه یادداشت‌ها یا لانچر می‌تواند از موتورهای راه‌اندازی شده در این صفحه بدون باز بودن صفحه کلید استفاده کند. هر زبان از موتور خودش استفاده می کند، درست مانند اینجا. روشن کردن این مورد، ورودی صوتی گوشی را تغییر نمی‌دهد: صفحه کلید WM را در زیر ردیف زیر انتخاب کنید. با تشخیص‌دهنده تلفن به عنوان موتور، درخواست‌ها به آنجا ارسال می‌شوند. این را خاموش کنید و کیبورد WM لیست را ترک می کند.</string>
-    <string name="voice_system_input_pick_hint">در این صفحه روی ورودی صوتی ضربه بزنید و WM Keyboard را انتخاب کنید</string>
-    <string name="voice_system_input_pick_subtitle">تنظیمات اندروید را باز می‌کند، جایی که WM Keyboard را می‌توان انتخاب کرد</string>
+    <string name="voice_system_input_pick_hint">در این صفحه روی ورودی صوتی ضربه بزنید و Syntax را انتخاب کنید</string>
+    <string name="voice_system_input_pick_subtitle">تنظیمات اندروید را باز می‌کند، جایی که Syntax را می‌توان انتخاب کرد</string>
     <string name="voice_system_input_pick_title">ورودی صوتی گوشی را انتخاب کنید</string>
     <string name="voice_system_input_subtitle">ارائه موتورهای صوتی صفحه کلید به عنوان ورودی صوتی گوشی</string>
     <string name="voice_system_input_title">ورودی صوتی برای سایر برنامه‌ها</string>

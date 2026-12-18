@@ -159,7 +159,7 @@
     <string name="about_follow_title">WM کی بورڈ کو فالو کریں</string>
     <string name="about_free_software_body">WM کی بورڈ ایک مفت سافٹ ویئر ہے۔ آپ اسے استعمال کر سکتے ہیں، تبدیل کر سکتے ہیں اور دوسرے لوگوں کو دے سکتے ہیں۔ آپ کو اس کے ساتھ کاپی رائٹ نوٹس اور لائسنس کا متن برقرار رکھنا ہوگا۔</string>
     <string name="about_launcher_name_info">یہ صرف آئیکن کے نیچے، آپ کے ایپ ڈراور اور ہوم اسکرین پر نام تبدیل کرتا ہے۔ باقی ہر جگہ، جیسے اینڈرائیڈ ایپ سیٹنگز، کی بورڈ لسٹ اور ایپ اسٹورز میں، ایپ اپنا پورا نام برقرار رکھتی ہے۔ اگر آپ نے ایپ کو اس کے آئیکن سے کھولا ہے، تو نام تبدیل کرنے پر یہ اسکرین دوبارہ کھل جائے گی۔ آپ کے لانچر کو نیا نام دکھانے میں چند سیکنڈ لگ سکتے ہیں۔ اگر آئیکن آپ کی ہوم اسکرین سے ہٹ جائے تو اسے ایپ ڈراور سے دوبارہ شامل کریں۔</string>
-    <string name="about_launcher_name_subtitle">ایپ آئیکن کے نیچے \"WMK\" دکھائیں، نہ کہ \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">ایپ آئیکن کے نیچے \"WMK\" دکھائیں، نہ کہ \"Syntax\"</string>
     <string name="about_launcher_name_title">مختصر ایپ کا نام</string>
     <string name="about_launcher_shown_info">آئیکن کو ہٹانے کے لیے اسے بند کریں۔ کی بورڈ کام کرنا جاری رکھے گا، اور یہ سیٹنگز اب بھی ایک ٹیپ کی دوری پر ہوں گی: کی بورڈ پر موجود سیٹنگز کی، اینڈرائیڈ کی کی بورڈ سیٹنگز میں کی بورڈ کا اندراج، یا سیٹنگز کا لنک۔ آئیکن پر طویل پریس کرنے کے شارٹ کٹس اس کے ساتھ ختم ہو جائیں گے۔ اینڈرائیڈ 10 اور اس سے نئے ورژن پر، اینڈرائیڈ اس کے بجائے ایپ انفارمیشن کا صفحہ کھولنے والا آئیکن واپس لگا سکتا ہے، کیونکہ وہ ایسا ہر اس ایپ کے ساتھ کرتا ہے جس کا اپنا کوئی آئیکن نہیں ہوتا۔ صرف وہ ایپس اس سے بچ جاتی ہیں جو فون کے ساتھ آتی ہیں۔ ہر ایپ کے لیے اسے روکنے کے لیے، کمپیوٹر سے adb shell settings put global show_hidden_icon_apps_enabled 0 چلائیں۔</string>
     <string name="about_launcher_shown_subtitle">آپ کے ایپ ڈراور اور ہوم اسکرین پر موجود ایپ آئیکن</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">جھلملاہٹ</string>
     <string name="animations_zoom_label">زوم</string>
     <string name="animations_zoom_pop_label">زوم پاپ</string>
-    <string name="app_name">WM کی بورڈ</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">ایک ٹول منتخب کریں، پھر تصدیق کریں کہ آپ کا لانچر اسے کہاں رکھتا ہے</string>
     <string name="app_shortcuts_home_add_title">ہوم اسکرین پر ایک ٹول شامل کریں</string>
     <string name="app_shortcuts_home_group">ہوم اسکرین</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">ہوم نیٹ ورک پر زیادہ تر NAS باکسز اپنا سیکیورٹی سرٹیفکیٹ بناتے ہیں، جس پر کسی اتھارٹی نے دستخط نہیں کیے ہوتے۔ اس کے آن ہونے پر، ایپ اس سرٹیفکیٹ کو قبول کرتی ہے، پہلے کنکشن والے کو یاد رکھتی ہے، اور بعد میں کسی اور سے انکار کرتی ہے۔ دستخط شدہ سرٹیفکیٹ والے سرور کے لیے اسے آف رکھیں۔</string>
     <string name="backup_nas_own_cert_subtitle">ہوم نیٹ ورک پر زیادہ تر NAS باکسز ایک ایسا سرٹیفکیٹ استعمال کرتے ہیں جو انہوں نے خود بنایا ہو۔ ایپ پہلے کنکشن کے سرٹیفکیٹ کو یاد رکھتی ہے اور بعد میں کسی اور سرٹیفکیٹ کو مسترد کر دیتی ہے۔</string>
     <string name="backup_nas_own_cert_title">NAS کا سرٹیفکیٹ قبول کریں</string>
-    <string name="backup_nas_path_hint_qnap">NAS کے آغاز سے، اشتراک کردہ فولڈر سے شروع کرتے ہوئے، مثال کے طور پر /Public/WM Keyboard۔ ایپ اشتراک کے نیچے فولڈرز بناتی ہے۔</string>
-    <string name="backup_nas_path_hint_synology">NAS کے اوپر سے۔ /home/Drive آپ کی Synology Drive ہے، لہذا /home/Drive/WM Keyboard وہاں بیک اپ رکھتا ہے۔ اگر آخری فولڈرز موجود نہ ہوں تو ایپ انہیں بنا دیتی ہے۔</string>
+    <string name="backup_nas_path_hint_qnap">NAS کے آغاز سے، اشتراک کردہ فولڈر سے شروع کرتے ہوئے، مثال کے طور پر /Public/Syntax۔ ایپ اشتراک کے نیچے فولڈرز بناتی ہے۔</string>
+    <string name="backup_nas_path_hint_synology">NAS کے اوپر سے۔ /home/Drive آپ کی Synology Drive ہے، لہذا /home/Drive/Syntax وہاں بیک اپ رکھتا ہے۔ اگر آخری فولڈرز موجود نہ ہوں تو ایپ انہیں بنا دیتی ہے۔</string>
     <string name="backup_nas_server_hint_qnap">مثال کے طور پر، nas.local یا 192.168.1.20۔ اگر آپ کوئی پورٹ ٹائپ نہیں کرتے ہیں تو ایپ پورٹ 443 پر HTTPS استعمال کرتی ہے۔ myQNAPcloud لنکس کام نہیں کرتے ہیں۔</string>
     <string name="backup_nas_server_hint_synology">مثال کے طور پر، nas.local یا 192.168.1.20:5001۔ اگر آپ کوئی پورٹ ٹائپ نہیں کرتے ہیں تو ایپ پورٹ 5001 پر HTTPS استعمال کرتی ہے۔ کوئیک کنیکٹ ایڈریس کام نہیں کرتے ہیں۔</string>
     <string name="backup_nas_server_label">پتہ</string>
@@ -1827,7 +1827,7 @@
     <string name="backup_sync_enabled_subtitle">تبدیلیوں کو اپنے دیگر آلات کے ساتھ شیئر کریں</string>
     <string name="backup_sync_enabled_title">اس آلہ کو مطابقت پذیر کریں</string>
     <string name="backup_sync_error_memory">مطابقت پذیری کے دوران اس آلہ کی میموری ختم ہوگئی۔ مطابقت پذیر ہونے والی چیزوں میں سے اسٹیکرز یا تھیمز کو ان ٹک کریں، پھر دوبارہ مطابقت پذیر بنائیں۔</string>
-    <string name="backup_sync_error_newer">کوئی اور ڈیوائس WM Keyboard کا نیا ورژن چلا رہی ہے، اور اس کی تبدیلیاں اس طرح محفوظ ہیں کہ یہ ورژن انہیں کھول نہیں سکتا۔ اس ڈیوائس پر ایپ کو اپ ڈیٹ کریں۔</string>
+    <string name="backup_sync_error_newer">کوئی اور ڈیوائس Syntax کا نیا ورژن چلا رہی ہے، اور اس کی تبدیلیاں اس طرح محفوظ ہیں کہ یہ ورژن انہیں کھول نہیں سکتا۔ اس ڈیوائس پر ایپ کو اپ ڈیٹ کریں۔</string>
     <string name="backup_sync_error_passphrase">ایک اور ڈیوائس ایک مختلف پاس فریز استعمال کر رہی ہے۔ ہر ڈیوائس پر ایک ہی پاس فریز استعمال کریں۔</string>
     <string name="backup_sync_error_too_big">اس آلے کے مطابقت پذیر ہونے کے لیے بہت بڑا ہے: %1$s۔ باقی سب کچھ مطابقت پذیر ہو گیا۔</string>
     <string name="backup_sync_error_too_big_remote">دوسرے آلے کی فائل اس آلے کے پڑھنے کے لیے بہت بڑی ہے، اس لیے اس کی تبدیلیاں چھوڑ دی گئیں۔ اس آلے پر اسٹیکرز یا تھیمز کو ان ٹک کریں۔</string>
@@ -1925,7 +1925,7 @@
     <string name="backup_word_weight_label">وزن</string>
     <string name="bergamot_module_title">فائر فاکس ٹرانسلیشنز انجن</string>
     <string name="chewing_module_title">چیونگ ژویین انجن</string>
-    <string name="clink_community_file_body">Clink اپنى كمونٹى ائڑمز صرف Clink ایپ کو دیتا ہے، اس لئے WM Keyboard اسے ڈؤںن لوڈ نہیں کر سکتاے۔ اسے Clink سے ایکسپورٹ کریں (یا جس نے اسے شیر کیا اس سے فائل ماںگیں)، پھر اس فائل کو یہاں امپورٹ کریں۔</string>
+    <string name="clink_community_file_body">Clink اپنى كمونٹى ائڑمز صرف Clink ایپ کو دیتا ہے، اس لئے Syntax اسے ڈؤںن لوڈ نہیں کر سکتاے۔ اسے Clink سے ایکسپورٹ کریں (یا جس نے اسے شیر کیا اس سے فائل ماںگیں)، پھر اس فائل کو یہاں امپورٹ کریں۔</string>
     <string name="clink_community_file_group">لایا جا رہا ہے</string>
     <string name="clink_community_import_subtitle">ایک .clinktheme یا .clinklayout فائل، یا Clink کا JSON</string>
     <string name="clink_community_import_title">کلنک فائل درآمد کریں</string>
@@ -1938,7 +1938,7 @@
     <string name="clink_community_kind_theme">تھیم</string>
     <string name="clink_community_loading">Clink کمونٹھی پیج پر ائڑم ڈھونۚا جا رۋا ھے…</string>
     <string name="clink_community_not_found">یہ آئٹم اب Clink کے کمیونٹی پیج پر نہیں ہے، یا یہ فہرست میں تلاش کرنے کے لیے بہت نیچے ہے۔</string>
-    <string name="clink_community_not_importable">WM Keyboard Clink کی تھیمز اور لے آؤٹس درآمد کرتا ہے۔ اس قسم کے آئٹم کا یہاں کوئی متبادل نہیں ہے، اس لیے اس کی فائل درآمد نہیں ہوگی۔</string>
+    <string name="clink_community_not_importable">Syntax Clink کی تھیمز اور لے آؤٹس درآمد کرتا ہے۔ اس قسم کے آئٹم کا یہاں کوئی متبادل نہیں ہے، اس لیے اس کی فائل درآمد نہیں ہوگی۔</string>
     <string name="clink_community_open_page">Clink کا کمیونٹی پیج کھولیں</string>
     <string name="clink_community_title">Clink سے</string>
     <string name="clink_community_unknown_author">کوئی</string>
@@ -3517,7 +3517,7 @@
     <string name="feedback_screenshot_info">جب آپ اس ایپ کا اسکرین شاٹ لیتے ہیں، تو فیڈ بیک فارم اس اسکرین شاٹ کے ساتھ کھلتا ہے، جو بھیجنے کے لیے تیار ہوتا ہے۔ جب تک آپ بھیجیں نہیں دباتے کچھ نہیں بھیجا جاتا۔ یہ ترتیب پہلے سے بند ہے۔</string>
     <string name="feedback_screenshot_needs_14">اینڈرائیڈ 14 یا اس کے بعد کا ورژن درکار ہے، جو کسی ایپ کو بتاتا ہے کہ وہ اسکرین شاٹ میں ہے</string>
     <string name="feedback_screenshot_not_saved">اس اینڈرائیڈ ورژن پر اسکرین محفوظ نہیں کی جا سکی۔ خود منسلک کرنے کے لیے اسکرین شاٹ لیں۔</string>
-    <string name="feedback_screenshot_saved">اسکرین شاٹ آپ کی گیلری میں Pictures › WM Keyboard میں محفوظ ہو گیا ہے۔ وہاں سے اسے مسئلے کے ساتھ منسلک کریں۔</string>
+    <string name="feedback_screenshot_saved">اسکرین شاٹ آپ کی گیلری میں Pictures › Syntax میں محفوظ ہو گیا ہے۔ وہاں سے اسے مسئلے کے ساتھ منسلک کریں۔</string>
     <string name="feedback_screenshot_subtitle">اس ایپ کا اسکرین شاٹ لینے سے اس اسکرین کے ساتھ فیڈ بیک فارم کھل جاتا ہے</string>
     <string name="feedback_screenshot_title">فیڈبیک کے لئے سکرڼیں شاٻ</string>
     <string name="feedback_send_email">ای میل</string>
@@ -4551,7 +4551,7 @@
     <string name="import_choose_another">کوئی اور فائل منتخب کریں</string>
     <string name="import_clink_done">ایپ نے %1$s کو محفوظ کر لیا ہے۔ اسے دیکھنے کے لیے تھیمز کھولیں۔</string>
     <string name="import_clink_file_body">یہ کلنک کا ایک تھیم ہے۔ ایپ اسے آپ کے تھیم کے طور پر محفوظ کرتی ہے، اور اس پر خود بخود تبدیل نہیں ہوتی۔</string>
-    <string name="import_clink_protected_body">یہ کلنک (Clink) کا ایک پیکیجڈ ایکسپورٹ ہے۔ کلنک ان کو انکرپٹ کرتا ہے تاکہ صرف کلنک ہی انہیں کھول سکے، اور ڈبلیو ایم کی بورڈ (WM Keyboard) اس میں خلل نہیں ڈالتا۔ گِٹ ہب (GitHub) پر کلنک کے تھیم ریپوزیٹریز سے تھیمز سادہ فائلیں ہیں اور وہ ویسے ہی امپورٹ ہوتی ہیں: ایک کو بطور ایڈ آن ریپوزیٹری شامل کریں، یا اس کی .clinktheme فائل ڈاؤن لوڈ کریں۔</string>
+    <string name="import_clink_protected_body">یہ کلنک (Clink) کا ایک پیکیجڈ ایکسپورٹ ہے۔ کلنک ان کو انکرپٹ کرتا ہے تاکہ صرف کلنک ہی انہیں کھول سکے، اور ڈبلیو ایم کی بورڈ (Syntax) اس میں خلل نہیں ڈالتا۔ گِٹ ہب (GitHub) پر کلنک کے تھیم ریپوزیٹریز سے تھیمز سادہ فائلیں ہیں اور وہ ویسے ہی امپورٹ ہوتی ہیں: ایک کو بطور ایڈ آن ریپوزیٹری شامل کریں، یا اس کی .clinktheme فائل ڈاؤن لوڈ کریں۔</string>
     <string name="import_clink_unreadable_body">ایپ اسے کلنک تھیم کے طور پر نہیں پڑھ سکتی۔ کلنک میں، تھیم مینو کھولیں اور ایکسپورٹ کا انتخاب کریں، پھر اس کی محفوظ کردہ .clinktheme فائل منتخب کریں۔</string>
     <string name="import_csv_body">یہ اسنیپٹس کا ایک ٹیبل ہے۔ ایپ انہیں آپ کے فولڈر %1$s میں شامل کرتی ہے، تاکہ آپ ان سب کو ایک ساتھ بند کر سکیں۔</string>
     <string name="import_csv_folder_fallback">درآمد شدہ</string>
@@ -5393,7 +5393,7 @@
     <string name="kdeconnect_pipeline_info">آف: کمپیوٹر جو بھیجتا ہے وہ بالکل ویسا ہی ٹائپ ہوتا ہے۔ آن: ڈیسک پر موجود لاطینی کی بورڈ Avro کے ذریعے بنگالی لکھتا ہے، اور تجاویز اور آٹو کریکٹ لاگو ہوتے ہیں۔</string>
     <string name="kdeconnect_pipeline_subtitle">اس کیز کو اس کی بورڈ کے لے آؤٹ کے ذریعے چلائیں، جیسے کہ ہارڈویئر کی بورڈ</string>
     <string name="kdeconnect_pipeline_title">کی بورڈ کی زبان استعمال کریں</string>
-    <string name="kdeconnect_receive_files_info">جو فائلیں کوئی پیئرڈ کمپیوٹر بھیجتا ہے وہ ڈاؤن لوڈز میں، WM Keyboard فول্ডার میں محفوظ ہو جاتی ہیں، اور کلپ بورڈ ہسٹری میں شامل ہو جاتی ہیں۔ یہ ترتیب طے شدہ طور پر آن ہوتی ہے۔</string>
+    <string name="kdeconnect_receive_files_info">جو فائلیں کوئی پیئرڈ کمپیوٹر بھیجتا ہے وہ ڈاؤن لوڈز میں، Syntax فول্ডার میں محفوظ ہو جاتی ہیں، اور کلپ بورڈ ہسٹری میں شامل ہو جاتی ہیں۔ یہ ترتیب طے شدہ طور پر آن ہوتی ہے۔</string>
     <string name="kdeconnect_receive_files_subtitle">Downloads میں، WM کی بورڈ میں محفوظ کیا گیا، اور کلپ بورڈ کی سرگزشت میں شامل کیا گیا</string>
     <string name="kdeconnect_receive_files_title">فائلیں وصول کریں</string>
     <string name="kdeconnect_refresh">ریفریش کریں</string>
@@ -5751,7 +5751,7 @@
     <string name="langemoji_emoji_added_import_none">شامل کرنے کے لیے کچھ نہیں ہے۔ کی بورڈ میں پہلے سے ہی اس فائل میں موجود تمام ایموجیز موجود ہیں۔</string>
     <string name="langemoji_emoji_added_import_subtitle">وہ ہر ایموجی شامل کریں جو کی بورڈ میں ابھی تک موجود نہیں ہے، unicode.org/Public/emoji/latest/emoji-test.txt پر دی گئی فہرست سے</string>
     <string name="langemoji_emoji_added_import_title">emoji-test.txt امپورٹ کریں</string>
-    <string name="langemoji_emoji_added_info">ہر یونی کوڈ ریلیز نئے ایموجیز کا اضافہ کرتی ہے۔ جب تک کہ ڈبلیو ایم کی بورڈ (WM Keyboard) کی اپ ڈیٹ انہیں شامل نہیں کر لیتی، آپ انہیں یہاں شامل کر سکتے ہیں۔ ایک شامل کردہ ایموجی ایموجی پینل میں اس کے ٹیب کے آخر میں دکھائی دیتا ہے۔ آپ اسے اس کے نام اور مطلوبہ الفاظ کے ذریعے تلاش کر سکتے ہیں، اسے فیورٹ (پسندیدہ) بنا سکتے ہیں، اور یہ \'حالیہ\' (Recent) میں ظاہر ہوتا ہے۔ جب کوئی اپ ڈیٹ ایموجی کو شامل کر لیتی ہے، تو یہاں اس کی قطار میں یہ بات لکھی ہوتی ہے اور آپ اسے حذف کر سکتے ہیں۔ شامل کیے گئے ایموجیز آپ کے بیک اپس میں جاتے ہیں اور آپ کی سیٹنگز کے ساتھ سنک (sync) ہوتے ہیں۔</string>
+    <string name="langemoji_emoji_added_info">ہر یونی کوڈ ریلیز نئے ایموجیز کا اضافہ کرتی ہے۔ جب تک کہ ڈبلیو ایم کی بورڈ (Syntax) کی اپ ڈیٹ انہیں شامل نہیں کر لیتی، آپ انہیں یہاں شامل کر سکتے ہیں۔ ایک شامل کردہ ایموجی ایموجی پینل میں اس کے ٹیب کے آخر میں دکھائی دیتا ہے۔ آپ اسے اس کے نام اور مطلوبہ الفاظ کے ذریعے تلاش کر سکتے ہیں، اسے فیورٹ (پسندیدہ) بنا سکتے ہیں، اور یہ \'حالیہ\' (Recent) میں ظاہر ہوتا ہے۔ جب کوئی اپ ڈیٹ ایموجی کو شامل کر لیتی ہے، تو یہاں اس کی قطار میں یہ بات لکھی ہوتی ہے اور آپ اسے حذف کر سکتے ہیں۔ شامل کیے گئے ایموجیز آپ کے بیک اپس میں جاتے ہیں اور آپ کی سیٹنگز کے ساتھ سنک (sync) ہوتے ہیں۔</string>
     <string name="langemoji_emoji_added_keywords_hint">انہیں کوما سے الگ کریں۔ سرچ فیچر ایموجی کو اس کے نام اور ان الفاظ کے ذریعے تلاش کرتا ہے۔</string>
     <string name="langemoji_emoji_added_keywords_label">مطلوبہ الفاظ</string>
     <string name="langemoji_emoji_added_list_title">آپ کے شامل کردہ ایموجی</string>
@@ -8946,7 +8946,7 @@
         <item quantity="other">%1$d پتے، بطور فہرست</item>
     </plurals>
     <string name="offline_import_avro_done">ڈیسک ٹاپ Avro کی لغت، بنگلہ امیدواروں کی فہرست کے لیے</string>
-    <string name="offline_import_bergamot_browser_note">یہ لنکس WM Keyboard کی Mozilla کی فائلوں کی کاپی پر جاتے ہیں جو GitHub پر ہیں، جو کسی بھی براؤزر میں کھلتی ہیں۔</string>
+    <string name="offline_import_bergamot_browser_note">یہ لنکس Syntax کی Mozilla کی فائلوں کی کاپی پر جاتے ہیں جو GitHub پر ہیں، جو کسی بھی براؤزر میں کھلتی ہیں۔</string>
     <string name="offline_import_bergamot_subtitle">کسی سمت کی تین یا چار فائلیں جو کسی دوسرے ڈیوائس پر ایک ساتھ حاصل کی گئی ہوں</string>
     <string name="offline_import_bergamot_waiting">%1$s کے لیے محفوظ کیا گیا۔ اس کی دیگر فائلوں یا فائر فاکس ٹرانسلیشنز لائبریری کی اب بھی ضرورت ہے</string>
     <string name="offline_import_busy">اسی چیز کا ڈاؤن لوڈ جاری ہے۔ مکمل ہونے پر دوبارہ کوشش کریں۔</string>
@@ -14544,7 +14544,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">ویو فائنڈر میں موجود حصے کے بجائے پوری 4:3 تصویر رکھیں</string>
     <string name="tooldetail_camera_fullframe_title">پوری تصویر بھیجیں</string>
     <string name="tooldetail_camera_gallery_info">یہ ترتیب ڈیفالٹ کے طور پر بند ہے، کیونکہ آپ یہاں جو تصاویر لیتے ہیں وہ عام طور پر ایک بار بھیجنے کے لیے ہوتی ہیں نہ کہ رکھنے کے لیے۔ آن: کی بورڈ ہر تصویر کو گیلری میں کاپی کرتا ہے اور اسے بھیجتا بھی ہے۔</string>
-    <string name="tooldetail_camera_gallery_subtitle">تصاویر کو Pictures/WM Keyboard میں بھی رکھیں</string>
+    <string name="tooldetail_camera_gallery_subtitle">تصاویر کو Pictures/Syntax میں بھی رکھیں</string>
     <string name="tooldetail_camera_gallery_title">گیلری میں محفوظ کریں</string>
     <string name="tooldetail_camera_haptics_title">ہیپٹکس</string>
     <string name="tooldetail_camera_info">کی بورڈ تصاویر کو ویو فائنڈر میں نظر آنے والے حصے تک کاٹ دیتا ہے، انہیں ایپ کے نجی اسٹوریج میں محفوظ کرتا ہے اور چیٹ میں بھیج دیتا ہے۔ کچھ بھی آپ کی گیلری میں نہیں جاتا، اور کیمرہ صرف تب چلتا ہے جب ٹول کھلا ہو۔\n\n      اگر آپ 4:3 کی مکمل تصویر چاہتے ہیں اور صرف ویو فائنڈر والا حصہ نہیں، تو \"پوری تصویر بھیجیں\" کو آن کریں۔</string>
@@ -14726,8 +14726,8 @@
     <string name="tooldetail_doc_scan_builtin_info">یہ کی بورڈ کا اپنا دستاویز اسکینر کھولتا ہے۔ یہ کیمرے کی تصویر یا فوٹو میں صفحہ تلاش کرتا ہے، آپ کو اس کے کونے منتقل کرنے دیتا ہے، اسے سیدھا کرتا ہے، اور اسے رنگین، گرے یا سیاہ و سفید میں سفید کاغذ کی طرح صاف کر سکتا ہے۔ اسکین شدہ صفحات تصاویر کے طور پر واپس آتے ہیں۔ کی بورڈ انہیں دوبارہ کھلنے پر کیمرے کی تصویر کی طرح چیٹ میں ڈال دیتا ہے۔ سب کچھ آپ کے آلے پر چلتا ہے، گوگل پلے سروسز کے بغیر۔</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">گوگل کے بجائے کی بورڈ کے اپنے اسکینر سے اسکین کریں</string>
     <string name="tooldetail_doc_scan_builtin_title">بلٹ ان اسکینر استعمال کریں</string>
-    <string name="tooldetail_doc_scan_gallery_info">ہر اسکین شدہ صفحے کو Pictures/WM Keyboard میں بھی محفوظ کرتا ہے، تاکہ بھیجے جانے کے بعد بھی آپ کے پاس ایک کاپی رہے۔ یہ سیٹنگ بائی ڈیفالٹ آف ہوتی ہے۔</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">اسکین شدہ صفحات کو Pictures/WM Keyboard میں بھی رکھیں</string>
+    <string name="tooldetail_doc_scan_gallery_info">ہر اسکین شدہ صفحے کو Pictures/Syntax میں بھی محفوظ کرتا ہے، تاکہ بھیجے جانے کے بعد بھی آپ کے پاس ایک کاپی رہے۔ یہ سیٹنگ بائی ڈیفالٹ آف ہوتی ہے۔</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">اسکین شدہ صفحات کو Pictures/Syntax میں بھی رکھیں</string>
     <string name="tooldetail_doc_scan_gallery_title">گیلری میں محفوظ کریں</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">بلٹ ان اسکینر کیز کی جگہ کھلتا ہے، ٹیکسٹ اسکینر کی طرح، اور ایپ اس کے اوپر نظر آتی رہتی ہے۔ اس کے بند ہونے پر، اسکینر پوری اسکرین پر کھلتا ہے۔ یہ سیٹنگ ڈیفالٹ کے طور پر آن ہوتی ہے۔</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">بلٹ ان اسکینر متن کے اسکینر کی طرح کلیدوں کی جگہ کھلتا ہے۔ بند: فل اسکرین</string>
@@ -15024,7 +15024,7 @@
     <string name="tooldetail_launcher_route_untested">جانچ نہیں کی گئی</string>
     <string name="tooldetail_launcher_route_vivo">vivo چھوٹی ونڈو</string>
     <string name="tooldetail_launcher_route_xiaomi">Xiaomi چھوٹی ونڈو</string>
-    <string name="tooldetail_launcher_shizuku_allow">چل رہا ہے۔ WM Keyboard کی اجازت دینے کے لیے تھپتھپائیں</string>
+    <string name="tooldetail_launcher_shizuku_allow">چل رہا ہے۔ Syntax کی اجازت دینے کے لیے تھپتھپائیں</string>
     <string name="tooldetail_launcher_shizuku_denied">شیزوکو (Shizuku) کو دوبارہ نہ پوچھنے کا کہا گیا تھا۔ شیزوکو کی ایپس کی فہرست میں WM کی بورڈ کی اجازت دیں۔</string>
     <string name="tooldetail_launcher_shizuku_get">ایپس کو ان فونز پر فلوٹنگ یا اسپلٹ کھولنے دیتا ہے جو اس کی اجازت نہیں دیتے۔ شیزوکو حاصل کرنے کے لیے ٹیپ کریں</string>
     <string name="tooldetail_launcher_shizuku_on">اجازت دی۔ تیرتی ہوئی ونڈوز اور اسپلٹ سکرین اسے وہاں استعمال کر سکتی ہیں جہاں کوئی اور کام نہیں کرتا</string>
@@ -15444,8 +15444,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">خراب کوڈ کا تقریباً 7% درست کرتا ہے۔ سب سے زیادہ متن رکھتا ہے</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">تقریباً 15 فیصد مرمت کرتا ہے۔ اسکرین پر موجود کوڈ کے لیے اچھا ہے</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">تقریباً 25% مرمت کرتا ہے۔ پرنٹ کیے جانے والے کوڈ کے لیے اچھا ہے۔</string>
-    <string name="tooldetail_qr_gen_gallery_info">آپ کا بنایا ہوا ہر کوڈ Pictures/WM Keyboard میں بھی محفوظ کرتا ہے۔ یہ ترتیب پہلے سے آف ہوتی ہے۔</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">تخلیق کردہ کوڈز کو Pictures/WM Keyboard میں بھی رکھیں</string>
+    <string name="tooldetail_qr_gen_gallery_info">آپ کا بنایا ہوا ہر کوڈ Pictures/Syntax میں بھی محفوظ کرتا ہے۔ یہ ترتیب پہلے سے آف ہوتی ہے۔</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">تخلیق کردہ کوڈز کو Pictures/Syntax میں بھی رکھیں</string>
     <string name="tooldetail_qr_gen_gallery_title">گیلری میں محفوظ کریں</string>
     <string name="tooldetail_qr_gen_send_image_desc">ہمیشہ ایک سادہ تصویر، جسے ہر ایپ قبول کرتی ہے</string>
     <string name="tooldetail_qr_gen_send_info">کچھ چیٹ ایپس آنے والی تصویر کو بغیر بلبلے کے سادہ دکھاتی ہیں۔ یہ اسٹیکر کی طرح نظر آ سکتا ہے، حالانکہ اسے تصویر کے طور پر بھیجا گیا تھا۔ اسٹیکر موڈ اس کے بجائے واٹس ایپ اسٹیکر کی قسم پیش کرتا ہے، جہاں ایپ اسے سپورٹ کرتی ہے۔</string>
@@ -15523,7 +15523,7 @@
     <string name="tooldetail_remote_pair_code_field">ٹی وی پر کوڈ</string>
     <string name="tooldetail_remote_pair_connecting">جڑ رہا ہے…</string>
     <string name="tooldetail_remote_pair_done">پئیر ہو گیا۔ ریموٹ کی بورڈ کے ریموٹ پینل میں ہے۔</string>
-    <string name="tooldetail_remote_pair_lg">TV کو دیکھیں: یہ پوچھتا ہے کہ WM Keyboard کو قبول کرنا ہے یا نہیں۔ TV کے اپنے ریموٹ سے قبول کریں منتخب کریں۔</string>
+    <string name="tooldetail_remote_pair_lg">TV کو دیکھیں: یہ پوچھتا ہے کہ Syntax کو قبول کرنا ہے یا نہیں۔ TV کے اپنے ریموٹ سے قبول کریں منتخب کریں۔</string>
     <string name="tooldetail_remote_pair_refused">ٹی وی نے انکار کر دیا۔ دوبارہ کوشش کریں اور ٹی وی پر قبول کریں۔</string>
     <string name="tooldetail_remote_pair_roku_blocked">روکو ریموٹس سے انکار کر رہا ہے۔ روکو پر، ترتیبات، نظام، نظام کی پیشگی ترتیبات، موبائل ایپس کے ذریعے کنٹرول کھولیں، اور نیٹ ورک تک رسائی کی اجازت دیں۔</string>
     <string name="tooldetail_remote_pair_samsung">ٹی وی کو دیکھیں: یہ پوچھتا ہے کہ آیا WM کی بورڈ کی اجازت دی جائے۔ ٹی وی کے اپنے ریموٹ سے اجازت دیں کا انتخاب کریں۔</string>
@@ -15668,8 +15668,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">فہرست حاصل نہیں کی جا سکی۔ اس کے بجائے سیٹ اپ کے تحت سرور کا ایڈریس ٹائپ کریں۔</string>
     <string name="tooldetail_speed_run_group">رن</string>
     <string name="tooldetail_speed_run_info">ایک رن سرور کو دس بار پنگ کرتا ہے، پھر یہاں سیٹ کردہ وقت کے لیے ڈاؤن لوڈ کرتا ہے، پھر اسی وقت کے لیے اپ لوڈ کرتا ہے۔ سرخی کے نمبر ہر ٹرانسفر کا پہلا پانچواں حصہ چھوڑ دیتے ہیں، جہاں کنکشن ابھی کھل رہے ہوتے ہیں۔</string>
-    <string name="tooldetail_speed_save_gallery_info">آپ کے بھیجے گئے ہر کارڈ کی ایک کاپی Pictures/WM Keyboard میں محفوظ ہو جاتی ہے۔ پینل پر محفوظ کریں کا بٹن کارڈ کو محفوظ کرتا ہے چاہے یہ آن ہو یا نہیں۔ یہ ترتیب طے شدہ طور پر بند ہوتی ہے۔</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">آپ کے بھیجے گئے ہر کارڈ کی ایک کاپی Pictures/WM Keyboard میں جاتی ہے۔ پینل کا محفوظ کریں بٹن ایک کو محفوظ کرتا ہے چاہے یہ آن ہو یا نہ ہو۔</string>
+    <string name="tooldetail_speed_save_gallery_info">آپ کے بھیجے گئے ہر کارڈ کی ایک کاپی Pictures/Syntax میں محفوظ ہو جاتی ہے۔ پینل پر محفوظ کریں کا بٹن کارڈ کو محفوظ کرتا ہے چاہے یہ آن ہو یا نہیں۔ یہ ترتیب طے شدہ طور پر بند ہوتی ہے۔</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">آپ کے بھیجے گئے ہر کارڈ کی ایک کاپی Pictures/Syntax میں جاتی ہے۔ پینل کا محفوظ کریں بٹن ایک کو محفوظ کرتا ہے چاہے یہ آن ہو یا نہ ہو۔</string>
     <string name="tooldetail_speed_save_gallery_title">بھیجے گئے کارڈز کو گیلری میں محفوظ کریں</string>
     <string name="tooldetail_speed_send_mode_image">تصویر</string>
     <string name="tooldetail_speed_send_mode_info">اسٹیکر سائز کا کارڈ کس طرح بھیجا جاتا ہے۔ اسٹیکر ان ایپ میں بڑے سائز اور واضح پس منظر کے ساتھ ظاہر ہوتا ہے جو اسٹیکرز کو سپورٹ کرتی ہیں۔ تصویر ہر ایپ میں کام کرتی ہے۔ دوسرے سائز کے کارڈز ہمیشہ تصاویر کے طور پر بھیجے جاتے ہیں۔</string>

@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Implicit al sistemului (%1$s)</string>
     <string name="about_app_language_title">Limba aplicației</string>
     <string name="about_app_title">Aplicație</string>
-    <string name="about_bug_report_email_subject">Raport de eroare WM Keyboard</string>
+    <string name="about_bug_report_email_subject">Raport de eroare Syntax</string>
     <string name="about_bundled_addis_scribe_used">Modele Offline Sherpa pentru amharică, tigrinya, afaan oromo și swahili, descărcate la cerere</string>
     <string name="about_bundled_aiowebostv_used">Înregistrarea unui televizor LG este afișată atunci când telecomanda televizorului se împerechează cu acesta</string>
     <string name="about_bundled_androidx_used">Setul de instrumente pentru interfața utilizator, navigare, DataStore, CameraX și completare automată</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Citește coduri QR și coduri de bare pe dispozitiv fără servicii Google (bibliotecă nativă)</string>
     <string name="about_community_body">Grupul Telegram este cel mai rapid loc pentru a pune o întrebare, a vedea ce au făcut alți oameni și a afla primii despre o lansare. Erorile merg tot la GitHub, unde pot fi urmărite până la remediere. Atinge și menține un cont pentru a copia link-ul acestuia.</string>
     <string name="about_community_title">Comunitate</string>
-    <string name="about_data_packs_body">Aplicația descarcă pachetele de date din depozitul de date WM Keyboard atunci când ai nevoie de ele. Fiecare pachet păstrează licența sursei sale, indiferent dacă îl instalezi sau nu.</string>
+    <string name="about_data_packs_body">Aplicația descarcă pachetele de date din depozitul de date Syntax atunci când ai nevoie de ele. Fiecare pachet păstrează licența sursei sale, indiferent dacă îl instalezi sau nu.</string>
     <string name="about_data_title">Date și diagnosticare</string>
     <string name="about_debug_info_subtitle">Ce a cerut câmpul din față tastaturii, pentru a fi lipit într-un raport de eroare</string>
     <string name="about_debug_info_title">Informații de depanare</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">O problemă este prima alegere mai bună. O altă persoană poate avea aceeași problemă. E-mailul este, de asemenea, o opțiune bună dacă raportul tău este privat. În ambele cazuri, trimite textul de diagnosticare de mai sus împreună cu raportul tău. Acesta indică versiunea și dispozitivul utilizat și nu conține niciodată textul pe care l-ai tastat.</string>
     <string name="about_feedback_title">Feedback</string>
     <string name="about_follow_subtitle">Sfaturi, funcții noi și videoclipuri scurte</string>
-    <string name="about_follow_title">Urmărește WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard este software liber. Îl poți folosi, modifica și oferi altor persoane. Trebuie să păstrezi notificarea privind drepturile de autor și textul licenței împreună cu acesta.</string>
+    <string name="about_follow_title">Urmărește Syntax</string>
+    <string name="about_free_software_body">Syntax este software liber. Îl poți folosi, modifica și oferi altor persoane. Trebuie să păstrezi notificarea privind drepturile de autor și textul licenței împreună cu acesta.</string>
     <string name="about_launcher_name_info">Aceasta schimbă doar numele de sub pictogramă, în sertarul de aplicații și pe ecranul de pornire. Peste tot în altă parte, cum ar fi în setările aplicațiilor Android, lista de tastaturi și magazinele de aplicații, aplicația își păstrează numele complet. Dacă ați deschis aplicația din pictograma sa, acest ecran se deschide din nou când schimbați numele. Lansatorul poate avea nevoie de câteva secunde pentru a afișa noul nume. Dacă pictograma dispare de pe ecranul de pornire, adăugați-o din nou din sertarul de aplicații.</string>
-    <string name="about_launcher_name_subtitle">Afișează \"WMK\" sub pictograma aplicației, nu \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Afișează \"WMK\" sub pictograma aplicației, nu \"Syntax\"</string>
     <string name="about_launcher_name_title">Nume scurt al aplicației</string>
     <string name="about_launcher_shown_info">Dezactivează această opțiune pentru a elimina pictograma. Tastatura va continua să funcționeze, iar aceste setări rămân accesibile printr-o simplă atingere: tasta de setări de pe tastatură, intrarea tastaturii în setările Android sau un link de setări. Comenzile rapide prin apăsare lungă de pe pictogramă vor dispărea și ele. Pe Android 10 și versiuni ulterioare, Android poate pune înapoi o pictogramă care deschide pagina de informații a aplicației, deoarece face acest lucru pentru fiecare aplicație instalată care nu are propria pictogramă. Doar aplicațiile care au venit preinstalate pe telefon scapă de acest lucru. Pentru a opri acest comportament pentru toate aplicațiile, rulează „adb shell settings put global show_hidden_icon_apps_enabled 0” de pe un computer.</string>
     <string name="about_launcher_shown_subtitle">Pictograma aplicației din sertarul de aplicații și de pe ecranul principal</string>
@@ -259,8 +259,8 @@
     <string name="about_setting_links_subtitle">Copiază un link web care deschide o setare</string>
     <string name="about_setting_links_title">Linkuri de setări</string>
     <string name="about_settings_app_title">Aplicația Setări</string>
-    <string name="about_share_blurb">Încearcă WM Keyboard, o aplicație de tastatură foarte bună!</string>
-    <string name="about_share_chooser_title">Distribuie WM Keyboard</string>
+    <string name="about_share_blurb">Încearcă Syntax, o aplicație de tastatură foarte bună!</string>
+    <string name="about_share_chooser_title">Distribuie Syntax</string>
     <string name="about_share_fdroid_link">Distribuie link-ul F-Droid</string>
     <string name="about_share_github_link">Distribuie link-ul GitHub</string>
     <string name="about_share_play_link">Distribuie linkul din Play Store</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Limbă</item>
         <item quantity="other">Limbi</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Acest supliment necesită o versiune mai nouă a WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Acest supliment necesită o versiune mai nouă a Syntax.</string>
     <string name="addon_detail_not_found">Aplicația nu poate găsi acel add-on. Este posibil ca depozitul să se fi schimbat.</string>
     <string name="addon_detail_offline_body">Acest ecran afișează datele pe care aplicația le-a salvat în momentul instalării. Aplicația nu poate citi depozitul acum, deci nu poate verifica dacă există actualizări.</string>
     <string name="addon_detail_plugins_off_body">Modulele sunt oprite. Activează „Permite module” în Instrumente › Module. Apoi instalează acest add-on.\n      Instrumentul Module din bara de instrumente este o setare diferită. Acesta controlează doar unde se deschide panoul.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Oszilație</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom pop</string>
-    <string name="app_name">Tastatură WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Alegeți o unealtă, apoi confirmați unde o plasează lansatorul</string>
     <string name="app_shortcuts_home_add_title">Adăugați o unealtă pe ecranul de pornire</string>
     <string name="app_shortcuts_home_group">Ecranul de pornire</string>
@@ -1036,7 +1036,7 @@
     <string name="backup_android_shortcut_subtitle">Comandă rapidă %1$s · apasă pentru a o edita în Android</string>
     <string name="backup_android_shortcuts_off">Tastatura nu oferă acestea în timp ce opțiunea „Extindere comenzi rapide dicționar Android” este dezactivată</string>
     <string name="backup_android_shortcuts_title">În dicționarul personal al Android</string>
-    <string name="backup_android_unavailable_body">Android partajează dicționarul personal doar cu tastatura utilizată. Setează WM Keyboard ca tastatură curentă, apoi încearcă din nou.</string>
+    <string name="backup_android_unavailable_body">Android partajează dicționarul personal doar cu tastatura utilizată. Setează Syntax ca tastatură curentă, apoi încearcă din nou.</string>
     <string name="backup_android_unavailable_title">Dicționarul Android nu este disponibil</string>
     <string name="backup_auto_charging_info">Acesta este comportamentul implicit al aplicației. Dezactivează-l dacă îți încarci rar dispozitivul pentru suficient timp, deoarece o copie de rezervă care nu găsește niciodată un încărcător nu rulează niciodată, și nimic nu te anunță că nu a reușit. Procesul în sine durează câteva secunde de copiere, deci consumă puțină baterie.</string>
     <string name="backup_auto_charging_subtitle">Așteaptă până când dispozitivul este conectat la încărcător</string>
@@ -1058,7 +1058,7 @@
     <string name="backup_auto_dest_imap_desc">Un folder din contul tău de e-mail. Are nevoie de serverul IMAP și de o parolă</string>
     <string name="backup_auto_dest_mega_desc">Un folder în contul tău MEGA, criptat pe acest telefon. Conectează-te cu adresa de e-mail și parola</string>
     <string name="backup_auto_dest_nearby">Dispozitiv din apropiere</string>
-    <string name="backup_auto_dest_nearby_desc">Un computer cu WM Keyboard, prin KDE Connect în aceeași rețea. Creat când îl asociezi</string>
+    <string name="backup_auto_dest_nearby_desc">Un computer cu Syntax, prin KDE Connect în aceeași rețea. Creat când îl asociezi</string>
     <string name="backup_auto_dest_nfs_desc">Un dosar dintr-o exportare NFS din rețeaua ta. Necesită serverul și calea de export</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Contul tău Microsoft, în folderul aplicației</string>
@@ -1553,7 +1553,7 @@
     <string name="backup_location_testing">Se testează…</string>
     <string name="backup_location_type_subtitle">Unde ar trebui să meargă backup-urile?</string>
     <string name="backup_location_type_title">Adăugați o locație</string>
-    <string name="backup_locations_info">Fiecare backup automat merge la locațiile pe care le bifezi în Backup automat. Sincronizarea folosește locațiile pe care le bifezi în Sincronizare dispozitive. Nimic nu merge la un server WM Keyboard.</string>
+    <string name="backup_locations_info">Fiecare backup automat merge la locațiile pe care le bifezi în Backup automat. Sincronizarea folosește locațiile pe care le bifezi în Sincronizare dispozitive. Nimic nu merge la un server Syntax.</string>
     <string name="backup_locations_title">Locații</string>
     <string name="backup_mega_info">MEGA criptează fiecare fișier de pe acest telefon înainte ca acesta să fie încărcat, așa cum face aplicația MEGA. Aplicația păstrează sesiunea de conectare, nu parola ta. Pentru a o încheia, închide sesiunea în setările de securitate MEGA.</string>
     <string name="backup_move_word_desc">Mută %1$s într-o limbă</string>
@@ -1577,8 +1577,8 @@
     <string name="backup_nas_own_cert_info">Majoritatea dispozitivelor NAS dintr-o rețea de domiciliu își creează propriul certificat de securitate, care nu este semnat de nicio autoritate. Când această opțiune este activată, aplicația acceptă acel certificat, îl reține pe cel de la prima conexiune și refuză ulterior un alt certificat. Lăsați această opțiune dezactivată pentru un server care are un certificat semnat.</string>
     <string name="backup_nas_own_cert_subtitle">Majoritatea dispozitivelor NAS dintr-o rețea de domiciliu folosesc un certificat creat chiar de ele. Aplicația își amintește certificatul primei conexiuni și îl refuză pe un altul ulterior.</string>
     <string name="backup_nas_own_cert_title">Acceptă certificatul NAS-ului</string>
-    <string name="backup_nas_path_hint_qnap">De la rădăcina NAS-ului, începând cu un folder partajat, de exemplu /Public/WM Keyboard. Aplicația creează folderele de sub folderul partajat.</string>
-    <string name="backup_nas_path_hint_synology">Din partea de sus a NAS-ului. /home/Drive este Synology Drive, deci /home/Drive/WM Keyboard plasează copiile de rezervă acolo. Aplicația creează ultimele foldere dacă acestea nu există.</string>
+    <string name="backup_nas_path_hint_qnap">De la rădăcina NAS-ului, începând cu un folder partajat, de exemplu /Public/Syntax. Aplicația creează folderele de sub folderul partajat.</string>
+    <string name="backup_nas_path_hint_synology">Din partea de sus a NAS-ului. /home/Drive este Synology Drive, deci /home/Drive/Syntax plasează copiile de rezervă acolo. Aplicația creează ultimele foldere dacă acestea nu există.</string>
     <string name="backup_nas_server_hint_qnap">De exemplu, nas.local sau 192.168.1.20. Aplicația folosește HTTPS pe portul 443 dacă nu tastați niciun port. Linkurile myQNAPcloud nu funcționează.</string>
     <string name="backup_nas_server_hint_synology">De exemplu, nas.local sau 192.168.1.20:5001. Aplicația folosește HTTPS pe portul 5001 dacă nu tastezi niciun port. Adresele QuickConnect nu funcționează.</string>
     <string name="backup_nas_server_label">Adresă</string>
@@ -1595,8 +1595,8 @@
     <string name="backup_nfs_port_label">Port NFS</string>
     <string name="backup_nfs_ports_hint">0 întreabă serverul. Schimbă acest lucru doar dacă serverul nu are un portmapper.</string>
     <string name="backup_nfs_uid_label">ID de utilizator</string>
-    <string name="backup_not_a_backup">Acel fișier nu este o copie de rezervă WM Keyboard.</string>
-    <string name="backup_not_a_settings_backup">Fișierul respectiv nu este o copie de rezervă a setărilor WM Keyboard.</string>
+    <string name="backup_not_a_backup">Acel fișier nu este o copie de rezervă Syntax.</string>
+    <string name="backup_not_a_settings_backup">Fișierul respectiv nu este o copie de rezervă a setărilor Syntax.</string>
     <string name="backup_pause_day">1 zi</string>
     <string name="backup_pause_dialog_title">Pauză pentru cât timp?</string>
     <string name="backup_pause_hour">1 oră</string>
@@ -1634,7 +1634,7 @@
     <string name="backup_profile_paste">Lipește un cod</string>
     <string name="backup_profile_paste_failed">Memoria tampon nu conține un cod de asociere.</string>
     <string name="backup_profile_separated">Android 17 și versiunile ulterioare păstrează separat aplicațiile din profiluri diferite. Pentru a permite celor două copii să comunice, rulați această comandă o singură dată de pe un computer cu adb. Celălalt profil își afișa propria comandă: rulați-o și pe aceea. Apoi reporniți telefonul.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Celălalt profil nu a răspuns. Deblocați-l, deschideți WM Keyboard acolo și asigurați-vă că se sincronizează prin Celălalt profil cu același cod.</string>
+    <string name="backup_profile_test_failed">Celălalt profil nu a răspuns. Deblocați-l, deschideți Syntax acolo și asigurați-vă că se sincronizează prin Celălalt profil cu același cod.</string>
     <string name="backup_profile_test_ok">Funcționează. Celălalt profil a răspuns.</string>
     <string name="backup_proton_captcha">Proton vrea să verifice dacă sunteți o persoană. Conectați-vă o dată pe proton.me într-un browser din această rețea, apoi încercați din nou aici.</string>
     <string name="backup_proton_info">Proton Drive criptează fiecare fișier de pe acest telefon, așa cum fac aplicațiile Proton. Proton nu are încă o interfață publică pentru aplicații ca aceasta, așa că Proton o poate schimba, iar backup-urile se pot opri până când aplicația este actualizată. Aplicația păstrează sesiunea de conectare și parola cheii într-o formă protejată, nu parola ta.</string>
@@ -1827,7 +1827,7 @@
     <string name="backup_sync_enabled_subtitle">Partajează modificările cu celelalte dispozitive ale tale</string>
     <string name="backup_sync_enabled_title">Sincronizează acest dispozitiv</string>
     <string name="backup_sync_error_memory">Acest dispozitiv a rămas fără memorie în timpul sincronizării. Desbifați autocolantele sau temele din elementele de sincronizat, apoi încercați din nou.</string>
-    <string name="backup_sync_error_newer">Un alt dispozitiv rulează o versiune mai nouă de WM Keyboard, iar modificările sale sunt criptate într-un mod pe care această versiune nu îl poate deschide. Actualizează aplicația pe acest dispozitiv.</string>
+    <string name="backup_sync_error_newer">Un alt dispozitiv rulează o versiune mai nouă de Syntax, iar modificările sale sunt criptate într-un mod pe care această versiune nu îl poate deschide. Actualizează aplicația pe acest dispozitiv.</string>
     <string name="backup_sync_error_passphrase">Un alt dispozitiv folosește o frază de acces diferită. Folosește aceeași frază de acces pe fiecare dispozitiv.</string>
     <string name="backup_sync_error_too_big">Prea mare pentru a se sincroniza pe acest dispozitiv: %1$s. Totul celălalt s-a sincronizat.</string>
     <string name="backup_sync_error_too_big_remote">Un fișier de pe alt dispozitiv este prea mare pentru ca acest dispozitiv să îl poată citi, așa că modificările sale au fost omise. Debifează abțibildurile sau temele de pe acel dispozitiv.</string>
@@ -1925,7 +1925,7 @@
     <string name="backup_word_weight_label">Greutate</string>
     <string name="bergamot_module_title">Motorul Firefox Translations</string>
     <string name="chewing_module_title">Motor Zhuyin Chewing</string>
-    <string name="clink_community_file_body">Clink oferă elementele sale din comunitate numai aplicației Clink, așa că WM Keyboard nu îl poate descărca pe acesta. Exportă-l din Clink (sau cere fișierul celui care l-a distribuit), apoi importă-l aici.</string>
+    <string name="clink_community_file_body">Clink oferă elementele sale din comunitate numai aplicației Clink, așa că Syntax nu îl poate descărca pe acesta. Exportă-l din Clink (sau cere fișierul celui care l-a distribuit), apoi importă-l aici.</string>
     <string name="clink_community_file_group">Se aduce în interior</string>
     <string name="clink_community_import_subtitle">Un fișier .clinktheme sau .clinklayout ori JSON-ul lui Clink</string>
     <string name="clink_community_import_title">Importă un fișier Clink</string>
@@ -1938,7 +1938,7 @@
     <string name="clink_community_kind_theme">Temă</string>
     <string name="clink_community_loading">Se caută elementul pe pagina comunității Clink…</string>
     <string name="clink_community_not_found">Acest element nu mai este pe pagina comunității Clink sau este prea jos în listă pentru a fi găsit.</string>
-    <string name="clink_community_not_importable">WM Keyboard importă teme și machete Clink. Acest tip de element nu are un corespondent aici, așa că fișierul său nu va fi importat.</string>
+    <string name="clink_community_not_importable">Syntax importă teme și machete Clink. Acest tip de element nu are un corespondent aici, așa că fișierul său nu va fi importat.</string>
     <string name="clink_community_open_page">Deschide pagina comunității Clink</string>
     <string name="clink_community_title">De la Clink</string>
     <string name="clink_community_unknown_author">cineva</string>
@@ -2227,7 +2227,7 @@
     <string name="clipboard_sensitive_info">Android permite unei aplicații să marcheze ceea ce pune în clipboard ca fiind sensibil. Un manager de parole face acest lucru atunci când copiezi o autentificare. Nimic altceva de pe dispozitivul tău nu acționează asupra acelui marcaj, așa că tastatura acționează aici. Un fragment ascuns apare ca puncte în panou. Tastatura nu îl oferă niciodată ca cip de lipire și nu îl pune niciodată într-o copie de rezervă a setărilor. Se șterge singur la cronometrul scurt de mai jos și nu la expirarea istoricului. Dacă fixezi fragmentul, nimic din toate acestea nu se aplică, deoarece fixarea înseamnă „păstrează asta”.</string>
     <string name="clipboard_sensitive_subtitle">Ce să faci cu o parolă copiată sau un cod unic</string>
     <string name="clipboard_sensitive_title">Clipuri sensibile</string>
-    <string name="clipboard_share_target_info">Textul partajat intră în istoricul din clipboard, marcat ca Partajat, și nu în clipboardul sistemului. Activează-l din WM Keyboard în profilul de la serviciu sau spațiul privat, iar opțiunea Trimite către alt profil a unui clip din tastatura personală îl oferă în fila respectivă a foii de partajare: doar clipurile trimise în acest fel trec dincolo și sosesc chiar și atunci când tastatura de acolo nu rulează. Dezactivat implicit, astfel încât înregistrarea să nu apară în foaia de partajare a altcuiva.</string>
+    <string name="clipboard_share_target_info">Textul partajat intră în istoricul din clipboard, marcat ca Partajat, și nu în clipboardul sistemului. Activează-l din Syntax în profilul de la serviciu sau spațiul privat, iar opțiunea Trimite către alt profil a unui clip din tastatura personală îl oferă în fila respectivă a foii de partajare: doar clipurile trimise în acest fel trec dincolo și sosesc chiar și atunci când tastatura de acolo nu rulează. Dezactivat implicit, astfel încât înregistrarea să nu apară în foaia de partajare a altcuiva.</string>
     <string name="clipboard_share_target_subtitle">Afișează „Adaugă în clipboardul tastaturii WM” când partajați text, astfel încât un text ales să ajungă în istoric</string>
     <string name="clipboard_share_target_title">Adaugă în clipboard din meniul de distribuire</string>
     <string name="clipboard_sources_group">Capturi de ecran și aplicația sursă</string>
@@ -3322,7 +3322,7 @@
     <string name="expander_target_community_body">Trimite un dosar cu ele în depozitul de suplimente al comunității de pe GitHub, pentru ca oricine să le poată instala.</string>
     <string name="expander_target_espanso">Un fișier de potrivire Espanso</string>
     <string name="expander_target_espanso_body">Un fișier .yml de pus în folderul de potriviri al Espanso pe un computer.</string>
-    <string name="expander_target_native">Un fișier WM Keyboard</string>
+    <string name="expander_target_native">Un fișier Syntax</string>
     <string name="expander_target_native_body">Păstrează totul, inclusiv folderele și fragmentele care întreabă mai întâi.</string>
     <string name="expander_target_package">Un pachet Espanso</string>
     <string name="expander_target_package_body">Un fișier .zip pe care îl poți instala pe un computer sau îl poți partaja cu alții.</string>
@@ -3517,7 +3517,7 @@
     <string name="feedback_screenshot_info">Când faceți o captură de ecran a acestei aplicații, formularul de feedback se deschide cu acea captură de ecran atașată, gata de trimitere. Nimic nu este trimis până când nu apăsați trimitere. Această setare este dezactivată implicit.</string>
     <string name="feedback_screenshot_needs_14">Necesită Android 14 sau o versiune ulterioară, care informează o aplicație când apare într-o captură de ecran</string>
     <string name="feedback_screenshot_not_saved">Ecranul nu a putut fi salvat pe această versiune de Android. Fă o captură de ecran pentru a o atașa manual.</string>
-    <string name="feedback_screenshot_saved">Ecranul este salvat în galeria ta, în Imagini › WM Keyboard. Atașează-l la problemă de acolo.</string>
+    <string name="feedback_screenshot_saved">Ecranul este salvat în galeria ta, în Imagini › Syntax. Atașează-l la problemă de acolo.</string>
     <string name="feedback_screenshot_subtitle">Capturarea ecranului acestei aplicații deschide formularul de feedback cu acel ecran</string>
     <string name="feedback_screenshot_title">Captură de ecran pentru trimiterea de feedback</string>
     <string name="feedback_send_email">E-mail</string>
@@ -3538,7 +3538,7 @@
     <string name="feedback_text_label">Ce doriți să ne spuneți?</string>
     <string name="feedback_title">Trimiteți feedback</string>
     <string name="feedback_topic_copied">Raportul tău a fost copiat. Lipește-l în subiectul care se deschide.</string>
-    <string name="feedback_topic_copied_with_picture">Raportul tău este copiat, iar captura de ecran este în Imagini › WM Keyboard. Lipește textul în subiectul care se deschide și atașează imaginea.</string>
+    <string name="feedback_topic_copied_with_picture">Raportul tău este copiat, iar captura de ecran este în Imagini › Syntax. Lipește textul în subiectul care se deschide și atașează imaginea.</string>
     <string name="field_name_clipboard_entities">Fragmente copiate</string>
     <string name="field_name_clipboard_list">Istoric clipboard</string>
     <string name="field_name_clipboard_search">Căutare în clipboard</string>
@@ -3573,7 +3573,7 @@
     <string name="files_servers_backups_too">Copiile de rezervă automate merg și aici</string>
     <string name="files_servers_files_only">Doar fișiere, fără copii de rezervă automate</string>
     <string name="files_servers_group">Servere și stocare în cloud</string>
-    <string name="files_servers_info">Instrumentul Fișiere listează acestea sub Locații, de unde le poți deschide, adăuga, redenumi și muta. Acestea împart o singură listă cu locațiile de pe Backup: o locație configurată pentru backupuri apare aici, iar una adăugată aici primește backupuri automate doar dacă o bifezi la Backup automat. Nimic nu ajunge pe un server WM Keyboard.</string>
+    <string name="files_servers_info">Instrumentul Fișiere listează acestea sub Locații, de unde le poți deschide, adăuga, redenumi și muta. Acestea împart o singură listă cu locațiile de pe Backup: o locație configurată pentru backupuri apare aici, iar una adăugată aici primește backupuri automate doar dacă o bifezi la Backup automat. Nimic nu ajunge pe un server Syntax.</string>
     <string name="files_servers_remove_body">Aplicația uită cum să se autentifice la acesta și nu îl mai folosește, pentru fișiere și pentru copii de rezervă. Nimic de pe server nu este șters.</string>
     <string name="files_servers_subtitle">Propriile servere și conturi în cloud, în secțiunea Locuri din instrumentul Fișiere</string>
     <string name="files_servers_title">Servere și cloud-uri</string>
@@ -4166,7 +4166,7 @@
     <string name="gallery_tap_title">Atingeți o fotografie</string>
     <string name="gh_change_button">Schimbă domiciliul</string>
     <string name="gh_choose_button">Alege o casă</string>
-    <string name="gh_revoke_note">Pentru a retrage accesul din partea Google, eliminați WM Keyboard din aplicațiile terțe ale contului Google sau din aplicațiile conectate ale aplicației Google Home.</string>
+    <string name="gh_revoke_note">Pentru a retrage accesul din partea Google, eliminați Syntax din aplicațiile terțe ale contului Google sau din aplicațiile conectate ale aplicației Google Home.</string>
     <string name="gh_unavailable">API-urile Google Home nu sunt incluse în această versiune sau serviciile Play lipsesc de pe acest telefon.</string>
     <string name="grammar_module_title">Verificator gramatical</string>
     <string name="ha_ai_tools_subtitle">Instrumentele chatului includ locuințele tale; fiecare întreabă înainte de a acționa</string>
@@ -4483,7 +4483,7 @@
     <string name="home_screen_theme_edit_title">Editează tema</string>
     <string name="home_screen_themes_title">Teme pentru tastatură</string>
     <string name="home_search_desc">Setări de căutare</string>
-    <string name="home_setup_active_body">WM Keyboard este tastatura ta activă.</string>
+    <string name="home_setup_active_body">Syntax este tastatura ta activă.</string>
     <string name="home_setup_disabled_body">Activează tastatura WM în setările sistemului. Apoi selecteaz-o ca tastatură implicită.</string>
     <string name="home_setup_enable_action">Activează tastatura</string>
     <string name="home_setup_enabled_body">Tastatura WM este activată. Apăsați butonul de mai jos pentru a comuta la ea.</string>
@@ -4549,7 +4549,7 @@
     <string name="import_choose_another">Alege alt fișier</string>
     <string name="import_clink_done">Aplicația a salvat %1$s. Deschideți Teme pentru a o vizualiza.</string>
     <string name="import_clink_file_body">Aceasta este o temă din Clink. Aplicația o salvează ca fiind tema dumneavoastră și nu comută automat la ea.</string>
-    <string name="import_clink_protected_body">Aceasta este un export Clink împachetat. Clink criptează aceste fișiere astfel încât doar Clink să le poată deschide, iar WM Keyboard nu modifică acest lucru. Temele din depozitele de teme Clink de pe GitHub sunt fișiere simple și se importează așa cum sunt: adăugați-una ca depozit suplimentar sau descărcați fișierul .clinktheme.</string>
+    <string name="import_clink_protected_body">Aceasta este un export Clink împachetat. Clink criptează aceste fișiere astfel încât doar Clink să le poată deschide, iar Syntax nu modifică acest lucru. Temele din depozitele de teme Clink de pe GitHub sunt fișiere simple și se importează așa cum sunt: adăugați-una ca depozit suplimentar sau descărcați fișierul .clinktheme.</string>
     <string name="import_clink_unreadable_body">Aplicația nu poate citi acest fișier ca o temă Clink. În Clink, deschideți meniul de teme și alegeți Export, apoi selectați fișierul .clinktheme pe care îl salvează.</string>
     <string name="import_csv_body">Acesta este un tabel de fragmente. Aplicația le adaugă la ale tale, într-un folder numit %1$s, astfel încât să le poți dezactiva pe toate odată.</string>
     <string name="import_csv_folder_fallback">Importat</string>
@@ -4576,7 +4576,7 @@
     <string name="import_encrypted_body">O parolă protejează această copie de rezervă. Aplicația nu vă poate arăta ce se află în interior până când nu o deschideți. După ce se deschide, aplicația vă întreabă din nou înainte de a modifica ceva.</string>
     <string name="import_encrypted_failed">Aplicația nu a putut deschide backup-ul. Parola este greșită sau fișierul este deteriorat. Nimic de pe dispozitivul tău nu a fost modificat.</string>
     <string name="import_encrypted_label">Parolă</string>
-    <string name="import_encrypted_newer">Această copie de rezervă a fost făcută de o versiune mai nouă de WM Keyboard, care o sigilează într-un mod pe care această versiune nu îl poate deschide. Actualizează aplicația, apoi import-o din nou. Nimic de pe dispozitivul tău nu s-a schimbat.</string>
+    <string name="import_encrypted_newer">Această copie de rezervă a fost făcută de o versiune mai nouă de Syntax, care o sigilează într-un mod pe care această versiune nu îl poate deschide. Actualizează aplicația, apoi import-o din nou. Nimic de pe dispozitivul tău nu s-a schimbat.</string>
     <string name="import_encrypted_title">Deschideți backup-ul?</string>
     <string name="import_espanso_body">Acesta este un fișier Espanso. Aplicația adaugă fragmentele sale la ale tale, într-un folder numit %1$s, astfel încât să le poți dezactiva pe toate odată.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4740,23 +4740,23 @@
     <string name="import_language_model_done">Modelul de context pentru %1$s a fost importat</string>
     <string name="import_language_model_error">Tastatura nu poate citi acest model. Este posibil să provină dintr-o versiune mai nouă a tastaturii sau să fie deteriorat.</string>
     <string name="import_layout_body">Aplicația adaugă aspectul la aspectele tale. Aspectul rămâne dezactivat. Pentru a tasta cu el, activează-l în Limbi.</string>
-    <string name="import_link_archive_body">Acest link este o arhivă cu mai mult de un fișier pe care WM Keyboard îl poate importa.</string>
+    <string name="import_link_archive_body">Acest link este o arhivă cu mai mult de un fișier pe care Syntax îl poate importa.</string>
     <string name="import_link_archive_title">Alege un fișier din arhivă</string>
     <string name="import_link_confirm_artifact">Acest link este un artefact de compilare.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub nu permite unei aplicații să descarce un artefact fără un cont, așa că acest lucru trece prin %1$s, un serviciu pe care WM Keyboard nu îl operează. Pentru a utiliza GitHub direct, adăugați un token în ecranul de Addons.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard va folosi token-ul tău GitHub pentru a-l obține.</string>
-    <string name="import_link_confirm_file">WM Keyboard va descărca %1$s de la %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard va întreba %1$s ce conține acest link. Nimic nu este importat până când nu confirmi.</string>
-    <string name="import_link_confirm_signal">Acest link este un pachet de stickere Signal. WM Keyboard va obține pachetul de la %1$s și ți-l va arăta. Nimic nu este adăugat până nu confirmi.</string>
-    <string name="import_link_confirm_telegram">Acest link este un set de stickere Telegram. WM Keyboard va obține setul de la %1$s cu token-ul dvs. de bot și vi-l va arăta. Nimic nu este adăugat până când nu confirmați.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub nu permite unei aplicații să descarce un artefact fără un cont, așa că acest lucru trece prin %1$s, un serviciu pe care Syntax nu îl operează. Pentru a utiliza GitHub direct, adăugați un token în ecranul de Addons.</string>
+    <string name="import_link_confirm_artifact_token">Syntax va folosi token-ul tău GitHub pentru a-l obține.</string>
+    <string name="import_link_confirm_file">Syntax va descărca %1$s de la %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax va întreba %1$s ce conține acest link. Nimic nu este importat până când nu confirmi.</string>
+    <string name="import_link_confirm_signal">Acest link este un pachet de stickere Signal. Syntax va obține pachetul de la %1$s și ți-l va arăta. Nimic nu este adăugat până nu confirmi.</string>
+    <string name="import_link_confirm_telegram">Acest link este un set de stickere Telegram. Syntax va obține setul de la %1$s cu token-ul dvs. de bot și vi-l va arăta. Nimic nu este adăugat până când nu confirmați.</string>
     <string name="import_link_error_download">Descărcarea nu s-a finalizat.</string>
-    <string name="import_link_error_insecure">WM Keyboard importă doar de la adrese https.</string>
-    <string name="import_link_error_network">WM Keyboard nu poate accesa acest link.</string>
+    <string name="import_link_error_insecure">Syntax importă doar de la adrese https.</string>
+    <string name="import_link_error_network">Syntax nu poate accesa acest link.</string>
     <string name="import_link_error_not_a_link">Nu există nicio adresă web în ceea ce ai partajat.</string>
-    <string name="import_link_error_nothing">Acest link nu conține nimic ce poate fi importat de WM Keyboard.</string>
+    <string name="import_link_error_nothing">Acest link nu conține nimic ce poate fi importat de Syntax.</string>
     <string name="import_link_field_label">Link</string>
     <string name="import_link_label">Importă dintr-un link</string>
-    <string name="import_link_pick_other_body">Niciunul dintre acestea nu este un format propriu WM Keyboard. Poți alege totuși unul, iar WM Keyboard îl va citi pentru a vedea despre ce este vorba.</string>
+    <string name="import_link_pick_other_body">Niciunul dintre acestea nu este un format propriu Syntax. Poți alege totuși unul, iar Syntax îl va citi pentru a vedea despre ce este vorba.</string>
     <string name="import_link_pick_title">Alege un fișier</string>
     <string name="import_link_progress_bytes">%1$s din %2$s</string>
     <string name="import_link_progress_title">Se obține fișierul</string>
@@ -4766,7 +4766,7 @@
     <string name="import_link_row_subtitle">Lipește adresa unei teme, a unui aspect, a unui pachet sau a unui depozit</string>
     <string name="import_link_row_title">Importă dintr-un link</string>
     <string name="import_link_title">Importă dintr-un link?</string>
-    <string name="import_link_token_body">Un token este opțional. WM Keyboard are nevoie de unul doar pentru artefacte de compilare și pentru fișiere dintr-un depozit privat. Este trimis doar către GitHub, nu este niciodată inclus într-o copie de rezervă și îl poți elimina de aici în orice moment.</string>
+    <string name="import_link_token_body">Un token este opțional. Syntax are nevoie de unul doar pentru artefacte de compilare și pentru fișiere dintr-un depozit privat. Este trimis doar către GitHub, nu este niciodată inclus într-o copie de rezervă și îl poți elimina de aici în orice moment.</string>
     <string name="import_link_token_label">Token</string>
     <string name="import_link_token_set">Setează</string>
     <string name="import_link_token_title">Token GitHub</string>
@@ -4791,10 +4791,10 @@
     <string name="import_multiling_title">Din Multiling O Keyboard</string>
     <string name="import_name_label">Nume</string>
     <string name="import_name_title">Importă %1$s?</string>
-    <string name="import_not_a_backup">Acel fișier nu este o copie de rezervă WM Keyboard.</string>
+    <string name="import_not_a_backup">Acel fișier nu este o copie de rezervă Syntax.</string>
     <string name="import_not_a_plugin">Fișierul respectiv nu este un plugin pentru tastatura WM.</string>
-    <string name="import_not_a_settings_backup">Acel fișier nu este o copie de rezervă a setărilor WM Keyboard.</string>
-    <string name="import_not_a_sticker_pack">Fișierul respectiv nu este un pachet de stickere WM Keyboard.</string>
+    <string name="import_not_a_settings_backup">Acel fișier nu este o copie de rezervă a setărilor Syntax.</string>
+    <string name="import_not_a_sticker_pack">Fișierul respectiv nu este un pachet de stickere Syntax.</string>
     <string name="import_offline_app_language_body">%1$s conține textul aplicației într-o altă limbă. Importul îl instalează, astfel încât aplicația să poată afișa acea limbă.</string>
     <string name="import_offline_app_language_title">Instalați o limbă de interfață?</string>
     <string name="import_offline_body">%1$s conține fișiere pe care tastatura le descarcă în mod normal, cum ar fi liste de cuvinte, perechi de cuvinte sau nume de emoji-uri. Importul le instalează.</string>
@@ -4816,7 +4816,7 @@
     <string name="import_offline_rime_title">Instalați schemele RIME?</string>
     <string name="import_offline_title">Instalezi fișierele de limbă?</string>
     <string name="import_open_editor_action">Deschide editorul</string>
-    <string name="import_plugin_default_description">Un plugin WM Keyboard.</string>
+    <string name="import_plugin_default_description">Un plugin Syntax.</string>
     <string name="import_plugin_failed">Aplicația nu a putut instala acel plugin.</string>
     <string name="import_plugin_install_title">Instalezi „%1$s”?</string>
     <string name="import_plugin_installed">Aplicația a instalat %1$s. Deschideți-o din instrumentul Pluginuri.</string>
@@ -4866,11 +4866,11 @@
     <string name="import_signal_adding">Se adaugă %1$d din %2$d</string>
     <string name="import_signal_author">De %1$s</string>
     <string name="import_signal_caption">Signal nu are un magazin de stickere. O persoană partajează un pachet sub formă de link, iar linkul conține cheia care deschide stickerele. Aplicația obține pachetul din stocarea de stickere a Signal. Aplicația nu utilizează un cont Signal, iar Signal nu află cine ești. Un pachet pe care îl adaugi devine unul dintre pachetele tale. Stickerele rămân opera persoanei care le-a creat, așa că adaugă doar pachete pe care ai permisiunea să le folosești.</string>
-    <string name="import_signal_chooser_label">Adaugă stickere la WM Keyboard</string>
+    <string name="import_signal_chooser_label">Adaugă stickere la Syntax</string>
     <string name="import_signal_downloading">Se descarcă %1$d din %2$d</string>
     <string name="import_signal_error_bad_key">Cheia din acest link nu deschide pachetul. Cere linkul din nou.</string>
     <string name="import_signal_error_not_found">Signal nu are niciun pachet cu acest link. Pachetul a fost eliminat sau link-ul nu este complet.</string>
-    <string name="import_signal_gallery_subtitle">Deschide galeria comunității în browserul tău. Apasă \"Adaugă la Signal\" pe un pachet de acolo, apoi selectează WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Deschide galeria comunității în browserul tău. Apasă \"Adaugă la Signal\" pe un pachet de acolo, apoi selectează Syntax.</string>
     <string name="import_signal_gallery_title">Găsește pachete pe signalstickers.org</string>
     <string name="import_signal_link_body">Lipește linkul pachetului. Un link de pachet începe cu signal.art/addstickers. Aplicația afișează pachetul înainte de a-l adăuga.</string>
     <string name="import_signal_link_error">Acesta nu este linkul unui pachet de stickere Signal.</string>
@@ -5142,7 +5142,7 @@
     <string name="import_telegram_bot_section_title">Botul tău</string>
     <string name="import_telegram_botfather_subtitle">Deschide @BotFather în Telegram sau în browserul tău</string>
     <string name="import_telegram_botfather_title">Creează un bot cu @BotFather</string>
-    <string name="import_telegram_caption">Telegram oferă seturile sale de stickere altor aplicații doar printr-un bot. Un bot este un cont Telegram gratuit pentru programe, pe care îl poți crea într-un minut. WM Keyboard folosește botul tău pentru a obține un set. Nu folosește propriul tău cont Telegram și nu face nimic altceva cu botul. Stickerele animate și video devin stickere animate pe care le poți trimite în orice aplicație. Un set pe care îl adaugi devine unul dintre pachetele tale. Stickerele rămân opera persoanei care le-a creat, așa că adaugă doar seturi pe care ai voie să le folosești.</string>
+    <string name="import_telegram_caption">Telegram oferă seturile sale de stickere altor aplicații doar printr-un bot. Un bot este un cont Telegram gratuit pentru programe, pe care îl poți crea într-un minut. Syntax folosește botul tău pentru a obține un set. Nu folosește propriul tău cont Telegram și nu face nimic altceva cu botul. Stickerele animate și video devin stickere animate pe care le poți trimite în orice aplicație. Un set pe care îl adaugi devine unul dintre pachetele tale. Stickerele rămân opera persoanei care le-a creat, așa că adaugă doar seturi pe care ai voie să le folosești.</string>
     <string name="import_telegram_chooser_label">Adaugă stickere la tastatura WM</string>
     <string name="import_telegram_downloading">Se descarcă %1$d din %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram nu acceptă jetonul botului dvs. Copiați-l din nou de la @BotFather.</string>
@@ -5176,7 +5176,7 @@
     <string name="import_unreadable_body">Fișierul nu este disponibil. Ceva l-a mutat sau șters, sau aplicația care l-a partajat a oprit accesul la el.</string>
     <string name="import_unreadable_title">Aplicația nu poate deschide acel fișier</string>
     <string name="import_unrecognized_body">Tastatura nu poate citi acel fișier. Nu este o temă, un layout, un pachet de fragmente, un pachet de stickere, un pachet de pictograme, un plugin sau o copie de rezervă.</string>
-    <string name="import_unrecognized_title">Nu este un fișier WM Keyboard</string>
+    <string name="import_unrecognized_title">Nu este un fișier Syntax</string>
     <string name="import_vocab_body">„%1$s” a fost adăugat la pachetele tale de vocabular. Cuvintele sale primesc carduri, notificări și flashcarduri.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">Am importat %d cuvânt.</item>
@@ -5320,7 +5320,7 @@
     <string name="kdeconnect_devices_nearby">În apropiere</string>
     <string name="kdeconnect_devices_nearby_empty">Se caută... Deschide KDE Connect pe calculator</string>
     <string name="kdeconnect_devices_off">Pornește KDE Connect pentru a căuta computere</string>
-    <string name="kdeconnect_devices_pair_code_info">Un computer cu WMK Desktop afișează un cod de asociere sub Backup și restaurare › Sincronizare dispozitive › Asociați un telefon. Îndreptați camera acestui telefon către el și deschideți linkul: WM Keyboard se deschide aici și se asociază, fără a fi necesară compararea unui cod.</string>
+    <string name="kdeconnect_devices_pair_code_info">Un computer cu WMK Desktop afișează un cod de asociere sub Backup și restaurare › Sincronizare dispozitive › Asociați un telefon. Îndreptați camera acestui telefon către el și deschideți linkul: Syntax se deschide aici și se asociază, fără a fi necesară compararea unui cod.</string>
     <string name="kdeconnect_devices_paired">Împerecheat</string>
     <string name="kdeconnect_devices_screen_subtitle">Computere asociate și cele din apropiere</string>
     <string name="kdeconnect_devices_subtitle">%1$d asociat</string>
@@ -5391,8 +5391,8 @@
     <string name="kdeconnect_pipeline_info">Oprit: ceea ce trimite computerul este tastat exact. Pornit: o tastatură latină de pe birou scrie în bengaleză prin Avro, iar sugestiile și autocorecția se aplică.</string>
     <string name="kdeconnect_pipeline_subtitle">Rulează tastele sale prin layout-ul acestei tastaturi, ca o tastatură hardware</string>
     <string name="kdeconnect_pipeline_title">Folosește limba tastaturii</string>
-    <string name="kdeconnect_receive_files_info">Fișierele trimise de un computer asociat sunt salvate în Descărcări, în folderul WM Keyboard și adăugate în istoricul clipboardului. Această setare este activată implicit.</string>
-    <string name="kdeconnect_receive_files_subtitle">Salvat în Descărcări, în WM Keyboard și adăugat în istoricul clipboard-ului</string>
+    <string name="kdeconnect_receive_files_info">Fișierele trimise de un computer asociat sunt salvate în Descărcări, în folderul Syntax și adăugate în istoricul clipboardului. Această setare este activată implicit.</string>
+    <string name="kdeconnect_receive_files_subtitle">Salvat în Descărcări, în Syntax și adăugat în istoricul clipboard-ului</string>
     <string name="kdeconnect_receive_files_title">Primește fișiere</string>
     <string name="kdeconnect_refresh">Reîmprospătează</string>
     <string name="kdeconnect_remote_typing_info">Permite tastaturii unui computer asociat să tasteze în câmpul de text de pe acest telefon. Funcționează în timp ce această tastatură este vizibilă și după ce o ascundeți, atât timp cât câmpul în care ați deschis-o rămâne selectat, astfel încât un terminal poate folosi tot ecranul. Deschiderea altei aplicații sau a altui câmp oprește funcția până când tastatura apare din nou. Nu funcționează niciodată când telefonul este blocat.</string>
@@ -5405,7 +5405,7 @@
     <string name="kdeconnect_share_connecting">Caut computerul tău…</string>
     <string name="kdeconnect_share_label">Trimite către computer</string>
     <string name="kdeconnect_share_none">Niciun computer asociat nu este accesibil</string>
-    <string name="kdeconnect_share_off">KDE Connect este oprit în WM Keyboard</string>
+    <string name="kdeconnect_share_off">KDE Connect este oprit în Syntax</string>
     <string name="kdeconnect_share_sending">Se trimite către %1$s…</string>
     <string name="kdeconnect_share_sent">Trimis către %1$s</string>
     <string name="kdeconnect_share_sheet_info">Adaugă computerul împerecheat în meniul de partajare al altor aplicații, astfel încât să poți trimite un fișier sau un link către acesta din orice aplicație. Se afișează numai după ce un computer este împerecheat. Această setare este activată implicit.</string>
@@ -5859,7 +5859,7 @@
     <string name="langemoji_emoji_grid_size_info">Panoul de emoji se potrivește pe atâtea coloane cât permite lățimea sa, iar fiecare celulă are cel puțin această lățime. O dimensiune mai mică înghesuie mai multe emoji pe un ecran. O dimensiune mai mare le răsfiră, iar fiecare este mai ușor de atins. Când dimensiunea emoji de mai jos are nevoie de mai mult spațiu decât acesta, celulele cresc pentru a se potrivi.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Cât de lată este fiecare celulă a grilei de emoji, cel puțin. O dimensiune mai mică permite mai multe coloane</string>
     <string name="langemoji_emoji_grid_size_title">Dimensiunea grilei</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Dispozitivele mai vechi și unele mărci au un font emoji mai vechi decât cele mai noi emoji-uri. Acele emoji-uri apar apoi ca o căsuță goală de tip „tofu”. Această setare ascunde fiecare emoji pe care fontul emoji al dispozitivului tău nu îl poate afișa. Pentru a le vedea pe toate, setează fontul emoji de mai sus pe „Google” (Noto Color Emoji). De asemenea, poți instala un font emoji complet din secțiunea Addons, cum ar fi Twemoji sau OpenMoji. WM Keyboard nu are propriul font emoji. Folosește fontul pe care îl selectezi aici.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Dispozitivele mai vechi și unele mărci au un font emoji mai vechi decât cele mai noi emoji-uri. Acele emoji-uri apar apoi ca o căsuță goală de tip „tofu”. Această setare ascunde fiecare emoji pe care fontul emoji al dispozitivului tău nu îl poate afișa. Pentru a le vedea pe toate, setează fontul emoji de mai sus pe „Google” (Noto Color Emoji). De asemenea, poți instala un font emoji complet din secțiunea Addons, cum ar fi Twemoji sau OpenMoji. Syntax nu are propriul font emoji. Folosește fontul pe care îl selectezi aici.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Fontul pe care l-ați selectat mai sus acoperă doar emoji-urile cu care a fost creat. De obicei, doar cea mai recentă versiune conține cele mai noi emoji-uri. Tastatura nu ascunde acele emoji-uri. Le desenează pe fiecare folosind fontul emoji al dispozitivului dvs., deci le veți vedea în continuare, dar într-un alt stil.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Omite emoji-urile care apar ca o casetă goală în panou, în căutare și în sugestii</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Ascunde emoji-urile pe care dispozitivul tău nu le poate afișa</string>
@@ -6052,7 +6052,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Adaugă limbă</string>
     <string name="langemoji_lang_app_name_first_info">Aceasta pune numele aplicației în fața limbii în eticheta selectorului. Android decide cum stilizează eticheta și numele aplicației, cum ar fi care este îngroșat sau gri. Această setare schimbă doar textul etichetei, nu și stilul.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Eticheta indică \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Eticheta indică \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Afișează numele aplicației mai întâi</string>
     <string name="langemoji_lang_app_rule_add">Setați limba pentru o aplicație</string>
     <string name="langemoji_lang_app_rule_info">Alegeți o aplicație și limba în care ar trebui să se deschidă, sau Reține ultima limbă. O regulă are prioritate față de opțiunea de reținere a limbii per aplicație. Puteți schimba în continuare limba în timp ce tastați acolo, iar regula se va aplica din nou data viitoare când reveniți din altă aplicație.</string>
@@ -6081,7 +6081,7 @@
     <string name="langemoji_lang_keymaps_title">Dispuneri de taste</string>
     <string name="langemoji_lang_metered_subtitle">Setat în Economisire date, împreună cu celelalte descărcări</string>
     <string name="langemoji_lang_metered_title">Descărcări prin date mobile</string>
-    <string name="langemoji_lang_os_switcher_info">Tastatura înregistrează fiecare layout pe care îl activați ca un subtip de metodă de introducere Android. Foaia „Alegeți metoda de introducere” a sistemului le listează apoi și puteți comuta între ele acolo. Dezactivați acest lucru pentru a păstra comutarea limbii doar în interiorul tastaturii, cu tasta 🌐, o glisare pe bara de spațiu sau selector. Tastatura nu oferă apoi subtipuri sistemului, iar foaia o listează ca „WM Keyboard” în loc de numele unei limbi.\n\n      Înregistrarea unei limbi și posibilitatea de a comuta între ele sunt două lucruri diferite. Android listează doar limbile pe care ceva le activează. Până atunci, Android le selectează singur din limbile dispozitivului dvs. și, de obicei, selectează una. Pe Android 14 și versiuni mai noi, tastatura le activează pe toate pentru dvs. Pe versiunile mai vechi, selectați-le manual în setările sistemului cu rândul de mai jos.</string>
+    <string name="langemoji_lang_os_switcher_info">Tastatura înregistrează fiecare layout pe care îl activați ca un subtip de metodă de introducere Android. Foaia „Alegeți metoda de introducere” a sistemului le listează apoi și puteți comuta între ele acolo. Dezactivați acest lucru pentru a păstra comutarea limbii doar în interiorul tastaturii, cu tasta 🌐, o glisare pe bara de spațiu sau selector. Tastatura nu oferă apoi subtipuri sistemului, iar foaia o listează ca „Syntax” în loc de numele unei limbi.\n\n      Înregistrarea unei limbi și posibilitatea de a comuta între ele sunt două lucruri diferite. Android listează doar limbile pe care ceva le activează. Până atunci, Android le selectează singur din limbile dispozitivului dvs. și, de obicei, selectează una. Pe Android 14 și versiuni mai noi, tastatura le activează pe toate pentru dvs. Pe versiunile mai vechi, selectați-le manual în setările sistemului cu rândul de mai jos.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Adăugați fiecare limbă la comutatorul metodei de introducere al sistemului</string>
     <string name="langemoji_lang_os_switcher_title">Listează limbile în selectorul Android</string>
     <string name="langemoji_lang_per_app_title">Limbă per aplicație</string>
@@ -6544,7 +6544,7 @@
     <string name="languages_phonetic_english_switch_title">Comută pe bara de sugestii</string>
     <string name="languages_phonetic_english_title">Scrieți cuvintele englezești ca în engleză</string>
     <string name="languages_phonetic_guide_action">Deschide ghidul</string>
-    <string name="languages_phonetic_guide_subtitle">Fiecare regulă cu exemple, pe site-ul WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">Fiecare regulă cu exemple, pe site-ul Syntax</string>
     <string name="languages_phonetic_guide_title">Ghid complet</string>
     <string name="languages_phonetic_siblings_info">Tastarea romanizată este flexibilă, așa că atunci când apeși spațiu, tastatura poate înlocui ceea ce ai tastat cu un cuvânt din dicționar care sună la fel. „asi” devine „আছি”, cuvântul pe care oamenii îl folosesc de obicei. Acest lucru se întâmplă chiar și cu corecția automată dezactivată, deoarece face parte din modul în care este tastat %1$s. Dezactivează această opțiune pentru a obține întotdeauna exact ceea ce scriu regulile de tastare. Cuvintele din dicționar apar în continuare în bara de sugestii, astfel încât să poți atinge unul. Ortografiile cunoscute au propria setare mai sus.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Scrie asi pentru a obține আছি în loc de আসি</string>
@@ -7857,8 +7857,8 @@
     <string name="link_update_available_versioned">Versiunea %1$s este pe %2$s. Actualizează, apoi deschide link-ul din nou.</string>
     <string name="link_update_check_failed">Verificarea pentru o versiune mai nouă a eșuat.</string>
     <string name="link_update_checking">Se caută o versiune mai nouă…</string>
-    <string name="link_update_lead_row">Acest link deschide o setare pe care WM Keyboard %1$s nu o are.</string>
-    <string name="link_update_lead_screen">Acest link deschide un ecran pe care WM Keyboard %1$s nu îl are.</string>
+    <string name="link_update_lead_row">Acest link deschide o setare pe care Syntax %1$s nu o are.</string>
+    <string name="link_update_lead_screen">Acest link deschide un ecran pe care Syntax %1$s nu îl are.</string>
     <string name="link_update_missing_body">Linkul spune că versiunea %1$s îl are, deci o actualizare nu ajută. Linkul poate conține o greșeală sau setarea a fost mutată ori eliminată.</string>
     <string name="link_update_no_updater">Această copie a aplicației nu poate verifica actualizările. Căutați o versiune mai nouă de unde ați descărcat aplicația sau în secțiunea de lansări de pe GitHub.</string>
     <string name="link_update_no_updater_versioned">Această copie a aplicației nu poate verifica actualizările. Obține versiunea %1$s sau mai nouă de unde ai descărcat aplicația sau din secțiunea de lansări de pe GitHub.</string>
@@ -7909,7 +7909,7 @@
     <string name="location_lookup_address_info">Tastatura trimite punctul, la precizia aleasă de tine, către serverul de adrese o singură dată pentru fiecare partajare. Serverul implicit este Nominatim de la OpenStreetMap. Dacă este oprit, nicio informație despre poziția ta nu părăsește telefonul până când nu trimiți textul singur.</string>
     <string name="location_lookup_address_subtitle">Afișează o stradă și un oraș, nu doar numere</string>
     <string name="location_lookup_address_title">Caută adresa</string>
-    <string name="location_map_link_card">O pagină WM Keyboard cu un buton pentru fiecare hartă</string>
+    <string name="location_map_link_card">O pagină Syntax cu un buton pentru fiecare hartă</string>
     <string name="location_map_link_geo">geo: link, deschide aplicația de hărți a cititorului</string>
     <string name="location_map_link_info">Serviciul de hărți pe care îl deschide un link de locație partajat. Valoarea implicită este Google Maps.</string>
     <string name="location_map_link_subtitle">Harta pe care o deschide un link partajat</string>
@@ -7972,7 +7972,7 @@
     <string name="lookup_settings_anki_info">Cum merge un cuvant in AnkiDroid ca un flashcard. Direct in pachet adauga cardul fara niciun pas suplimentar si cere permisiunea lui AnkiDroid prima data. Editorul AnkiDroid deschide nota completata, pentru ca tu sa o verifici si sa o salvezi. Automat il foloseste pe primul cand AnkiDroid permite, iar editorul in caz contrar. Valoarea implicita este Automata.</string>
     <string name="lookup_settings_anki_subtitle">Cum ajunge un cuvânt în AnkiDroid</string>
     <string name="lookup_settings_anki_title">Adaugă în Anki</string>
-    <string name="lookup_settings_deck_hint">Creat la prima utilizare. De asemenea, se creează un tip de notă numit WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">Creat la prima utilizare. De asemenea, se creează un tip de notă numit Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">Pachet AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Opțional. Obțineți o cheie la api.forvo.com pentru a adăuga vocile Forvo. Aceasta nu este inclusă niciodată într-o copie de siguranță.</string>
     <string name="lookup_settings_forvo_title">Cheie API Forvo</string>
@@ -7994,7 +7994,7 @@
     <string name="lookup_settings_tap_title">Atinge un cuvânt pe ecran</string>
     <string name="lookup_translations">Traduceri</string>
     <string name="lookup_voice_forvo">Forvo: %1$s</string>
-    <string name="media_listener_label">Controale media și coduri unice WM Keyboard</string>
+    <string name="media_listener_label">Controale media și coduri unice Syntax</string>
     <string name="models_cancel_download_desc">Anulează descărcarea</string>
     <string name="models_catalog_hide_desc">Ascunde lista de modele</string>
     <string name="models_catalog_show_desc">Afișați lista de modele</string>
@@ -8942,7 +8942,7 @@
         <item quantity="other">%1$d adrese, ca listă</item>
     </plurals>
     <string name="offline_import_avro_done">Dicționarul Desktop Avro, pentru lista de candidați Bangla</string>
-    <string name="offline_import_bergamot_browser_note">Aceste linkuri duc la copia WM Keyboard a fișierelor Mozilla de pe GitHub, care se deschide în orice browser.</string>
+    <string name="offline_import_bergamot_browser_note">Aceste linkuri duc la copia Syntax a fișierelor Mozilla de pe GitHub, care se deschide în orice browser.</string>
     <string name="offline_import_bergamot_subtitle">Trei sau patru fișiere ale unei direcții preluate pe un alt dispozitiv, toate deodată</string>
     <string name="offline_import_bergamot_waiting">Păstrat pentru %1$s. Încă are nevoie de celelalte fișiere ale sale sau de biblioteca Firefox Translations</string>
     <string name="offline_import_busy">O descărcare a aceluiași element este deja în curs. Încearcă din nou după ce se termină.</string>
@@ -9126,7 +9126,7 @@
     <string name="onboarding_persona_title">Fă-o a ta</string>
     <string name="onboarding_recommended_badge">Recomandat</string>
     <string name="onboarding_restore_action">Restaurează o copie de rezervă</string>
-    <string name="onboarding_restore_info">Te muți de pe un alt telefon sau tastatură? O copie de rezervă din WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys sau AnySoftKeyboard configurează totul, iar aplicația omite întrebările.</string>
+    <string name="onboarding_restore_info">Te muți de pe un alt telefon sau tastatură? O copie de rezervă din Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys sau AnySoftKeyboard configurează totul, iar aplicația omite întrebările.</string>
     <string name="onboarding_restored_info">Backup-ul tău a fost restaurat. Activează tastatura de mai sus, apoi apasă Finalizare.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">O glisare rapidă mută cursorul. Apăsați și mențineți apăsat, apoi glisați pentru a schimba limba</string>
     <string name="onboarding_spacebar_cursor_language_title">Cursor și limbă</string>
@@ -9164,7 +9164,7 @@
     <string name="onboarding_welcome_offline_info">Tastarea funcționează offline. Nu trebuie să descărcați sau să configurați nimic mai întâi. Instrumentele AI, modelele vocale și cheile API sunt opționale și le puteți adăuga mai târziu.</string>
     <string name="onboarding_welcome_required">Apasă pe Ignorare în partea de sus pentru a face acest lucru mai târziu.</string>
     <string name="onboarding_welcome_subtitle">Doi pași și poți tasta.</string>
-    <string name="onboarding_welcome_title">Bun venit la WM Keyboard</string>
+    <string name="onboarding_welcome_title">Bun venit la Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Compresie încărcare voce</string>
     <string name="panel_layout_editor_caption">Apasă pe o celulă pentru a o modifica. Celulele componente conțin părțile active ale panoului. Rândurile cu o componentă împart înălțimea lăsată liberă de rândurile de taste.</string>
@@ -9248,7 +9248,7 @@
     <string name="phone_sync_background_info">Fără aceasta, telefoanele se conectează doar în timp ce tastatura este deschisă pe ambele sau în timp ce KDE Connect rulează în fundal pe cel puțin unul dintre ele. Cu aceasta, acest telefon își activează legătura KDE Connect timp de aproximativ 45 de secunde la fiecare 15 minute când este conectat la Wi-Fi. Orice element în așteptare pentru celălalt telefon sau de la acesta se va sincroniza dacă acel telefon ascultă și el în acel moment, așa că activați această opțiune pe ambele. Android decide când rulează efectiv verificarea și prelungește intervalul când telefonul este inactiv, făcând o conexiune mai probabilă, dar nu certă. Consumă puțină baterie. Dezactivat în mod implicit.</string>
     <string name="phone_sync_background_subtitle">Aproximativ 45 de secunde la fiecare 15 minute pe Wi-Fi, astfel încât telefoanele să se poată conecta cu tastatura închisă</string>
     <string name="phone_sync_background_title">Caută-le în fundal</string>
-    <string name="phone_sync_info">Bifați un telefon sau o tabletă asociată prin KDE Connect, iar cele două își trimit direct fișierele de sincronizare prin Wi-Fi, fără niciun server intermediar. Modificările sunt comasate conform acelorași reguli ca pentru orice altă locație. O modificare așteaptă pe fiecare telefon până când celălalt se află în raza de acțiune, apoi se trimite. Ambele telefoane trebuie să asculte în același timp: cu tastatura deschisă pe ambele sau cu opțiunea de căutare în fundal activată. Nimic din mijloc nu păstrează fișierele în timp ce unul dintre ele este oprit sau plecat, așa că primește totul data viitoare când cele două se întâlnesc. Dacă trebuie ca modificările să ajungă la un telefon care nu este niciodată conectat la aceeași rețea Wi-Fi, adăugați o locație pe care ambele o pot accesa, cum ar fi un folder WebDAV sau un computer cu WM Keyboard asociat cu ambele.</string>
+    <string name="phone_sync_info">Bifați un telefon sau o tabletă asociată prin KDE Connect, iar cele două își trimit direct fișierele de sincronizare prin Wi-Fi, fără niciun server intermediar. Modificările sunt comasate conform acelorași reguli ca pentru orice altă locație. O modificare așteaptă pe fiecare telefon până când celălalt se află în raza de acțiune, apoi se trimite. Ambele telefoane trebuie să asculte în același timp: cu tastatura deschisă pe ambele sau cu opțiunea de căutare în fundal activată. Nimic din mijloc nu păstrează fișierele în timp ce unul dintre ele este oprit sau plecat, așa că primește totul data viitoare când cele două se întâlnesc. Dacă trebuie ca modificările să ajungă la un telefon care nu este niciodată conectat la aceeași rețea Wi-Fi, adăugați o locație pe care ambele o pot accesa, cum ar fi un folder WebDAV sau un computer cu Syntax asociat cu ambele.</string>
     <string name="phone_sync_kde_off">KDE Connect este oprit. Porniți unealta pentru a vă sincroniza cu un telefon</string>
     <string name="phone_sync_pair_title">Asociază un telefon</string>
     <string name="phone_sync_status_done">La zi, ultima sincronizare %1$s</string>
@@ -9257,7 +9257,7 @@
     <string name="phone_sync_status_reachable">Accesibil acum, la zi</string>
     <string name="phone_sync_status_sent">S-a trimis %1$s, se așteaptă confirmarea</string>
     <string name="phone_sync_status_waiting">Modificările din %1$s așteaptă acest lucru</string>
-    <string name="phone_sync_subtitle">Sincronizează direct cu un alt telefon care rulează WM Keyboard, fără un server la mijloc</string>
+    <string name="phone_sync_subtitle">Sincronizează direct cu un alt telefon care rulează Syntax, fără un server la mijloc</string>
     <string name="phone_sync_title">Telefoane prin KDE Connect</string>
     <string name="phoneformats_add_action">Adaugă un format</string>
     <string name="phoneformats_add_body">Introdu un număr de telefon pe care îl copiezi des. Tastatura va crea un format din acesta. Poți scrie și tu un format: X este orice cifră, iar o cifră pe care o introduci trebuie să se potrivească.</string>
@@ -9739,7 +9739,7 @@
         <item quantity="one">Aplicația a importat %1$s cu %2$d pictogramă.</item>
         <item quantity="other">Aplicația a importat %1$s cu %2$d pictograme.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Fișierul respectiv nu este un pachet de pictograme WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Fișierul respectiv nu este un pachet de pictograme Syntax.</string>
     <string name="plugins_icons_import_read_error">Aplicația nu a putut citi acel fișier.</string>
     <string name="plugins_icons_import_repairs_intro">Aplicația a modificat următoarele în timpul importului:</string>
     <string name="plugins_icons_import_subtitle">Deschide un fișier .wmicons partajat de o persoană</string>
@@ -9783,7 +9783,7 @@
     <string name="plugins_icons_pack_active_desc">Activ</string>
     <string name="plugins_icons_pack_author_suffix">, de %1$s</string>
     <string name="plugins_icons_pack_builtin_name">Pictograme încorporate</string>
-    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (conturate), setul care vine cu WM Keyboard</string>
+    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (conturate), setul care vine cu Syntax</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">Aplicația șterge pictograma sa %1$d de pe dispozitiv.</item>
         <item quantity="other">Aplicația șterge cele %1$d pictograme ale sale de pe dispozitiv.</item>
@@ -10067,7 +10067,7 @@
     <string name="privacy_lock_use_pin">Folosește codul PIN</string>
     <string name="privacy_native_downloads_confirm_action">Activează</string>
     <string name="privacy_native_downloads_confirm_title">Descarci fișiere pe care F-Droid nu le-a verificat?</string>
-    <string name="privacy_native_downloads_info">Această versiune F-Droid omite bibliotecile native din spatele unor funcții, cum ar fi tastarea vocală offline și verificarea gramaticală. Cu această setare activată, tastatura descarcă o bibliotecă prima dată când funcția are nevoie de ea, din depozitul de date WM Keyboard de pe GitHub. Activând acest lucru, alegeți să ocoliți verificările F-Droid: F-Droid nu a construit sau revizuit aceste fișiere. Înainte ca tastatura să folosească un fișier, acesta compară fișierul cu o sumă de control care este încorporată în această aplicație. De asemenea, puteți importa singur fișierele din Setări › Despre › Stocare.</string>
+    <string name="privacy_native_downloads_info">Această versiune F-Droid omite bibliotecile native din spatele unor funcții, cum ar fi tastarea vocală offline și verificarea gramaticală. Cu această setare activată, tastatura descarcă o bibliotecă prima dată când funcția are nevoie de ea, din depozitul de date Syntax de pe GitHub. Activând acest lucru, alegeți să ocoliți verificările F-Droid: F-Droid nu a construit sau revizuit aceste fișiere. Înainte ca tastatura să folosească un fișier, acesta compară fișierul cu o sumă de control care este încorporată în această aplicație. De asemenea, puteți importa singur fișierele din Setări › Despre › Stocare.</string>
     <string name="privacy_native_downloads_title">Descarcă bibliotecile de funcții</string>
     <string name="privacy_on_device_info">Tastarea funcționează complet pe acest dispozitiv. Listele de cuvinte, predicția, autocorecția, transliterarea și căutarea emoji fac parte din aplicație și niciuna dintre ele nu are nevoie de o conexiune la rețea. Aplicația nu colectează nimic despre dumneavoastră și nu are propriile instrumente de analiză. Recunoașterea scrisului de mână, scanarea textului și scanarea QR sunt construite pe ML Kit de la Google, care raportează propriile diagnostice către Google în timp ce le utilizați. Doar un instrument folosește rețeaua și doar în momentul în care îl apăsați: traducere, meteo, căutare web, căutare de imagini, GIF-uri, stickere, căutare în dicționar și instrumentele AI. Puteți dezactiva fiecare dintre ele din ecranul Instrumente.</string>
     <string name="privacy_other_apps_group_title">Alte aplicații</string>
@@ -10112,7 +10112,7 @@
     <string name="privacy_permissions_network_state_title">Starea rețelei</string>
     <string name="privacy_permissions_notifications_subtitle">Comenzi media pe tastatură și coduri unice din notificări</string>
     <string name="privacy_permissions_notifications_title">Acces la notificări</string>
-    <string name="privacy_permissions_one_entry_info">Tastatura are cinci servicii de accesibilitate: gesturi pentru cititorul de ecran, citirea ecranului cu ajutorul inteligenței artificiale, ecran împărțit, butoane de sistem și mouse tactil. Fiecare este separat, astfel încât să îi puteți oferi doar puterea de care are nevoie. Cu această opțiune activată, Android listează în schimb un singur serviciu WM Keyboard, iar activarea acestuia oferă tastaturii toate cele cinci puteri simultan. Fiecare componentă acționează în continuare numai atunci când utilizați funcția sa.\n\n      Comutarea ascunde vechile intrări, așa că activați-o pe cea nouă în setările de accesibilitate ale Android ulterior. Dacă este acordată permisiunea de scriere a setărilor securizate prin Shizuku sau root, tastatura face acest lucru pentru dvs.</string>
+    <string name="privacy_permissions_one_entry_info">Tastatura are cinci servicii de accesibilitate: gesturi pentru cititorul de ecran, citirea ecranului cu ajutorul inteligenței artificiale, ecran împărțit, butoane de sistem și mouse tactil. Fiecare este separat, astfel încât să îi puteți oferi doar puterea de care are nevoie. Cu această opțiune activată, Android listează în schimb un singur serviciu Syntax, iar activarea acestuia oferă tastaturii toate cele cinci puteri simultan. Fiecare componentă acționează în continuare numai atunci când utilizați funcția sa.\n\n      Comutarea ascunde vechile intrări, așa că activați-o pe cea nouă în setările de accesibilitate ale Android ulterior. Dacă este acordată permisiunea de scriere a setărilor securizate prin Shizuku sau root, tastatura face acest lucru pentru dvs.</string>
     <string name="privacy_permissions_one_entry_subtitle">Listează tastatura WM o dată în setările de accesibilitate ale Android, în loc de o dată per funcție</string>
     <string name="privacy_permissions_one_entry_title">O intrare de accesibilitate</string>
     <string name="privacy_permissions_one_entry_turn_on">Activează intrarea Tastaturii WM în setările de accesibilitate ale Android</string>
@@ -10139,7 +10139,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Feedback haptic când apăsați o tastă</string>
     <string name="privacy_permissions_vibrate_title">Vibrație</string>
     <string name="privacy_qualcomm_licence_accept">Acceptă și descarcă</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Pentru a rula AI pe NPU, tastatura are nevoie de runtime-ul QNN de la Qualcomm pentru procesorul telefonului tău (aproximativ %1$s). Tastatura îl descarcă de pe propriul pachet al Qualcomm de pe Maven Central, așa că Qualcomm îți furnizează aceste fișiere sub Licența sa AI Stack, nu WM Keyboard. Licența prevede că trebuie să ai 18 ani sau mai mult și că accepți termenii acesteia.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Pentru a rula AI pe NPU, tastatura are nevoie de runtime-ul QNN de la Qualcomm pentru procesorul telefonului tău (aproximativ %1$s). Tastatura îl descarcă de pe propriul pachet al Qualcomm de pe Maven Central, așa că Qualcomm îți furnizează aceste fișiere sub Licența sa AI Stack, nu Syntax. Licența prevede că trebuie să ai 18 ani sau mai mult și că accepți termenii acesteia.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Licența Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Runtime NPU Qualcomm</string>
     <string name="privacy_qualcomm_licence_view">Vizualizați licența</string>
@@ -11553,7 +11553,7 @@
         <item quantity="one">%1$d fișier, %2$s</item>
         <item quantity="other">%1$d fișiere, %2$s</item>
     </plurals>
-    <string name="send_share_label">Trimite cu WM Keyboard</string>
+    <string name="send_share_label">Trimite cu Syntax</string>
     <string name="send_share_label_short">Trimite cu WMK</string>
     <string name="send_share_mode_link">Link</string>
     <string name="send_share_mode_nearby">În apropiere</string>
@@ -11565,7 +11565,7 @@
     <string name="send_share_sent">Trimis către %1$s</string>
     <string name="send_share_share">Partajează</string>
     <string name="send_share_sheet_info">Adaugă Trimite cu tastatura WM în foaia de partajare a altor aplicații, alături de aplicațiile către care partajați. Această setare este activată în mod implicit.</string>
-    <string name="send_share_sheet_subtitle">Trimite cu WM Keyboard, lângă aplicațiile cu care partajezi.</string>
+    <string name="send_share_sheet_subtitle">Trimite cu Syntax, lângă aplicațiile cu care partajezi.</string>
     <string name="send_share_sheet_title">Afișează în meniurile de partajare ale altor aplicații</string>
     <string name="send_share_title">Trimite cu tastatura WM</string>
     <string name="send_share_to">Către %1$s</string>
@@ -12544,7 +12544,7 @@
     </plurals>
     <string name="supporters_hero_none">Fii primul care contribuie</string>
     <string name="supporters_hero_tagline">Gratuit, fără reclame și fără nivel plătit, datorită unor oameni ca aceștia.</string>
-    <string name="supporters_intro">WM Keyboard este gratuit, fără reclame și fără abonamente plătite. Acești oameni au susținut totuși proiectul. Aici este afișat doar numele pe care fiecare l-a furnizat. Lista de pe site arată și ce a oferit fiecare.</string>
+    <string name="supporters_intro">Syntax este gratuit, fără reclame și fără abonamente plătite. Acești oameni au susținut totuși proiectul. Aici este afișat doar numele pe care fiecare l-a furnizat. Lista de pe site arată și ce a oferit fiecare.</string>
     <string name="supporters_just_now">Chiar acum</string>
     <string name="supporters_kind_member">Membru</string>
     <string name="supporters_kind_tip">Bacșiș</string>
@@ -13159,7 +13159,7 @@
         <item quantity="other">Se importă temele: %d citite până acum</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Un fișier .clinktheme</string>
-    <string name="theme_import_damaged_error">Aceasta este o temă pentru WM Keyboard, dar fișierul este deteriorat sau incomplet. Exportați-l din nou, apoi trimiteți fișierul în sine și nu textul acestuia.</string>
+    <string name="theme_import_damaged_error">Aceasta este o temă pentru Syntax, dar fișierul este deteriorat sau incomplet. Exportați-l din nou, apoi trimiteți fișierul în sine și nu textul acestuia.</string>
     <string name="theme_import_done_message">Aplicația a importat %1$s.</string>
     <string name="theme_import_file_subtitle">O temă de tastatură WM sau un ZIP cu mai multe teme</string>
     <string name="theme_import_file_title">Fișier de temă</string>
@@ -13188,7 +13188,7 @@
     <string name="theme_import_row_title">Importă o temă</string>
     <string name="theme_import_screenshot_subtitle">Culorile, forma și fundalul tastelor preluate dintr-o poză cu o tastatură</string>
     <string name="theme_import_unreadable_error">Aplicaia nu a putut citi acel fiier. Este posibil s£ fie mai mare de 64 MB sau s£ nu mai existe.</string>
-    <string name="theme_import_wrong_file_error">Acest fișier nu este o temă WM Keyboard.</string>
+    <string name="theme_import_wrong_file_error">Acest fișier nu este o temă Syntax.</string>
     <string name="theme_key_background_title">Fundal tastă</string>
     <string name="theme_key_border_title">Marginea tastei</string>
     <string name="theme_key_caps_art_section_body">O imagine afișată chiar pe taste și nu în spatele lor. Imaginea de pe taste taie imaginea de fundal a temei în bucăți, câte una pe fiecare tastă, iar una animată continuă să ruleze acolo. Cursorul de estompare a imaginii de sub Tastă estompează și bucățile.\n\n      Imaginea temei este aceeași imagine ca Imaginea de fundal de sub Tastă. Dacă o schimbați sau o eliminați într-un loc, ea se schimbă în ambele. Când selectați una aici, aceasta se aplică pe taste, iar tastatura afișează doar culoarea sau gradientul între ele. Imaginea de fundal peisaj, dacă ați setat una, o înlocuiește pe taste în modul peisaj.</string>
@@ -13622,7 +13622,7 @@
     <string name="theme_skin_remove_action">Elimină designul tastelor</string>
     <string name="theme_skin_section_body">Taste desenate manual dintr-un fișier: fiecare tip de tastă desenat ca straturi de forme vectoriale, colorate în funcție de culorile temei. Aspectul fișierului se potrivește cu documentele de interfață ale tastaturii Kyng. Designul tastelor înlocuiește culorile, materialul și marginea acestora.</string>
     <string name="theme_skin_section_title">Grafică principală</string>
-    <string name="theme_skin_unreadable">Acest fișier nu conține nicio grafică de taste pe care WM Keyboard o poate citi.</string>
+    <string name="theme_skin_unreadable">Acest fișier nu conține nicio grafică de taste pe care Syntax o poate citi.</string>
     <string name="theme_sound_title">Sunet taste</string>
     <string name="theme_strip_sheet_title">Bara de sugestii</string>
     <string name="theme_suggestion_bar_body">Culoarea din spatele barelor de deasupra și de dedesubtul tastelor. Aceasta este banda de sugestii, rândul barei de instrumente, rândul de emoji-uri, rândul de simboluri, bara de dicționar, bara de text stilizat și macrocomenzile de selecție. Pe Auto, barele afișează culoarea tastaturii, imaginea sau gradientul acesteia. Cuvintele de pe bandă își păstrează culoarea de pe tastatură. Dacă faci această culoare foarte diferită de cea a tastaturii, setează și textul Sugestii din grupul Panouri și sugestii.</string>
@@ -13797,7 +13797,7 @@
     <string name="tool_screen_not_current">Această unealtă rulează în cadrul Tastaturii WM. Setați Tastatura WM ca tastatură implicită pentru a o deschide aici.</string>
     <string name="tool_screen_starting">Se pornește Tastatura WM…</string>
     <string name="tool_shortcut_field_hint">Textul tastat de unealtă ajunge aici</string>
-    <string name="tool_shortcut_not_current">Instrumentul se deschide în WM Keyboard, care nu este tastatura utilizată în prezent</string>
+    <string name="tool_shortcut_not_current">Instrumentul se deschide în Syntax, care nu este tastatura utilizată în prezent</string>
     <string name="tool_shortcut_switch_action">Schimbă tastatura</string>
     <string name="toolai_ai_action_append_info">Rezultatul este adăugat după textul tău. Textul tău rămâne neschimbat. Când această opțiune este dezactivată, rezultatul înlocuiește textul tău.</string>
     <string name="toolai_ai_action_append_subtitle">Înlocuirea adaugă rezultatul după textul dvs. în loc să îl înlocuiască</string>
@@ -13842,7 +13842,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Importă din WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Preia acțiunile WM Translate. O nouă importare le va actualiza.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate nu are acțiuni de partajat.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate nu a răspuns. Actualizați-l sau activați conexiunea sa cu WM Keyboard.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate nu a răspuns. Actualizați-l sau activați conexiunea sa cu Syntax.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">A fost importată %1$d acțiune din WM Translate.</item>
         <item quantity="other">Au fost importate %1$d acțiuni din WM Translate.</item>
@@ -14102,8 +14102,8 @@
     <string name="toolai_ai_translate_to_label">Limba țintă pentru acțiunea Traducere</string>
     <string name="toolai_api_key_yours_hint">Aplicația folosește cheia dvs.</string>
     <string name="toolai_assistant_info">Include tastatura WM printre aplicațiile de asistență digitală ale Androidului. Selectată acolo, o apăsare lungă pe butonul de pornire sau de alimentare, sau o glisare în sus dintr-un colț de jos, deschide un meniu scurt deasupra aplicației în care vă aflați: întrebați despre ecran, explicați-l, traduceți-l, întrebați prin voce sau începeți un chat. Fiecare deschide chatul AI cu modelele și instrumentele instrumentului AI și nimic nu este trimis până când nu îl trimiteți. Textul ecranului vine doar atunci când opțiunea Folosește textul de pe ecran este activată în setările de asistență ale Androidului. În timp ce tastatura WM este asistentul, este și recunoscătorul de vorbire al telefonului, utilizând motoarele de pe ecranul de tastare vocală. Activarea acestui lucru nu schimbă asistentul: alegeți tastatura WM de sub rândul de mai jos.</string>
-    <string name="toolai_assistant_pick_hint">Atingeți aplicația Asistent digital de pe această pagină și selectați WM Keyboard</string>
-    <string name="toolai_assistant_pick_subtitle">Deschide setările Android, de unde poate fi selectată WM Keyboard</string>
+    <string name="toolai_assistant_pick_hint">Atingeți aplicația Asistent digital de pe această pagină și selectați Syntax</string>
+    <string name="toolai_assistant_pick_subtitle">Deschide setările Android, de unde poate fi selectată Syntax</string>
     <string name="toolai_assistant_pick_title">Alege Asistentul telefonului</string>
     <string name="toolai_assistant_subtitle">Gestul asistentului deschide un meniu cu acțiuni de chat AI</string>
     <string name="toolai_assistant_title">Folosește ca asistent al telefonului</string>
@@ -14257,7 +14257,7 @@
     <string name="toolai_strip_suggest_chars_info">Câte caractere dinaintea cursorului sunt trimise la model cu fiecare cerere. Mai mult text îi oferă modelului mai multe date de lucru și sugerează rezultate mai bune. Mai puțin text este mai rapid și trimite mai puțin din ceea ce scrieți.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Câte caractere înainte de cursor trimite fiecare cerere</string>
     <string name="toolai_strip_suggest_chars_title">Text de trimis</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Trimite și ultimele mesaje de pe ecran, astfel încât sugestiile să se potrivească conversației, iar o căsuță de mesaj goală să primească un început de răspuns. Are nevoie de serviciul de citire a ecranului WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Trimite și ultimele mesaje de pe ecran, astfel încât sugestiile să se potrivească conversației, iar o căsuță de mesaj goală să primească un început de răspuns. Are nevoie de serviciul de citire a ecranului Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Folosește chatul de pe ecran</string>
     <string name="toolai_strip_suggest_composing_delay_title">Așteptați înainte de a întreba în mijlocul cuvântului</string>
     <string name="toolai_strip_suggest_composing_info">Tastatura întreabă, de asemenea, modelul în timp ce ești în mijlocul unui cuvânt și pentru conversia unei citiri chineze sau japoneze. Acest lucru trimite mult mai multe solicitări, ceea ce costă mai mult cu un furnizor plătit. Un model care raționează înainte de a răspunde este prea lent pentru acest lucru și este omis.</string>
@@ -14541,7 +14541,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Păstrează imaginea completă 4:3 în loc de partea din vizor</string>
     <string name="tooldetail_camera_fullframe_title">Trimite fotografia întreagă</string>
     <string name="tooldetail_camera_gallery_info">Această setare este dezactivată implicit, deoarece fotografiile pe care le faci aici sunt de obicei trimise o singură dată și nu sunt fotografii de păstrat. Activat: tastatura copiază fiecare fotografie în galerie și o și trimite.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Păstrează, de asemenea, fotografiile în Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Păstrează, de asemenea, fotografiile în Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Salvează în galerie</string>
     <string name="tooldetail_camera_haptics_title">Haptică</string>
     <string name="tooldetail_camera_info">Tastatura decupează fotografiile la ceea ce arată vizorul, le salvează în stocarea privată a aplicației și le trimite în chat. Nimic nu ajunge în galerie, iar camera rulează doar cât timp instrumentul este deschis.\n\n      Activați „Trimite fotografia întreagă” dacă doriți imaginea completă 4:3 și nu doar partea din vizor.</string>
@@ -14723,8 +14723,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Aceasta deschide propriul scaner de documente al tastaturii. Găsește pagina în imaginea camerei sau într-o fotografie, vă permite să mutați colțurile, o aplatizează și o poate curăța pentru a arăta ca o hârtie albă, color, gri sau alb-negru. Paginile scanate sunt returnate ca imagini. Tastatura le introduce în chat ca pe o fotografie făcută cu camera când se deschide din nou. Totul rulează pe dispozitivul dvs., fără serviciile Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Scanați cu scanerul propriu al tastaturii în loc de cel al Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Folosește scanerul încorporat</string>
-    <string name="tooldetail_doc_scan_gallery_info">De asemenea, salvează fiecare pagină scanată în Pictures/WM Keyboard, astfel încât să păstrați o copie după trimitere. Această setare este dezactivată în mod implicit.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Păstrează paginile scanate și în Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">De asemenea, salvează fiecare pagină scanată în Pictures/Syntax, astfel încât să păstrați o copie după trimitere. Această setare este dezactivată în mod implicit.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Păstrează paginile scanate și în Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Salvează în galerie</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Scannerul încorporat se deschide în locul tastelor, la fel ca scanerul de text, iar aplicația rămâne vizibilă deasupra lui. Cu această opțiune dezactivată, scanerul se deschide pe tot ecranul. Această setare este activată implicit.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Scannerul încorporat se deschide în locul tastelor, la fel ca scannerul de text. Dezactivat: ecran complet</string>
@@ -14811,7 +14811,7 @@
     <string name="tooldetail_grammar_giella_installed">Versiunea %1$s, %2$s. Se verifică mai întâi când tastatura folosește această limbă.</string>
     <string name="tooldetail_grammar_giella_module_info">Verificarea gramaticală GiellaLT este o parte suplimentară a tastaturii. Se descarcă odată cu primul corector gramatical pe care îl descărcați.</string>
     <string name="tooldetail_grammar_giella_size">Descărcare %1$s, %2$s</string>
-    <string name="tooldetail_grammar_info">Verificarea gramaticală rulează pe dispozitivul tău cu motorul Harper, același din spatele harper-ls. Funcționează offline și nu încarcă nimic din ceea ce scrii. Deschide instrumentul în timp ce scrii pentru a vedea problemele cu corecții rapide. Cipul de dialect de pe panou schimbă, de asemenea, dialectul.\n\n      Harper poate acționa și ca verificator ortografic al sistemului Android. Sublinierile și meniurile de corecție din alte aplicații provin tot de la acesta. Butonul de mai sus deschide ecranul Verificator ortografic al sistemului. Selectează WM Keyboard acolo. Acesta urmează dialectul pe care îl selectezi mai sus. Dacă dispozitivul tău ascunde acel ecran, butonul deschide în schimb setările metodei de introducere.</string>
+    <string name="tooldetail_grammar_info">Verificarea gramaticală rulează pe dispozitivul tău cu motorul Harper, același din spatele harper-ls. Funcționează offline și nu încarcă nimic din ceea ce scrii. Deschide instrumentul în timp ce scrii pentru a vedea problemele cu corecții rapide. Cipul de dialect de pe panou schimbă, de asemenea, dialectul.\n\n      Harper poate acționa și ca verificator ortografic al sistemului Android. Sublinierile și meniurile de corecție din alte aplicații provin tot de la acesta. Butonul de mai sus deschide ecranul Verificator ortografic al sistemului. Selectează Syntax acolo. Acesta urmează dialectul pe care îl selectezi mai sus. Dacă dispozitivul tău ascunde acel ecran, butonul deschide în schimb setările metodei de introducere.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Greșelile de ortografie sunt subliniate, iar o atingere pe una dintre ele nu afișează nicio fereastră pop-up cu corecturi. Folosește această opțiune dacă vrei doar să vezi greșelile și să le corectezi singur. Această setare este dezactivată implicit.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Marcați greșelile de ortografie, dar nu oferiți corecții</string>
     <string name="tooldetail_grammar_no_suggestions_title">Doar subliniere, fără fereastră de corecție</string>
@@ -15021,8 +15021,8 @@
     <string name="tooldetail_launcher_route_untested">neverificat</string>
     <string name="tooldetail_launcher_route_vivo">fereastră mică vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Fereastră mică Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">Rulează. Atingeți pentru a permite WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">Shizuku a primit instrucțiuni să nu mai întrebe din nou. Permite WM Keyboard în lista de aplicații a Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">Rulează. Atingeți pentru a permite Syntax</string>
+    <string name="tooldetail_launcher_shizuku_denied">Shizuku a primit instrucțiuni să nu mai întrebe din nou. Permite Syntax în lista de aplicații a Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Permite aplicațiilor să se deschidă în mod flotant sau ecran împărțit pe telefoanele care blochează acest lucru. Atinge pentru a obține Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Permis. Ferestrele plutitoare și ecranul împărțit le pot folosi unde nimic altceva nu funcționează</string>
     <string name="tooldetail_launcher_shizuku_start">Instalat, nu rulează. Atingeți pentru a-l deschide și a-l porni</string>
@@ -15121,7 +15121,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Ce aplicații sunt considerate muzică. %1$d alese</string>
     <string name="tooldetail_mediactl_apps_title">Playere muzicale</string>
     <string name="tooldetail_mediactl_group">Control media</string>
-    <string name="tooldetail_mediactl_info">Android permite unei aplicații să citească redarea altor aplicații doar printr-un ascultător de notificări. Ascultătorul înregistrat de WM Keyboard nu citește nicio notificare. Acesta există pentru ca instrumentul media să poată găsi sesiunea pe care o controlează.</string>
+    <string name="tooldetail_mediactl_info">Android permite unei aplicații să citească redarea altor aplicații doar printr-un ascultător de notificări. Ascultătorul înregistrat de Syntax nu citește nicio notificare. Acesta există pentru ca instrumentul media să poată găsi sesiunea pe care o controlează.</string>
     <string name="tooldetail_mediactl_pin_info">Fixarea este temporară. Apare la capătul barei de instrumente, nu mută niciodată instrumentele fixate de tine și dispare odată cu playerul. Dacă ai fixat deja instrumentul media, nu se schimbă nimic.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Puneți instrumentul media pe bara de instrumente separat în timp ce o aplicație muzicală rulează</string>
     <string name="tooldetail_mediactl_pin_title">Fixează în timp ce rulează muzica</string>
@@ -15441,7 +15441,7 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Repară aproximativ 7% dintr-un cod deteriorat. Poate stoca cel mai mult text</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Repară aproximativ 15%. Bun pentru un cod de pe un ecran</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Repară aproximativ 25%. Bun pentru un cod pe care îl imprimi</string>
-    <string name="tooldetail_qr_gen_gallery_info">De asemenea, salvează fiecare cod pe care îl creezi în Imagini/WM Keyboard. Această setare este dezactivată în mod implicit.</string>
+    <string name="tooldetail_qr_gen_gallery_info">De asemenea, salvează fiecare cod pe care îl creezi în Imagini/Syntax. Această setare este dezactivată în mod implicit.</string>
     <string name="tooldetail_qr_gen_gallery_subtitle">Păstrează, de asemenea, codurile generate în Imagini/Tastatură WM</string>
     <string name="tooldetail_qr_gen_gallery_title">Salvează în galerie</string>
     <string name="tooldetail_qr_gen_send_image_desc">Întotdeauna o imagine simplă, pe care orice aplicație o acceptă</string>
@@ -15520,7 +15520,7 @@
     <string name="tooldetail_remote_pair_code_field">Cod pe televizor</string>
     <string name="tooldetail_remote_pair_connecting">Se conectează…</string>
     <string name="tooldetail_remote_pair_done">Asociat. Telecomanda este în panoul Telecomandă al tastaturii.</string>
-    <string name="tooldetail_remote_pair_lg">Uită-te la televizor: întreabă dacă se acceptă WM Keyboard. Alege Acceptă cu propria telecomandă a televizorului.</string>
+    <string name="tooldetail_remote_pair_lg">Uită-te la televizor: întreabă dacă se acceptă Syntax. Alege Acceptă cu propria telecomandă a televizorului.</string>
     <string name="tooldetail_remote_pair_refused">Televizorul a refuzat. Încercați din nou și acceptați pe televizor.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Dispozitivul Roku refuză telecomenzile. Pe Roku, deschideți Setări, Sistem, Setări avansate de sistem, Control prin aplicații mobile și permiteți accesul la rețea.</string>
     <string name="tooldetail_remote_pair_samsung">Uită-te la televizor: întreabă dacă permiți tastatura WM. Alege „Permite” folosind propria telecomandă a televizorului.</string>
@@ -15665,8 +15665,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Lista nu a putut fi preluată. Introdu adresa serverului la Configurare.</string>
     <string name="tooldetail_speed_run_group">Rularea</string>
     <string name="tooldetail_speed_run_info">O rulare trimite zece ping-uri către server, apoi descarcă pentru timpul setat aici, apoi încarcă pentru același timp. Numerele principale omit prima cincime din fiecare transfer, unde conexiunile încă se deschid.</string>
-    <string name="tooldetail_speed_save_gallery_info">O copie a fiecărui card pe care îl trimiteți este salvată în Pictures/WM Keyboard. Butonul Salvare de pe panou salvează un card indiferent dacă această opțiune este activată sau nu. Această setare este dezactivată implicit.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">O copie a fiecărui card pe care îl trimiți merge în Pictures/WM Keyboard. Butonul Salvare al panoului salvează unul indiferent dacă această opțiune este activată sau nu.</string>
+    <string name="tooldetail_speed_save_gallery_info">O copie a fiecărui card pe care îl trimiteți este salvată în Pictures/Syntax. Butonul Salvare de pe panou salvează un card indiferent dacă această opțiune este activată sau nu. Această setare este dezactivată implicit.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">O copie a fiecărui card pe care îl trimiți merge în Pictures/Syntax. Butonul Salvare al panoului salvează unul indiferent dacă această opțiune este activată sau nu.</string>
     <string name="tooldetail_speed_save_gallery_title">Salvează cardurile trimise în galerie</string>
     <string name="tooldetail_speed_send_mode_image">Imagine</string>
     <string name="tooldetail_speed_send_mode_info">Cum se trimite un card de dimensiunea unui autocolant. Un autocolant se afișează mare, cu un fundal clar, în aplicațiile care acceptă autocolante. O imagine funcționează în orice aplicație. Cardurile de alte dimensiuni sunt întotdeauna trimise ca imagini.</string>
@@ -15819,7 +15819,7 @@
     <string name="tooldetail_todo_sync_done">Sincronizat. %1$d intrate, %2$d ieșite, %3$d eliminate.</string>
     <string name="tooldetail_todo_sync_failed">Sincronizarea a eșuat: %1$s</string>
     <string name="tooldetail_todo_sync_group">Sincronizare aplicație sarcini</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard citește și scrie lista prin aplicația de sarcini de pe acest telefon. Nu se conectează niciodată direct la serverul tău; DAVx5 face acest lucru, conform propriului program. Sarcinile pe care le adaugi aici apar în aplicația de sarcini, iar sarcinile pe care le adaugi acolo apar aici. Bifările, editările și ștergerile se sincronizează în ambele sensuri. Pașii rămân pași. Lista de sarcini nu are mementouri, deci un memento setat în aplicația de sarcini rămâne acolo. jtx Board nu este acceptat. Furnizorul său răspunde doar la adaptoarele de sincronizare, iar o modificare scrisă în acest mod nu ajunge niciodată la server.</string>
+    <string name="tooldetail_todo_sync_info">Syntax citește și scrie lista prin aplicația de sarcini de pe acest telefon. Nu se conectează niciodată direct la serverul tău; DAVx5 face acest lucru, conform propriului program. Sarcinile pe care le adaugi aici apar în aplicația de sarcini, iar sarcinile pe care le adaugi acolo apar aici. Bifările, editările și ștergerile se sincronizează în ambele sensuri. Pașii rămân pași. Lista de sarcini nu are mementouri, deci un memento setat în aplicația de sarcini rămâne acolo. jtx Board nu este acceptat. Furnizorul său răspunde doar la adaptoarele de sincronizare, iar o modificare scrisă în acest mod nu ajunge niciodată la server.</string>
     <string name="tooldetail_todo_sync_last">Ultima sincronizare %1$s</string>
     <string name="tooldetail_todo_sync_never">Încă nesincronizat</string>
     <string name="tooldetail_todo_sync_no_list">Lista de sarcini a dispărut. Alegeți alta.</string>
@@ -17279,7 +17279,7 @@
     <string name="typing_smart_chips_info">Când un instrument poate răspunde la textul tastat, bara de sugestii oferă răspunsul în loc de candidați de cuvinte. Apăsați răspunsul pentru a tasta rezultatul. Apăsați butonul din dreapta acestuia pentru a deschide instrumentul complet cu aceleași numere în el. Tastatura recunoaște tot ce aveți pe dispozitiv. Descarcă doar cursuri valutare și numai după ce tastați o sumă într-o monedă.</string>
     <string name="typing_smart_chips_subtitle">Răspunde la sume, conversii și cuvinte cheie ale instrumentelor în banda de sugestii</string>
     <string name="typing_smart_chips_title">Cipuri inteligente</string>
-    <string name="typing_smart_colours_info">Un cod hexazecimal cu #, sau o culoare CSS precum rgb() sau oklch(), tastată la sfârșitul a ceea ce ai scris, este trimisă către WM Chroma, care o denumește și o scrie în formatele pe care le-ai ales acolo. O atingere introduce primul element în locul codului, iar o apăsare lungă îl afișează pe următorul. Codul Hex format doar din litere, cum ar fi #bad sau #cafe, este citit ca hashtag. Nimic nu se întâmplă fără ca WM Chroma să fie instalat și comutatorul său Work with WM Keyboard să fie activat.</string>
+    <string name="typing_smart_colours_info">Un cod hexazecimal cu #, sau o culoare CSS precum rgb() sau oklch(), tastată la sfârșitul a ceea ce ai scris, este trimisă către WM Chroma, care o denumește și o scrie în formatele pe care le-ai ales acolo. O atingere introduce primul element în locul codului, iar o apăsare lungă îl afișează pe următorul. Codul Hex format doar din litere, cum ar fi #bad sau #cafe, este citit ca hashtag. Nimic nu se întâmplă fără ca WM Chroma să fie instalat și comutatorul său Work with Syntax să fie activat.</string>
     <string name="typing_smart_colours_subtitle">Tastați #3b82f6, iar bara îl oferă în alt format, denumit. Necesită WM Chroma</string>
     <string name="typing_smart_colours_title">Convertește codurile de culori</string>
     <string name="typing_smart_contact_message_ask">Întreabă de fiecare dată</string>
@@ -17742,8 +17742,8 @@
     <string name="update_action_later">Nu acum</string>
     <string name="update_action_notes">Ce este nou</string>
     <string name="update_action_update">Actualizează acum</string>
-    <string name="update_card_available_body">O versiune mai nouă a WM Keyboard este pe %1$s. Dvs. alegeți când să o descărcați și când să o instalați.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s este la %2$s. Dvs. alegeți când să o descărcați și când să o instalați.</string>
+    <string name="update_card_available_body">O versiune mai nouă a Syntax este pe %1$s. Dvs. alegeți când să o descărcați și când să o instalați.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s este la %2$s. Dvs. alegeți când să o descărcați și când să o instalați.</string>
     <string name="update_card_available_title">Actualizare disponibilă</string>
     <string name="update_card_downloading_title">Se descarcă actualizarea</string>
     <string name="update_card_installing_body">Aplicația se va reporni într-o clipă.</string>
@@ -17947,7 +17947,7 @@
     <string name="vocab_pack_translations_collapse_desc">Ascundeți limbile de traducere</string>
     <string name="vocab_pack_translations_expand_desc">Afișați limbile de traducere</string>
     <string name="vocab_pack_translations_summary">Traduceri · %1$d din %2$d limbi</string>
-    <string name="vocab_packs_available_info">Liste de cuvinte din depozitul de date WM Keyboard, cu definiții, pronunții și exemple din Wiktionary și WordNet.</string>
+    <string name="vocab_packs_available_info">Liste de cuvinte din depozitul de date Syntax, cu definiții, pronunții și exemple din Wiktionary și WordNet.</string>
     <string name="vocab_packs_available_title">Disponibil pentru descărcare</string>
     <string name="vocab_packs_import_subtitle">Un fișier .wmvocab.json, așa cum aplicația exportă o listă</string>
     <string name="vocab_packs_import_title">Importă un fișier pachet</string>

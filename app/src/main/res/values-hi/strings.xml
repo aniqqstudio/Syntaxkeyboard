@@ -159,7 +159,7 @@
     <string name="about_follow_title">WM कीबोर्ड को फॉलो करें</string>
     <string name="about_free_software_body">WM कीबोर्ड एक मुफ्त सॉफ्टवेयर है। आप इसका उपयोग कर सकते हैं, इसे बदल सकते हैं और इसे अन्य लोगों को दे सकते हैं। आपको इसके साथ कॉपीराइट नोटिस और लाइसेंस टेक्स्ट रखना होगा।</string>
     <string name="about_launcher_name_info">यह केवल आपके ऐप ड्रावर और आपकी होम स्क्रीन पर आइकन के नीचे का नाम बदलता है। हर जगह, जैसे कि एंड्रॉइड ऐप सेटिंग्स, कीबोर्ड सूची और ऐप स्टोर में, ऐप अपना पूरा नाम रखता है। यदि आपने ऐप को उसके आइकन से खोला है, तो नाम बदलने पर यह स्क्रीन फिर से खुल जाती है। आपके लॉन्चर को नया नाम दिखाने में कुछ सेकंड लग सकते हैं। यदि आइकन आपकी होम स्क्रीन से हट जाता है, तो इसे ऐप ड्रावर से फिर से जोड़ें।</string>
-    <string name="about_launcher_name_subtitle">ऐप आइकन के नीचे \"WMK\" दिखाएं, न कि \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">ऐप आइकन के नीचे \"WMK\" दिखाएं, न कि \"Syntax\"</string>
     <string name="about_launcher_name_title">ऐप का छोटा नाम</string>
     <string name="about_launcher_shown_info">आइकन को हटाने के लिए इसे बंद करें। कीबोर्ड काम करना जारी रखेगा, और ये सेटिंग्स अभी भी बस एक टैप की दूरी पर हैं: कीबोर्ड पर सेटिंग्स की, Android की कीबोर्ड सेटिंग्स में कीबोर्ड की एंट्री, या कोई सेटिंग्स लिंक। आइकन पर लॉन्ग-प्रेस शॉर्टकट भी इसके साथ हट जाएंगे। Android 10 और उसके बाद के वर्ज़न पर, Android इसकी जगह App जानकारी पेज खोलने वाला एक आइकन वापस ला सकता है, क्योंकि यह उन सभी इंस्टॉल किए गए ऐप्स के साथ ऐसा करता है जिनका अपना कोई आइकन नहीं होता है। केवल फोन के साथ आए ऐप्स ही इससे बच पाते हैं। हर ऐप के लिए इसे रोकने हेतु, कंप्यूटर से \'adb shell settings put global show_hidden_icon_apps_enabled 0\' कमांड चलाएं।</string>
     <string name="about_launcher_shown_subtitle">आपके ऐप ड्रावर और होम स्क्रीन पर मौजूद ऐप आइकन</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">वॉबल</string>
     <string name="animations_zoom_label">ज़ूम</string>
     <string name="animations_zoom_pop_label">जूम पॉप</string>
-    <string name="app_name">WM कीबोर्ड</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">एक टूल चुनें, फिर पुष्टि करें कि आपका लॉन्चर उसे कहाँ रखता है</string>
     <string name="app_shortcuts_home_add_title">होम स्क्रीन पर एक टूल जोड़ें</string>
     <string name="app_shortcuts_home_group">होम स्क्रीन</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">घरेलू नेटवर्क पर अधिकांश NAS बॉक्स अपना सुरक्षा प्रमाणपत्र स्वयं बनाते हैं, जिस पर किसी प्राधिकरण ने हस्ताक्षर नहीं किए हैं। इसके चालू होने पर, ऐप उस प्रमाणपत्र को स्वीकार करता है, पहले कनेक्शन वाले प्रमाणपत्र को याद रखता है, और बाद में किसी भिन्न प्रमाणपत्र को अस्वीकार कर देता है। हस्ताक्षरित प्रमाणपत्र वाले सर्वर के लिए इसे बंद रखें।</string>
     <string name="backup_nas_own_cert_subtitle">होम नेटवर्क पर अधिकांश NAS बॉक्स स्वयं बनाए गए प्रमाणपत्र का उपयोग करते हैं। ऐप पहले कनेक्शन के प्रमाणपत्र को याद रखता है और बाद में किसी भिन्न प्रमाणपत्र को अस्वीकार कर देता है।</string>
     <string name="backup_nas_own_cert_title">NAS का प्रमाणपत्र स्वीकार करें</string>
-    <string name="backup_nas_path_hint_qnap">NAS के शीर्ष से, एक साझा फ़ोल्डर से शुरू करते हुए, उदाहरण के लिए /Public/WM Keyboard। ऐप शेयर के नीचे फ़ोल्डर बनाता है।</string>
-    <string name="backup_nas_path_hint_synology">NAS के शीर्ष से। /home/Drive आपका Synology Drive है, इसलिए /home/Drive/WM Keyboard बैकअप वहाँ रखता है। यदि वे मौजूद नहीं हैं तो ऐप अंतिम फ़ोल्डर बनाता है।</string>
+    <string name="backup_nas_path_hint_qnap">NAS के शीर्ष से, एक साझा फ़ोल्डर से शुरू करते हुए, उदाहरण के लिए /Public/Syntax। ऐप शेयर के नीचे फ़ोल्डर बनाता है।</string>
+    <string name="backup_nas_path_hint_synology">NAS के शीर्ष से। /home/Drive आपका Synology Drive है, इसलिए /home/Drive/Syntax बैकअप वहाँ रखता है। यदि वे मौजूद नहीं हैं तो ऐप अंतिम फ़ोल्डर बनाता है।</string>
     <string name="backup_nas_server_hint_qnap">उदाहरण के लिए, nas.local या 192.168.1.20। यदि आप कोई पोर्ट नहीं टाइप करते हैं तो ऐप पोर्ट 443 पर HTTPS का उपयोग करता है। myQNAPcloud लिंक काम नहीं करते हैं।</string>
     <string name="backup_nas_server_hint_synology">उदाहरण के लिए, nas.local या 192.168.1.20:5001। यदि आप कोई पोर्ट टाइप नहीं करते हैं, तो ऐप पोर्ट 5001 पर HTTPS का उपयोग करता है। क्विककनेक्ट पते काम नहीं करते हैं।</string>
     <string name="backup_nas_server_label">पता</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">भार</string>
     <string name="bergamot_module_title">फ़ायरफ़ॉक्स अनुवाद इंजन</string>
     <string name="chewing_module_title">च्यूइंग झुयिन इंजन</string>
-    <string name="clink_community_file_body">Clink अपनी कम्युनिटी की चीजें केवल Clink ऐप को देता है, इसलिए WM Keyboard इसे डाउनलोड नहीं कर सकता। इसे Clink से एक्सपोर्ट करें (या जिसने इसे शेयर किया है उससे फ़ाइल मांगें), फिर उस फ़ाइल को यहाँ इम्पोर्ट करें।</string>
+    <string name="clink_community_file_body">Clink अपनी कम्युनिटी की चीजें केवल Clink ऐप को देता है, इसलिए Syntax इसे डाउनलोड नहीं कर सकता। इसे Clink से एक्सपोर्ट करें (या जिसने इसे शेयर किया है उससे फ़ाइल मांगें), फिर उस फ़ाइल को यहाँ इम्पोर्ट करें।</string>
     <string name="clink_community_file_group">इसे ला रहा है</string>
     <string name="clink_community_import_subtitle">एक .clinktheme या .clinklayout फ़ाइल, या Clink का JSON</string>
     <string name="clink_community_import_title">Clink फ़ाइल इम्पोर्ट करें</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">जब आप इस ऐप का स्क्रीनशॉट लेते हैं, तो वह स्क्रीनशॉट जुड़ा हुआ फीडबैक फॉर्म खुल जाता है, जो भेजने के लिए तैयार होता है। आपके द्वारा भेजने दबाए जाने तक कुछ भी नहीं भेजा जाता है। यह सेटिंग डिफ़ॉल्ट रूप से बंद है।</string>
     <string name="feedback_screenshot_needs_14">Android 14 या इसके बाद के संस्करण की आवश्यकता है, जो किसी ऐप को बताता है कि वह स्क्रीनशॉट में है</string>
     <string name="feedback_screenshot_not_saved">इस एंड्रॉइड संस्करण पर स्क्रीन को सहेजा नहीं जा सका। इसे स्वयं संलग्न करने के लिए एक स्क्रीनशॉट लें।</string>
-    <string name="feedback_screenshot_saved">स्क्रीनशॉट आपकी गैलरी में Pictures › WM Keyboard में सहेजा गया है। वहाँ से इसे समस्या के साथ जोड़ें।</string>
+    <string name="feedback_screenshot_saved">स्क्रीनशॉट आपकी गैलरी में Pictures › Syntax में सहेजा गया है। वहाँ से इसे समस्या के साथ जोड़ें।</string>
     <string name="feedback_screenshot_subtitle">इस ऐप का स्क्रीनशॉट लेने से उस स्क्रीन के साथ प्रतिक्रिया फ़ॉर्म खुल जाता है</string>
     <string name="feedback_screenshot_title">प्रतिक्रिया भेजने के लिए स्क्रीनशॉट</string>
     <string name="feedback_send_email">ईमेल</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">आप हमें क्या बताना चाहते हैं?</string>
     <string name="feedback_title">प्रतिक्रिया भेजें</string>
     <string name="feedback_topic_copied">आपकी रिपोर्ट कॉपी हो गई है। खुलने वाले विषय में इसे पेस्ट करें।</string>
-    <string name="feedback_topic_copied_with_picture">आपकी रिपोर्ट कॉपी हो गई है, और स्क्रीन Pictures › WM Keyboard में है। खुलने वाले विषय में टेक्स्ट पेस्ट करें, और तस्वीर संलग्न करें।</string>
+    <string name="feedback_topic_copied_with_picture">आपकी रिपोर्ट कॉपी हो गई है, और स्क्रीन Pictures › Syntax में है। खुलने वाले विषय में टेक्स्ट पेस्ट करें, और तस्वीर संलग्न करें।</string>
     <string name="field_name_clipboard_entities">कॉपी किए गए अंश</string>
     <string name="field_name_clipboard_list">क्लिपबोर्ड इतिहास</string>
     <string name="field_name_clipboard_search">क्लिपबोर्ड खोज</string>
@@ -7976,7 +7976,7 @@
     <string name="lookup_settings_anki_info">कोई शब्द फ़्लैशकार्ड के रूप में AnkiDroid पर कैसे जाता है। \'सीधे डेक पर\' बिना किसी अन्य चरण के कार्ड जोड़ता है, और पहली बार AnkiDroid की अनुमति मांगता है। AnkiDroid का संपादक आपके जांचने और सहेजने के लिए भरे हुए नोट को खोलता है। AnkiDroid अनुमति देने पर \'स्वचालित\' पहले का उपयोग करता है, और अन्यथा संपादक का उपयोग करता है। डिफ़ॉल्ट \'स्वचालित\' है।</string>
     <string name="lookup_settings_anki_subtitle">कोई शब्द AnkiDroid में कैसे जाता है</string>
     <string name="lookup_settings_anki_title">Anki में जोड़ें</string>
-    <string name="lookup_settings_deck_hint">पहली बार उपयोग करने पर बनाया गया। WM Keyboard Look-up नाम का एक नोट प्रकार भी बनाया गया है।</string>
+    <string name="lookup_settings_deck_hint">पहली बार उपयोग करने पर बनाया गया। Syntax Look-up नाम का एक नोट प्रकार भी बनाया गया है।</string>
     <string name="lookup_settings_deck_title">AnkiDroid डेक</string>
     <string name="lookup_settings_forvo_hint">वैकल्पिक। Forvo की आवाज़ें जोड़ने के लिए api.forvo.com पर एक कुंजी प्राप्त करें। इसे कभी भी बैकअप में नहीं डाला जाता है।</string>
     <string name="lookup_settings_forvo_title">Forvo API कुंजी</string>
@@ -9130,7 +9130,7 @@
     <string name="onboarding_persona_title">इसे अपना बनाएं</string>
     <string name="onboarding_recommended_badge">अनुशंसित</string>
     <string name="onboarding_restore_action">बैकअप पुनर्स्थापित करें</string>
-    <string name="onboarding_restore_info">किसी अन्य फ़ोन या कीबोर्ड से आ रहे हैं? WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys या AnySoftKeyboard का बैकअप सब कुछ सेट कर देता है, और ऐप सवाल पूछने के चरण को छोड़ देता है।</string>
+    <string name="onboarding_restore_info">किसी अन्य फ़ोन या कीबोर्ड से आ रहे हैं? Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys या AnySoftKeyboard का बैकअप सब कुछ सेट कर देता है, और ऐप सवाल पूछने के चरण को छोड़ देता है।</string>
     <string name="onboarding_restored_info">आपका बैकअप पुनर्स्थापित हो गया है। ऊपर कीबोर्ड चालू करें, फिर समाप्त दबाएं।</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">एक त्वरित स्वाइप कर्सर को हिलाता है। दबाकर रखें, फिर भाषा बदलने के लिए स्वाइप करें</string>
     <string name="onboarding_spacebar_cursor_language_title">कर्सर और भाषा</string>
@@ -9252,7 +9252,7 @@
     <string name="phone_sync_background_info">इसके बिना, फोन केवल तभी मिलते हैं जब दोनों पर कीबोर्ड खुला रहता है, या जब उनमें से किसी एक पर KDE Connect बैकअप में चालू रहता है। इसके साथ, यह फोन वाई-फाई पर होने पर हर 15 मिनट में लगभग 45 सेकंड के लिए अपना KDE Connect लिंक ऊपर लाता है। दूसरे फोन की प्रतीक्षा में या उससे कुछ भी, तब पार होता है जब वह फोन भी सुन रहा हो, इसलिए इसे दोनों पर चालू करें। एंड्रॉइड तय करता है कि जांच वास्तव में कब चलती है और फोन के निष्क्रिय होने पर अंतराल को बढ़ाता है, इसलिए यह निश्चित होने के बजाय मिलने की अधिक संभावना बनाता है। इसमें थोड़ी बैटरी खर्च होती है। डिफ़ॉल्ट रूप से बंद है।</string>
     <string name="phone_sync_background_subtitle">वाई-फाई पर हर 15 मिनट में लगभग 45 सेकंड, ताकि कीबोर्ड बंद होने पर फोन मिल सकें</string>
     <string name="phone_sync_background_title">इन्हें बैकग्राउंड में देखें</string>
-    <string name="phone_sync_info">KDE Connect पर जोड़े गए किसी फ़ोन या टैबलेट पर टिक करें, और दोनों बिना किसी सर्वर के सीधे आपके वाई-फाई पर अपनी सिंक फ़ाइलें एक-दूसरे को भेजते हैं। बदलाव किसी अन्य स्थान के समान नियमों द्वारा मर्ज किए जाते हैं। एक बदलाव प्रत्येक फ़ोन पर तब तक प्रतीक्षा करता है जब तक कि दूसरा फ़ोन पहुँच के भीतर न आ जाए, और फिर चला जाता है। दोनों फ़ोन को एक ही समय में सुन रहे होना चाहिए: दोनों पर कीबोर्ड खुला होना चाहिए, या बैकग्राउंड में उन्हें खोजें चालू होना चाहिए। बीच में कुछ भी फ़ाइलों को तब तक नहीं रोकता जब तक कि उनमें से कोई एक बंद या दूर न हो, ताकि अगली बार दोनों के मिलने पर उसे सब कुछ मिल जाए। यदि आपको ऐसे फ़ोन तक बदलाव पहुँचाने की आवश्यकता है जो कभी भी एक ही वाई-फाई पर नहीं होता है, तो एक ऐसा स्थान जोड़ें जिस तक दोनों पहुँच सकें, जैसे कि एक WebDAV फ़ोल्डर, या WM Keyboard दोनों के साथ जोड़ा गया कंप्यूटर।</string>
+    <string name="phone_sync_info">KDE Connect पर जोड़े गए किसी फ़ोन या टैबलेट पर टिक करें, और दोनों बिना किसी सर्वर के सीधे आपके वाई-फाई पर अपनी सिंक फ़ाइलें एक-दूसरे को भेजते हैं। बदलाव किसी अन्य स्थान के समान नियमों द्वारा मर्ज किए जाते हैं। एक बदलाव प्रत्येक फ़ोन पर तब तक प्रतीक्षा करता है जब तक कि दूसरा फ़ोन पहुँच के भीतर न आ जाए, और फिर चला जाता है। दोनों फ़ोन को एक ही समय में सुन रहे होना चाहिए: दोनों पर कीबोर्ड खुला होना चाहिए, या बैकग्राउंड में उन्हें खोजें चालू होना चाहिए। बीच में कुछ भी फ़ाइलों को तब तक नहीं रोकता जब तक कि उनमें से कोई एक बंद या दूर न हो, ताकि अगली बार दोनों के मिलने पर उसे सब कुछ मिल जाए। यदि आपको ऐसे फ़ोन तक बदलाव पहुँचाने की आवश्यकता है जो कभी भी एक ही वाई-फाई पर नहीं होता है, तो एक ऐसा स्थान जोड़ें जिस तक दोनों पहुँच सकें, जैसे कि एक WebDAV फ़ोल्डर, या Syntax दोनों के साथ जोड़ा गया कंप्यूटर।</string>
     <string name="phone_sync_kde_off">केडीई कनेक्ट (KDE Connect) बंद है। फ़ोन के साथ सिंक करने के लिए टूल चालू करें</string>
     <string name="phone_sync_pair_title">फ़ोन पेयर करें</string>
     <string name="phone_sync_status_done">अप टू डेट, अंतिम सिंक %1$s</string>
@@ -10119,7 +10119,7 @@
     <string name="privacy_permissions_one_entry_info">कीबोर्ड में पांच एक्सेसिबिलिटी सेवाएं हैं: स्क्रीन रीडर जेस्चर, एआई स्क्रीन रीडिंग, स्प्लिट स्क्रीन, सिस्टम बटन और टच माउस। प्रत्येक अलग है ताकि आप इसे केवल वही शक्ति दे सकें जिसकी इसे आवश्यकता है। इसके चालू होने पर, एंड्रॉइड इसके बजाय एक डब्ल्यूएम कीबोर्ड सेवा सूचीबद्ध करता है, और इसे चालू करने से कीबोर्ड को एक साथ सभी पांच शक्तियां मिल जाती हैं। प्रत्येक भाग अभी भी तभी कार्य करता है जब आप अपनी सुविधा का उपयोग करते हैं।\n\n      स्विच करने से पुरानी प्रविष्टियाँ छिप जाती हैं, इसलिए बाद में एंड्रॉइड की एक्सेसिबिलिटी सेटिंग में नई प्रविष्टि को चालू करें। शिज़ुकू या रूट के माध्यम से सुरक्षित सेटिंग दिए जाने पर, कीबोर्ड आपके लिए ऐसा करता है।</string>
     <string name="privacy_permissions_one_entry_subtitle">प्रत्येक सुविधा के बजाय Android की एक्सेसिबिलिटी सेटिंग्स में WM कीबोर्ड को एक बार सूचीबद्ध करें</string>
     <string name="privacy_permissions_one_entry_title">एक एक्सेसिबिलिटी प्रविष्टि</string>
-    <string name="privacy_permissions_one_entry_turn_on">Android की एक्सेसिबिलिटी सेटिंग्स में WM Keyboard प्रविष्टि चालू करें</string>
+    <string name="privacy_permissions_one_entry_turn_on">Android की एक्सेसिबिलिटी सेटिंग्स में Syntax प्रविष्टि चालू करें</string>
     <string name="privacy_permissions_overlay_subtitle">फ्लोटिंग बटन जो बिना टेक्स्ट फ़ील्ड के कीबोर्ड खोलता है</string>
     <string name="privacy_permissions_overlay_title">अन्य ऐप्स के ऊपर प्रदर्शित करें</string>
     <string name="privacy_permissions_runtime_group_title">अनुमतियाँ</string>
@@ -13627,7 +13627,7 @@
     <string name="theme_skin_remove_action">कुंजी कला निकालें</string>
     <string name="theme_skin_section_body">एक फ़ाइल से हाथ से बनाई गई कुंजियाँ: प्रत्येक प्रकार की कुंजी को वेक्टर आकृतियों की परतों के रूप में खींचा गया है, जिसे थीम के अपने रंगों से रंगा गया है। फ़ाइल लेआउट कियंग कीबोर्ड के स्किन दस्तावेजों से मेल खाता है। की आर्ट कुंजी के रंगों, सामग्री और बॉर्डर को बदल देती है।</string>
     <string name="theme_skin_section_title">की आर्ट</string>
-    <string name="theme_skin_unreadable">इस फ़ाइल में ऐसी कोई मुख्य कला नहीं है जिसे WM Keyboard पढ़ सके।</string>
+    <string name="theme_skin_unreadable">इस फ़ाइल में ऐसी कोई मुख्य कला नहीं है जिसे Syntax पढ़ सके।</string>
     <string name="theme_sound_title">की साउंड</string>
     <string name="theme_strip_sheet_title">सुझाव पट्टी</string>
     <string name="theme_suggestion_bar_body">कुंजियों के ऊपर और नीचे की पट्टियों के पीछे का रंग। यह सुझाव पट्टी, टूलबार पंक्ति, इमोजी पंक्ति, प्रतीक पंक्ति, शब्दकोश बार, फैंसी टेक्स्ट बार और चयन मैक्रोज़ है। ऑटो पर, पट्टियाँ बोर्ड का रंग, या बोर्ड की छवि या ग्रेडिएंट दिखाती हैं। पट्टी पर मौजूद शब्द बोर्ड से अपना रंग बनाए रखते हैं। यदि आप इस रंग को बोर्ड से बहुत अलग बनाते हैं, तो पैनल और सुझाव समूह में सुझाव टेक्स्ट भी सेट करें।</string>
@@ -14544,7 +14544,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">व्यूफ़ाइंडर में दिखने वाले हिस्से के बजाय पूरी 4:3 तस्वीर रखें</string>
     <string name="tooldetail_camera_fullframe_title">पूरी फोटो भेजें</string>
     <string name="tooldetail_camera_gallery_info">यह सेटिंग डिफ़ॉल्ट रूप से बंद है, क्योंकि यहाँ ली गई तस्वीरें आमतौर पर एक बार भेजने के लिए होती हैं, न कि रखने के लिए। चालू: कीबोर्ड हर फोटो को गैलरी में कॉपी करता है और उसे भेजता भी है।</string>
-    <string name="tooldetail_camera_gallery_subtitle">फ़ोटो को Pictures/WM Keyboard में भी रखें</string>
+    <string name="tooldetail_camera_gallery_subtitle">फ़ोटो को Pictures/Syntax में भी रखें</string>
     <string name="tooldetail_camera_gallery_title">गैलरी में सहेजें</string>
     <string name="tooldetail_camera_haptics_title">हैप्टिक्स</string>
     <string name="tooldetail_camera_info">कीबोर्ड फ़ोटो को व्यूफ़ाइंडर में दिखने वाले हिस्से तक काट देता है, उन्हें ऐप के निजी स्टोरेज में सहेजता है और चैट में भेज देता है। आपकी गैलरी में कुछ भी नहीं जाता है, और कैमरा केवल तभी चलता है जब टूल खुला हो। यदि आप व्यूफ़ाइंडर वाले हिस्से के बजाय पूरी 4:3 तस्वीर चाहते हैं, तो “पूरी फ़ोटो भेजें” चालू करें।</string>
@@ -14726,8 +14726,8 @@
     <string name="tooldetail_doc_scan_builtin_info">यह कीबोर्ड का अपना डॉक्यूमेंट स्कैनर खोलता है। यह कैमरा चित्र या फोटो में पेज ढूंढता है, आपको इसके कोने बदलने की अनुमति देता है, इसे सपाट करता है, और इसे रंगीन, ग्रे या ब्लैक एंड व्हाइट में सादे कागज़ जैसा साफ़ कर सकता है। स्कैन किए गए पेज इमेज के रूप में वापस आते हैं। जब कीबोर्ड दोबारा खुलता है, तो यह उन्हें कैमरा फोटो की तरह चैट में डाल देता है। सब कुछ आपके डिवाइस पर ही चलता है, Google Play सेवाओं के बिना।</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Google के बजाय कीबोर्ड के अपने स्कैनर से स्कैन करें</string>
     <string name="tooldetail_doc_scan_builtin_title">इन-बिल्ट स्कैनर का उपयोग करें</string>
-    <string name="tooldetail_doc_scan_gallery_info">प्रत्येक स्कैन किए गए पृष्ठ को Pictures/WM Keyboard में भी सहेजता है, ताकि भेजे जाने के बाद आप एक प्रति रख सकें। यह सेटिंग डिफ़ॉल्ट रूप से बंद है।</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">स्कैन किए गए पृष्ठों को Pictures/WM Keyboard में भी रखें</string>
+    <string name="tooldetail_doc_scan_gallery_info">प्रत्येक स्कैन किए गए पृष्ठ को Pictures/Syntax में भी सहेजता है, ताकि भेजे जाने के बाद आप एक प्रति रख सकें। यह सेटिंग डिफ़ॉल्ट रूप से बंद है।</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">स्कैन किए गए पृष्ठों को Pictures/Syntax में भी रखें</string>
     <string name="tooldetail_doc_scan_gallery_title">गैलरी में सेव करें</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">बिल्ट-इन स्कैनर टेक्स्ट स्कैनर की तरह कुंजियों की जगह पर खुलता है, और ऐप इसके ऊपर दिखाई देता रहता है। इसके बंद होने पर स्कैनर फुल स्क्रीन पर खुलता है। यह सेटिंग डिफ़ॉल्ट रूप से चालू होती है।</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">बिल्ट-इन स्कैनर टेक्स्ट स्कैनर की तरह कुंजियों के स्थान पर खुलता है। बंद: पूर्ण स्क्रीन</string>
@@ -15025,7 +15025,7 @@
     <string name="tooldetail_launcher_route_vivo">वीवो छोटी विंडो</string>
     <string name="tooldetail_launcher_route_xiaomi">Xiaomi छोटी विंडो</string>
     <string name="tooldetail_launcher_shizuku_allow">चल रहा है। WM कीबोर्ड की अनुमति देने के लिए टैप करें</string>
-    <string name="tooldetail_launcher_shizuku_denied">Shizuku को दोबारा न पूछने के लिए कहा गया था। Shizuku की ऐप्स की सूची में WM Keyboard की अनुमति दें।</string>
+    <string name="tooldetail_launcher_shizuku_denied">Shizuku को दोबारा न पूछने के लिए कहा गया था। Shizuku की ऐप्स की सूची में Syntax की अनुमति दें।</string>
     <string name="tooldetail_launcher_shizuku_get">ऐप्लिकेशन को ऐसे फ़ोन पर फ़्लोटिंग या स्प्लिट खोलने देता है जो इसकी अनुमति नहीं देते। Shizuku पाने के लिए टैप करें</string>
     <string name="tooldetail_launcher_shizuku_on">अनुमत। फ़्लोटिंग विंडो और स्प्लिट स्क्रीन इसका उपयोग कर सकती हैं जहाँ और कुछ काम नहीं करता</string>
     <string name="tooldetail_launcher_shizuku_start">स्थापित है, चल नहीं रहा है। इसे खोलने और शुरू करने के लिए टैप करें</string>
@@ -15444,8 +15444,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">क्षतिग्रस्त कोड का लगभग 7% ठीक करता है। सबसे अधिक टेक्स्ट रखता है</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">लगभग 15% मरम्मत करता है। स्क्रीन पर कोड के लिए अच्छा है</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">लगभग 25% मरम्मत करता है। आपके द्वारा प्रिंट किए जाने वाले कोड के लिए अच्छा है</string>
-    <string name="tooldetail_qr_gen_gallery_info">आपके द्वारा बनाए गए प्रत्येक कोड को Pictures/WM Keyboard में भी सहेजता है। यह सेटिंग डिफ़ॉल्ट रूप से बंद होती है।</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">जनरेट किए गए कोड को Pictures/WM Keyboard में भी रखें</string>
+    <string name="tooldetail_qr_gen_gallery_info">आपके द्वारा बनाए गए प्रत्येक कोड को Pictures/Syntax में भी सहेजता है। यह सेटिंग डिफ़ॉल्ट रूप से बंद होती है।</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">जनरेट किए गए कोड को Pictures/Syntax में भी रखें</string>
     <string name="tooldetail_qr_gen_gallery_title">गैलरी में सहेजें</string>
     <string name="tooldetail_qr_gen_send_image_desc">हमेशा एक साधारण छवि, जिसे हर ऐप स्वीकार करता है</string>
     <string name="tooldetail_qr_gen_send_info">कुछ चैट ऐप्स बिना बबल के एक साधारण आने वाली छवि खींचते हैं। यह स्टिकर जैसा दिख सकता है, भले ही इसे छवि के रूप में भेजा गया हो। स्टिकर मोड इसके बजाय व्हाट्सएप स्टिकर प्रकार प्रदान करता है, जहां ऐप इसका समर्थन करता है।</string>
@@ -15668,8 +15668,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">सूची प्राप्त नहीं की जा सकी। इसके बजाय सेटअप के अंतर्गत सर्वर का पता टाइप करें।</string>
     <string name="tooldetail_speed_run_group">रन</string>
     <string name="tooldetail_speed_run_info">एक रन सर्वर को दस बार पिंग करता है, फिर यहां सेट किए गए समय के लिए डाउनलोड करता है, और फिर उतने ही समय के लिए अपलोड करता है। मुख्य संख्याएँ प्रत्येक ट्रांसफर के पहले पांचवें हिस्से को छोड़ देती हैं, जहाँ कनेक्शन अभी भी खुल रहे होते हैं।</string>
-    <string name="tooldetail_speed_save_gallery_info">आपके द्वारा भेजे जाने वाले प्रत्येक कार्ड की एक प्रति Pictures/WM Keyboard में सहेजी जाती है। पैनल पर सहेजें बटन यह चालू होने पर या न होने पर कार्ड को सहेजता है। यह सेटिंग डिफ़ॉल्ट रूप से बंद है।</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">आपके द्वारा भेजा गया हर कार्ड Pictures/WM Keyboard में कॉपी हो जाता है। चाहे यह सेटिंग चालू हो या न हो, पैनल का \'सहेजें\' (Save) बटन हमेशा एक कार्ड सुरक्षित कर लेता है।</string>
+    <string name="tooldetail_speed_save_gallery_info">आपके द्वारा भेजे जाने वाले प्रत्येक कार्ड की एक प्रति Pictures/Syntax में सहेजी जाती है। पैनल पर सहेजें बटन यह चालू होने पर या न होने पर कार्ड को सहेजता है। यह सेटिंग डिफ़ॉल्ट रूप से बंद है।</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">आपके द्वारा भेजा गया हर कार्ड Pictures/Syntax में कॉपी हो जाता है। चाहे यह सेटिंग चालू हो या न हो, पैनल का \'सहेजें\' (Save) बटन हमेशा एक कार्ड सुरक्षित कर लेता है।</string>
     <string name="tooldetail_speed_save_gallery_title">भेजे गए कार्ड गैलरी में सहेजें</string>
     <string name="tooldetail_speed_send_mode_image">तस्वीर</string>
     <string name="tooldetail_speed_send_mode_info">स्टिकर साइज़ का कार्ड कैसे भेजा जाता है। स्टिकर लेने वाले ऐप्स में एक स्टिकर स्पष्ट पृष्ठभूमि के साथ बड़ा दिखाई देता है। एक तस्वीर हर ऐप में काम करती है। अन्य साइज़ के कार्ड हमेशा तस्वीरों के रूप में भेजे जाते हैं।</string>

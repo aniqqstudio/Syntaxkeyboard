@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">QR-kódokat és vonalkódokat olvas be az eszközön, Google-szolgáltatások nélkül (natív könyvtár)</string>
     <string name="about_community_body">A Telegram-csoport a leggyorsabb hely kérdést feltenni, megnézni, mit készítettek mások, és elsőként értesülni a kiadásokról. A hibákat továbbra is a GitHubon kell jelenteni, ahol nyomon követhető a javításuk. Érintse meg és tartsa lenyomva a fiókot a linkjének másolásához.</string>
     <string name="about_community_title">Közösség</string>
-    <string name="about_data_packs_body">Az alkalmazás letölti az adatcsomagokat a WM Keyboard adattárából, amikor szükséged van rájuk. Minden csomag megőrzi a forrásának licencét, függetlenül attól, hogy telepíted-e vagy sem.</string>
+    <string name="about_data_packs_body">Az alkalmazás letölti az adatcsomagokat a Syntax adattárából, amikor szükséged van rájuk. Minden csomag megőrzi a forrásának licencét, függetlenül attól, hogy telepíted-e vagy sem.</string>
     <string name="about_data_title">Adatok és diagnosztika</string>
     <string name="about_debug_info_subtitle">Amit az előtte lévő mező kért a billentyűzettől, hogy beillessze a hibajelentésbe</string>
     <string name="about_debug_info_title">Hibakeresési információk</string>
@@ -157,9 +157,9 @@
     <string name="about_feedback_title">Visszajelzés</string>
     <string name="about_follow_subtitle">Tippek, új funkciók és rövid videók</string>
     <string name="about_follow_title">Kövesd a WM billentyűzetet</string>
-    <string name="about_free_software_body">A WM Keyboard szabad szoftver. Használhatja, módosíthatja és továbbadhatja másoknak. A szerzői jogi megjegyzést és a licencszöveget meg kell őriznie.</string>
+    <string name="about_free_software_body">A Syntax szabad szoftver. Használhatja, módosíthatja és továbbadhatja másoknak. A szerzői jogi megjegyzést és a licencszöveget meg kell őriznie.</string>
     <string name="about_launcher_name_info">Ez csak az ikon alatti nevet változtatja meg az alkalmazásfiókban és a kezdőképernyőn. Mindenhol máshol, például az Android alkalmazásbeállításaiban, a billentyűzetlistában és az alkalmazásboltokban az alkalmazás megtartja a teljes nevét. Ha az alkalmazást az ikonjáról nyitotta meg, ez a képernyő újra megnyílik, amikor megváltoztatja a nevet. Az indítónak néhány másodpercre lehet szüksége az új név megjelenítéséhez. Ha az ikon eltűnik a kezdőképernyőről, adja hozzá újra az alkalmazásfiókból.</string>
-    <string name="about_launcher_name_subtitle">A „WMK” felirat megjelenítése az alkalmazásikon alatt, a „WM Keyboard” helyett</string>
+    <string name="about_launcher_name_subtitle">A „WMK” felirat megjelenítése az alkalmazásikon alatt, a „Syntax” helyett</string>
     <string name="about_launcher_name_title">Rövid alkalmazásnév</string>
     <string name="about_launcher_shown_info">Kapcsold ki ezt az ikon eltávolításához. A billentyűzet továbbra is működik, és ezek a beállítások továbbra is egy koppintással elérhetők: a billentyűzet beállítások gombja, a billentyűzet bejegyzése az Android billentyűzetbeállításai között, vagy egy beállítási link. Az ikon hosszú megnyomásával elérhető parancsikonok is eltűnnek. Android 10 és újabb verziókon az Android visszatehet egy ikont, amely az Alkalmazásinformációk oldalt nyitja meg, mivel ezt minden olyan telepített alkalmazással megteszi, amelynek nincs saját ikonja. Csak a telefonnal érkezett alkalmazások mentesülnek ez alól. Ha minden alkalmazásnál le szeretnéd állítani, futtasd az adb shell settings put global show_hidden_icon_apps_enabled 0 parancsot egy számítógépről.</string>
     <string name="about_launcher_shown_subtitle">Az alkalmazásikon az alkalmazásfiókodban és a kezdőképernyődön</string>
@@ -260,11 +260,11 @@
     <string name="about_setting_links_title">Beállítási linkek</string>
     <string name="about_settings_app_title">Beállítások alkalmazás</string>
     <string name="about_share_blurb">Próbáld ki a WM billentyűzetet, egy nagyon jó billentyűzet alkalmazás!</string>
-    <string name="about_share_chooser_title">WM Keyboard megosztása</string>
+    <string name="about_share_chooser_title">Syntax megosztása</string>
     <string name="about_share_fdroid_link">Az F-Droid link megosztása</string>
     <string name="about_share_github_link">GitHub link megosztása</string>
     <string name="about_share_play_link">A Play Áruház link megosztása</string>
-    <string name="about_social_cd">WM Keyboard ezen: %1$s, %2$s</string>
+    <string name="about_social_cd">Syntax ezen: %1$s, %2$s</string>
     <string name="about_source_title">Forráskód</string>
     <string name="about_storage_subtitle">Nézd meg, mit tárol az alkalmazás az eszközödön, és töröld</string>
     <string name="about_storage_title">Tárhely</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Nyelv</item>
         <item quantity="other">Nyelvek</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Ehhez a kiegészítőhöz a WM Keyboard újabb verziója szükséges.</string>
+    <string name="addon_detail_needs_newer_app">Ehhez a kiegészítőhöz a Syntax újabb verziója szükséges.</string>
     <string name="addon_detail_not_found">Az alkalmazás nem találja ezt a kiegészítőt. Lehetséges, hogy a tároló megváltozott.</string>
     <string name="addon_detail_offline_body">Ez a képernyő azokat az adatokat mutatja, amelyeket az alkalmazás a telepítéskor mentett. Az alkalmazás jelenleg nem tudja olvasni a tárolót, ezért nem tud frissítéseket keresni.</string>
     <string name="addon_detail_plugins_off_body">A bővítmények ki vannak kapcsolva. Kapcsolja be a „Bővítmények engedélyezése” opciót az Eszközök › Bővítmények menüpont alatt. Ezután telepítse ezt a kiegészítőt.\n      A Bővítmények eszköz az eszköztáron egy külön beállítás. Csak azt szabályozza, hogy hol nyíljon meg a panel.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Hullámzás</string>
     <string name="animations_zoom_label">Nagyítás</string>
     <string name="animations_zoom_pop_label">Nagyítás felugrással</string>
-    <string name="app_name">WM Billentyűzet</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Válasszon ki egy eszközt, majd erősítse meg, hová helyezi az indító</string>
     <string name="app_shortcuts_home_add_title">Eszköz hozzáadása a kezdőképernyőhöz</string>
     <string name="app_shortcuts_home_group">Kezdőképernyő</string>
@@ -1065,7 +1065,7 @@
     <string name="backup_auto_dest_onedrive_desc">Az Ön Microsoft-fiókja, az alkalmazás mappájában</string>
     <string name="backup_auto_dest_pcloud_desc">Egy mappa a pCloud fiókodban. Jelentkezz be az e-mail címeddel és jelszavaddal</string>
     <string name="backup_auto_dest_profile">Egyéb profil</string>
-    <string name="backup_auto_dest_profile_desc">WM Keyboard a privát területen vagy a munkahelyi profilban ezen a telefonon. Csak szinkronizáláshoz</string>
+    <string name="backup_auto_dest_profile_desc">Syntax a privát területen vagy a munkahelyi profilban ezen a telefonon. Csak szinkronizáláshoz</string>
     <string name="backup_auto_dest_proton_desc">Egy mappa a Proton Drive fiókodban, ezen a telefonon titkosítva. Jelentkezz be a Proton-fiókoddal</string>
     <string name="backup_auto_dest_qnap_desc">Megosztott mappa a QNAP NAS-en. Szükséges a címe és a QTS-fiókja</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Tesztelés…</string>
     <string name="backup_location_type_subtitle">Hová kerüljenek a biztonsági mentések?</string>
     <string name="backup_location_type_title">Hely hozzáadása</string>
-    <string name="backup_locations_info">Minden automatikus biztonsági mentés azokra a helyekre kerül, amelyeket bejelölt az Automatikus biztonsági mentés menüben. A szinkronizálás azokat a helyeket használja, amelyeket a Szinkronizálási eszközök menüben jelölt be. Semmi sem kerül WM Keyboard szerverre.</string>
+    <string name="backup_locations_info">Minden automatikus biztonsági mentés azokra a helyekre kerül, amelyeket bejelölt az Automatikus biztonsági mentés menüben. A szinkronizálás azokat a helyeket használja, amelyeket a Szinkronizálási eszközök menüben jelölt be. Semmi sem kerül Syntax szerverre.</string>
     <string name="backup_locations_title">Helyek</string>
     <string name="backup_mega_info">A MEGA titkosítja a telefonon lévő összes fájlt, mielőtt feltölti, ahogy a MEGA alkalmazás is teszi. Az alkalmazás a bejelentkezési munkamenetet őrzi meg, a jelszavadat nem. A megszüntetéséhez zárd be a munkamenetet a MEGA biztonsági beállításaiban.</string>
     <string name="backup_move_word_desc">%1$s áthelyezése egy nyelvre</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Az otthoni hálózaton lévő NAS-dobozok többsége saját biztonsági tanúsítványt hoz létre, amelyet egyetlen hatóság sem írt alá. Ha ez be van kapcsolva, az alkalmazás elfogadja ezt a tanúsítványt, megjegyzi az első kapcsolatfelvétel során kapott tanúsítványt, és később elutasít egy másikat. Hagyja ezt kikapcsolva olyan szerverek esetében, amelyek aláírt tanúsítvánnyal rendelkeznek.</string>
     <string name="backup_nas_own_cert_subtitle">Az otthoni hálózaton lévő NAS-eszközök többsége saját maga által készített tanúsítványt használ. Az alkalmazás megjegyzi az első kapcsolat tanúsítványát, és később elutasítja a másikat.</string>
     <string name="backup_nas_own_cert_title">A NAS tanúsítványának elfogadása</string>
-    <string name="backup_nas_path_hint_qnap">A NAS tetejétől, egy megosztott mappával kezdve, például /Public/WM Keyboard. Az alkalmazás létrehozza a megosztás alatti mappákat.</string>
-    <string name="backup_nas_path_hint_synology">A NAS tetejéről. A /home/Drive a Synology Driveod, így a /home/Drive/WM Keyboard oda menti a biztonsági mentéseket. Az alkalmazás létrehozza az utolsó mappákat, ha nincsenek ott.</string>
+    <string name="backup_nas_path_hint_qnap">A NAS tetejétől, egy megosztott mappával kezdve, például /Public/Syntax. Az alkalmazás létrehozza a megosztás alatti mappákat.</string>
+    <string name="backup_nas_path_hint_synology">A NAS tetejéről. A /home/Drive a Synology Driveod, így a /home/Drive/Syntax oda menti a biztonsági mentéseket. Az alkalmazás létrehozza az utolsó mappákat, ha nincsenek ott.</string>
     <string name="backup_nas_server_hint_qnap">Például nas.local vagy 192.168.1.20. Az alkalmazás a 443-as porton HTTPS-t használ, ha nem ad meg portot. A myQNAPcloud hivatkozások nem működnek.</string>
     <string name="backup_nas_server_hint_synology">Például nas.local vagy 192.168.1.20:5001. Az alkalmazás HTTPS-t használ az 5001-es porton, ha nem ad meg portot. A QuickConnect címek nem működnek.</string>
     <string name="backup_nas_server_label">Cím</string>
@@ -1631,11 +1631,11 @@
     <string name="backup_profile_copy_command">Parancs másolása</string>
     <string name="backup_profile_intro">Add hozzá a másik profilodat a WM Billentyűzethez a privát térben vagy a munkahelyi profilban is, és add meg mindkettőnek ugyanazt a kódot. Amíg mindkettő fut, átadják egymásnak a szinkronizálási fájljaikat ezen a telefonon. Semmi sem hagyja el a telefon.</string>
     <string name="backup_profile_linked">Most összekapcsolva a másik profillal.</string>
-    <string name="backup_profile_not_linked">Nincs összekapcsolva. A másik profil zárolva van, vagy az ottani WM Keyboard nem szinkronizál a Másik profilon keresztül.</string>
+    <string name="backup_profile_not_linked">Nincs összekapcsolva. A másik profil zárolva van, vagy az ottani Syntax nem szinkronizál a Másik profilon keresztül.</string>
     <string name="backup_profile_paste">Kód beillesztése</string>
     <string name="backup_profile_paste_failed">A vágólapon nincs párosítási kód.</string>
     <string name="backup_profile_separated">Az Android 17 és újabb verziók külön tartják az alkalmazásokat a különböző profilokban. Ahhoz, hogy a két másolat elérje egymást, futtassa ezt a parancsot egyszer egy számítógépről az adb használatával. A másik profil megjeleníti a saját parancsát: futtassa azt is. Ezután indítsa újra a telefont.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">A másik profil nem válaszolt. Oldja fel a zárolását, nyissa meg ott a WM Keyboardot, és győződjön meg arról, hogy a Másik profilon keresztül szinkronizál ugyanazzal a kóddal.</string>
+    <string name="backup_profile_test_failed">A másik profil nem válaszolt. Oldja fel a zárolását, nyissa meg ott a Syntaxot, és győződjön meg arról, hogy a Másik profilon keresztül szinkronizál ugyanazzal a kóddal.</string>
     <string name="backup_profile_test_ok">Működik. A másik profil válaszolt.</string>
     <string name="backup_proton_captcha">A Proton ellenőrizni szeretné, hogy Ön ember-e. Jelentkezzen be egyszer a proton.me oldalon egy böngészőben ezen a hálózaton, majd próbálja újra itt.</string>
     <string name="backup_proton_info">A Proton Drive minden fájlt titkosít ezen a telefonon, ahogy a Proton alkalmazások is. A Protonnak még nincs nyilvános felülete az ehhez hasonló alkalmazásokhoz, így a Proton módosíthatja azt, és a biztonsági mentések leállhatnak az alkalmazás frissítéséig. Az alkalmazás a bejelentkezési munkamenetet és a kulcsjelszavát védett formában őrzi meg, nem pedig a jelszavát.</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">A billentyűzet a Használati hozzáférésen keresztül olvassa az előtérben lévő alkalmazást a másolás pillanatában. Egyes másolatoknak nincs forrásalkalmazása, például egy háttérszinkronizálásból származó másolatnak. Az alkalmazáshasználatoddal kapcsolatos semmilyen adat nem hagyja el az eszközt.</string>
     <string name="clipboard_track_source_subtitle">Annak rögzítése, melyik alkalmazásból származik a vágólap elem. Nyomd meg és tartsd lenyomva az elemet a megtekintéséhez. Ehhez Használati hozzáférés engedély szükséges.</string>
     <string name="clipboard_track_source_title">Forrásalkalmazás megjelenítése</string>
-    <string name="clipboard_trim_copies_info">A vágólap előzményei kihagyják a másolt szöveg körüli szóközöket és soromöréseket, de a rendszer vágólapja megtartja azokat, így az alkalmazás saját menüjéből történő beillesztés visszahozhatja őket. Ezt a beállítást bekapcsolva a rendszer vágólapján is sima szövegként jelennek meg, függetlenül attól, hogy mit mond a Rendszer vágólap megváltoztatása is beállítás. Az egynél több soros szöveg csak az előtte lévő üres sorokat veszíti el, és megtartja az első sor előtti szóközöket, hogy a másolt kód továbbra is igazodjon. Az egysorosként másolt kód elveszíti a behúzását. A szövegon belül semmi sem változik, és a csak szóközöket tartalmazó másolat olyannak marad, amilyen volt. Ugyanez vonatkozik a formázott szövegekre is, amelyek elveszítenék a formázásukat, képekre, fájlokra, olyan hivatkozásokra, amelyeket az alkalmazás nem sima szövegként másol, jelszóként megjelölt vagy annak tűnő másolatokra, jelszómezőben készült másolatokra, valamint a billentyűzet által magántulajdonban tartott másolatokra. Ez csak akkor működik, ha a WM Keyboard a billentyűzet, és a vágólap előzményei be vannak kapcsolva, nem pedig akkor, amikor az inkognitó szünetelteti, vagy a telefon zárolva van. Android 13-on és újabb verziókon a telefon másolási előnézete frissülhet vagy ismét megjelenhet a levágott szöveggel. Android 12-től kezdve a levágott szöveg a WM Keyboardról másoltnak számít, így ha visszailesztítek az eredeti alkalmazásba, megjelenhet az Android üzenete arról, hogy az alkalmazás a vágólapról illesztett be. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
+    <string name="clipboard_trim_copies_info">A vágólap előzményei kihagyják a másolt szöveg körüli szóközöket és soromöréseket, de a rendszer vágólapja megtartja azokat, így az alkalmazás saját menüjéből történő beillesztés visszahozhatja őket. Ezt a beállítást bekapcsolva a rendszer vágólapján is sima szövegként jelennek meg, függetlenül attól, hogy mit mond a Rendszer vágólap megváltoztatása is beállítás. Az egynél több soros szöveg csak az előtte lévő üres sorokat veszíti el, és megtartja az első sor előtti szóközöket, hogy a másolt kód továbbra is igazodjon. Az egysorosként másolt kód elveszíti a behúzását. A szövegon belül semmi sem változik, és a csak szóközöket tartalmazó másolat olyannak marad, amilyen volt. Ugyanez vonatkozik a formázott szövegekre is, amelyek elveszítenék a formázásukat, képekre, fájlokra, olyan hivatkozásokra, amelyeket az alkalmazás nem sima szövegként másol, jelszóként megjelölt vagy annak tűnő másolatokra, jelszómezőben készült másolatokra, valamint a billentyűzet által magántulajdonban tartott másolatokra. Ez csak akkor működik, ha a Syntax a billentyűzet, és a vágólap előzményei be vannak kapcsolva, nem pedig akkor, amikor az inkognitó szünetelteti, vagy a telefon zárolva van. Android 13-on és újabb verziókon a telefon másolási előnézete frissülhet vagy ismét megjelenhet a levágott szöveggel. Android 12-től kezdve a levágott szöveg a Syntaxról másoltnak számít, így ha visszailesztítek az eredeti alkalmazásba, megjelenhet az Android üzenete arról, hogy az alkalmazás a vágólapról illesztett be. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
     <string name="clipboard_trim_copies_subtitle">A sima szöveg körüli szóközök és soremelések is lekerülnek a rendszer vágólapjáról</string>
     <string name="clipboard_trim_copies_title">Másolt szöveg levágása</string>
     <string name="clipboard_tuck_after_expired">Ha letelt az ideje</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Amikor képernyőképet készít erről az alkalmazásról, a visszajelzési űrlap a csatolt képernyőképpel nyílik meg, küldésre készen. A küldés gomb megnyomásáig semmi sem kerül elküldésre. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
     <string name="feedback_screenshot_needs_14">Android 14 vagy újabb szükséges, amely jelzi az alkalmazásnak, ha képernyőkép készül róla</string>
     <string name="feedback_screenshot_not_saved">A képernyőképet nem sikerült menteni ezen az Android-verzión. Készítsen képernyőképet a csatolásához.</string>
-    <string name="feedback_screenshot_saved">A képernyőkép mentésre került a galériába a Képek › WM Keyboard mappába. Csatlakoztassa onnan a problémához.</string>
+    <string name="feedback_screenshot_saved">A képernyőkép mentésre került a galériába a Képek › Syntax mappába. Csatlakoztassa onnan a problémához.</string>
     <string name="feedback_screenshot_subtitle">Az alkalmazásról képernyőképet készítve megnyílik a visszajelzési űrlap az adott képernyővel</string>
     <string name="feedback_screenshot_title">Képernyőkép a visszajelzés elküldéséhez</string>
     <string name="feedback_send_email">E-mail</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Az automatikus biztonsági mentések is ide kerülnek</string>
     <string name="files_servers_files_only">Csak fájlok, nincsenek automatikus biztonsági mentések</string>
     <string name="files_servers_group">Kiszolgálók és felhők</string>
-    <string name="files_servers_info">A Fájlok eszköz ezeket a Helyek alatt sorolja fel, ahol megnyithatja, hozzáadhatja, átnevezheti és áthelyezheti a fájlokat. Ezek egy listát osztanak meg a Biztonsági mentés helyeivel: a biztonsági mentéshez beállított hely itt jelenik meg, és az itt hozzáadott hely csak akkor kap automatikus biztonsági mentést, ha bejelöli az Automatikus biztonsági mentésben. Semmi sem kerül a WM Keyboard szerverre.</string>
+    <string name="files_servers_info">A Fájlok eszköz ezeket a Helyek alatt sorolja fel, ahol megnyithatja, hozzáadhatja, átnevezheti és áthelyezheti a fájlokat. Ezek egy listát osztanak meg a Biztonsági mentés helyeivel: a biztonsági mentéshez beállított hely itt jelenik meg, és az itt hozzáadott hely csak akkor kap automatikus biztonsági mentést, ha bejelöli az Automatikus biztonsági mentésben. Semmi sem kerül a Syntax szerverre.</string>
     <string name="files_servers_remove_body">Az alkalmazás elfelejti a bejelentkezési adatokat, és nem használja tovább fájlokhoz és biztonsági mentésekhez. A kiszolgálón semmi sem törlődik.</string>
     <string name="files_servers_subtitle">Saját szerverek és felhőfiókok a Fájlok eszköz Helyek menüpontja alatt</string>
     <string name="files_servers_title">Kiszolgálók és felhők</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Koppints egy fényképre</string>
     <string name="gh_change_button">Otthon módosítása</string>
     <string name="gh_choose_button">Otthon kiválasztása</string>
-    <string name="gh_revoke_note">A hozzáférés Google-oldali visszavonásához távolítsa el a WM Keyboardot a Google-fiókja harmadik féltől származó alkalmazásai közül, vagy a Google Home alkalmazás összekapcsolt alkalmazásai közül.</string>
+    <string name="gh_revoke_note">A hozzáférés Google-oldali visszavonásához távolítsa el a Syntaxot a Google-fiókja harmadik féltől származó alkalmazásai közül, vagy a Google Home alkalmazás összekapcsolt alkalmazásai közül.</string>
     <string name="gh_unavailable">A Google Home API-k nincsenek ebben a buildben, vagy a Play-szolgáltatások hiányoznak erről a telefonról.</string>
     <string name="grammar_module_title">Nyelvhelyesség-ellenőrző</string>
     <string name="ha_ai_tools_subtitle">A csevegés eszközei közé tartoznak az otthonai; mindegyik rákérdez, mielőtt cselekszik</string>
@@ -4488,7 +4488,7 @@
     <string name="home_screen_theme_edit_title">Téma szerkesztése</string>
     <string name="home_screen_themes_title">Billentyűzettémák</string>
     <string name="home_search_desc">Beállítások keresése</string>
-    <string name="home_setup_active_body">A WM Keyboard az aktív billentyűzeted.</string>
+    <string name="home_setup_active_body">A Syntax az aktív billentyűzeted.</string>
     <string name="home_setup_disabled_body">Kapcsold be a WM billentyűzetet a rendszerbeállításokban. Ezután válaszd ki billentyűzetként.</string>
     <string name="home_setup_enable_action">Billentyűzet bekapcsolása</string>
     <string name="home_setup_enabled_body">A WM billentyűzet be van kapcsolva. Nyomd meg az alábbi gombot a váltáshoz.</string>
@@ -4554,7 +4554,7 @@
     <string name="import_choose_another">Másik fájl kiválasztása</string>
     <string name="import_clink_done">Az alkalmazás mentette a következőt: %1$s. Nyisd meg a Témák oldalt a megtekintéséhez.</string>
     <string name="import_clink_file_body">Ez egy téma a Clinkből. Az alkalmazás a saját témáid közé menti, és nem vált át rá.</string>
-    <string name="import_clink_protected_body">Ez egy csomagolt Clink-exportálás. A Clink ezeket titkosítja, így csak a Clink nyitja meg őket, és a WM Keyboard ezt nem töri fel. A GitHubon található Clink-témarepozitóriumok témái sima fájlok, és változatlan formában importálhatók: adja hozzá az egyiket kiegészítőként, vagy töltse le a .clinktheme fájlját.</string>
+    <string name="import_clink_protected_body">Ez egy csomagolt Clink-exportálás. A Clink ezeket titkosítja, így csak a Clink nyitja meg őket, és a Syntax ezt nem töri fel. A GitHubon található Clink-témarepozitóriumok témái sima fájlok, és változatlan formában importálhatók: adja hozzá az egyiket kiegészítőként, vagy töltse le a .clinktheme fájlját.</string>
     <string name="import_clink_unreadable_body">Az alkalmazás nem tudja beolvasni a Clink-témaként. A Clinkben nyisd meg a témamenüt, válaszd az Exportálás lehetőséget, majd válaszd ki a mentett .clinktheme fájlt.</string>
     <string name="import_csv_body">Ez a kódrészletek táblázata. Az alkalmazás hozzáadja őket a sajátjaidhoz, egy %1$s nevű mappába, így egyszerre mindet kikapcsolhatod.</string>
     <string name="import_csv_folder_fallback">Importálva</string>
@@ -4587,7 +4587,7 @@
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">Ez egy Espanso fájl, de az alkalmazás nem tudott belőle részleteket olvasni.</string>
     <string name="import_espanso_title">Nincs mit importálni</string>
-    <string name="import_file_label">Importálás a WM Keyboardba</string>
+    <string name="import_file_label">Importálás a Syntaxba</string>
     <string name="import_file_unreadable">Az alkalmazás nem tudja olvasni ezt a fájlt.</string>
     <string name="import_flex_language_body">Ez a FlorisBoard nyelvi csomag a következő táblázatokat tartalmazza: %1$s. Az alkalmazás az elsőt telepíti, amellyel gépelni tud (Cangjie, Quick vagy vonás).</string>
     <string name="import_flex_language_title">Nyelvi csomag a FlorisBoardtól</string>
@@ -4745,23 +4745,23 @@
     <string name="import_language_model_done">A(z) %1$s kontextusmodellje importálva</string>
     <string name="import_language_model_error">A billentyűzet nem tudja olvasni ezt a modellt. Lehet, hogy a billentyűzet újabb verziójából származik, vagy sérült.</string>
     <string name="import_layout_body">Az alkalmazás hozzáadja a kiosztást a kiosztásaihoz. A kiosztás kikapcsolva marad. A használatához kapcsolja be a Nyelvek menüben.</string>
-    <string name="import_link_archive_body">Ez a link egy archívum, amely több olyan fájlt is tartalmaz, amelyet a WM Keyboard importálni tud.</string>
+    <string name="import_link_archive_body">Ez a link egy archívum, amely több olyan fájlt is tartalmaz, amelyet a Syntax importálni tud.</string>
     <string name="import_link_archive_title">Válasszon fájlt az archívumból</string>
     <string name="import_link_confirm_artifact">Ez a hivatkozás egy build-összetevő.</string>
-    <string name="import_link_confirm_artifact_nightly">A GitHub nem teszi lehetővé az alkalmazások számára az összetevők letöltését fiók nélkül, ezért ez a %1$s szolgáltatáson keresztül történik, amelyet a WM Keyboard nem üzemeltet. A GitHub közvetlen használatához adjon meg egy tokent a Bővítmények képernyőn.</string>
-    <string name="import_link_confirm_artifact_token">A WM Keyboard a GitHub-tokenjét fogja használni a beszerzéséhez.</string>
-    <string name="import_link_confirm_file">A WM Keyboard letölti a(z) %1$s fájlt innen: %2$s.</string>
-    <string name="import_link_confirm_lookup">A WM Keyboard megkérdezi a %1$s-t, mit tartalmaz ez a hivatkozás. Semmi sem kerül importálásra, amíg meg nem erősíti.</string>
-    <string name="import_link_confirm_signal">Ez a hivatkozás egy Signal matricacsomag. A WM Keyboard beszerzi a csomagot innen: %1$s, és megjeleníti neked. Semmi sem adódik hozzá, amíg meg nem erősíted.</string>
-    <string name="import_link_confirm_telegram">Ez a hivatkozás egy Telegram matricacsomag. A WM Keyboard a bot-tokeneddel lekéri a csomagot a(z) %1$s oldalról, és megjeleníti neked. Semmi sem kerül hozzáadásra, amíg meg nem erősíted.</string>
+    <string name="import_link_confirm_artifact_nightly">A GitHub nem teszi lehetővé az alkalmazások számára az összetevők letöltését fiók nélkül, ezért ez a %1$s szolgáltatáson keresztül történik, amelyet a Syntax nem üzemeltet. A GitHub közvetlen használatához adjon meg egy tokent a Bővítmények képernyőn.</string>
+    <string name="import_link_confirm_artifact_token">A Syntax a GitHub-tokenjét fogja használni a beszerzéséhez.</string>
+    <string name="import_link_confirm_file">A Syntax letölti a(z) %1$s fájlt innen: %2$s.</string>
+    <string name="import_link_confirm_lookup">A Syntax megkérdezi a %1$s-t, mit tartalmaz ez a hivatkozás. Semmi sem kerül importálásra, amíg meg nem erősíti.</string>
+    <string name="import_link_confirm_signal">Ez a hivatkozás egy Signal matricacsomag. A Syntax beszerzi a csomagot innen: %1$s, és megjeleníti neked. Semmi sem adódik hozzá, amíg meg nem erősíted.</string>
+    <string name="import_link_confirm_telegram">Ez a hivatkozás egy Telegram matricacsomag. A Syntax a bot-tokeneddel lekéri a csomagot a(z) %1$s oldalról, és megjeleníti neked. Semmi sem kerül hozzáadásra, amíg meg nem erősíted.</string>
     <string name="import_link_error_download">A letöltés nem fejeződött be.</string>
-    <string name="import_link_error_insecure">A WM Keyboard csak https címekről importál.</string>
-    <string name="import_link_error_network">A WM Keyboard nem éri el ezt a hivatkozást.</string>
+    <string name="import_link_error_insecure">A Syntax csak https címekről importál.</string>
+    <string name="import_link_error_network">A Syntax nem éri el ezt a hivatkozást.</string>
     <string name="import_link_error_not_a_link">A megosztott tartalomban nincs webcím.</string>
-    <string name="import_link_error_nothing">Ez a hivatkozás nem tartalmaz olyasmit, amit a WM Keyboard importálni tudna.</string>
+    <string name="import_link_error_nothing">Ez a hivatkozás nem tartalmaz olyasmit, amit a Syntax importálni tudna.</string>
     <string name="import_link_field_label">Link</string>
     <string name="import_link_label">Importálás hivatkozásból</string>
-    <string name="import_link_pick_other_body">Ezek közül egyik sem a WM Keyboard saját formátuma. Ettől függetlenül választhat egyet, és a WM Keyboard megpróbálja elolvasni, hogy kiderítse, mi az.</string>
+    <string name="import_link_pick_other_body">Ezek közül egyik sem a Syntax saját formátuma. Ettől függetlenül választhat egyet, és a Syntax megpróbálja elolvasni, hogy kiderítse, mi az.</string>
     <string name="import_link_pick_title">Válasszon fájlt</string>
     <string name="import_link_progress_bytes">%1$s / %2$s</string>
     <string name="import_link_progress_title">Fájl letöltése</string>
@@ -4771,7 +4771,7 @@
     <string name="import_link_row_subtitle">Illessze be egy téma, elrendezés, csomag vagy tárhely címét</string>
     <string name="import_link_row_title">Importálás hivatkozásból</string>
     <string name="import_link_title">Importálás linkről?</string>
-    <string name="import_link_token_body">A token opcionális. A WM Keyboardnak csak build-összetevőkhöz és privát tárolóban lévő fájlokhoz van szüksége rá. Kizárólag a GitHubnak kerül elküldésre, soha nem kerül biztonsági mentésbe, és bármikor eltávolíthatja itt.</string>
+    <string name="import_link_token_body">A token opcionális. A Syntaxnak csak build-összetevőkhöz és privát tárolóban lévő fájlokhoz van szüksége rá. Kizárólag a GitHubnak kerül elküldésre, soha nem kerül biztonsági mentésbe, és bármikor eltávolíthatja itt.</string>
     <string name="import_link_token_label">Token</string>
     <string name="import_link_token_set">Beállítás</string>
     <string name="import_link_token_title">GitHub-token</string>
@@ -4796,10 +4796,10 @@
     <string name="import_multiling_title">Multiling O billentyűzetből</string>
     <string name="import_name_label">Név</string>
     <string name="import_name_title">Importálod a következőt: %1$s?</string>
-    <string name="import_not_a_backup">Ez a fájl nem egy WM Keyboard biztonsági mentés.</string>
-    <string name="import_not_a_plugin">Ez a fájl nem egy WM Keyboard bővítmény.</string>
+    <string name="import_not_a_backup">Ez a fájl nem egy Syntax biztonsági mentés.</string>
+    <string name="import_not_a_plugin">Ez a fájl nem egy Syntax bővítmény.</string>
     <string name="import_not_a_settings_backup">Ez a fájl nem egy WM billentyűzet-beállítási biztonsági mentés.</string>
-    <string name="import_not_a_sticker_pack">Ez a fájl nem egy WM Keyboard matricacsomag.</string>
+    <string name="import_not_a_sticker_pack">Ez a fájl nem egy Syntax matricacsomag.</string>
     <string name="import_offline_app_language_body">A(z) %1$s tartalmazza az alkalmazás szövegét egy másik nyelven. Az importálás telepíti azt, így az alkalmazás megjelenítheti az adott nyelvet.</string>
     <string name="import_offline_app_language_title">Telepít egy felületi nyelvet?</string>
     <string name="import_offline_body">A(z) %1$s olyan fájlokat tárol, amelyeket a billentyűzet általában letölt, például szólistákat, szópárokat vagy emoji neveket. Az importálás telepíti őket.</string>
@@ -4875,7 +4875,7 @@
     <string name="import_signal_downloading">Letöltés: %1$d / %2$d</string>
     <string name="import_signal_error_bad_key">A hivatkozásban szereplő kulcs nem nyitja meg a csomagot. Kérd le újra a hivatkozást.</string>
     <string name="import_signal_error_not_found">A Signalnak nincs ilyen linkkel rendelkező csomagja. A csomagot eltávolították, vagy a link nem teljes.</string>
-    <string name="import_signal_gallery_subtitle">Megnyitja a közösségi galériát a böngészőben. Nyomja meg az \"Add to Signal\" gombot egy csomagon, majd válassza a WM Keyboardot.</string>
+    <string name="import_signal_gallery_subtitle">Megnyitja a közösségi galériát a böngészőben. Nyomja meg az \"Add to Signal\" gombot egy csomagon, majd válassza a Syntaxot.</string>
     <string name="import_signal_gallery_title">Keress csomagokat a signalstickers.org oldalon</string>
     <string name="import_signal_link_body">Illessze be a csomag linkjét. A csomag linkje a signal.art/addstickers címmel kezdődik. Az alkalmazás megjeleníti a csomagot, mielőtt hozzáadná.</string>
     <string name="import_signal_link_error">Ez nem egy Signal matricacsomag hivatkozása.</string>
@@ -5147,7 +5147,7 @@
     <string name="import_telegram_bot_section_title">A botja</string>
     <string name="import_telegram_botfather_subtitle">Megnyitja a @BotFather-t a Telegramban vagy a böngészőjében</string>
     <string name="import_telegram_botfather_title">Készítsen botot a @BotFather segítségével</string>
-    <string name="import_telegram_caption">A Telegram csak egy boton keresztül adja át a matricacsomagjait más alkalmazásoknak. A bot egy ingyenes Telegram-fiók programok számára, amelyet egy perc alatt létrehozhat. A WM Keyboard a botját használja a csomag beszerzéséhez. Nem használja a saját Telegram-fiókját, és semmi mást nem csinál a bottal. Az animált és videós matricák olyan animált matricákká válnak, amelyeket minden alkalmazásban elküldhet. A hozzáadott csomag az Ön saját gyűjteményének része lesz. A matricák továbbra is az alkotójuk tulajdonát képezik, ezért csak olyan csomagokat adjon hozzá, amelyeket használhat.</string>
+    <string name="import_telegram_caption">A Telegram csak egy boton keresztül adja át a matricacsomagjait más alkalmazásoknak. A bot egy ingyenes Telegram-fiók programok számára, amelyet egy perc alatt létrehozhat. A Syntax a botját használja a csomag beszerzéséhez. Nem használja a saját Telegram-fiókját, és semmi mást nem csinál a bottal. Az animált és videós matricák olyan animált matricákká válnak, amelyeket minden alkalmazásban elküldhet. A hozzáadott csomag az Ön saját gyűjteményének része lesz. A matricák továbbra is az alkotójuk tulajdonát képezik, ezért csak olyan csomagokat adjon hozzá, amelyeket használhat.</string>
     <string name="import_telegram_chooser_label">Matricák hozzáadása a WM billentyűzethez</string>
     <string name="import_telegram_downloading">Letöltés: %1$d / %2$d</string>
     <string name="import_telegram_error_bad_token">A Telegram nem fogadja el a bot-tokenjét. Másolja ki újra a @BotFather-től.</string>
@@ -5309,7 +5309,7 @@
     <string name="kdeconnect_clipboard_send_info">A jelszavak és kódok soha nem kerülnek automatikusan elküldésre. Jelszómezőből semmi sem kerül elküldésre, illetve akkor sem, ha az inkognitómód szünetelteti a vágólapot. A Küldés lapon továbbra is elküldheti a vágólapot, ha kéri.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Az ide másolt szöveg ott beilleszthető</string>
     <string name="kdeconnect_clipboard_send_title">A telefon vágólapjának küldése</string>
-    <string name="kdeconnect_codes_info">Amikor egy kód érkezik egy értesítésben, a telefon csak a kódot küldi el a párosított számítógépre, az üzenetet soha. A számítógépen a WM Keyboard felajánlja a kurzor felett, a KDE Connect asztali alkalmazás pedig értesítésként jeleníti meg. Minden a helyi hálózaton marad. Ehhez be kell kapcsolni a „Kódok az értesítésekből” opciót a Gépelés menü alatt, mivel ez olvassa az értesítéseket.</string>
+    <string name="kdeconnect_codes_info">Amikor egy kód érkezik egy értesítésben, a telefon csak a kódot küldi el a párosított számítógépre, az üzenetet soha. A számítógépen a Syntax felajánlja a kurzor felett, a KDE Connect asztali alkalmazás pedig értesítésként jeleníti meg. Minden a helyi hálózaton marad. Ehhez be kell kapcsolni a „Kódok az értesítésekből” opciót a Gépelés menü alatt, mivel ez olvassa az értesítéseket.</string>
     <string name="kdeconnect_codes_subtitle">Az ide érkező ellenőrzőkód a számítógépen is megjelenik</string>
     <string name="kdeconnect_codes_title">Egyszeri kódok küldése</string>
     <string name="kdeconnect_device_battery">Akkumulátorjelentés</string>
@@ -5325,7 +5325,7 @@
     <string name="kdeconnect_devices_nearby">A közelben</string>
     <string name="kdeconnect_devices_nearby_empty">Keresés… Nyissa meg a KDE Connectet a számítógépen</string>
     <string name="kdeconnect_devices_off">Kapcsold be a KDE Connectet a számítógépek kereséséhez</string>
-    <string name="kdeconnect_devices_pair_code_info">Egy WMK Desktopot futtató számítógép párosítási kódot jelenít meg a Biztonsági mentés és visszaállítás › Eszközök szinkronizálása › Telefon párosítása menüpont alatt. Irányítsa a telefon kameráját a kódra, és nyissa meg a linket: a WM Keyboard megnyílik, és kód összehasonlítása nélkül párosul.</string>
+    <string name="kdeconnect_devices_pair_code_info">Egy WMK Desktopot futtató számítógép párosítási kódot jelenít meg a Biztonsági mentés és visszaállítás › Eszközök szinkronizálása › Telefon párosítása menüpont alatt. Irányítsa a telefon kameráját a kódra, és nyissa meg a linket: a Syntax megnyílik, és kód összehasonlítása nélkül párosul.</string>
     <string name="kdeconnect_devices_paired">Párosítva</string>
     <string name="kdeconnect_devices_screen_subtitle">Párosított számítógépek és a közelben lévők</string>
     <string name="kdeconnect_devices_subtitle">%1$d párosítva</string>
@@ -5396,7 +5396,7 @@
     <string name="kdeconnect_pipeline_info">Ki: a számítógép pontosan azt küldi, ami be van gépelve. Be: az asztali latin billentyűzet Avro-n keresztül ír bengáli nyelven, és javaslatok, valamint automatikus javítás is elérhető.</string>
     <string name="kdeconnect_pipeline_subtitle">Futtassa a billentyűit ezen a billentyűzetkiosztáson keresztül, mint egy hardveres billentyűzetnél</string>
     <string name="kdeconnect_pipeline_title">Billentyűzetnyelv használata</string>
-    <string name="kdeconnect_receive_files_info">A párosított számítógép által küldött fájlok a Letöltések közé, a WM Keyboard mappába kerülnek mentésre, és hozzáadódnak a vágólap előzményeihez. Ez a beállítás alapértelmezés szerint be van kapcsolva.</string>
+    <string name="kdeconnect_receive_files_info">A párosított számítógép által küldött fájlok a Letöltések közé, a Syntax mappába kerülnek mentésre, és hozzáadódnak a vágólap előzményeihez. Ez a beállítás alapértelmezés szerint be van kapcsolva.</string>
     <string name="kdeconnect_receive_files_subtitle">Mentve a Letöltések mappába, a WM billentyűzetbe, és hozzáadva a vágólap előzményeihez</string>
     <string name="kdeconnect_receive_files_title">Fájlok fogadása</string>
     <string name="kdeconnect_refresh">Frissítés</string>
@@ -5754,7 +5754,7 @@
     <string name="langemoji_emoji_added_import_none">Nincs mit hozzáadni. A billentyűzet már tartalmazza az ebben a fájlban lévő összes hangulatjelet.</string>
     <string name="langemoji_emoji_added_import_subtitle">Minden olyan emoji hozzáadása, amelyet a billentyűzet még nem tartalmaz, a unicode.org/Public/emoji/latest/emoji-test.txt listából</string>
     <string name="langemoji_emoji_added_import_title">emoji-test.txt importálása</string>
-    <string name="langemoji_emoji_added_info">Minden Unicode-kiadás új emojikat ad hozzá. Amíg a WM Keyboard frissítése nem tartalmazza őket, itt hozzáadhatod őket. A hozzáadott emoji az emojipanel megfelelő lapjának végén jelenik meg. Kereshetsz rá a neve és kulcsszavai alapján, kedvencnek jelölheted, és megjelenik a Legutóbbiak között. Amikor egy frissítés tartalmazza az emojit, az itt lévő sor jelzi ezt, és törölheted. A hozzáadott emojik bekerülnek a biztonsági mentéseidbe, és szinkronizálódnak a beállításaid.</string>
+    <string name="langemoji_emoji_added_info">Minden Unicode-kiadás új emojikat ad hozzá. Amíg a Syntax frissítése nem tartalmazza őket, itt hozzáadhatod őket. A hozzáadott emoji az emojipanel megfelelő lapjának végén jelenik meg. Kereshetsz rá a neve és kulcsszavai alapján, kedvencnek jelölheted, és megjelenik a Legutóbbiak között. Amikor egy frissítés tartalmazza az emojit, az itt lévő sor jelzi ezt, és törölheted. A hozzáadott emojik bekerülnek a biztonsági mentéseidbe, és szinkronizálódnak a beállításaid.</string>
     <string name="langemoji_emoji_added_keywords_hint">Válaszd el őket vesszővel. A keresés a név és ezek a szavak alapján találja meg az emojit.</string>
     <string name="langemoji_emoji_added_keywords_label">Kulcsszavak</string>
     <string name="langemoji_emoji_added_list_title">Az Ön által hozzáadott emojik</string>
@@ -5866,7 +5866,7 @@
     <string name="langemoji_emoji_grid_size_info">Az emoji panel annyi oszlopot tartalmaz, amennyit a szélessége lehetővé tesz, és minden cella legalább ilyen széles. A kisebb méret több emojit zsúfol egy képernyőre. A nagyobb méret szétteríti őket, és mindegyik könnyebben eltalálható. Amikor az alábbi emoji-méretnek több helyre van szüksége, a cellák akkorára nőnek, hogy beférjenek.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Az emojirács celláinak minimális szélessége. Kisebb méret esetén több oszlop fér el.</string>
     <string name="langemoji_emoji_grid_size_title">Rácsméret</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">A régebbi eszközök és egyes márkák olyan emojibetűkészlettel rendelkeznek, amely régebbi, mint a legújabb emojik. Ezek az emojik üres „tofu” dobozként jelennek meg. Ez a beállítás elrejti az összes olyan emojit, amelyet az eszközöd emojibetűkészlete nem tud megjeleníteni. Az összes megtekintéséhez állítsd az emojibetűkészletet fent „Google” (Noto Color Emoji) értékre. Telepíthetsz egy teljes emojibetűkészletet is a kiegészítőkből, például Twemoji vagy OpenMoji formájában. A WM Keyboard nem rendelkezik saját emojibetűkészlettel. Az itt kiválasztott betűkészletet használja.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">A régebbi eszközök és egyes márkák olyan emojibetűkészlettel rendelkeznek, amely régebbi, mint a legújabb emojik. Ezek az emojik üres „tofu” dobozként jelennek meg. Ez a beállítás elrejti az összes olyan emojit, amelyet az eszközöd emojibetűkészlete nem tud megjeleníteni. Az összes megtekintéséhez állítsd az emojibetűkészletet fent „Google” (Noto Color Emoji) értékre. Telepíthetsz egy teljes emojibetűkészletet is a kiegészítőkből, például Twemoji vagy OpenMoji formájában. A Syntax nem rendelkezik saját emojibetűkészlettel. Az itt kiválasztott betűkészletet használja.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">A fent kiválasztott betűtípus csak azokat az emojikat tartalmazza, amelyekkel készült. Általában csak a legújabb kiadás tartalmazza a legújabb emojikat. A billentyűzet nem rejti el ezeket az emojikat. Mindegyiket az eszköz emoji betűtípusával rajzolja ki, így továbbra is látja őket, de más stílusban.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Azoknak az emojiknak a kihagyása, amelyek üres négyzetként jelennek meg a panelen, a keresésben és a javaslatokban</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Azon emojik elrejtése, amelyeket az eszköz nem tud megjeleníteni</string>
@@ -6059,7 +6059,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Nyelv hozzáadása</string>
     <string name="langemoji_lang_app_name_first_info">Ez az alkalmazás nevét a nyelv elé helyezi a váltó címkéjében. Az Android dönti el, hogyan formázza a címkét és az alkalmazás nevét, például melyik legyen félkövér vagy szürke. Ez a beállítás csak a címke szövegét változtatja meg, a formázást nem.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">A címke szövege: \"WM Keyboard · &lt;nyelv&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">A címke szövege: \"Syntax · &lt;nyelv&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Alkalmazásnév megjelenítése először</string>
     <string name="langemoji_lang_app_rule_add">Nyelv beállítása egy alkalmazáshoz</string>
     <string name="langemoji_lang_app_rule_info">V\'lasszon ki egy alkalmaz\'st \'s a nyelvet, amelyen meg kell nyitni, vagy az Utols\' megjegyz\'se lehetős\'get. Egy szab\'ly fel\'l\'rja az Alkalmaz\'sonk\'nti nyelv megjegyz\'se be\'ll\'t\'st az adott alkalmaz\'s eset\'ben. G\'pel\'s k\'zben tov\'bbra is v\'ltoztathatja a nyelvet, \'s a szab\'ly ism\'t \'rv\'nybe l\'p, amint visszat\'r egy m\'sik alkalmaz\'sb\'l.</string>
@@ -6088,7 +6088,7 @@
     <string name="langemoji_lang_keymaps_title">Billentyűzetkiosztások</string>
     <string name="langemoji_lang_metered_subtitle">Beállítás az Adatkímélőben, a többi letöltéssel együtt</string>
     <string name="langemoji_lang_metered_title">Letöltések mobiladat-forgalmon</string>
-    <string name="langemoji_lang_os_switcher_info">A billentyűzet minden bekapcsolt elrendezést Android beviteli mód altípusként regisztrál. A rendszer „Beviteli mód kiválasztása” lapja ezután felsorolja őket, és ott válthat közöttük. Kapcsolja ki ezt, ha a nyelvváltást csak a billentyűzeten belül szeretné tartani, a 🌐 billentyűvel, a szóköz sávon való csúsztatással vagy a választóval. A billentyűzet ekkor nem ad át altípusokat a rendszernek, és a lap „WM Keyboard”-ként sorolja fel, nem pedig egy nyelvnévként.\n\n      A nyelv regisztrálása és a váltás lehetővé tétele két különböző dolog. Az Android csak azokat a nyelveket sorolja fel, amelyeket valami bekapcsol. Addig az Android maga választja ki őket az eszköz nyelvei közül, és általában egyet választ. Android 14-en és újabb verziókon a billentyűzet mindet bekapcsolja Ön helyett. Régebbi verziókon válassza ki őket kézzel a rendszerbeállításokban az alábbi sorral.</string>
+    <string name="langemoji_lang_os_switcher_info">A billentyűzet minden bekapcsolt elrendezést Android beviteli mód altípusként regisztrál. A rendszer „Beviteli mód kiválasztása” lapja ezután felsorolja őket, és ott válthat közöttük. Kapcsolja ki ezt, ha a nyelvváltást csak a billentyűzeten belül szeretné tartani, a 🌐 billentyűvel, a szóköz sávon való csúsztatással vagy a választóval. A billentyűzet ekkor nem ad át altípusokat a rendszernek, és a lap „Syntax”-ként sorolja fel, nem pedig egy nyelvnévként.\n\n      A nyelv regisztrálása és a váltás lehetővé tétele két különböző dolog. Az Android csak azokat a nyelveket sorolja fel, amelyeket valami bekapcsol. Addig az Android maga választja ki őket az eszköz nyelvei közül, és általában egyet választ. Android 14-en és újabb verziókon a billentyűzet mindet bekapcsolja Ön helyett. Régebbi verziókon válassza ki őket kézzel a rendszerbeállításokban az alábbi sorral.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Minden nyelv hozzáadása a rendszer beviteli módváltójához</string>
     <string name="langemoji_lang_os_switcher_title">Nyelvek listázása az Android váltóban</string>
     <string name="langemoji_lang_per_app_title">Alkalmazásonkénti nyelv</string>
@@ -6551,7 +6551,7 @@
     <string name="languages_phonetic_english_switch_title">Bekapcsolás a javaslatsávon</string>
     <string name="languages_phonetic_english_title">Angol szavak gépelése angolul</string>
     <string name="languages_phonetic_guide_action">Útmutató megnyitása</string>
-    <string name="languages_phonetic_guide_subtitle">Minden szabály példákkal, a WM Keyboard webhelyén</string>
+    <string name="languages_phonetic_guide_subtitle">Minden szabály példákkal, a Syntax webhelyén</string>
     <string name="languages_phonetic_guide_title">Teljes útmutató</string>
     <string name="languages_phonetic_siblings_info">A fonetikus gépelés lazább, így szóköz lenyomásakor a billentyűzet lecserélheti a beírt szöveget egy ugyanúgy hangzó szótári szóra. Az \'asi\'-ból például \'আছি\' lesz, ami a leggyakoribb szándékolt szó. Ez akkor is megtörténik, ha az automatikus javítás ki van kapcsolva, mivel ez a %1$s írásmódjának része. Kapcsold ki, ha pontosan azt szeretnéd kapni, amit a gépelési szabályok előírnak. A szótári szavak továbbra is megjelennek a javaslatsávban, így bármikor kiválaszthatod őket. Az ismert helyesírásoknak külön beállításuk van feljebb.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Írd be, hogy \"asi\", hogy \"আছি\"-t kapj az \"আসি\" helyett</string>
@@ -6765,7 +6765,7 @@
     <string name="languages_zawgyi_allowed_subtitle">A burmai elrendezéseken lévő Zawgyi gomb Zawgyi betűtípusokhoz ír szöveget</string>
     <string name="languages_zawgyi_allowed_title">Zawgyi kimenet engedélyezése</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">A Zawgyi-ra beállított telefon a mianmari betűtípus helyett Zawgyi betűtípust használ, és ez a betűtípus rossz sorrendben jeleníti meg az Unicode karaktereket. A billentyűzet billentyűi és javaslatai Unicode alapúak, így az ilyen telefonokon hibásnak tűnhetnek. Ha ez be van kapcsolva, a billentyűzet a burmai nyelvet a saját Noto Sans Myanmar másolatával jeleníti meg, amely egy Unicode betűtípus, függetlenül attól, hogy a telefon milyen betűtípust használ. A betűtípust a WM Keyboard adattárából tölti le a rendszer egyszer (195 KB), amikor a billentyűknek először szükségük van rá. A Megjelenés alatt kiválasztott mianmari betűtípus továbbra is elsőbbséget élvez.</string>
+    <string name="languages_zawgyi_key_font_info">A Zawgyi-ra beállított telefon a mianmari betűtípus helyett Zawgyi betűtípust használ, és ez a betűtípus rossz sorrendben jeleníti meg az Unicode karaktereket. A billentyűzet billentyűi és javaslatai Unicode alapúak, így az ilyen telefonokon hibásnak tűnhetnek. Ha ez be van kapcsolva, a billentyűzet a burmai nyelvet a saját Noto Sans Myanmar másolatával jeleníti meg, amely egy Unicode betűtípus, függetlenül attól, hogy a telefon milyen betűtípust használ. A betűtípust a Syntax adattárából tölti le a rendszer egyszer (195 KB), amikor a billentyűknek először szükségük van rá. A Megjelenés alatt kiválasztott mianmari betűtípus továbbra is elsőbbséget élvez.</string>
     <string name="languages_zawgyi_key_font_subtitle">Burmai billentyűk rajzolása Noto Sans Myanmar betűtípussal olyan telefonon, amelynek saját betűtípusa Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Unicode billentyűzet-betűtípus</string>
     <string name="launcherappicons_caption">Koppintson egy alkalmazásra, hogy másik ikont válasszon hozzá bármelyik telepített csomagból. Először a csomag által az alkalmazáshoz adott ikonok jelennek meg.</string>
@@ -7865,8 +7865,8 @@
     <string name="link_update_available_versioned">A %1$s verzió elérhető a %2$s oldalon. Frissítsen, majd nyissa meg újra a hivatkozást.</string>
     <string name="link_update_check_failed">Az újabb verzió keresése sikertelen volt.</string>
     <string name="link_update_checking">Újabb verzió keresése…</string>
-    <string name="link_update_lead_row">Ez a hivatkozás egy olyan beállítást nyit meg, amellyel a WM Keyboard %1$s nem rendelkezik.</string>
-    <string name="link_update_lead_screen">Ez a hivatkozás megnyit egy olyan képernyőt, amely a WM Keyboard %1$s verziójában nem érhető el.</string>
+    <string name="link_update_lead_row">Ez a hivatkozás egy olyan beállítást nyit meg, amellyel a Syntax %1$s nem rendelkezik.</string>
+    <string name="link_update_lead_screen">Ez a hivatkozás megnyit egy olyan képernyőt, amely a Syntax %1$s verziójában nem érhető el.</string>
     <string name="link_update_missing_body">A hivatkozás szerint a %1$s verzió már tartalmazza ezt, így a frissítés nem segít. Lehet, hogy a hivatkozás hibás, vagy a beállítás áthelyezésre került, esetleg el lett távolítva.</string>
     <string name="link_update_no_updater">Az alkalmazás ezen példánya nem tud frissítéseket keresni. Keressen újabb verziót ott, ahonnan az alkalmazást letöltötte, vagy a GitHub kiadásai között.</string>
     <string name="link_update_no_updater_versioned">Az alkalmazás ezen példánya nem tudja ellenőrizni a frissítéseket. Szerezze be a %1$s vagy újabb verziót onnan, ahonnan az alkalmazást letöltötte, vagy a GitHub kiadásaiból.</string>
@@ -7972,15 +7972,15 @@
     <string name="lookup_screen_off">Kapcsolja be a képernyőolvasást a képernyőn lévő szavak kikereséséhez</string>
     <string name="lookup_selection">„%1$s” keresése</string>
     <string name="lookup_settings_anki_auto">Automatikus</string>
-    <string name="lookup_settings_anki_auto_desc">Közvetlenül a pakliba, ha az AnkiDroid engedélyezi a WM Keyboardnak, egyébként az AnkiDroid szerkesztőjébe, kitöltve</string>
+    <string name="lookup_settings_anki_auto_desc">Közvetlenül a pakliba, ha az AnkiDroid engedélyezi a Syntaxnak, egyébként az AnkiDroid szerkesztőjébe, kitöltve</string>
     <string name="lookup_settings_anki_direct">Közvetlenül a pakliba</string>
-    <string name="lookup_settings_anki_direct_desc">Egyenesen a pakliba. Az első alkalommal a WM Keyboard engedélyt kér az AnkiDroidtól.</string>
+    <string name="lookup_settings_anki_direct_desc">Egyenesen a pakliba. Az első alkalommal a Syntax engedélyt kér az AnkiDroidtól.</string>
     <string name="lookup_settings_anki_editor">AnkiDroid szerkesztője</string>
     <string name="lookup_settings_anki_editor_desc">Megnyílik az AnkiDroid jegyzet szerkesztője kitöltve, és ott mentheti a jegyzetet. Nem igényel engedélyt.</string>
     <string name="lookup_settings_anki_info">Hogyan kerül egy szó kártyaként az AnkiDroidba. Az Irány a pakli anélkül adja hozzá a kártyát, hogy további lépésre lenne szükség, és első alkalommal engedélyt kér az AnkiDroidtól. Az AnkiDroid szerkesztője kitöltve nyitja meg a jegyzetet, hogy ellenőrizhesse és menthesse. Az Automatikus az elsőt használja, ha az AnkiDroid engedélyezi, egyébként a szerkesztőt. Az alapértelmezett az Automatikus.</string>
     <string name="lookup_settings_anki_subtitle">Hogyan kerül egy szó az AnkiDroidba</string>
     <string name="lookup_settings_anki_title">Hozzáadás az Ankihoz</string>
-    <string name="lookup_settings_deck_hint">Az első használatkor jön létre. Létrejön egy WM Keyboard Look-up nevű jegyzettípus is.</string>
+    <string name="lookup_settings_deck_hint">Az első használatkor jön létre. Létrejön egy Syntax Look-up nevű jegyzettípus is.</string>
     <string name="lookup_settings_deck_title">AnkiDroid pakli</string>
     <string name="lookup_settings_forvo_hint">Opcionális. Szerezz be egy kulcsot az api.forvo.com oldalon a Forvo hangjainak hozzáadásához. Ez soha nem kerül mentésre biztonsági másolatban.</string>
     <string name="lookup_settings_forvo_title">Forvo API-kulcs</string>
@@ -8379,7 +8379,7 @@
     <string name="musicapps_off_body">Ezek a jelölőnégyzetek nem csinálnak semmit, amíg a médiaeszköz nincs bekapcsolva, és nincs beállítva a rögzítésre zenelejátszás közben.</string>
     <string name="musicapps_other_group">Egyéb alkalmazások</string>
     <string name="musicapps_players_group">Lejátszók</string>
-    <string name="musicapps_reset_subtitle">Visszaállítja a WM Keyboard lejátszó-jelöléseit egy friss telepítésre</string>
+    <string name="musicapps_reset_subtitle">Visszaállítja a Syntax lejátszó-jelöléseit egy friss telepítésre</string>
     <string name="musicapps_reset_title">Visszaállítás a gyári listára</string>
     <string name="musicapps_search_empty">Nincs találat a telepített alkalmazások között.</string>
     <string name="musicapps_search_hint">Telepített alkalmazások keresése</string>
@@ -8950,7 +8950,7 @@
         <item quantity="other">%1$d cím, listaként</item>
     </plurals>
     <string name="offline_import_avro_done">Asztali Avro szótár a bengáli jelöltlistához</string>
-    <string name="offline_import_bergamot_browser_note">Ezek a hivatkozások a WM Keyboard Mozilla fájljainak a GitHubon található másolatához vezetnek, amely bármely böngészőben megnyílik.</string>
+    <string name="offline_import_bergamot_browser_note">Ezek a hivatkozások a Syntax Mozilla fájljainak a GitHubon található másolatához vezetnek, amely bármely böngészőben megnyílik.</string>
     <string name="offline_import_bergamot_subtitle">Egy irány három vagy négy fájlja, amelyeket egy másik eszközről töltöttek le egyszerre</string>
     <string name="offline_import_bergamot_waiting">Megtartva ennyi ideig: %1$s. Tov\'bbra is sz\'ks\'ge van a t\'bbi f\'jlra vagy a Firefox Translations k\'nyvt\'rra</string>
     <string name="offline_import_busy">Ugyanannak a dolognak a letöltése már folyamatban van. Próbálja újra, ha befejeződött.</string>
@@ -9134,7 +9134,7 @@
     <string name="onboarding_persona_title">Tegye egyedivé</string>
     <string name="onboarding_recommended_badge">Ajánlott</string>
     <string name="onboarding_restore_action">Biztonsági mentés visszaállítása</string>
-    <string name="onboarding_restore_info">Másik telefonról vagy billentyűzetről vált? A WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys vagy AnySoftKeyboard biztonsági mentése mindent beállít, és az alkalmazás kihagyja a kérdéseket.</string>
+    <string name="onboarding_restore_info">Másik telefonról vagy billentyűzetről vált? A Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys vagy AnySoftKeyboard biztonsági mentése mindent beállít, és az alkalmazás kihagyja a kérdéseket.</string>
     <string name="onboarding_restored_info">A biztonsági mentés visszaállítva. Kapcsolja be a fenti billentyűzetet, majd nyomja meg a Befejezés gombot.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Egy gyors húzással mozgathatja a kurzort. Nyomja meg és tartsa lenyomva, majd húzza el a nyelvváltáshoz</string>
     <string name="onboarding_spacebar_cursor_language_title">Kurzor és nyelv</string>
@@ -9747,7 +9747,7 @@
         <item quantity="one">Az alkalmazás importálta a következőt: %1$s, %2$d ikonnal.</item>
         <item quantity="other">Az alkalmazás importálta a következőt: %1$s, %2$d ikonnal.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Ez a fájl nem egy WM Keyboard ikoncsomag.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Ez a fájl nem egy Syntax ikoncsomag.</string>
     <string name="plugins_icons_import_read_error">Az alkalmazás nem tudta beolvasni a fájlt.</string>
     <string name="plugins_icons_import_repairs_intro">Az alkalmazás a következőket módosította importálás közben:</string>
     <string name="plugins_icons_import_subtitle">Megnyit egy .wmicons fájlt, amelyet valaki megosztott</string>
@@ -10075,7 +10075,7 @@
     <string name="privacy_lock_use_pin">PIN használata</string>
     <string name="privacy_native_downloads_confirm_action">Bekapcsolás</string>
     <string name="privacy_native_downloads_confirm_title">Letölt olyan fájlokat, amelyeket az F-Droid nem ellenőrzött?</string>
-    <string name="privacy_native_downloads_info">Ez az F-Droid verzió kihagyja azokat a natív könyvtárakat, amelyek bizonyos funkciókhoz, például az offline hangalapú gépeléshez és a nyelvhelyesség-ellenőrzéshez szükségesek. Ezzel a beállítással a billentyűzet letölti a könyvtárat, amikor a funkciónak szüksége van rá, a GitHubon található WM Keyboard adattárból. Ennek bekapcsolásával úgy dönt, hogy megkerüli az F-Droid ellenőrzéseit: az F-Droid nem építette be és nem vizsgálta felül ezeket a fájlokat. Mielőtt a billentyűzet használná a fájlt, összehasonlítja azt az alkalmazásba beépített ellenőrző összeggel. A fájlokat saját maga is importálhatja a Beállítások › Névjegy › Tárhely menüpontban.</string>
+    <string name="privacy_native_downloads_info">Ez az F-Droid verzió kihagyja azokat a natív könyvtárakat, amelyek bizonyos funkciókhoz, például az offline hangalapú gépeléshez és a nyelvhelyesség-ellenőrzéshez szükségesek. Ezzel a beállítással a billentyűzet letölti a könyvtárat, amikor a funkciónak szüksége van rá, a GitHubon található Syntax adattárból. Ennek bekapcsolásával úgy dönt, hogy megkerüli az F-Droid ellenőrzéseit: az F-Droid nem építette be és nem vizsgálta felül ezeket a fájlokat. Mielőtt a billentyűzet használná a fájlt, összehasonlítja azt az alkalmazásba beépített ellenőrző összeggel. A fájlokat saját maga is importálhatja a Beállítások › Névjegy › Tárhely menüpontban.</string>
     <string name="privacy_native_downloads_title">Letöltési funkciók könyvtárai</string>
     <string name="privacy_on_device_info">A gépelés teljes mértékben ezen az eszközön történik. A szójegyzékek, az előrejelzés, az automatikus javítás, az átírás és az emojikeresés az alkalmazás részei, és egyik sem igényel hálózati kapcsolatot. Az alkalmazás semmit sem gyűjt rólad, és nem rendelkezik saját elemzéssel. A kézírás, a szövegolvasás és a QR-kód olvasás a Google ML Kit-jére épül, amely használat közben saját diagnosztikai adatokat küld a Google-nak. Csak egy eszköz használja a hálózatot, és csak abban a pillanatban, amikor megnyomod: fordítás, időjárás, webes keresés, képkeresés, GIF-ek, matricák, szótári keresés és az AI-eszközök. Ezek mindegyikét kikapcsolhatod az Eszközök képernyőn.</string>
     <string name="privacy_other_apps_group_title">Egyéb alkalmazások</string>
@@ -10120,7 +10120,7 @@
     <string name="privacy_permissions_network_state_title">Hálózati állapot</string>
     <string name="privacy_permissions_notifications_subtitle">Médiaszabályozók a billentyűzeten, és egyszeri kódok az értesítésekből</string>
     <string name="privacy_permissions_notifications_title">Értesítési hozzáférés</string>
-    <string name="privacy_permissions_one_entry_info">A billentyűzet öt kisegítő lehetőségi szolgáltatással rendelkezik: képernyőolvasó gesztusok, mesterséges intelligencia alapú képernyőolvasás, osztott képernyő, rendszergombok és az érintőegér. Mindegyik különálló, így csak a szükséges jogosultságot adhatja meg nekik. Ezt bekapcsolva az Android helyette egyetlen WM Keyboard szolgáltatást sorol fel, és annak bekapcsolása egyszerre adja meg a billentyűzetnek mind az öt jogosultságot. Az egyes részek továbbra is csak akkor lépnek működésbe, amikor az adott funkciót használja.\n\n      A váltás elrejti a régi bejegyzéseket, ezért utána kapcsolja be az újat az Android kisegítő lehetőségeinek beállításaiban. Ha a Shizuku vagy a root jogosultság révén engedélyezve vannak a biztonságos beállítások, a billentyűzet ezt elvégzi Ön helyett.</string>
+    <string name="privacy_permissions_one_entry_info">A billentyűzet öt kisegítő lehetőségi szolgáltatással rendelkezik: képernyőolvasó gesztusok, mesterséges intelligencia alapú képernyőolvasás, osztott képernyő, rendszergombok és az érintőegér. Mindegyik különálló, így csak a szükséges jogosultságot adhatja meg nekik. Ezt bekapcsolva az Android helyette egyetlen Syntax szolgáltatást sorol fel, és annak bekapcsolása egyszerre adja meg a billentyűzetnek mind az öt jogosultságot. Az egyes részek továbbra is csak akkor lépnek működésbe, amikor az adott funkciót használja.\n\n      A váltás elrejti a régi bejegyzéseket, ezért utána kapcsolja be az újat az Android kisegítő lehetőségeinek beállításaiban. Ha a Shizuku vagy a root jogosultság révén engedélyezve vannak a biztonságos beállítások, a billentyűzet ezt elvégzi Ön helyett.</string>
     <string name="privacy_permissions_one_entry_subtitle">Az WM Billentyűzet felsorolása egyszer az Android kisegítő lehetőségei között, ahelyett, hogy funkciónként egyszer szerepelne</string>
     <string name="privacy_permissions_one_entry_title">Egy akadálymentesítési bejegyzés</string>
     <string name="privacy_permissions_one_entry_turn_on">Kapcsolja be a WM Billentyűzet bejegyzést az Android kisegítő lehetőségek beállításaiban</string>
@@ -10147,7 +10147,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptikus visszajelzés billentyűleütéskor</string>
     <string name="privacy_permissions_vibrate_title">Rezgés</string>
     <string name="privacy_qualcomm_licence_accept">Elfogadás és letöltés</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Az AI NPU-n való futtatásához a billentyűzetnek szüksége van a Qualcomm QNN futtatókörnyezetére a telefonod chipjéhez (kb. %1$s). A billentyűzet ezt a Qualcomm saját csomagjából tölti le a Maven Centralon keresztül, így a Qualcomm ezeket a fájlokat az AI Stack licenc alatt biztosítja neked, nem a WM Keyboard. A licenc kimondja, hogy 18 évesnél idősebbnek kell lenned, és el kell fogadnod a feltételeit.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Az AI NPU-n való futtatásához a billentyűzetnek szüksége van a Qualcomm QNN futtatókörnyezetére a telefonod chipjéhez (kb. %1$s). A billentyűzet ezt a Qualcomm saját csomagjából tölti le a Maven Centralon keresztül, így a Qualcomm ezeket a fájlokat az AI Stack licenc alatt biztosítja neked, nem a Syntax. A licenc kimondja, hogy 18 évesnél idősebbnek kell lenned, és el kell fogadnod a feltételeit.</string>
     <string name="privacy_qualcomm_licence_dialog_title">A Qualcomm licence</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU-futtatókörnyezet</string>
     <string name="privacy_qualcomm_licence_view">Licenc megtekintése</string>
@@ -11572,7 +11572,7 @@
     <string name="send_share_sending">Küldés ide: %1$s</string>
     <string name="send_share_sent">Elküldve ide: %1$s</string>
     <string name="send_share_share">Megosztás</string>
-    <string name="send_share_sheet_info">Hozzáadja a Küldés a WM Keyboarddal lehetőséget más alkalmazások megosztási lapjához, a megosztási célalkalmazások mellett. Ez a beállítás alapértelmezés szerint be van kapcsolva.</string>
+    <string name="send_share_sheet_info">Hozzáadja a Küldés a Syntaxdal lehetőséget más alkalmazások megosztási lapjához, a megosztási célalkalmazások mellett. Ez a beállítás alapértelmezés szerint be van kapcsolva.</string>
     <string name="send_share_sheet_subtitle">Küldés a WM billentyűzettel, azokon az alkalmazásokon kívül, amelyekkel megosztod.</string>
     <string name="send_share_sheet_title">Megjelenítés más alkalmazások megosztási lapjain</string>
     <string name="send_share_title">Küldés WM billentyűzettel</string>
@@ -12552,7 +12552,7 @@
     </plurals>
     <string name="supporters_hero_none">Légy az első, aki hozzájárul</string>
     <string name="supporters_hero_tagline">Ingyenes, hirdetések és fizetős szintek nélkül, az ilyen embereknek köszönhetően.</string>
-    <string name="supporters_intro">A WM Keyboard ingyenes, nincsenek hirdetések és fizetős szintek. Ezek az emberek ennek ellenére támogatták. Csak a megadott név jelenik meg itt. A weboldalon található lista azt is mutatja, ki mennyivel járult hozzá.</string>
+    <string name="supporters_intro">A Syntax ingyenes, nincsenek hirdetések és fizetős szintek. Ezek az emberek ennek ellenére támogatták. Csak a megadott név jelenik meg itt. A weboldalon található lista azt is mutatja, ki mennyivel járult hozzá.</string>
     <string name="supporters_just_now">Épp most</string>
     <string name="supporters_kind_member">Tag</string>
     <string name="supporters_kind_tip">Borravaló</string>
@@ -13167,7 +13167,7 @@
         <item quantity="other">Témák importálása: eddig %d beolvasva</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Egy .clinktheme fájl</string>
-    <string name="theme_import_damaged_error">Ez egy WM Keyboard téma, de a fájl sérült vagy hiányos. Exportálja újra, majd magát a fájlt küldje el, ne a szövegét.</string>
+    <string name="theme_import_damaged_error">Ez egy Syntax téma, de a fájl sérült vagy hiányos. Exportálja újra, majd magát a fájlt küldje el, ne a szövegét.</string>
     <string name="theme_import_done_message">Az alkalmazás importálta a következőt: %1$s.</string>
     <string name="theme_import_file_subtitle">Egy WM Billentyűzet téma vagy több témát tartalmazó ZIP-fájl</string>
     <string name="theme_import_file_title">Témájú fájl</string>
@@ -14265,7 +14265,7 @@
     <string name="toolai_strip_suggest_chars_info">Hány karakter megy a kurzor előtt a modellhez minden kérésnél. A több szöveg révén a modell többel tud dolgozni, és jobb javaslatokat ad. A kevesebb szöveg gyorsabb, és kevesebb kerül elküldésre abból, amit ír.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Hány karaktert küldjön el minden kérés a kurzor előtt</string>
     <string name="toolai_strip_suggest_chars_title">Küldendő szöveg</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Elküldi a képernyőn látható utolsó üzeneteket is, így a javaslatok illeszkednek a beszélgetéshez, az üres üzenetdoboz pedig megkapja a válasz kezdetét. Szükséges hozzá a WM Keyboard AI képernyőolvasó szolgáltatás.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Elküldi a képernyőn látható utolsó üzeneteket is, így a javaslatok illeszkednek a beszélgetéshez, az üres üzenetdoboz pedig megkapja a válasz kezdetét. Szükséges hozzá a Syntax AI képernyőolvasó szolgáltatás.</string>
     <string name="toolai_strip_suggest_chat_title">Használja a csevegést a képernyőn</string>
     <string name="toolai_strip_suggest_composing_delay_title">Várakozás szó közbeni lekérdezés előtt</string>
     <string name="toolai_strip_suggest_composing_info">A billentyűzet közben is kérdezi a modellt, amikor Ön egy szó közepén tart, valamint a kínai vagy japán olvasat átírásához. Ez sokkal több kérést küld, ami egy fizetős szolgáltatónál többe kerül. Az a modell, amely a válaszadás előtt gondolkodik, túl lassú ehhez, így ez kihagyásra kerül.</string>
@@ -14548,7 +14548,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Tartsa meg a teljes 4:3-as képet a keresőben látható rész helyett</string>
     <string name="tooldetail_camera_fullframe_title">A teljes fénykép küldése</string>
     <string name="tooldetail_camera_gallery_info">Ez a beállítás alapértelmezés szerint ki van kapcsolva, mivel az itt készített fényképek általában egyszeri küldésre szólnak, nem megőrzésre. Be: a billentyűzet minden fényképet bemásol a galériába, és el is küldi azt.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Fényképek megtartása a Képek/WM Keyboard mappában is</string>
+    <string name="tooldetail_camera_gallery_subtitle">Fényképek megtartása a Képek/Syntax mappában is</string>
     <string name="tooldetail_camera_gallery_title">Mentés a galériába</string>
     <string name="tooldetail_camera_haptics_title">Haptikus visszajelzés</string>
     <string name="tooldetail_camera_info">A billentyűzet a fényképeket a keresőben látható részre vágja, elmenti az alkalmazás privát tárhelyére, és elküldi a csevegésbe. Semmi sem kerül a galériába, és a kamera csak akkor fut, amíg az eszköz nyitva van. Kapcsold be a „Teljes fénykép küldése” opciót, ha a teljes 4:3-as képet szeretnéd, nem csak a keresőben látható részt.</string>
@@ -14730,8 +14730,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Ez megnyitja a billentyűzet saját dokumentumszkennerét. Megkeresi az oldalt a kameraképben vagy egy fotón, lehetővé teszi a sarkok mozgatását, kiegyenesíti, és megtisztíthatja fehér papírra színesben, szürkeárnyalatosban vagy fekete-fehérben. A beolvasott oldalak képként érkeznek vissza. A billentyűzet úgy helyezi be őket a csevegésbe, mint egy kamerával készült fotót, amikor újra megnyílik. Minden az eszközön fut, Google Play-szolgáltatások nélkül.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Beolvasás a billentyűzet saját lapolvasójával a Google helyett</string>
     <string name="tooldetail_doc_scan_builtin_title">A beépített szkenner használata</string>
-    <string name="tooldetail_doc_scan_gallery_info">Minden beolvasott oldalt elment a Képek/WM Keyboard mappába is, így a küldés után is megmarad egy példány. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">A beolvasott oldalak mentése a Képek/WM Keyboard mappába is</string>
+    <string name="tooldetail_doc_scan_gallery_info">Minden beolvasott oldalt elment a Képek/Syntax mappába is, így a küldés után is megmarad egy példány. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">A beolvasott oldalak mentése a Képek/Syntax mappába is</string>
     <string name="tooldetail_doc_scan_gallery_title">Mentés a galériába</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">A beépített szkenner a billentyűk helyén nyílik meg, akárcsak a szövegszkenner, és az alkalmazás látható marad felette. Ennek kikapcsolásakor a szkenner teljes képernyőn nyílik meg. Ez a beállítás alapértelmezés szerint be van kapcsolva.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">A beépített szkenner a billentyűk helyén nyílik meg, mint a szövegszkenner. Ki: teljes képernyő</string>
@@ -14818,7 +14818,7 @@
     <string name="tooldetail_grammar_giella_installed">%1$s verzió, %2$s. Először akkor ellenőriz, amikor a billentyűzet ezen a nyelven van.</string>
     <string name="tooldetail_grammar_giella_module_info">A GiellaLT nyelvhelyesség-ellenőrző a billentyűzet kiegészítő része. Az elsőként letöltött nyelvhelyesség-ellenőrzővel együtt töltődik le.</string>
     <string name="tooldetail_grammar_giella_size">%1$s letöltés, %2$s</string>
-    <string name="tooldetail_grammar_info">A nyelvtani ellenőrzés az eszközödön fut a Harper motorral, ugyanazzal, amely a harper-ls mögött áll. Offline működik, és semmit sem tölt fel abból, amit gépelsz. Nyisd meg az eszközt írás közben, hogy egyetlen gombnyomással javíthasd a hibákat. A panelen lévő nyelvjárás-chip szintén megváltoztatja a nyelvjárást.\n\n      A Harper az Android rendszer helyesírás-ellenőrzőjeként is működhet. Az aláhúzások és a javítási menük más alkalmazásokban is ebből származnak majd. A fenti gomb megnyitja a rendszer Helyesírás-ellenőrző képernyőjét. Válaszd ki ott a WM Keyboardot. Követi a fent kiválasztott nyelvjárást. Ha az eszközöd elrejti ezt a képernyőt, a gomb helyette a beviteli mód beállításait nyitja meg.</string>
+    <string name="tooldetail_grammar_info">A nyelvtani ellenőrzés az eszközödön fut a Harper motorral, ugyanazzal, amely a harper-ls mögött áll. Offline működik, és semmit sem tölt fel abból, amit gépelsz. Nyisd meg az eszközt írás közben, hogy egyetlen gombnyomással javíthasd a hibákat. A panelen lévő nyelvjárás-chip szintén megváltoztatja a nyelvjárást.\n\n      A Harper az Android rendszer helyesírás-ellenőrzőjeként is működhet. Az aláhúzások és a javítási menük más alkalmazásokban is ebből származnak majd. A fenti gomb megnyitja a rendszer Helyesírás-ellenőrző képernyőjét. Válaszd ki ott a Syntaxot. Követi a fent kiválasztott nyelvjárást. Ha az eszközöd elrejti ezt a képernyőt, a gomb helyette a beviteli mód beállításait nyitja meg.</string>
     <string name="tooldetail_grammar_no_suggestions_info">A helyesírási hibák alá vannak húzva, és az egyikre koppintva nem jelenik meg felugró ablak a javításokkal. Ezt akkor használja, ha csak látni szeretné a hibákat, és saját maga szeretné kijavítani azokat. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Helyesírási hibák megjelölése javítási javaslatok nélkül</string>
     <string name="tooldetail_grammar_no_suggestions_title">Csak aláhúzás, javítási előugró ablak nélkül</string>
@@ -15028,7 +15028,7 @@
     <string name="tooldetail_launcher_route_untested">nincs ellenőrizve</string>
     <string name="tooldetail_launcher_route_vivo">vivo kis ablak</string>
     <string name="tooldetail_launcher_route_xiaomi">Xiaomi kis ablak</string>
-    <string name="tooldetail_launcher_shizuku_allow">Fut. Koppintson a WM Keyboard engedélyezéséhez</string>
+    <string name="tooldetail_launcher_shizuku_allow">Fut. Koppintson a Syntax engedélyezéséhez</string>
     <string name="tooldetail_launcher_shizuku_denied">A Shizuku utasítást kapott, hogy ne kérdezze meg újra. Engedélyezze a WM Billentyűzetet a Shizuku alkalmazáslistájában.</string>
     <string name="tooldetail_launcher_shizuku_get">Lehetővé teszi az alkalmazások számára, hogy lebegő vagy osztott módban nyíljanak meg olyan telefonokon, amelyek ezt elutasítják. Koppintson a Shizuku beszerzéséhez</string>
     <string name="tooldetail_launcher_shizuku_on">Engedélyezve. A lebegő ablakok és a osztott képernyő ott is tudja használni, ahol semmi más nem működik</string>
@@ -15128,7 +15128,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Mely alkalmazások számítanak zenének. %1$d kiválasztva</string>
     <string name="tooldetail_mediactl_apps_title">Zenelejátszók</string>
     <string name="tooldetail_mediactl_group">Médiaszabályozás</string>
-    <string name="tooldetail_mediactl_info">Az Android csak értesítésfigyelőn keresztül teszi lehetővé, hogy egy alkalmazás olvassa más alkalmazások lejátszását. A WM Keyboard által regisztrált figyelő egyáltalán nem olvas értesítéseket. Azért létezik, hogy a médiaeszköz megtalálhassa az általa vezérelt munkamenetet.</string>
+    <string name="tooldetail_mediactl_info">Az Android csak értesítésfigyelőn keresztül teszi lehetővé, hogy egy alkalmazás olvassa más alkalmazások lejátszását. A Syntax által regisztrált figyelő egyáltalán nem olvas értesítéseket. Azért létezik, hogy a médiaeszköz megtalálhassa az általa vezérelt munkamenetet.</string>
     <string name="tooldetail_mediactl_pin_info">A rögzítés ideiglenes. Az eszköztár végére kerül, sosem mozgatja az Ön által rögzített eszközöket, és eltűnik, amikor a lejátszó is. Ha már rögzítette a médiaeszközt, semmi sem változik.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Helyezze a médiaeszközt önállóan az eszköztárra, miközben egy zenelejátszó alkalmazás fut</string>
     <string name="tooldetail_mediactl_pin_title">Rögzítés zenelejátszás közben</string>
@@ -15448,8 +15448,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">A sérült kód kb. 7%-át javítja. A legtöbb szöveget tartalmazza</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Körülbelül 15%-ot javít. Jó képernyőn megjelenő kódhoz</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Körülbelül 25%-os javítás. Jó nyomtatott kódokhoz</string>
-    <string name="tooldetail_qr_gen_gallery_info">Ezenkívül minden általatok készített kódot elment a Pictures/WM Keyboard mappába. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">A generált kódokat a Képek/WM Keyboard mappában is tárolja</string>
+    <string name="tooldetail_qr_gen_gallery_info">Ezenkívül minden általatok készített kódot elment a Pictures/Syntax mappába. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">A generált kódokat a Képek/Syntax mappában is tárolja</string>
     <string name="tooldetail_qr_gen_gallery_title">Mentés a galériába</string>
     <string name="tooldetail_qr_gen_send_image_desc">Mindig egy egyszerű kép, amelyet minden alkalmazás elfogad</string>
     <string name="tooldetail_qr_gen_send_info">Egyes csevegőalkalmazások buborék nélkül, sima képként jelenítik meg a bejövő képeket. Ez matricának tűnhet, még akkor is, ha képként küldték. A matricamód a WhatsApp matrica típusát kínálja fel, ahol az alkalmazás támogatja azt.</string>
@@ -15672,8 +15672,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">A lista nem tölthető be. Írja be a kiszolgáló címét a Beállítások alatt.</string>
     <string name="tooldetail_speed_run_group">A futtatás</string>
     <string name="tooldetail_speed_run_info">Egy futtatás tízszer pingeli meg a szervert, majd az itt beállított ideig letölt, utána pedig ugyanannyi ideig feltölt. A fő számok figyelmen kívül hagyják az egyes átvitelek első ötödét, ahol a kapcsolatok még csak épülnek.</string>
-    <string name="tooldetail_speed_save_gallery_info">Az elküldött kártyák másolata a Képek/WM Keyboard mappába mentődik. A panelen található Mentés gomb akkor is elmenti a kártyát, ha ez be van kapcsolva, akkor is, ha nincs. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Minden elküldött kártya másolata a Pictures/WM Keyboard mappába kerül. A panel Mentés gombja akkor is elment egyet, ha ez ki van kapcsolva.</string>
+    <string name="tooldetail_speed_save_gallery_info">Az elküldött kártyák másolata a Képek/Syntax mappába mentődik. A panelen található Mentés gomb akkor is elmenti a kártyát, ha ez be van kapcsolva, akkor is, ha nincs. Ez a beállítás alapértelmezés szerint ki van kapcsolva.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Minden elküldött kártya másolata a Pictures/Syntax mappába kerül. A panel Mentés gombja akkor is elment egyet, ha ez ki van kapcsolva.</string>
     <string name="tooldetail_speed_save_gallery_title">Elküldött kártyák mentése a galériába</string>
     <string name="tooldetail_speed_send_mode_image">Kép</string>
     <string name="tooldetail_speed_send_mode_info">Hogyan történik a Matrica méretű kártya küldése. A matrica nagy méretben, áttetsző háttérrel jelenik meg azokat a matricákat kezelő alkalmazásokban. A kép minden alkalmazásban működik. A többi méretű kártya mindig képként kerül elküldésre.</string>
@@ -15826,7 +15826,7 @@
     <string name="tooldetail_todo_sync_done">Szinkronizálva. %1$d beérkező, %2$d kimenő, %3$d eltávolítva.</string>
     <string name="tooldetail_todo_sync_failed">A szinkronizálás sikertelen: %1$s</string>
     <string name="tooldetail_todo_sync_group">Feladatkezelő alkalmazás szinkronizálása</string>
-    <string name="tooldetail_todo_sync_info">A WM Keyboard a telefonon lévő feladatkezelő alkalmazáson keresztül olvassa és írja a listát. Maga soha nem csatlakozik a szerverhez; ezt a DAVx5 végzi, a saját ütemezése szerint.\n\n      Az itt hozzáadott feladatok megjelennek a feladatkezelő alkalmazásban, és az ott hozzáadott feladatok megjelennek itt. A pipák, szerkesztések és törlések mindkét irányban érvényesülnek. A lépések lépések maradnak. A teendőlistának nincsenek emlékeztetői, így a feladatkezelő alkalmazásban beállított emlékeztető ott is marad.\n\n      A jtx Board nem támogatott. A szolgáltatója csak a szinkronizációs adapterekre válaszol, és az így írt változtatás soha nem éri el a szervert.</string>
+    <string name="tooldetail_todo_sync_info">A Syntax a telefonon lévő feladatkezelő alkalmazáson keresztül olvassa és írja a listát. Maga soha nem csatlakozik a szerverhez; ezt a DAVx5 végzi, a saját ütemezése szerint.\n\n      Az itt hozzáadott feladatok megjelennek a feladatkezelő alkalmazásban, és az ott hozzáadott feladatok megjelennek itt. A pipák, szerkesztések és törlések mindkét irányban érvényesülnek. A lépések lépések maradnak. A teendőlistának nincsenek emlékeztetői, így a feladatkezelő alkalmazásban beállított emlékeztető ott is marad.\n\n      A jtx Board nem támogatott. A szolgáltatója csak a szinkronizációs adapterekre válaszol, és az így írt változtatás soha nem éri el a szervert.</string>
     <string name="tooldetail_todo_sync_last">Utolsó szinkronizálás: %1$s</string>
     <string name="tooldetail_todo_sync_never">Még nincs szinkronizálva</string>
     <string name="tooldetail_todo_sync_no_list">A feladatlista eltűnt. Válasszon egy másikat.</string>
@@ -17748,8 +17748,8 @@
     <string name="update_action_later">Nem most</string>
     <string name="update_action_notes">Újdonságok</string>
     <string name="update_action_update">Frissítés most</string>
-    <string name="update_card_available_body">A WM Keyboard újabb verziója elérhető itt: %1$s. Te döntöd el, mikor töltöd le és mikor telepíted.</string>
-    <string name="update_card_available_body_versioned">A WM Keyboard %1$s verziója %2$s. Ön döntheti el, mikor tölti le és mikor telepíti.</string>
+    <string name="update_card_available_body">A Syntax újabb verziója elérhető itt: %1$s. Te döntöd el, mikor töltöd le és mikor telepíted.</string>
+    <string name="update_card_available_body_versioned">A Syntax %1$s verziója %2$s. Ön döntheti el, mikor tölti le és mikor telepíti.</string>
     <string name="update_card_available_title">Frissítés elérhető</string>
     <string name="update_card_downloading_title">Frissítés letöltése</string>
     <string name="update_card_installing_body">Az alkalmazás hamarosan újraindul.</string>
@@ -17953,7 +17953,7 @@
     <string name="vocab_pack_translations_collapse_desc">Fordítási nyelvek elrejtése</string>
     <string name="vocab_pack_translations_expand_desc">Fordítási nyelvek megjelenítése</string>
     <string name="vocab_pack_translations_summary">Fordítások · %1$d / %2$d nyelv</string>
-    <string name="vocab_packs_available_info">Szójegyzékek a WM Keyboard adattárból, definíciókkal, kiejtésekkel és példákkal a Wiktionary-ből és a WordNet-ből.</string>
+    <string name="vocab_packs_available_info">Szójegyzékek a Syntax adattárból, definíciókkal, kiejtésekkel és példákkal a Wiktionary-ből és a WordNet-ből.</string>
     <string name="vocab_packs_available_title">Letölthető</string>
     <string name="vocab_packs_import_subtitle">Egy .wmvocab.json fájl, ahogy az alkalmazás exportálja a listát</string>
     <string name="vocab_packs_import_title">Csomagfájl importálása</string>
@@ -18160,7 +18160,7 @@
     <string name="voice_input_error_no_engine">Nincs elérhető hangmotor ehhez a nyelvhez. Töltsön le egy modellt, vagy állítson be egy szervert a Hangalapú gépelés menüpontban.</string>
     <string name="voice_input_error_no_speech">Nem hallatszott semmi</string>
     <string name="voice_input_error_other">Nem sikerült kitalálni a szavakat</string>
-    <string name="voice_input_error_permission">A WM Keyboard számára szükséges a mikrofon használati engedélye</string>
+    <string name="voice_input_error_permission">A Syntax számára szükséges a mikrofon használati engedélye</string>
     <string name="voice_input_label">WM billentyűzet hangbevitele</string>
     <string name="voice_input_listening">Figyelés…</string>
     <string name="voice_input_mic">Mikrofon. Koppintson a befejezshez</string>

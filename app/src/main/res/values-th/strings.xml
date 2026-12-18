@@ -23,7 +23,7 @@
     <string name="about_app_language_system">ค่าเริ่มต้นของระบบ (%1$s)</string>
     <string name="about_app_language_title">ภาษาของแอป</string>
     <string name="about_app_title">แอป</string>
-    <string name="about_bug_report_email_subject">รายงานข้อผิดพลาดของ WM Keyboard</string>
+    <string name="about_bug_report_email_subject">รายงานข้อผิดพลาดของ Syntax</string>
     <string name="about_bundled_addis_scribe_used">โมเดลออฟไลน์ของเชอร์ปา (Sherpa) สำหรับภาษาอัมฮาริก ทีกรินยา อาฟานโอโรโม และสวาฮิลี ดาวน์โหลดได้ตามคำขอ</string>
     <string name="about_bundled_aiowebostv_used">การลงทะเบียนทีวี LG จะแสดงขึ้นเมื่อรีโมททีวีจับคู่กับทีวีดังกล่าว</string>
     <string name="about_bundled_androidx_used">ชุดเครื่องมือส่วนติดต่อผู้ใช้, การนำทาง, DataStore, CameraX และการป้อนอัตโนมัติ</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">อ่านรหัส QR และบาร์โค้ดบนอุปกรณ์โดยไม่ต้องใช้บริการของ Google (ไลบรารีเนทีฟ)</string>
     <string name="about_community_body">กลุ่ม Telegram เป็นสถานที่ที่เร็วที่สุดในการถามคำถาม ดูสิ่งที่คนอื่นสร้างขึ้น และรับทราบข้อมูลเกี่ยวกับการเปิดตัวก่อนใคร ข้อผิดพลาดยังคงส่งไปที่ GitHub ซึ่งสามารถติดตามเพื่อแก้ไขได้ แตะค้างที่บัญชีเพื่อคัดลอกลิงก์</string>
     <string name="about_community_title">ชุมชน</string>
-    <string name="about_data_packs_body">แอปจะดาวน์โหลดชุดข้อมูลจากที่เก็บข้อมูล WM Keyboard เมื่อคุณต้องการ แต่ละชุดข้อมูลจะคงใบอนุญาตของแหล่งที่มาไว้ ไม่ว่าคุณจะติดตั้งหรือไม่ก็ตาม</string>
+    <string name="about_data_packs_body">แอปจะดาวน์โหลดชุดข้อมูลจากที่เก็บข้อมูล Syntax เมื่อคุณต้องการ แต่ละชุดข้อมูลจะคงใบอนุญาตของแหล่งที่มาไว้ ไม่ว่าคุณจะติดตั้งหรือไม่ก็ตาม</string>
     <string name="about_data_title">ข้อมูลและการวินิจฉัย</string>
     <string name="about_debug_info_subtitle">สิ่งที่ฟิลด์ด้านหน้าขอจากคีย์บอร์ด เพื่อวางลงในรายงานข้อผิดพลาด</string>
     <string name="about_debug_info_title">ข้อมูลการดีบัก</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">การแจ้งปัญหาเป็นทางเลือกแรกที่ดีกว่า เพราะผู้อื่นอาจประสบปัญหาเดียวกัน การส่งอีเมลก็เป็นทางเลือกที่ดีหากรายงานของคุณเป็นเรื่องส่วนตัว ในทั้งสองกรณี โปรดส่งข้อความวินิจฉัยที่อยู่ด้านบนไปพร้อมกับรายงานของคุณ ซึ่งจะระบุว่านี่คือบิลด์และอุปกรณ์ใด และไม่มีข้อความที่คุณพิมพ์ไว้</string>
     <string name="about_feedback_title">คำติชม</string>
     <string name="about_follow_subtitle">เคล็ดลับ ฟีเจอร์ใหม่ และวิดีโอสั้น</string>
-    <string name="about_follow_title">ติดตาม WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard เป็นซอฟต์แวร์เสรี คุณสามารถใช้งาน แก้ไข และแจกจ่ายให้ผู้อื่นได้ โดยต้องคงประกาศลิขสิทธิ์และข้อความใบอนุญาตไว้ด้วย</string>
+    <string name="about_follow_title">ติดตาม Syntax</string>
+    <string name="about_free_software_body">Syntax เป็นซอฟต์แวร์เสรี คุณสามารถใช้งาน แก้ไข และแจกจ่ายให้ผู้อื่นได้ โดยต้องคงประกาศลิขสิทธิ์และข้อความใบอนุญาตไว้ด้วย</string>
     <string name="about_launcher_name_info">การดำเนินการนี้จะเปลี่ยนเฉพาะชื่อใต้ไอคอนในลิ้นชักแอปและบนหน้าจอหลักของคุณเท่านั้น ในส่วนอื่นๆ เช่น การตั้งค่าแอป Android รายการแป้นพิมพ์ และร้านค้าแอป แอปจะยังคงใช้ชื่อเต็มตามเดิม หากคุณเปิดแอปจากไอคอน หน้าจอนี้จะเปิดขึ้นอีกครั้งเมื่อคุณเปลี่ยนชื่อ ตัวเรียกใช้งานของคุณอาจใช้เวลาสักครู่ในการแสดงชื่อใหม่ หากไอคอนหายไปจากหน้าจอหลัก ให้เพิ่มใหม่อีกครั้งจากลิ้นชักแอป</string>
-    <string name="about_launcher_name_subtitle">แสดง \"WMK\" ใต้ไอคอนแอป แทนที่จะเป็น \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">แสดง \"WMK\" ใต้ไอคอนแอป แทนที่จะเป็น \"Syntax\"</string>
     <string name="about_launcher_name_title">ชื่อแอปแบบย่อ</string>
     <string name="about_launcher_shown_info">ปิดการตั้งค่านี้เพื่อนำไอคอนออก แป้นพิมพ์จะยังคงทำงานได้ตามปกติ และคุณยังสามารถเข้าถึงการตั้งค่าเหล่านี้ได้ง่ายๆ ผ่านปุ่มการตั้งค่าบนแป้นพิมพ์ รายการแป้นพิมพ์ในการตั้งค่าแป้นพิมพ์ของ Android หรือลิงก์การตั้งค่า ทางลัดจากการกดค้างที่ไอคอนก็จะถูกนำออกไปด้วย ใน Android 10 ขึ้นไป Android อาจแสดงไอคอนที่เปิดหน้าข้อมูลแอปแทน เนื่องจากระบบจะทำเช่นนี้กับทุกแอปที่ติดตั้งโดยไม่มีไอคอนของตัวเอง มีเพียงแอปที่มาพร้อมกับโทรศัพท์เท่านั้นที่จะไม่ได้รับผลกระทบ หากต้องการปิดการแสดงผลสำหรับทุกแอป ให้รันคำสั่ง adb shell settings put global show_hidden_icon_apps_enabled 0 จากคอมพิวเตอร์</string>
     <string name="about_launcher_shown_subtitle">ไอคอนแอปในลิ้นชักแอปและบนหน้าจอหลักของคุณ</string>
@@ -259,12 +259,12 @@
     <string name="about_setting_links_subtitle">คัดลอกลิงก์เว็บที่เปิดการตั้งค่ารายการเดียว</string>
     <string name="about_setting_links_title">ลิงก์การตั้งค่า</string>
     <string name="about_settings_app_title">แอปการตั้งค่า</string>
-    <string name="about_share_blurb">ลองใช้ WM Keyboard แอปคีย์บอร์ดที่ดีมาก!</string>
-    <string name="about_share_chooser_title">แชร์ WM Keyboard</string>
+    <string name="about_share_blurb">ลองใช้ Syntax แอปคีย์บอร์ดที่ดีมาก!</string>
+    <string name="about_share_chooser_title">แชร์ Syntax</string>
     <string name="about_share_fdroid_link">แชร์ลิงก์ F-Droid</string>
     <string name="about_share_github_link">แชร์ลิงก์ GitHub</string>
     <string name="about_share_play_link">แชร์ลิงก์ Play Store</string>
-    <string name="about_social_cd">WM Keyboard บน %1$s, %2$s</string>
+    <string name="about_social_cd">Syntax บน %1$s, %2$s</string>
     <string name="about_source_title">ซอร์สโค้ด</string>
     <string name="about_storage_subtitle">ดูว่าแอปเก็บอะไรไว้ในอุปกรณ์ของคุณ และลบออกได้</string>
     <string name="about_storage_title">พื้นที่เก็บข้อมูล</string>
@@ -389,7 +389,7 @@
         <item quantity="one">ภาษา</item>
         <item quantity="other">ภาษา</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">ส่วนเสริมนี้ต้องการ WM Keyboard เวอร์ชันใหม่กว่า</string>
+    <string name="addon_detail_needs_newer_app">ส่วนเสริมนี้ต้องการ Syntax เวอร์ชันใหม่กว่า</string>
     <string name="addon_detail_not_found">แอปไม่พบส่วนเสริมนั้น คลังข้อมูลอาจมีการเปลี่ยนแปลง</string>
     <string name="addon_detail_offline_body">หน้าจอนี้แสดงข้อมูลที่แอปบันทึกไว้ตอนติดตั้ง ขณะนี้แอปไม่สามารถอ่านที่เก็บข้อมูลได้ จึงไม่สามารถตรวจสอบการอัปเดตได้</string>
     <string name="addon_detail_plugins_off_body">ปลั๊กอินถูกปิดอยู่ ให้เปิด \"อนุญาตปลั๊กอิน\" ในส่วน เครื่องมือ › ปลั๊กอิน จากนั้นจึงติดตั้งส่วนเสริมนี้\n      เครื่องมือปลั๊กอินบนแถบเครื่องมือเป็นการตั้งค่าที่แยกต่างหาก ซึ่งควบคุมเฉพาะตำแหน่งที่แผงควบคุมจะเปิดขึ้นเท่านั้น</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">โยกเยี่น</string>
     <string name="animations_zoom_label">ซูม</string>
     <string name="animations_zoom_pop_label">ซูมป๊อป</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">เลือกเครื่องมือ จากนั้นยืนยันตำแหน่งที่ตัวเปิดแอปจะวางเครื่องมือ</string>
     <string name="app_shortcuts_home_add_title">เพิ่มเครื่องมือไปยังหน้าจอหลัก</string>
     <string name="app_shortcuts_home_group">หน้าจอหลัก</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">ทางลัด %1$s · แตะเพื่อแก้ไขใน Android</string>
     <string name="backup_android_shortcuts_off">แป้นพิมพ์จะไม่แสดงสิ่งเหล่านี้ในขณะที่ปิดใช้งาน \"ขยายทางลัดพจนานุกรม Android\" อยู่</string>
     <string name="backup_android_shortcuts_title">ในพจนานุกรมส่วนตัวของ Android</string>
-    <string name="backup_android_unavailable_body">Android จะแชร์พจนานุกรมส่วนตัวกับแป้นพิมพ์ที่ใช้งานอยู่เท่านั้น โปรดตั้งค่าให้ WM Keyboard เป็นแป้นพิมพ์ปัจจุบันของคุณ แล้วลองใหม่อีกครั้ง</string>
+    <string name="backup_android_unavailable_body">Android จะแชร์พจนานุกรมส่วนตัวกับแป้นพิมพ์ที่ใช้งานอยู่เท่านั้น โปรดตั้งค่าให้ Syntax เป็นแป้นพิมพ์ปัจจุบันของคุณ แล้วลองใหม่อีกครั้ง</string>
     <string name="backup_android_unavailable_title">พจนานุกรมของ Android ไม่พร้อมใช้งาน</string>
     <string name="backup_auto_charging_info">นี่คือสิ่งที่แอปทำมาโดยตลอด ปิดใช้งานหากคุณไม่ค่อยได้ชาร์จอุปกรณ์นานพอ เพราะการสำรองข้อมูลที่ไม่เคยพบที่ชาร์จจะไม่ทำงาน และไม่มีการแจ้งเตือนว่าการสำรองข้อมูลล้มเหลว งานนี้ใช้เวลาคัดลอกเพียงไม่กี่วินาที จึงใช้พลังงานแบตเตอรี่น้อยมาก</string>
     <string name="backup_auto_charging_subtitle">รอจนกว่าอุปกรณ์ของคุณจะเสียบปลั๊ก</string>
@@ -1059,13 +1059,13 @@
     <string name="backup_auto_dest_imap_desc">โฟลเดอร์ในบัญชีอีเมลของคุณ จำเป็นต้องใช้เซิร์ฟเวอร์ IMAP และรหัสผ่าน</string>
     <string name="backup_auto_dest_mega_desc">โฟลเดอร์ใน MEGA ของคุณ เข้ารหัสบนโทรศัพท์เครื่องนี้ ลงชื่อเข้าใช้ด้วยอีเมลและรหัสผ่านของคุณ</string>
     <string name="backup_auto_dest_nearby">อุปกรณ์ใกล้เคียง</string>
-    <string name="backup_auto_dest_nearby_desc">คอมพิวเตอร์ที่ใช้ WM Keyboard ผ่าน KDE Connect บนเครือข่ายเดียวกัน สร้างขึ้นเมื่อคุณจับคู่</string>
+    <string name="backup_auto_dest_nearby_desc">คอมพิวเตอร์ที่ใช้ Syntax ผ่าน KDE Connect บนเครือข่ายเดียวกัน สร้างขึ้นเมื่อคุณจับคู่</string>
     <string name="backup_auto_dest_nfs_desc">โฟลเดอร์ในเอ็กซ์พอร์ต NFS บนเครือข่ายของคุณ จำเป็นต้องใช้เซิร์ฟเวอร์และเส้นทางเอ็กซ์พอร์ต</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">บัญชี Microsoft ของคุณ ในโฟลเดอร์แอป</string>
     <string name="backup_auto_dest_pcloud_desc">โฟลเดอร์ใน pCloud ของคุณ ลงชื่อเข้าใช้ด้วยอีเมลและรหัสผ่านของคุณ</string>
     <string name="backup_auto_dest_profile">โปรไฟล์อื่น</string>
-    <string name="backup_auto_dest_profile_desc">WM Keyboard ในพื้นที่ส่วนตัวหรือโปรไฟล์งานของคุณบนโทรศัพท์เครื่องนี้ สำหรับการซิงค์เท่านั้น</string>
+    <string name="backup_auto_dest_profile_desc">Syntax ในพื้นที่ส่วนตัวหรือโปรไฟล์งานของคุณบนโทรศัพท์เครื่องนี้ สำหรับการซิงค์เท่านั้น</string>
     <string name="backup_auto_dest_proton_desc">โฟลเดอร์ใน Proton Drive ของคุณ ซึ่งเข้ารหัสไว้บนโทรศัพท์นี้ ลงชื่อเข้าใช้ด้วยบัญชี Proton ของคุณ</string>
     <string name="backup_auto_dest_qnap_desc">โฟลเดอร์ที่ใช้ร่วมกันบน QNAP NAS ของคุณ ต้องระบุที่อยู่และบัญชี QTS ของคุณ</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1550,7 +1550,7 @@
     <string name="backup_location_testing">กำลังทดสอบ...</string>
     <string name="backup_location_type_subtitle">ต้องการให้สำรองข้อมูลไว้ที่ไหน?</string>
     <string name="backup_location_type_title">เพิ่มตำแหน่งที่ตั้ง</string>
-    <string name="backup_locations_info">การสำรองข้อมูลอัตโนมัติแต่ละครั้งจะไปยังตำแหน่งที่คุณเลือกไว้ในการสำรองข้อมูลอัตโนมัติ การซิงค์จะใช้ตำแหน่งที่คุณเลือกไว้ในอุปกรณ์ซิงค์ ข้อมูลจะไม่ถูกส่งไปยังเซิร์ฟเวอร์ของ WM Keyboard</string>
+    <string name="backup_locations_info">การสำรองข้อมูลอัตโนมัติแต่ละครั้งจะไปยังตำแหน่งที่คุณเลือกไว้ในการสำรองข้อมูลอัตโนมัติ การซิงค์จะใช้ตำแหน่งที่คุณเลือกไว้ในอุปกรณ์ซิงค์ ข้อมูลจะไม่ถูกส่งไปยังเซิร์ฟเวอร์ของ Syntax</string>
     <string name="backup_locations_title">ตำแหน่งที่ตั้ง</string>
     <string name="backup_mega_info">MEGA จะเข้ารหัสทุกไฟล์บนโทรศัพท์เครื่องนี้ก่อนอัปโหลด เช่นเดียวกับแอป MEGA แอปจะเก็บเซสชันการเข้าสู่ระบบไว้ ไม่ใช่รหัสผ่านของคุณ หากต้องการสิ้นสุด ให้ปิดเซสชันในการตั้งค่าความปลอดภัยของ MEGA</string>
     <string name="backup_move_word_desc">ย้าย %1$s ไปยังภาษา</string>
@@ -1574,8 +1574,8 @@
     <string name="backup_nas_own_cert_info">กล่อง NAS ส่วนใหญ่ในเครือข่ายบ้านจะสร้างใบรับรองความปลอดภัยของตนเอง ซึ่งไม่มีหน่วยงานใดลงนาม เมื่อเปิดใช้งานนี้ แอปจะยอมรับใบรับรองนั้น จดจำใบรับรองจากการเชื่อมต่อครั้งแรก และปฏิเสธใบรับรองอื่นในภายหลัง ปิดใช้งานนี้สำหรับเซิร์ฟเวอร์ที่มีใบรับรองที่ลงนามแล้ว</string>
     <string name="backup_nas_own_cert_subtitle">อุปกรณ์ NAS ส่วนใหญ่ในเครือข่ายภายในบ้านใช้ใบรับรองที่สร้างขึ้นเอง แอปจะจดจำใบรับรองของการเชื่อมต่อแรกและจะปฏิเสธใบรับรองอื่นในภายหลัง</string>
     <string name="backup_nas_own_cert_title">ยอมรับใบรับรองของ NAS</string>
-    <string name="backup_nas_path_hint_qnap">จากส่วนบนของ NAS โดยเริ่มจากโฟลเดอร์ที่แชร์ เช่น /Public/WM Keyboard แอปจะสร้างโฟลเดอร์ที่อยู่ใต้โฟลเดอร์ที่แชร์นี้</string>
-    <string name="backup_nas_path_hint_synology">จากด้านบนสุดของ NAS /home/Drive คือ Synology Drive ของคุณ ดังนั้น /home/Drive/WM Keyboard จะเก็บข้อมูลสำรองไว้ที่นั่น แอปจะสร้างโฟลเดอร์ล่าสุดหากไม่มีอยู่</string>
+    <string name="backup_nas_path_hint_qnap">จากส่วนบนของ NAS โดยเริ่มจากโฟลเดอร์ที่แชร์ เช่น /Public/Syntax แอปจะสร้างโฟลเดอร์ที่อยู่ใต้โฟลเดอร์ที่แชร์นี้</string>
+    <string name="backup_nas_path_hint_synology">จากด้านบนสุดของ NAS /home/Drive คือ Synology Drive ของคุณ ดังนั้น /home/Drive/Syntax จะเก็บข้อมูลสำรองไว้ที่นั่น แอปจะสร้างโฟลเดอร์ล่าสุดหากไม่มีอยู่</string>
     <string name="backup_nas_server_hint_qnap">ตัวอย่างเช่น nas.local หรือ 192.168.1.20 แอปจะใช้ HTTPS บนพอร์ต 443 หากคุณไม่ได้พิมพ์พอร์ต ลิงก์ myQNAPcloud ใช้ไม่ได้</string>
     <string name="backup_nas_server_hint_synology">ตัวอย่างเช่น nas.local หรือ 192.168.1.20:5001 แอปจะใช้ HTTPS บนพอร์ต 5001 หากคุณไม่ได้พิมพ์ระบุพอร์ต ที่อยู่ QuickConnect จะใช้งานไม่ได้</string>
     <string name="backup_nas_server_label">ที่อยู่</string>
@@ -1592,8 +1592,8 @@
     <string name="backup_nfs_port_label">พอร์ต NFS</string>
     <string name="backup_nfs_ports_hint">0 คือการถามเซิร์ฟเวอร์ เปลี่ยนค่านี้เฉพาะเมื่อเซิร์ฟเวอร์ไม่มีตัวแมปพอร์ต</string>
     <string name="backup_nfs_uid_label">รหัสผู้ใช้ (UID)</string>
-    <string name="backup_not_a_backup">ไฟล์นั้นไม่ใช่ข้อมูลสำรองของ WM Keyboard</string>
-    <string name="backup_not_a_settings_backup">ไฟล์นั้นไม่ใช่ไฟล์สำรองการตั้งค่าของ WM Keyboard</string>
+    <string name="backup_not_a_backup">ไฟล์นั้นไม่ใช่ข้อมูลสำรองของ Syntax</string>
+    <string name="backup_not_a_settings_backup">ไฟล์นั้นไม่ใช่ไฟล์สำรองการตั้งค่าของ Syntax</string>
     <string name="backup_pause_day">1 วัน</string>
     <string name="backup_pause_dialog_title">หยุดพักนานแค่ไหน?</string>
     <string name="backup_pause_hour">1 ชั่วโมง</string>
@@ -1618,7 +1618,7 @@
     </plurals>
     <string name="backup_pick_words_title">ลบคำ</string>
     <string name="backup_pick_words_unlisted">เฉพาะคำที่ไม่มีในรายการ</string>
-    <string name="backup_profile_clips_subtitle">ข้อความทุกข้อความที่คุณคัดลอกที่นี่จะเข้าไปยังคลิปบอร์ดของ WM Keyboard ในโปรไฟล์อื่นทันที ตราบเท่าที่ทั้งสองโปรไฟล์เชื่อมโยงกันอยู่ รหัสผ่านและคลิปที่ซ่อนอื่นๆ จะไม่ถูกส่งไป หากไม่มีการตั้งค่านี้ คลิปจะถูกซิงก์ในรอบถัดไปเมื่อทำเครื่องหมายที่คลิปบอร์ดภายใต้หัวข้อสิ่งที่จะซิงก์</string>
+    <string name="backup_profile_clips_subtitle">ข้อความทุกข้อความที่คุณคัดลอกที่นี่จะเข้าไปยังคลิปบอร์ดของ Syntax ในโปรไฟล์อื่นทันที ตราบเท่าที่ทั้งสองโปรไฟล์เชื่อมโยงกันอยู่ รหัสผ่านและคลิปที่ซ่อนอื่นๆ จะไม่ถูกส่งไป หากไม่มีการตั้งค่านี้ คลิปจะถูกซิงก์ในรอบถัดไปเมื่อทำเครื่องหมายที่คลิปบอร์ดภายใต้หัวข้อสิ่งที่จะซิงก์</string>
     <string name="backup_profile_clips_title">ส่งสำเนาแต่ละชุดทันที</string>
     <string name="backup_profile_code_hint">ใช้รหัสเดียวกันในทั้งสองโปรไฟล์ คัดลอกรหัสนี้ไปยังอีกโปรไฟล์หนึ่ง หรือวางรหัสจากที่นั่น</string>
     <string name="backup_profile_code_invalid">รหัสประกอบด้วยตัวอักษรและตัวเลข 20 ตัว คัดลอกมาจากโปรไฟล์อื่นแล้ววางที่นี่</string>
@@ -1627,11 +1627,11 @@
     <string name="backup_profile_copy_command">คัดลอกคำสั่ง</string>
     <string name="backup_profile_intro">เพิ่มโปรไฟล์อื่นในแป้นพิมพ์ WM ในพื้นที่ส่วนตัวหรือโปรไฟล์งานของคุณด้วย และกำหนดรหัสเดียวกันให้ทั้งคู่ ขณะที่ทั้งคู่ทำงานอยู่ ทั้งคู่จะซิงค์ไฟล์กันบนโทรศัพท์เครื่องนี้ ไม่มีข้อมูลใดออกจากโทรศัพท์</string>
     <string name="backup_profile_linked">เชื่อมโยงกับโปรไฟล์อื่นแล้ว</string>
-    <string name="backup_profile_not_linked">ไม่ได้เชื่อมโยงในขณะนี้ โปรไฟล์อื่นถูกล็อก หรือ WM Keyboard ในนั้นไม่ได้ซิงค์ผ่านโปรไฟล์อื่น</string>
+    <string name="backup_profile_not_linked">ไม่ได้เชื่อมโยงในขณะนี้ โปรไฟล์อื่นถูกล็อก หรือ Syntax ในนั้นไม่ได้ซิงค์ผ่านโปรไฟล์อื่น</string>
     <string name="backup_profile_paste">วางรหัส</string>
     <string name="backup_profile_paste_failed">คลิปบอร์ดไม่มีรหัสการจับคู่</string>
     <string name="backup_profile_separated">Android 17 และใหม่กว่าจะแยกแอปในโปรไฟล์ต่างๆ ออกจากกัน หากต้องการให้สำเนาทั้งสองเชื่อมต่อกัน ให้รันคำสั่งนี้หนึ่งครั้งจากคอมพิวเตอร์ผ่าน adb โปรไฟล์อื่นจะแสดงคำสั่งของตนเอง ให้รันคำสั่งนั้นด้วย จากนั้นรีสตาร์ทโทรศัพท์\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">โปรไฟล์อื่นไม่ตอบสนอง ปลดล็อก เปิด WM Keyboard ที่นั่น และตรวจสอบให้แน่ใจว่าซิงค์ผ่านโปรไฟล์อื่นด้วยรหัสเดียวกัน</string>
+    <string name="backup_profile_test_failed">โปรไฟล์อื่นไม่ตอบสนอง ปลดล็อก เปิด Syntax ที่นั่น และตรวจสอบให้แน่ใจว่าซิงค์ผ่านโปรไฟล์อื่นด้วยรหัสเดียวกัน</string>
     <string name="backup_profile_test_ok">ใช้งานได้ โปรไฟล์อื่นตอบกลับแล้ว</string>
     <string name="backup_proton_captcha">Proton ต้องการตรวจสอบว่าคุณเป็นมนุษย์ โปรดลงชื่อเข้าใช้ proton.me ในเบราว์เซอร์บนเครือข่ายนี้หนึ่งครั้ง แล้วลองใหม่อีกครั้งที่นี่</string>
     <string name="backup_proton_info">Proton Drive เข้ารหัสทุกไฟล์บนโทรศัพท์เครื่องนี้ เช่นเดียวกับแอป Proton อื่นๆ ปัจจุบัน Proton ยังไม่มีอินเทอร์เฟซสาธารณะสำหรับแอปประเภทนี้ ดังนั้น Proton อาจมีการเปลี่ยนแปลง และการสำรองข้อมูลอาจหยุดลงจนกว่าจะมีการอัปเดตแอป แอปจะเก็บเซสชันการเข้าสู่ระบบและรหัสผ่านคีย์ของคุณในรูปแบบที่ได้รับการป้องกัน ไม่ใช่รหัสผ่านของคุณ</string>
@@ -1824,7 +1824,7 @@
     <string name="backup_sync_enabled_subtitle">แชร์การเปลี่ยนแปลงกับอุปกรณ์อื่นๆ ของคุณ</string>
     <string name="backup_sync_enabled_title">ซิงค์อุปกรณ์นี้</string>
     <string name="backup_sync_error_memory">หน่วยความจำของอุปกรณ์นี้หมดขณะซิงค์ ยกเลิกการเลือกสติกเกอร์หรือธีมในการซิงค์ แล้วลองซิงค์อีกครั้ง</string>
-    <string name="backup_sync_error_newer">อุปกรณ์เครื่องอื่นกำลังใช้งาน WM Keyboard เวอร์ชันใหม่กว่า และการเปลี่ยนแปลงถูกเข้ารหัสไว้ในรูปแบบที่เวอร์ชันนี้ไม่สามารถเปิดได้ โปรดอัปเดตแอปบนอุปกรณ์นี้</string>
+    <string name="backup_sync_error_newer">อุปกรณ์เครื่องอื่นกำลังใช้งาน Syntax เวอร์ชันใหม่กว่า และการเปลี่ยนแปลงถูกเข้ารหัสไว้ในรูปแบบที่เวอร์ชันนี้ไม่สามารถเปิดได้ โปรดอัปเดตแอปบนอุปกรณ์นี้</string>
     <string name="backup_sync_error_passphrase">อุปกรณ์อื่นใช้รหัสผ่านที่แตกต่างกัน โปรดใช้รหัสผ่านเดียวกันในทุกอุปกรณ์</string>
     <string name="backup_sync_error_too_big">ใหญ่เกินไปสำหรับอะกรฮันนี้เพื่อซิค: %1$s ซิคข้อมูลอื่นๆ ทังหมดแล้ว</string>
     <string name="backup_sync_error_too_big_remote">ไฟล์จากอุปกรณ์เครื่องอื่นมีขนาดใหญ่เกินกว่าที่อุปกรณ์นี้จะอ่านได้ การเปลี่ยนแปลงจึงถูกละเว้น ยกเลิกการเลือกสติกเกอร์หรือธีมบนอุปกรณ์เครื่องนั้น</string>
@@ -1866,7 +1866,7 @@
     <string name="backup_sync_nav_subtitle">เก็บคีย์บอร์ดของคุณให้เหมือนเดิมในทุกอุปกรณ์</string>
     <string name="backup_sync_needs_target">เลือกตำแหน่งในส่วนการซิงค์</string>
     <string name="backup_sync_paired_info">คอมพิวเตอร์ที่จับคู่จะกลายเป็นตำแหน่งที่ตั้งที่นี่ อุปกรณ์ใกล้เคียง และถูกทำเครื่องหมายไว้ การซิงค์อุปกรณ์นี้จะเปิดใช้งานร่วมกับอุปกรณ์ดังกล่าว ทั้งสองเครื่องจะส่งไฟล์ซิงค์หากันในขณะที่ทั้งคู่อยู่บนเครือข่ายเดียวกันและเปิดแป้นพิมพ์อยู่</string>
-    <string name="backup_sync_paired_subtitle">คอมพิวเตอร์ที่มี WM Keyboard ซึ่งคุณจับคู่ผ่าน KDE Connect จะซิงค์กับโทรศัพท์เครื่องนี้</string>
+    <string name="backup_sync_paired_subtitle">คอมพิวเตอร์ที่มี Syntax ซึ่งคุณจับคู่ผ่าน KDE Connect จะซิงค์กับโทรศัพท์เครื่องนี้</string>
     <string name="backup_sync_paired_title">ซิงค์กับอุปกรณ์ที่จับคู่ไว้</string>
     <string name="backup_sync_screen_subtitle">ทำให้อุปกรณ์ของคุณเหมือนกัน</string>
     <string name="backup_sync_secrets_info">ซิงค์คีย์ API และรหัสผ่านสำหรับบริการของคุณด้วย เพื่อที่คุณจะได้ไม่ต้องพิมพ์ซ้ำในแต่ละอุปกรณ์ ข้อมูลเหล่านี้จะถูกเข้ารหัสด้วยรหัสผ่านก่อนออกจากโทรศัพท์ การตั้งค่านี้ปิดอยู่โดยค่าเริ่มต้น</string>
@@ -1922,7 +1922,7 @@
     <string name="backup_word_weight_label">น้ำหนัก</string>
     <string name="bergamot_module_title">เอนจินการแปลของ Firefox</string>
     <string name="chewing_module_title">เอ็นจิ้น Zhuyin แบบ Chewing</string>
-    <string name="clink_community_file_body">Clink ส่งรายการชุมชนให้กับแอป Clink เท่านั้น WM Keyboard จึงไม่สามารถดาวน์โหลดรายการนี้ได้ โปรดส่งออกไฟล์จาก Clink (หรือขอไฟล์จากผู้ที่แชร์) แล้วนำเข้าไฟล์นั้นที่นี่</string>
+    <string name="clink_community_file_body">Clink ส่งรายการชุมชนให้กับแอป Clink เท่านั้น Syntax จึงไม่สามารถดาวน์โหลดรายการนี้ได้ โปรดส่งออกไฟล์จาก Clink (หรือขอไฟล์จากผู้ที่แชร์) แล้วนำเข้าไฟล์นั้นที่นี่</string>
     <string name="clink_community_file_group">นำเข้ามา</string>
     <string name="clink_community_import_subtitle">ไฟล์ .clinktheme หรือ .clinklayout หรือ JSON ของ Clink</string>
     <string name="clink_community_import_title">นำเข้าไฟล์ Clink</string>
@@ -1935,7 +1935,7 @@
     <string name="clink_community_kind_theme">ธีม</string>
     <string name="clink_community_loading">กำลังคົนหารายการนี้บนหน้าชุมชนคลิงก่อน...</string>
     <string name="clink_community_not_found">รายการนี้ไม่อยู่ในหน้าชุมชนของ Clink อีกต่อไปแล้ว หรืออยู่ไกลเกินกว่าจะค้นพบในรายการ</string>
-    <string name="clink_community_not_importable">WM Keyboard นำเข้าธีมและเลย์เอาต์ของ Clink รายการประเภทนี้ไม่มีเทียบเท่าที่นี่ จึงไม่สามารถนำเข้าไฟล์ได้</string>
+    <string name="clink_community_not_importable">Syntax นำเข้าธีมและเลย์เอาต์ของ Clink รายการประเภทนี้ไม่มีเทียบเท่าที่นี่ จึงไม่สามารถนำเข้าไฟล์ได้</string>
     <string name="clink_community_open_page">เปิดหน้าชุมชนของ Clink</string>
     <string name="clink_community_title">จาก Clink</string>
     <string name="clink_community_unknown_author">ผู้ใช้คนอื่น</string>
@@ -2224,8 +2224,8 @@
     <string name="clipboard_sensitive_info">Android อนุญาตให้แอปทำเครื่องหมายสิ่งที่ใส่ลงในคลิปบอร์ดว่าเป็นข้อมูลที่ละเอียดอ่อน ตัวจัดการรหัสผ่านจะทำเช่นนี้เมื่อคุณคัดลอกข้อมูลเข้าสู่ระบบ ไม่มีสิ่งอื่นใดบนอุปกรณ์ของคุณที่ดำเนินการกับเครื่องหมายนั้น ดังนั้นแป้นพิมพ์จึงดำเนินการที่นี่ คลิปที่ซ่อนอยู่จะแสดงเป็นจุดในแผงควบคุม แป้นพิมพ์จะไม่เสนอให้เป็นชิปวางและไม่เคยใส่ไว้ในการสำรองข้อมูลการตั้งค่า มันจะลบตัวเองตามตัวจับเวลาสั้นๆ ด้านล่าง ไม่ใช่ตามการหมดอายุของประวัติ หากคุณปักหมุดคลิปไว้ สิ่งเหล่านี้จะไม่มีผล เพราะการปักหมุดหมายถึง \"เก็บสิ่งนี้ไว้\"</string>
     <string name="clipboard_sensitive_subtitle">สิ่งที่ควรทำเมื่อพบรหัสผ่านหรือรหัสใช้ครั้งเดียวที่คัดลอกไว้</string>
     <string name="clipboard_sensitive_title">คลิปข้อมูลที่ละเอียดอ่อน</string>
-    <string name="clipboard_share_target_info">ข้อความที่แชร์จะเข้าไปอยู่ในประวัติคลิปบอร์ดโดยมีป้ายกำกับว่า \"แชร์แล้ว\" และจะไม่เข้าไปในคลิปบอร์ดของระบบ เปิดใช้งานในการตั้งค่า WM Keyboard ในโปรไฟล์งานหรือพื้นที่ส่วนตัวของคุณ และฟังก์ชันส่งไปยังโปรไฟล์อื่นของคลิปบนคีย์บอร์ดส่วนตัวของคุณจะแสดงตัวเลือกนั้นบนแท็บแชร์ชีทของโปรไฟล์นั้น เฉพาะคลิปที่คุณส่งด้วยวิธีนี้เท่านั้นที่จะข้ามไป และจะไปถึงแม้ว่าคีย์บอร์ดที่นั่นจะไม่ทำงาน ปิดใช้งานเป็นค่าเริ่มต้น ดังนั้นรายการจึงจะไม่ไปปรากฏบนแชร์ชีทของผู้อื่น</string>
-    <string name="clipboard_share_target_subtitle">แสดงคลิปบอร์ดของ WM Keyboard เมื่อคุณแชร์ข้อความ เพื่อให้ข้อความที่เลือกถูกบันทึกลงในประวัติ</string>
+    <string name="clipboard_share_target_info">ข้อความที่แชร์จะเข้าไปอยู่ในประวัติคลิปบอร์ดโดยมีป้ายกำกับว่า \"แชร์แล้ว\" และจะไม่เข้าไปในคลิปบอร์ดของระบบ เปิดใช้งานในการตั้งค่า Syntax ในโปรไฟล์งานหรือพื้นที่ส่วนตัวของคุณ และฟังก์ชันส่งไปยังโปรไฟล์อื่นของคลิปบนคีย์บอร์ดส่วนตัวของคุณจะแสดงตัวเลือกนั้นบนแท็บแชร์ชีทของโปรไฟล์นั้น เฉพาะคลิปที่คุณส่งด้วยวิธีนี้เท่านั้นที่จะข้ามไป และจะไปถึงแม้ว่าคีย์บอร์ดที่นั่นจะไม่ทำงาน ปิดใช้งานเป็นค่าเริ่มต้น ดังนั้นรายการจึงจะไม่ไปปรากฏบนแชร์ชีทของผู้อื่น</string>
+    <string name="clipboard_share_target_subtitle">แสดงคลิปบอร์ดของ Syntax เมื่อคุณแชร์ข้อความ เพื่อให้ข้อความที่เลือกถูกบันทึกลงในประวัติ</string>
     <string name="clipboard_share_target_title">เพิ่มลงในคลิปบอร์ดจากแผ่นแชร์</string>
     <string name="clipboard_sources_group">ภาพหน้าจอและแอปต้นทาง</string>
     <string name="clipboard_storage_permission_title">แอปต้องการสิทธิ์การเข้าถึงที่เก็บข้อมูล</string>
@@ -2258,7 +2258,7 @@
     <string name="clipboard_track_source_info">คีย์บอร์ดจะอ่านแอปที่อยู่เบื้องหน้าในขณะที่คุณคัดลอกผ่านการเข้าถึงการใช้งาน การคัดลอกบางอย่างไม่มีแอปต้นทาง เช่น การคัดลอกจากซิงค์เบื้องหลัง ไม่มีข้อมูลเกี่ยวกับการใช้งานแอปของคุณที่ออกจากอุปกรณ์ของคุณ</string>
     <string name="clipboard_track_source_subtitle">บันทึกว่าคลิปมาจากแอปใด กดค้างที่คลิปเพื่อดูข้อมูลนี้ จำเป็นต้องได้รับสิทธิ์การเข้าถึงการใช้งาน</string>
     <string name="clipboard_track_source_title">แสดงแอปต้นทาง</string>
-    <string name="clipboard_trim_copies_info">ประวัติคลิปบอร์ดจะไม่รวมช่องว่างและการขึ้นบรรทัดใหม่รอบข้อความที่คุณคัดลอก แต่คลิปบอร์ดของระบบจะเก็บไว้ ดังนั้นการวางจากเมนูของแอปจึงอาจนำสิ่งเหล่านี้กลับมาได้ เมื่อเปิดการตั้งค่านี้ สิ่งเหล่านี้จะถูกลบออกจากข้อความธรรมดาในคลิปบอร์ดของระบบด้วย ไม่ว่าการตั้งค่า เปลี่ยนคลิปบอร์ดของระบบด้วย จะระบุไว้อย่างไร ข้อความที่มีมากกว่าหนึ่งบรรทัดจะสูญเสียเฉพาะบรรทัดว่างก่อนหน้า และยังคงรักษาช่องว่างก่อนบรรทัดแรกไว้เพื่อให้โค้ดที่คัดลอกยังคงจัดแนว โค้ดที่คัดลอกเป็นบรรทัดเดียวจะสูญเสียการเยื้อง ไม่มีสิ่งใดภายในข้อความเปลี่ยนแปลง และการคัดลอกเฉพาะช่องว่างจะยังคงอยู่เช่นเดิม เช่นเดียวกับข้อความที่มีการจัดรูปแบบ (ซึ่งจะสูญเสียการจัดรูปแบบไป) รูปภาพ ไฟล์ ลิงก์ที่แอปไม่ได้คัดลอกเป็นข้อความธรรมดา การคัดลอกที่มีเครื่องหมายหรือมีลักษณะเหมือนรหัสผ่าน การคัดลอกที่ทำในฟิลด์รหัสผ่าน และการคัดลอกที่คีย์บอร์ดเก็บไว้เป็นส่วนตัว การทำงานนี้จะเกิดขึ้นเฉพาะในขณะที่ WM Keyboard เป็นคีย์บอร์ดของคุณและเปิดประวัติคลิปบอร์ดอยู่เท่านั้น ไม่ใช่ในขณะที่โหมดไม่ระบุตัวตนหยุดชั่วคราวหรือโทรศัพท์ถูกล็อก บน Android 13 ขึ้นไป ตัวอย่างการคัดลอกของโทรศัพท์อาจอัปเดตหรือปรากฏขึ้นอีกครั้งด้วยข้อความที่ถูกตัด ตั้งแต่ Android 12 เป็นต้นไป ข้อความที่ถูกตัดจะนับว่าคัดลอกมาจาก WM Keyboard ดังนั้นการวางกลับลงในแอปต้นทางอาจแสดงข้อความของ Android ที่ระบุว่าแอปได้วางข้อมูลจากคลิปบอร์ดของคุณแล้ว การตั้งค่านี้จะปิดอยู่โดยค่าเริ่มต้น</string>
+    <string name="clipboard_trim_copies_info">ประวัติคลิปบอร์ดจะไม่รวมช่องว่างและการขึ้นบรรทัดใหม่รอบข้อความที่คุณคัดลอก แต่คลิปบอร์ดของระบบจะเก็บไว้ ดังนั้นการวางจากเมนูของแอปจึงอาจนำสิ่งเหล่านี้กลับมาได้ เมื่อเปิดการตั้งค่านี้ สิ่งเหล่านี้จะถูกลบออกจากข้อความธรรมดาในคลิปบอร์ดของระบบด้วย ไม่ว่าการตั้งค่า เปลี่ยนคลิปบอร์ดของระบบด้วย จะระบุไว้อย่างไร ข้อความที่มีมากกว่าหนึ่งบรรทัดจะสูญเสียเฉพาะบรรทัดว่างก่อนหน้า และยังคงรักษาช่องว่างก่อนบรรทัดแรกไว้เพื่อให้โค้ดที่คัดลอกยังคงจัดแนว โค้ดที่คัดลอกเป็นบรรทัดเดียวจะสูญเสียการเยื้อง ไม่มีสิ่งใดภายในข้อความเปลี่ยนแปลง และการคัดลอกเฉพาะช่องว่างจะยังคงอยู่เช่นเดิม เช่นเดียวกับข้อความที่มีการจัดรูปแบบ (ซึ่งจะสูญเสียการจัดรูปแบบไป) รูปภาพ ไฟล์ ลิงก์ที่แอปไม่ได้คัดลอกเป็นข้อความธรรมดา การคัดลอกที่มีเครื่องหมายหรือมีลักษณะเหมือนรหัสผ่าน การคัดลอกที่ทำในฟิลด์รหัสผ่าน และการคัดลอกที่คีย์บอร์ดเก็บไว้เป็นส่วนตัว การทำงานนี้จะเกิดขึ้นเฉพาะในขณะที่ Syntax เป็นคีย์บอร์ดของคุณและเปิดประวัติคลิปบอร์ดอยู่เท่านั้น ไม่ใช่ในขณะที่โหมดไม่ระบุตัวตนหยุดชั่วคราวหรือโทรศัพท์ถูกล็อก บน Android 13 ขึ้นไป ตัวอย่างการคัดลอกของโทรศัพท์อาจอัปเดตหรือปรากฏขึ้นอีกครั้งด้วยข้อความที่ถูกตัด ตั้งแต่ Android 12 เป็นต้นไป ข้อความที่ถูกตัดจะนับว่าคัดลอกมาจาก Syntax ดังนั้นการวางกลับลงในแอปต้นทางอาจแสดงข้อความของ Android ที่ระบุว่าแอปได้วางข้อมูลจากคลิปบอร์ดของคุณแล้ว การตั้งค่านี้จะปิดอยู่โดยค่าเริ่มต้น</string>
     <string name="clipboard_trim_copies_subtitle">ช่องว่างและการขึ้นบรรทัดใหม่รอบๆ ข้อความธรรมดาจะถูกตัดออกจากคลิปบอร์ดของระบบด้วย</string>
     <string name="clipboard_trim_copies_title">ตัดข้อความที่คัดลอก</string>
     <string name="clipboard_tuck_after_expired">เมื่อหมดเวลา</string>
@@ -3310,7 +3310,7 @@
     <string name="expander_source_espanso_body">ไฟล์จับคู่ .yml หรือแพ็กเกจ .zip จาก Espanso Hub</string>
     <string name="expander_source_gboard">พจนานุกรมของ Gboard</string>
     <string name="expander_source_gboard_body">ไฟล์ PersonalDictionary.zip ที่ส่งออกจาก Gboard ทางลัดจะกลายเป็นข้อความสั้นๆ</string>
-    <string name="expander_source_native">ไฟล์ WM Keyboard</string>
+    <string name="expander_source_native">ไฟล์ Syntax</string>
     <string name="expander_source_native_body">ไฟล์ .wmsnippets.json ที่ส่งออกจากแอปนี้</string>
     <string name="expander_source_text">ไฟล์ข้อความ</string>
     <string name="expander_source_text_body">ไฟล์ .txt ของบล็อกทริกเกอร์ 111 ตามที่แก้ไขเป็นข้อความเขียนไว้</string>
@@ -3515,7 +3515,7 @@
     <string name="feedback_screenshot_info">เมื่อคุณถ่ายภาพหน้าจอของแอปนี้ แบบฟอร์มความคิดเห็นจะเปิดขึ้นพร้อมแนบภาพหน้าจอนั้นและพร้อมส่ง จะไม่มีการส่งข้อมูลใดๆ จนกว่าคุณจะกดส่ง การตั้งค่านี้ถูกปิดไว้โดยค่าเริ่มต้น</string>
     <string name="feedback_screenshot_needs_14">ต้องใช้ Android 14 หรือใหม่กว่า ซึ่งจะแจ้งให้แอปทราบเมื่อมีการบันทึกภาพหน้าจอ</string>
     <string name="feedback_screenshot_not_saved">ไม่สามารถบันทึกหน้าจอใน Android เวอร์ชันนี้ได้ โปรดจับภาพหน้าจอเพื่อแนบด้วยตัวคุณเอง</string>
-    <string name="feedback_screenshot_saved">ภาพหน้าจอถูกบันทึกไว้ในแกลเลอรีของคุณ ในโฟลเดอร์ รูปภาพ › WM Keyboard แนบไปกับปัญหาจากที่นั่น</string>
+    <string name="feedback_screenshot_saved">ภาพหน้าจอถูกบันทึกไว้ในแกลเลอรีของคุณ ในโฟลเดอร์ รูปภาพ › Syntax แนบไปกับปัญหาจากที่นั่น</string>
     <string name="feedback_screenshot_subtitle">การจับภาพหน้าจอของแอปนี้จะเปิดแบบฟอร์มความคิดเห็นพร้อมกับหน้าจอนั้น</string>
     <string name="feedback_screenshot_title">จับภาพหน้าจอเพื่อส่งความคิดเห็น</string>
     <string name="feedback_send_email">อีเมล</string>
@@ -3536,7 +3536,7 @@
     <string name="feedback_text_label">คุณต้องการบอกอะไรเรา</string>
     <string name="feedback_title">ส่งความคิดเห็น</string>
     <string name="feedback_topic_copied">คัดลอกรายงานของคุณแล้ว วางลงในหัวข้อที่จะเปิดขึ้นมา</string>
-    <string name="feedback_topic_copied_with_picture">คัดลอกรายงานของคุณแล้ว และภาพหน้าจออยู่ใน รูปภาพ › WM Keyboard วางข้อความในหัวข้อที่เปิดขึ้น และแนบรูปภาพ</string>
+    <string name="feedback_topic_copied_with_picture">คัดลอกรายงานของคุณแล้ว และภาพหน้าจออยู่ใน รูปภาพ › Syntax วางข้อความในหัวข้อที่เปิดขึ้น และแนบรูปภาพ</string>
     <string name="field_name_clipboard_entities">ข้อความที่คัดลอกไว้</string>
     <string name="field_name_clipboard_list">ประวัติคลิปบอร์ด</string>
     <string name="field_name_clipboard_search">ค้นหาคลิปบอร์ด</string>
@@ -3571,7 +3571,7 @@
     <string name="files_servers_backups_too">การสำรองข้อมูลอัตโนมัติจะมาที่นี่เช่นกัน</string>
     <string name="files_servers_files_only">ไฟล์เท่านั้น ไม่มีสำรองข้อมูลอัตโนมัติ</string>
     <string name="files_servers_group">เซิร์ฟเวอร์และคลาวด์</string>
-    <string name="files_servers_info">เครื่องมือไฟล์จะแสดงสิ่งเหล่านี้ไว้ใต้หัวข้อสถานที่ ซึ่งคุณสามารถเปิด เพิ่ม เปลี่ยนชื่อ และย้ายไฟล์บนไฟล์เหล่านั้นได้ ไฟล์เหล่านี้ใช้รายการร่วมกับตำแหน่งบนข้อมูลสำรอง: ตำแหน่งที่คุณตั้งค่าสำหรับการสำรองข้อมูลจะแสดงที่นี่ และตำแหน่งที่คุณเพิ่มที่นี่จะทำการสำรองข้อมูลอัตโนมัติก็ต่อเมื่อคุณทำเครื่องหมายที่การสำรองข้อมูลอัตโนมัติ ไม่มีข้อมูลใดส่งไปยังเซิร์ฟเวอร์ WM Keyboard</string>
+    <string name="files_servers_info">เครื่องมือไฟล์จะแสดงสิ่งเหล่านี้ไว้ใต้หัวข้อสถานที่ ซึ่งคุณสามารถเปิด เพิ่ม เปลี่ยนชื่อ และย้ายไฟล์บนไฟล์เหล่านั้นได้ ไฟล์เหล่านี้ใช้รายการร่วมกับตำแหน่งบนข้อมูลสำรอง: ตำแหน่งที่คุณตั้งค่าสำหรับการสำรองข้อมูลจะแสดงที่นี่ และตำแหน่งที่คุณเพิ่มที่นี่จะทำการสำรองข้อมูลอัตโนมัติก็ต่อเมื่อคุณทำเครื่องหมายที่การสำรองข้อมูลอัตโนมัติ ไม่มีข้อมูลใดส่งไปยังเซิร์ฟเวอร์ Syntax</string>
     <string name="files_servers_remove_body">แอปจะลืมวิธีเข้าสู่ระบบและหยุดใช้งาน สำหรับไฟล์และการสำรองข้อมูล ไม่มีสิ่งใดบนเซิร์ฟเวอร์ที่ถูกลบ</string>
     <string name="files_servers_subtitle">เซิร์ฟเวอร์และบัญชีคลาวด์ของคุณเอง ใต้หัวข้อสถานที่ในเครื่องมือไฟล์</string>
     <string name="files_servers_title">เซิร์ฟเวอร์และคลาวด์</string>
@@ -3766,7 +3766,7 @@
     <string name="floating_button_size_info">ขนาดของปุ่มลอย ปุ่มที่ใหญ่ขึ้นจะกดง่ายกว่าและบังแอปที่อยู่ด้านใต้มากขึ้น</string>
     <string name="floating_button_size_subtitle">ขนาดของปุ่ม</string>
     <string name="floating_button_size_title">ขนาด</string>
-    <string name="floating_button_stay_away_info">Android จะหยุดการทำงานของ WM Keyboard เมื่อคุณเลือกคีย์บอร์ดอื่น และปุ่มจะหายไป เมื่อเปิดใช้งานนี้ บริการปุ่มของระบบจะวาดปุ่มแทน การเปิดคีย์บอร์ดหรือเครื่องมือจากปุ่มจะสลับกลับมาที่ WM Keyboard ก่อนแล้วจึงทำตามที่คุณกด ปุ่มของระบบและการเปิดแอปจะทำงานได้โดยไม่ต้องสลับ</string>
+    <string name="floating_button_stay_away_info">Android จะหยุดการทำงานของ Syntax เมื่อคุณเลือกคีย์บอร์ดอื่น และปุ่มจะหายไป เมื่อเปิดใช้งานนี้ บริการปุ่มของระบบจะวาดปุ่มแทน การเปิดคีย์บอร์ดหรือเครื่องมือจากปุ่มจะสลับกลับมาที่ Syntax ก่อนแล้วจึงทำตามที่คุณกด ปุ่มของระบบและการเปิดแอปจะทำงานได้โดยไม่ต้องสลับ</string>
     <string name="floating_button_stay_away_subtitle">คงปุ่มไว้บนหน้าจอหลังจากที่คุณสลับไปใช้คีย์บอร์ดอื่น</string>
     <string name="floating_button_stay_away_subtitle_service">ต้องเปิดใช้บริการปุ่มของระบบในการตั้งค่าการเข้าถึงของ Android</string>
     <string name="floating_button_stay_away_title">คงอยู่กับแป้นพิมพ์อื่น</string>
@@ -4166,7 +4166,7 @@
     <string name="gallery_tap_title">แตะที่รูปภาพ</string>
     <string name="gh_change_button">เปลี่ยนบ้าน</string>
     <string name="gh_choose_button">เลือกบ้าน</string>
-    <string name="gh_revoke_note">หากต้องการเพิกถอนการเข้าถึงจากฝั่ง Google ให้ลบ WM Keyboard ออกจากแอปของบุคคลที่สามในบัญชี Google ของคุณ หรือในแอปที่เชื่อมโยงของแอป Google Home</string>
+    <string name="gh_revoke_note">หากต้องการเพิกถอนการเข้าถึงจากฝั่ง Google ให้ลบ Syntax ออกจากแอปของบุคคลที่สามในบัญชี Google ของคุณ หรือในแอปที่เชื่อมโยงของแอป Google Home</string>
     <string name="gh_unavailable">Google Home API ไม่มีอยู่ในบิลด์นี้ หรือโทรศัพท์เครื่องนี้ไม่มีบริการ Play</string>
     <string name="grammar_module_title">ตัวตรวจสอบไวยากรณ์</string>
     <string name="ha_ai_tools_subtitle">เครื่องมือในแชทครอบคลุมถึงบ้านของคุณ โดยแต่ละเครื่องมือจะขออนุญาตก่อนดำเนินการเสมอ</string>
@@ -4483,8 +4483,8 @@
     <string name="home_screen_theme_edit_title">แก้ไขธีม</string>
     <string name="home_screen_themes_title">ธีมแป้นพิมพ์</string>
     <string name="home_search_desc">ค้นหาการตั้งค่า</string>
-    <string name="home_setup_active_body">WM Keyboard เป็นคีย์บอร์ดที่ใช้งานอยู่ของคุณ</string>
-    <string name="home_setup_disabled_body">เปิดใช้งาน WM Keyboard ในการตั้งค่าระบบ จากนั้นเลือกให้เป็นแป้นพิมพ์ของคุณ</string>
+    <string name="home_setup_active_body">Syntax เป็นคีย์บอร์ดที่ใช้งานอยู่ของคุณ</string>
+    <string name="home_setup_disabled_body">เปิดใช้งาน Syntax ในการตั้งค่าระบบ จากนั้นเลือกให้เป็นแป้นพิมพ์ของคุณ</string>
     <string name="home_setup_enable_action">เปิดใช้งานแป้นพิมพ์</string>
     <string name="home_setup_enabled_body">แป้นพิมพ์ WM เปิดใช้งานแล้ว กดปุ่มด้านล่างเพื่อเปลี่ยนไปใช้งาน</string>
     <string name="home_setup_switch_action">สลับแป้นพิมพ์</string>
@@ -4535,7 +4535,7 @@
     <string name="hue_pair_subtitle">กดปุ่มกลมบนบริดจ์ จากนั้นแตะจับคู่ภายในสามสิบวินาที บริดจ์จะกำหนดคีย์ของตัวเองให้กับแป้นพิมพ์</string>
     <string name="hue_paired">จับคู่แล้ว ใบรับรองของบริดจ์ถูกตรึงไว้: บริดจ์อื่นที่ที่อยู่นี้จะถูกปฏิเสธ</string>
     <string name="imagegen_module_title">เครื่องมือสร้างสติกเกอร์</string>
-    <string name="ime_name">WM Keyboard</string>
+    <string name="ime_name">Syntax</string>
     <string name="import_anki_body">นี่คือสำรับ Anki แอปจะเปลี่ยนให้เป็นชุดคำศัพท์</string>
     <string name="import_anki_title">นำเข้าแฟลชการ์ด?</string>
     <string name="import_api_keys_note">ไฟล์นี้มีคีย์ API ซึ่งจะเข้ามาแทนที่คีย์ที่คุณตั้งค่าไว้ที่นี่</string>
@@ -4549,7 +4549,7 @@
     <string name="import_choose_another">เลือกไฟล์อื่น</string>
     <string name="import_clink_done">แอปพลิเคชันบันทึก %1$s แล้ว เปิด ธีม เพื่อดูได้เลย</string>
     <string name="import_clink_file_body">นี่คือธีมจาก Clink แอปพลิเคชันจะบันทึกเป็นธีมของคุณ และจะไม่เปลี่ยนไปใช้งานทันที</string>
-    <string name="import_clink_protected_body">นี่คือการส่งออก Clink แบบแพ็กเกจ Clink เข้ารหัสสิ่งเหล่านี้เพื่อให้เฉพาะ Clink เท่านั้นที่เปิดได้ และ WM Keyboard จะไม่ทำลายสิ่งนั้น ธีมจากที่เก็บธีมของ Clink บน GitHub เป็นไฟล์ธรรมดาและนำเข้าตามที่เป็นอยู่: เพิ่มธีมเป็นที่เก็บส่วนเสริม หรือดาวน์โหลดไฟล์ .clinktheme ของธีมนั้น</string>
+    <string name="import_clink_protected_body">นี่คือการส่งออก Clink แบบแพ็กเกจ Clink เข้ารหัสสิ่งเหล่านี้เพื่อให้เฉพาะ Clink เท่านั้นที่เปิดได้ และ Syntax จะไม่ทำลายสิ่งนั้น ธีมจากที่เก็บธีมของ Clink บน GitHub เป็นไฟล์ธรรมดาและนำเข้าตามที่เป็นอยู่: เพิ่มธีมเป็นที่เก็บส่วนเสริม หรือดาวน์โหลดไฟล์ .clinktheme ของธีมนั้น</string>
     <string name="import_clink_unreadable_body">แอปพลิเคชันไม่สามารถอ่านไฟล์ดังกล่าวเป็นธีม Clink ได้ ใน Clink ให้เปิดเมนูธีมแล้วเลือก ส่งออก จากนั้นเลือกไฟล์ .clinktheme ที่บันทึกไว้</string>
     <string name="import_csv_body">นี่คือตารางของข้อความสั้น แอปจะเพิ่มข้อความเหล่านี้ลงในของคุณในโฟลเดอร์ที่ชื่อ %1$s เพื่อให้คุณสามารถปิดทั้งหมดได้ในคราวเดียว</string>
     <string name="import_csv_folder_fallback">นำเข้าแล้ว</string>
@@ -4576,13 +4576,13 @@
     <string name="import_encrypted_body">รหัสผ่านช่วยปกป้องข้อมูลสำรองนี้ แอปจะไม่สามารถแสดงเนื้อหาภายในให้คุณเห็นได้จนกว่าคุณจะปลดล็อก หลังจากปลดล็อกแล้ว แอปจะถามคุณอีกครั้งก่อนที่จะทำการเปลี่ยนแปลงใดๆ</string>
     <string name="import_encrypted_failed">แอปไม่สามารถเปิดข้อมูลสำรองได้ รหัสผ่านไม่ถูกต้อง หรือไฟล์อาจเสียหาย ไม่มีการเปลี่ยนแปลงใดๆ บนอุปกรณ์ของคุณ</string>
     <string name="import_encrypted_label">รหัสผ่าน</string>
-    <string name="import_encrypted_newer">ข้อมูลสำรองนี้สร้างขึ้นโดย WM Keyboard เวอร์ชันที่ใหม่กว่า ซึ่งถูกเข้ารหัสไว้ในรูปแบบที่เวอร์ชันนี้ไม่สามารถเปิดได้ โปรดอัปเดตแอปแล้วนำเข้าใหม่อีกครั้ง ไม่มีอะไรในอุปกรณ์ของคุณเปลี่ยนแปลง</string>
+    <string name="import_encrypted_newer">ข้อมูลสำรองนี้สร้างขึ้นโดย Syntax เวอร์ชันที่ใหม่กว่า ซึ่งถูกเข้ารหัสไว้ในรูปแบบที่เวอร์ชันนี้ไม่สามารถเปิดได้ โปรดอัปเดตแอปแล้วนำเข้าใหม่อีกครั้ง ไม่มีอะไรในอุปกรณ์ของคุณเปลี่ยนแปลง</string>
     <string name="import_encrypted_title">เปิดข้อมูลสำรองหรือไม่</string>
     <string name="import_espanso_body">นี่คือไฟล์ Espanso แอปจะเพิ่มสนิปเป็ตของไฟล์นี้เข้าไปในของคุณในโฟลเดอร์ที่ชื่อ %1$s เพื่อให้คุณสามารถปิดการใช้งานทั้งหมดได้ในครั้งเดียว</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">นี่คือไฟล์ Espanso แต่แอปไม่สามารถอ่านสนิปเป็ตจากไฟล์นี้ได้</string>
     <string name="import_espanso_title">ไม่มีอะไรให้ต้องนำเข้า</string>
-    <string name="import_file_label">นำเข้าสู่ WM Keyboard</string>
+    <string name="import_file_label">นำเข้าสู่ Syntax</string>
     <string name="import_file_unreadable">แอปไม่สามารถอ่านไฟล์นั้นได้</string>
     <string name="import_flex_language_body">ชุดภาษา FlorisBoard นี้มีตารางเหล่านี้: %1$s แอปจะติดตั้งตารางแรกที่สามารถใช้พิมพ์ได้ (Cangjie, Quick หรือ Stroke)</string>
     <string name="import_flex_language_title">ชุดภาษาจาก FlorisBoard</string>
@@ -4739,23 +4739,23 @@
     <string name="import_language_model_done">นำเข้าโมเดลบริบทสำหรับ %1$s แล้ว</string>
     <string name="import_language_model_error">แป้นพิมพ์ไม่สามารถอ่านโมเดลนี้ได้ โมเดลนี้อาจมาจากแป้นพิมพ์เวอร์ชันใหม่กว่าหรืออาจเสียหาย</string>
     <string name="import_layout_body">แอปเพิ่มเค้าโครงนี้ลงในเค้าโครงของคุณ เค้าโครงจะยังคงปิดอยู่ หากต้องการใช้งาน ให้เปิดใช้งานในส่วนภาษา</string>
-    <string name="import_link_archive_body">ลิงก์นี้เป็นไฟล์เก็บถาวรที่มีไฟล์มากกว่าหนึ่งไฟล์ที่ WM Keyboard สามารถนำเข้าได้</string>
+    <string name="import_link_archive_body">ลิงก์นี้เป็นไฟล์เก็บถาวรที่มีไฟล์มากกว่าหนึ่งไฟล์ที่ Syntax สามารถนำเข้าได้</string>
     <string name="import_link_archive_title">เลือกไฟล์จากคลังเก็บ</string>
     <string name="import_link_confirm_artifact">ลิงก์นี้เป็นไฟล์บิลด์</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub ไม่อนุญาตให้แอปดาวน์โหลด artifact โดยไม่มีบัญชี ดังนั้นจึงต้องผ่าน %1$s ซึ่งเป็นบริการที่ WM Keyboard ไม่ได้ดำเนินการ หากต้องการใช้ GitHub โดยตรง ให้เพิ่มโทเค็นในหน้าจอ Addons</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard จะใช้โทเค็น GitHub ของคุณเพื่อดึงข้อมูล</string>
-    <string name="import_link_confirm_file">WM Keyboard จะดาวน์โหลด %1$s จาก %2$s</string>
-    <string name="import_link_confirm_lookup">WM Keyboard จะถาม %1$s ว่าลิงก์นี้มีอะไรอยู่ จะไม่มีการนำเข้าสิ่งใดจนกว่าคุณจะยืนยัน</string>
-    <string name="import_link_confirm_signal">ลิงก์นี้เป็นชุดสติกเกอร์ Signal WM Keyboard จะดึงชุดสติกเกอร์จาก %1$s มาแสดงให้คุณเห็น จะไม่มีการเพิ่มสิ่งใดจนกว่าคุณจะยืนยัน</string>
-    <string name="import_link_confirm_telegram">ลิงก์นี้เป็นชุดสติกเกอร์ Telegram WM Keyboard จะดึงชุดสติกเกอร์จาก %1$s โดยใช้โทเค็นบอทของคุณและแสดงให้คุณเห็น จะไม่มีการเพิ่มสิ่งใดจนกว่าคุณจะยืนยัน</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub ไม่อนุญาตให้แอปดาวน์โหลด artifact โดยไม่มีบัญชี ดังนั้นจึงต้องผ่าน %1$s ซึ่งเป็นบริการที่ Syntax ไม่ได้ดำเนินการ หากต้องการใช้ GitHub โดยตรง ให้เพิ่มโทเค็นในหน้าจอ Addons</string>
+    <string name="import_link_confirm_artifact_token">Syntax จะใช้โทเค็น GitHub ของคุณเพื่อดึงข้อมูล</string>
+    <string name="import_link_confirm_file">Syntax จะดาวน์โหลด %1$s จาก %2$s</string>
+    <string name="import_link_confirm_lookup">Syntax จะถาม %1$s ว่าลิงก์นี้มีอะไรอยู่ จะไม่มีการนำเข้าสิ่งใดจนกว่าคุณจะยืนยัน</string>
+    <string name="import_link_confirm_signal">ลิงก์นี้เป็นชุดสติกเกอร์ Signal Syntax จะดึงชุดสติกเกอร์จาก %1$s มาแสดงให้คุณเห็น จะไม่มีการเพิ่มสิ่งใดจนกว่าคุณจะยืนยัน</string>
+    <string name="import_link_confirm_telegram">ลิงก์นี้เป็นชุดสติกเกอร์ Telegram Syntax จะดึงชุดสติกเกอร์จาก %1$s โดยใช้โทเค็นบอทของคุณและแสดงให้คุณเห็น จะไม่มีการเพิ่มสิ่งใดจนกว่าคุณจะยืนยัน</string>
     <string name="import_link_error_download">การดาวน์โหลดไม่เสร็จสมบูรณ์</string>
-    <string name="import_link_error_insecure">WM Keyboard นำเข้าจากที่อยู่ https เท่านั้น</string>
-    <string name="import_link_error_network">WM Keyboard ไม่สามารถเข้าถึงลิงก์นี้ได้</string>
+    <string name="import_link_error_insecure">Syntax นำเข้าจากที่อยู่ https เท่านั้น</string>
+    <string name="import_link_error_network">Syntax ไม่สามารถเข้าถึงลิงก์นี้ได้</string>
     <string name="import_link_error_not_a_link">ไม่มีที่อยู่เว็บในสิ่งที่คุณแชร์</string>
-    <string name="import_link_error_nothing">ลิงก์นี้ไม่มีสิ่งที่ WM Keyboard สามารถนำเข้าได้</string>
+    <string name="import_link_error_nothing">ลิงก์นี้ไม่มีสิ่งที่ Syntax สามารถนำเข้าได้</string>
     <string name="import_link_field_label">ลิงก์</string>
     <string name="import_link_label">นำเข้าจากลิงก์</string>
-    <string name="import_link_pick_other_body">ไม่มีรายการใดที่เป็นรูปแบบของ WM Keyboard เอง คุณยังสามารถเลือกรายการใดรายการหนึ่งได้ และ WM Keyboard จะอ่านเพื่อดูว่าเป็นรูปแบบใด</string>
+    <string name="import_link_pick_other_body">ไม่มีรายการใดที่เป็นรูปแบบของ Syntax เอง คุณยังสามารถเลือกรายการใดรายการหนึ่งได้ และ Syntax จะอ่านเพื่อดูว่าเป็นรูปแบบใด</string>
     <string name="import_link_pick_title">เลือกไฟล์</string>
     <string name="import_link_progress_bytes">%1$s จาก %2$s</string>
     <string name="import_link_progress_title">กำลังรับไฟล์</string>
@@ -4765,7 +4765,7 @@
     <string name="import_link_row_subtitle">วางที่อยู่ของธีม เลย์เอาต์ ชุดเสียง หรือที่เก็บข้อมูล</string>
     <string name="import_link_row_title">นำเข้าจากลิงก์</string>
     <string name="import_link_title">นำเข้าจากลิงก์หรือไม่?</string>
-    <string name="import_link_token_body">โทเค็นเป็นทางเลือก WM Keyboard ต้องการโทเค็นเฉพาะสำหรับ build artifacts และไฟล์ในที่เก็บส่วนตัวเท่านั้น โทเค็นจะถูกส่งไปยัง GitHub เท่านั้น จะไม่ถูกนำไปใส่ในการสำรองข้อมูล และคุณสามารถลบออกได้ที่นี่ตลอดเวลา</string>
+    <string name="import_link_token_body">โทเค็นเป็นทางเลือก Syntax ต้องการโทเค็นเฉพาะสำหรับ build artifacts และไฟล์ในที่เก็บส่วนตัวเท่านั้น โทเค็นจะถูกส่งไปยัง GitHub เท่านั้น จะไม่ถูกนำไปใส่ในการสำรองข้อมูล และคุณสามารถลบออกได้ที่นี่ตลอดเวลา</string>
     <string name="import_link_token_label">โทเค็น</string>
     <string name="import_link_token_set">ตั้งค่า</string>
     <string name="import_link_token_title">โทเค็น GitHub</string>
@@ -4790,10 +4790,10 @@
     <string name="import_multiling_title">จาก Multiling O Keyboard</string>
     <string name="import_name_label">ชื่อ</string>
     <string name="import_name_title">นำเข้า %1$s หรือไม่</string>
-    <string name="import_not_a_backup">ไฟล์นั้นไม่ใช่ไฟล์สำรองข้อมูลของ WM Keyboard</string>
-    <string name="import_not_a_plugin">ไฟล์นั้นไม่ใช่ปลั๊กอินของ WM Keyboard</string>
-    <string name="import_not_a_settings_backup">ไฟล์นั้นไม่ใช่ไฟล์สำรองการตั้งค่าของ WM Keyboard</string>
-    <string name="import_not_a_sticker_pack">ไฟล์นั้นไม่ใช่ชุดสติกเกอร์ของ WM Keyboard</string>
+    <string name="import_not_a_backup">ไฟล์นั้นไม่ใช่ไฟล์สำรองข้อมูลของ Syntax</string>
+    <string name="import_not_a_plugin">ไฟล์นั้นไม่ใช่ปลั๊กอินของ Syntax</string>
+    <string name="import_not_a_settings_backup">ไฟล์นั้นไม่ใช่ไฟล์สำรองการตั้งค่าของ Syntax</string>
+    <string name="import_not_a_sticker_pack">ไฟล์นั้นไม่ใช่ชุดสติกเกอร์ของ Syntax</string>
     <string name="import_offline_app_language_body">%1$s ประกอบด้วยข้อความของแอปในภาษาอื่น การนำเข้าจะทำการติดตั้งไฟล์นั้นเพื่อให้แอปแสดงผลในภาษานั้นได้</string>
     <string name="import_offline_app_language_title">ติดตั้งภาษาของอินเทอร์เฟซหรือไม่</string>
     <string name="import_offline_body">%1$s เก็บไฟล์ที่ปกติคีย์บอร์ดจะดาวน์โหลด เช่น รายการคำศัพท์ คู่คำศัพท์ หรือชื่ออีโมจิ การนำเข้าจะเป็นการติดตั้งไฟล์เหล่านี้</string>
@@ -4865,11 +4865,11 @@
     <string name="import_signal_adding">กำลังเพิ่ม %1$d จาก %2$d</string>
     <string name="import_signal_author">โดย %1$s</string>
     <string name="import_signal_caption">Signal ไม่มีร้านค้าสติกเกอร์ ผู้ใช้จะแชร์ชุดสติกเกอร์เป็นลิงก์ และลิงก์นั้นจะมีคีย์สำหรับเปิดสติกเกอร์ แอปจะดึงชุดสติกเกอร์จากที่เก็บสติกเกอร์ของ Signal แอปไม่ได้ใช้บัญชี Signal และ Signal จะไม่ทราบว่าคุณเป็นใคร ชุดสติกเกอร์ที่คุณเพิ่มจะกลายเป็นชุดสติกเกอร์ของคุณเอง สติกเกอร์ยังคงเป็นผลงานของผู้สร้าง ดังนั้นโปรดเพิ่มเฉพาะชุดที่คุณต้องการใช้เท่านั้น</string>
-    <string name="import_signal_chooser_label">เพิ่มสติกเกอร์ไปยัง WM Keyboard</string>
+    <string name="import_signal_chooser_label">เพิ่มสติกเกอร์ไปยัง Syntax</string>
     <string name="import_signal_downloading">กำลังดาวน์โหลด %1$d จาก %2$d</string>
     <string name="import_signal_error_bad_key">คีย์ในลิงก์นี้ไม่สามารถเปิดแพ็คเกจได้ โปรดขอลิงก์ใหม่อีกครั้ง</string>
     <string name="import_signal_error_not_found">Signal ไม่มีชุดสติกเกอร์ที่มีลิงก์นี้ ชุดสติกเกอร์อาจถูกลบออกไปแล้ว หรือลิงก์ไม่สมบูรณ์</string>
-    <string name="import_signal_gallery_subtitle">เปิดแกลเลอรีชุมชนในเบราว์เซอร์ของคุณ กด \"Add to Signal\" บนชุดสติกเกอร์ที่นั่น แล้วเลือก WM Keyboard</string>
+    <string name="import_signal_gallery_subtitle">เปิดแกลเลอรีชุมชนในเบราว์เซอร์ของคุณ กด \"Add to Signal\" บนชุดสติกเกอร์ที่นั่น แล้วเลือก Syntax</string>
     <string name="import_signal_gallery_title">ค้นหาชุดสติกเกอร์บน signalstickers.org</string>
     <string name="import_signal_link_body">วางลิงก์ของชุดสติกเกอร์ ลิงก์ของชุดสติกเกอร์จะขึ้นต้นด้วย signal.art/addstickers แอปจะแสดงชุดสติกเกอร์ให้ดูก่อนที่จะเพิ่มลงไป</string>
     <string name="import_signal_link_error">นั่นไม่ใช่ลิงก์ของชุดสติกเกอร์ Signal</string>
@@ -5141,8 +5141,8 @@
     <string name="import_telegram_bot_section_title">บอทของคุณ</string>
     <string name="import_telegram_botfather_subtitle">เปิด @BotFather ใน Telegram หรือในเบราว์เซอร์ของคุณ</string>
     <string name="import_telegram_botfather_title">สร้างบอทด้วย @BotFather</string>
-    <string name="import_telegram_caption">Telegram ให้ชุดสติกเกอร์แก่แอปอื่นผ่านทางบอทเท่านั้น บอทคือบัญชี Telegram ฟรีสำหรับโปรแกรม ซึ่งคุณสามารถสร้างได้ในหนึ่งนาที WM Keyboard ใช้บอทของคุณเพื่อรับชุดสติกเกอร์ โดยไม่ได้ใช้บัญชี Telegram ของคุณเอง และไม่ได้ทำอย่างอื่นกับบอท สติกเกอร์แบบเคลื่อนไหวและวิดีโอจะกลายเป็นสติกเกอร์แบบเคลื่อนไหวที่คุณสามารถส่งในทุกแอป ชุดที่คุณเพิ่มจะกลายเป็นหนึ่งในชุดสติกเกอร์ของคุณเอง สติกเกอร์ยังคงเป็นผลงานของผู้สร้าง ดังนั้นให้เพิ่มเฉพาะชุดที่คุณอาจใช้งานเท่านั้น</string>
-    <string name="import_telegram_chooser_label">เพิ่มสติกเกอร์ลงใน WM Keyboard</string>
+    <string name="import_telegram_caption">Telegram ให้ชุดสติกเกอร์แก่แอปอื่นผ่านทางบอทเท่านั้น บอทคือบัญชี Telegram ฟรีสำหรับโปรแกรม ซึ่งคุณสามารถสร้างได้ในหนึ่งนาที Syntax ใช้บอทของคุณเพื่อรับชุดสติกเกอร์ โดยไม่ได้ใช้บัญชี Telegram ของคุณเอง และไม่ได้ทำอย่างอื่นกับบอท สติกเกอร์แบบเคลื่อนไหวและวิดีโอจะกลายเป็นสติกเกอร์แบบเคลื่อนไหวที่คุณสามารถส่งในทุกแอป ชุดที่คุณเพิ่มจะกลายเป็นหนึ่งในชุดสติกเกอร์ของคุณเอง สติกเกอร์ยังคงเป็นผลงานของผู้สร้าง ดังนั้นให้เพิ่มเฉพาะชุดที่คุณอาจใช้งานเท่านั้น</string>
+    <string name="import_telegram_chooser_label">เพิ่มสติกเกอร์ลงใน Syntax</string>
     <string name="import_telegram_downloading">กำลังดาวน์โหลด %1$d จาก %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram ไม่ยอมรับโทเค็นบอทของคุณ โปรดคัดลอกใหม่อีกครั้งจาก @BotFather</string>
     <string name="import_telegram_error_no_token">เพิ่มโทเค็นบอทของคุณก่อน หน้าจอชุดสติกเกอร์ Telegram จะบอกวิธีรับโทเค็น</string>
@@ -5175,7 +5175,7 @@
     <string name="import_unreadable_body">ไม่สามารถเข้าถึงไฟล์ได้ อาจมีบางอย่างย้ายหรือลบไฟล์ไป หรือแอปที่แชร์ไฟล์นั้นได้หยุดการเข้าถึงแล้ว</string>
     <string name="import_unreadable_title">แอปไม่สามารถเปิดไฟล์นั้นได้</string>
     <string name="import_unrecognized_body">คีย์บอร์ดไม่สามารถอ่านไฟล์ดังกล่าวได้ เนื่องจากไม่ใช่ธีม, เค้าโครง, ชุดข้อความสั้น (snippet pack), ชุดสติกเกอร์, ชุดไอคอน, ปลั๊กอิน หรือไฟล์สำรองข้อมูล</string>
-    <string name="import_unrecognized_title">ไม่ใช่ไฟล์ WM Keyboard</string>
+    <string name="import_unrecognized_title">ไม่ใช่ไฟล์ Syntax</string>
     <string name="import_vocab_body">“%1$s” ถูกเพิ่มลงในชุดคำศัพท์ของคุณแล้ว คำศัพท์ในชุดนี้จะมีบัตรคำ การแจ้งเตือน และแฟลชการ์ด</string>
     <plurals name="import_vocab_done">
         <item quantity="one">นำเข้าคำศัพท์แล้ว %d คำ</item>
@@ -5303,7 +5303,7 @@
     <string name="kdeconnect_clipboard_send_info">รหัสผ่านและรหัสต่างๆ จะไม่ถูกส่งโดยอัตโนมัติ จะไม่มีการส่งข้อมูลใดๆ จากช่องรหัสผ่าน หรือในขณะที่โหมดไม่ระบุตัวตนหยุดการทำงานของคลิปบอร์ดชั่วคราว แท็บส่งยังคงสามารถส่งคลิปบอร์ดได้เมื่อคุณสั่ง</string>
     <string name="kdeconnect_clipboard_send_subtitle">ข้อความที่คัดลอกไว้ที่นี่พร้อมที่จะวางที่นั่นแล้ว</string>
     <string name="kdeconnect_clipboard_send_title">ส่งคลิปบอร์ดของโทรศัพท์เครื่องนี้</string>
-    <string name="kdeconnect_codes_info">เมื่อมีรหัสปรากฏในการแจ้งเตือน โทรศัพท์จะส่งเฉพาะรหัสนั้นไปยังคอมพิวเตอร์ที่จับคู่ไว้เท่านั้น โดยไม่ส่งเนื้อหาข้อความทั้งหมดที่มาพร้อมกัน WM Keyboard บนคอมพิวเตอร์จะเสนอให้ที่เหนือตำแหน่งเคอร์เซอร์ และเดสก์ท็อป KDE Connect จะแสดงเป็นข้อความแจ้งเตือน ทุกอย่างจะอยู่ภายในเครือข่ายท้องถิ่นของคุณเท่านั้น ฟีเจอร์นี้จำเป็นต้องเปิด \'รหัสจากการแจ้งเตือน\' ภายใต้การตั้งค่า \'การพิมพ์\' เพื่อให้ระบบสามารถอ่านข้อความแจ้งเตือนได้</string>
+    <string name="kdeconnect_codes_info">เมื่อมีรหัสปรากฏในการแจ้งเตือน โทรศัพท์จะส่งเฉพาะรหัสนั้นไปยังคอมพิวเตอร์ที่จับคู่ไว้เท่านั้น โดยไม่ส่งเนื้อหาข้อความทั้งหมดที่มาพร้อมกัน Syntax บนคอมพิวเตอร์จะเสนอให้ที่เหนือตำแหน่งเคอร์เซอร์ และเดสก์ท็อป KDE Connect จะแสดงเป็นข้อความแจ้งเตือน ทุกอย่างจะอยู่ภายในเครือข่ายท้องถิ่นของคุณเท่านั้น ฟีเจอร์นี้จำเป็นต้องเปิด \'รหัสจากการแจ้งเตือน\' ภายใต้การตั้งค่า \'การพิมพ์\' เพื่อให้ระบบสามารถอ่านข้อความแจ้งเตือนได้</string>
     <string name="kdeconnect_codes_subtitle">รหัสยืนยันที่ได้รับที่นี่จะแสดงบนคอมพิวเตอร์ด้วย</string>
     <string name="kdeconnect_codes_title">ส่งรหัสแบบใช้ครั้งเดียว</string>
     <string name="kdeconnect_device_battery">รายงานแบตเตอรี่</string>
@@ -5319,7 +5319,7 @@
     <string name="kdeconnect_devices_nearby">ใกล้เคียง</string>
     <string name="kdeconnect_devices_nearby_empty">กำลังค้นหา... เปิด KDE Connect บนคอมพิวเตอร์</string>
     <string name="kdeconnect_devices_off">เปิด KDE Connect เพื่อค้นหาคอมพิวเตอร์</string>
-    <string name="kdeconnect_devices_pair_code_info">คอมพิวเตอร์ที่ใช้ WMK Desktop จะแสดงรหัสจับคู่ภายใต้ \"สำรองข้อมูลและกู้คืน › ซิงค์อุปกรณ์ › จับคู่โทรศัพท์\" ให้หันกล้องของโทรศัพท์เครื่องนี้ไปที่รหัสนั้นแล้วเปิดลิงก์: WM Keyboard จะเปิดขึ้นที่นี่และทำการจับคู่โดยไม่ต้องเปรียบเทียบรหัส</string>
+    <string name="kdeconnect_devices_pair_code_info">คอมพิวเตอร์ที่ใช้ WMK Desktop จะแสดงรหัสจับคู่ภายใต้ \"สำรองข้อมูลและกู้คืน › ซิงค์อุปกรณ์ › จับคู่โทรศัพท์\" ให้หันกล้องของโทรศัพท์เครื่องนี้ไปที่รหัสนั้นแล้วเปิดลิงก์: Syntax จะเปิดขึ้นที่นี่และทำการจับคู่โดยไม่ต้องเปรียบเทียบรหัส</string>
     <string name="kdeconnect_devices_paired">จับคู่แล้ว</string>
     <string name="kdeconnect_devices_screen_subtitle">คอมพิวเตอร์ที่จับคู่แล้วและที่อยู่ใกล้เคียง</string>
     <string name="kdeconnect_devices_subtitle">จับคู่แล้ว %1$d เครื่อง</string>
@@ -5390,8 +5390,8 @@
     <string name="kdeconnect_pipeline_info">ปิด: สิ่งที่คอมพิวเตอร์ส่งมาจะถูกพิมพ์ตามนั้นเป๊ะๆ เปิด: แป้นพิมพ์ละตินบนโต๊ะจะเขียนภาษาเบงกาลีผ่าน Avro และมีการใช้คำแนะนำและการแก้ไขอัตโนมัติ</string>
     <string name="kdeconnect_pipeline_subtitle">เรียกใช้ปุ่มต่างๆ ผ่านเลย์เอาต์ของคีย์บอร์ดนี้ เหมือนกับคีย์บอร์ดฮาร์ดแวร์</string>
     <string name="kdeconnect_pipeline_title">ใช้ภาษาของแป้นพิมพ์</string>
-    <string name="kdeconnect_receive_files_info">ไฟล์ที่คอมพิวเตอร์ที่จับคู่ส่งมาจะถูกบันทึกไว้ในโฟลเดอร์ดาวน์โหลด ในโฟลเดอร์ WM Keyboard และเพิ่มลงในประวัติคลิปบอร์ด การตั้งค่านี้เปิดอยู่โดยค่าเริ่มต้น</string>
-    <string name="kdeconnect_receive_files_subtitle">บันทึกลงในโฟลเดอร์ดาวน์โหลด ใน WM Keyboard และเพิ่มลงในประวัติคลิปบอร์ดแล้ว</string>
+    <string name="kdeconnect_receive_files_info">ไฟล์ที่คอมพิวเตอร์ที่จับคู่ส่งมาจะถูกบันทึกไว้ในโฟลเดอร์ดาวน์โหลด ในโฟลเดอร์ Syntax และเพิ่มลงในประวัติคลิปบอร์ด การตั้งค่านี้เปิดอยู่โดยค่าเริ่มต้น</string>
+    <string name="kdeconnect_receive_files_subtitle">บันทึกลงในโฟลเดอร์ดาวน์โหลด ใน Syntax และเพิ่มลงในประวัติคลิปบอร์ดแล้ว</string>
     <string name="kdeconnect_receive_files_title">รับไฟล์</string>
     <string name="kdeconnect_refresh">รีเฟรช</string>
     <string name="kdeconnect_remote_typing_info">ให้คีย์บอร์ดของคอมพิวเตอร์ที่จับคู่พิมพ์ลงในช่องข้อความบนโทรศัพท์เครื่องนี้ ทำงานในขณะที่คีย์บอร์ดนี้แสดงอยู่ และหลังจากที่คุณซ่อนคีย์บอร์ดแล้ว ตราบใดที่ช่องที่คุณเปิดยังคงถูกเลือกอยู่ เพื่อให้เทอร์มินัลสามารถใช้พื้นที่หน้าจอทั้งหมดได้ การเปิดแอปหรือช่องอื่นจะเป็นการสิ้นสุดการทำงานจนกว่าคีย์บอร์ดจะแสดงขึ้นอีกครั้ง จะไม่ทำงานในขณะที่โทรศัพท์ถูกล็อกอยู่</string>
@@ -5404,7 +5404,7 @@
     <string name="kdeconnect_share_connecting">กำลังค้นหาคอมพิวเตอร์ของคุณ...</string>
     <string name="kdeconnect_share_label">ส่งไปยังคอมพิวเตอร์</string>
     <string name="kdeconnect_share_none">ไม่พบคอมพิวเตอร์ที่จับคู่ไว้</string>
-    <string name="kdeconnect_share_off">KDE Connect ปิดใช้งานอยู่ใน WM Keyboard</string>
+    <string name="kdeconnect_share_off">KDE Connect ปิดใช้งานอยู่ใน Syntax</string>
     <string name="kdeconnect_share_sending">กำลังส่งไปยัง %1$s...</string>
     <string name="kdeconnect_share_sent">ส่งไปยัง %1$s แล้ว</string>
     <string name="kdeconnect_share_sheet_info">เพิ่มคอมพิวเตอร์ที่จับคู่ของคุณลงในเมนูแชร์ของแอปอื่นๆ เพื่อให้คุณสามารถส่งไฟล์หรือลิงก์ไปยังคอมพิวเตอร์ได้จากทุกแอป โดยจะแสดงขึ้นหลังจากจับคู่คอมพิวเตอร์แล้วเท่านั้น การตั้งค่านี้เปิดอยู่โดยค่าเริ่มต้น</string>
@@ -5748,7 +5748,7 @@
     <string name="langemoji_emoji_added_import_none">ไม่มีอะไรต้องเพิ่ม แป้นพิมพ์มีอิโมจิทั้งหมดในไฟล์นี้อยู่แล้ว</string>
     <string name="langemoji_emoji_added_import_subtitle">เพิ่มอีโมจิทุกตัวที่แป้นพิมพ์ยังไม่มี โดยดูจากรายการที่ unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">นำเข้า emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Unicode แต่ละเวอร์ชันจะมีการเพิ่มอีโมจิใหม่เข้ามา หาก WM Keyboard เวอร์ชันปัจจุบันยังไม่รองรับ คุณสามารถเพิ่มได้ที่นี่ อีโมจิที่เพิ่มเข้าไปจะแสดงอยู่ที่ส่วนท้ายของแท็บที่เกี่ยวข้องในแผงอีโมจิ คุณสามารถค้นหาโดยใช้ชื่อและคำหลัก ทำเป็นรายการโปรด และจะแสดงในส่วนที่ใช้ล่าสุด เมื่อมีการอัปเดตที่รองรับอีโมจินั้นแล้ว แถวของรายการนี้จะแจ้งให้ทราบและคุณสามารถลบออกได้ อีโมจิที่คุณเพิ่มจะถูกรวมอยู่ในการสำรองข้อมูลและซิงค์กับการตั้งค่าของคุณ</string>
+    <string name="langemoji_emoji_added_info">Unicode แต่ละเวอร์ชันจะมีการเพิ่มอีโมจิใหม่เข้ามา หาก Syntax เวอร์ชันปัจจุบันยังไม่รองรับ คุณสามารถเพิ่มได้ที่นี่ อีโมจิที่เพิ่มเข้าไปจะแสดงอยู่ที่ส่วนท้ายของแท็บที่เกี่ยวข้องในแผงอีโมจิ คุณสามารถค้นหาโดยใช้ชื่อและคำหลัก ทำเป็นรายการโปรด และจะแสดงในส่วนที่ใช้ล่าสุด เมื่อมีการอัปเดตที่รองรับอีโมจินั้นแล้ว แถวของรายการนี้จะแจ้งให้ทราบและคุณสามารถลบออกได้ อีโมจิที่คุณเพิ่มจะถูกรวมอยู่ในการสำรองข้อมูลและซิงค์กับการตั้งค่าของคุณ</string>
     <string name="langemoji_emoji_added_keywords_hint">ใช้เครื่องหมายจุลภาคคั่นระหว่างคำ ค้นหาอิโมจิได้จากชื่อหรือคำเหล่านี้</string>
     <string name="langemoji_emoji_added_keywords_label">คำหลัก</string>
     <string name="langemoji_emoji_added_list_title">อีโมจิที่คุณเพิ่ม</string>
@@ -5860,7 +5860,7 @@
     <string name="langemoji_emoji_grid_size_info">แผงอีโมจิจะปรับจำนวนคอลัมน์ตามความกว้างที่มี และแต่ละช่องจะมีความกว้างอย่างน้อยเท่านี้ ขนาดที่เล็กลงจะทำให้อีโมจิแสดงผลได้มากขึ้นในหน้าจอเดียว ขนาดที่ใหญ่ขึ้นจะทำให้อีโมจิกระจายตัวและกดได้ง่ายขึ้น เมื่อขนาดอีโมจิด้านล่างต้องการพื้นที่มากกว่านี้ ช่องต่างๆ จะขยายออกเพื่อให้พอดี</string>
     <string name="langemoji_emoji_grid_size_subtitle">ความกว้างขั้นต่ำของแต่ละเซลล์ในตารางอิโมจิ ขนาดที่เล็กลงจะทำให้ใส่คอลัมน์ได้มากขึ้น</string>
     <string name="langemoji_emoji_grid_size_title">ขนาดตาราง</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">อุปกรณ์รุ่นเก่าและบางยี่ห้อมีแบบอักษรอิโมจิที่เก่ากว่าอิโมจิล่าสุด ทำให้อิโมจิเหล่านั้นแสดงเป็นกล่องว่างๆ การตั้งค่านี้จะซ่อนอิโมจิทุกตัวที่แบบอักษรอิโมจิของอุปกรณ์คุณไม่สามารถแสดงผลได้ หากต้องการดูทั้งหมด ให้ตั้งค่าแบบอักษรอิโมจิด้านบนเป็น \"Google\" (Noto Color Emoji) นอกจากนี้ คุณยังสามารถติดตั้งแบบอักษรอิโมจิที่สมบูรณ์จาก Addons เช่น Twemoji หรือ OpenMoji ได้อีกด้วย WM Keyboard ไม่มีแบบอักษรอิโมจิเป็นของตัวเอง โดยจะใช้แบบอักษรที่คุณเลือกที่นี่</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">อุปกรณ์รุ่นเก่าและบางยี่ห้อมีแบบอักษรอิโมจิที่เก่ากว่าอิโมจิล่าสุด ทำให้อิโมจิเหล่านั้นแสดงเป็นกล่องว่างๆ การตั้งค่านี้จะซ่อนอิโมจิทุกตัวที่แบบอักษรอิโมจิของอุปกรณ์คุณไม่สามารถแสดงผลได้ หากต้องการดูทั้งหมด ให้ตั้งค่าแบบอักษรอิโมจิด้านบนเป็น \"Google\" (Noto Color Emoji) นอกจากนี้ คุณยังสามารถติดตั้งแบบอักษรอิโมจิที่สมบูรณ์จาก Addons เช่น Twemoji หรือ OpenMoji ได้อีกด้วย Syntax ไม่มีแบบอักษรอิโมจิเป็นของตัวเอง โดยจะใช้แบบอักษรที่คุณเลือกที่นี่</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">แบบอักษรที่คุณเลือกด้านบนครอบคลุมเฉพาะอิโมจิที่สร้างมาพร้อมกับแบบอักษรนั้น โดยปกติจะมีเพียงรุ่นล่าสุดเท่านั้นที่มีอิโมจิล่าสุด แป้นพิมพ์จะไม่ซ่อนอิโมจิเหล่านั้น โดยจะวาดแต่ละตัวด้วยแบบอักษรอิโมจิของอุปกรณ์ของคุณ เพื่อให้คุณยังคงเห็นมัน แต่ในรูปแบบอื่น</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">ข้ามอีโมจิที่แสดงเป็นกล่องว่างในแผงควบคุม การค้นหา และคำแนะนำ</string>
     <string name="langemoji_emoji_hide_unrenderable_title">ซ่อนอิโมจิที่อุปกรณ์ของคุณไม่สามารถแสดงผลได้</string>
@@ -6053,7 +6053,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">เพิ่มภาษา</string>
     <string name="langemoji_lang_app_name_first_info">การตั้งค่านี้จะวางชื่อแอปไว้หน้าภาษาในป้ายกำกับของตัวสลับภาษา Android จะเป็นผู้ตัดสินใจรูปแบบของป้ายกำกับและชื่อแอป เช่น ตัวไหนจะเป็นตัวหนาหรือสีเทา การตั้งค่านี้จะเปลี่ยนเฉพาะข้อความในป้ายกำกับเท่านั้น ไม่ใช่รูปแบบดังกล่าว</string>
-    <string name="langemoji_lang_app_name_first_subtitle">ป้ายกำกับอ่านว่า \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">ป้ายกำกับอ่านว่า \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">แสดงชื่อแอปก่อน</string>
     <string name="langemoji_lang_app_rule_add">ตั้งค่าภาษาสำหรับแอป</string>
     <string name="langemoji_lang_app_rule_info">เลือกแอปและภาษาที่ควรเปิด หรือจดจำภาษาล่าสุด กฎจะมีผลเหนือกว่าการจำภาษาต่อแอปสำหรับแอปนั้น คุณยังสามารถเปลี่ยนภาษาขณะพิมพ์ได้ และกฎจะถูกนำมาใช้อีกครั้งในครั้งต่อไปที่คุณกลับมาจากแอปอื่น</string>
@@ -6082,7 +6082,7 @@
     <string name="langemoji_lang_keymaps_title">เค้าโครงแป้นพิมพ์</string>
     <string name="langemoji_lang_metered_subtitle">ยืนยันการดาวน์โหลดภาษาเมื่อคุณไม่ได้เชื่อมต่อ Wi-Fi</string>
     <string name="langemoji_lang_metered_title">ถามก่อนดาวน์โหลดผ่านข้อมูลมือถือ</string>
-    <string name="langemoji_lang_os_switcher_info">แป้นพิมพ์จะลงทะเบียนทุกเลย์เอาต์ที่คุณเปิดใช้งานเป็นประเภทย่อยของวิธีการป้อนข้อมูล Android จากนั้นแผ่น \"เลือกวิธีการป้อนข้อมูล\" ของระบบจะแสดงรายการเหล่านั้น และคุณสามารถสลับไปมาระหว่างกันได้ที่นั่น ปิดตัวเลือกนี้เพื่อจำกัดการสลับภาษาไว้ภายในแป้นพิมพ์เท่านั้น โดยใช้ปุ่ม 🌐, การปัดแถบเว้นวรรค หรือตัวเลือก จากนั้นแป้นพิมพ์จะไม่ส่งประเภทย่อยไปยังระบบ และแผ่นรายการจะแสดงเป็น \"WM Keyboard\" แทนที่จะเป็นชื่อภาษา\n\n      การลงทะเบียนภาษาและการทำให้สลับได้เป็นคนละเรื่องกัน Android จะแสดงเฉพาะภาษาที่เปิดใช้งานเท่านั้น จนกว่าจะถึงตอนนั้น Android จะเลือกภาษาจากอุปกรณ์ของคุณเอง ซึ่งมักจะเลือกเพียงภาษาเดียว บน Android 14 ขึ้นไป แป้นพิมพ์จะเปิดใช้งานทั้งหมดให้คุณ ในเวอร์ชันเก่า ให้เลือกด้วยตนเองในการตั้งค่าระบบด้วยแถวด้านล่าง</string>
+    <string name="langemoji_lang_os_switcher_info">แป้นพิมพ์จะลงทะเบียนทุกเลย์เอาต์ที่คุณเปิดใช้งานเป็นประเภทย่อยของวิธีการป้อนข้อมูล Android จากนั้นแผ่น \"เลือกวิธีการป้อนข้อมูล\" ของระบบจะแสดงรายการเหล่านั้น และคุณสามารถสลับไปมาระหว่างกันได้ที่นั่น ปิดตัวเลือกนี้เพื่อจำกัดการสลับภาษาไว้ภายในแป้นพิมพ์เท่านั้น โดยใช้ปุ่ม 🌐, การปัดแถบเว้นวรรค หรือตัวเลือก จากนั้นแป้นพิมพ์จะไม่ส่งประเภทย่อยไปยังระบบ และแผ่นรายการจะแสดงเป็น \"Syntax\" แทนที่จะเป็นชื่อภาษา\n\n      การลงทะเบียนภาษาและการทำให้สลับได้เป็นคนละเรื่องกัน Android จะแสดงเฉพาะภาษาที่เปิดใช้งานเท่านั้น จนกว่าจะถึงตอนนั้น Android จะเลือกภาษาจากอุปกรณ์ของคุณเอง ซึ่งมักจะเลือกเพียงภาษาเดียว บน Android 14 ขึ้นไป แป้นพิมพ์จะเปิดใช้งานทั้งหมดให้คุณ ในเวอร์ชันเก่า ให้เลือกด้วยตนเองในการตั้งค่าระบบด้วยแถวด้านล่าง</string>
     <string name="langemoji_lang_os_switcher_subtitle">เพิ่มแต่ละภาษาลงในตัวสลับวิธีการป้อนข้อมูลของระบบ</string>
     <string name="langemoji_lang_os_switcher_title">แสดงรายการภาษาในตัวสลับของ Android</string>
     <string name="langemoji_lang_per_app_title">ภาษาแยกตามแอป</string>
@@ -6545,7 +6545,7 @@
     <string name="languages_phonetic_english_switch_title">สลับบนแถบคำแนะนำ</string>
     <string name="languages_phonetic_english_title">พิมพ์คำภาษาอังกฤษแบบภาษาอังกฤษ</string>
     <string name="languages_phonetic_guide_action">เปิดคำแนะนำ</string>
-    <string name="languages_phonetic_guide_subtitle">กฎทุกข้อพร้อมตัวอย่าง บนเว็บไซต์ WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">กฎทุกข้อพร้อมตัวอย่าง บนเว็บไซต์ Syntax</string>
     <string name="languages_phonetic_guide_title">คู่มือฉบับสมบูรณ์</string>
     <string name="languages_phonetic_siblings_info">การพิมพ์แบบถอดเสียงมีความยืดหยุ่น ดังนั้นเมื่อคุณกดเว้นวรรค แป้นพิมพ์อาจแทนที่สิ่งที่คุณพิมพ์ด้วยคำในพจนานุกรมที่ออกเสียงเหมือนกัน ตัวอย่างเช่น asi จะกลายเป็น আছি ซึ่งเป็นคำที่ผู้ใช้มักจะหมายถึง การทำงานนี้จะเกิดขึ้นแม้ปิดระบบแก้ไขอัตโนมัติไว้ เพราะเป็นส่วนหนึ่งของวิธีการพิมพ์ %1$s ให้ปิดฟีเจอร์นี้หากต้องการให้แสดงคำตามกฎการสะกดแบบเป๊ะๆ แต่คำในพจนานุกรมจะยังคงแสดงอยู่ในแถบคำแนะนำเพื่อให้คุณเลือกแตะได้ ส่วนการสะกดคำที่ทราบกันดีจะมีตั้งค่าแยกต่างหากอยู่ด้านบน</string>
     <string name="languages_phonetic_siblings_row_subtitle">พิมพ์ asi เพื่อให้ได้ আছি แทนที่จะเป็น আসি</string>
@@ -6759,7 +6759,7 @@
     <string name="languages_zawgyi_allowed_subtitle">ปุ่ม Zawgyi บนเค้าโครงภาษาพม่าจะเขียนข้อความสำหรับฟอนต์ Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">อนุญาตให้แสดงผล Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">โทรศัพท์ที่ตั้งค่าสำหรับ Zawgyi จะมีฟอนต์ Zawgyi แทนที่ฟอนต์พม่า และฟอนต์นั้นจะแสดงตัวอักษร Unicode ในลำดับที่ผิด ปุ่มและคำแนะนำของคีย์บอร์ดเป็น Unicode ดังนั้นบนโทรศัพท์ดังกล่าวจึงอาจดูเหมือนพัง เมื่อเปิดตัวเลือกนี้ คีย์บอร์ดจะวาดภาษาพม่าด้วยสำเนา Noto Sans Myanmar ของตัวเอง ซึ่งเป็นฟอนต์ Unicode ไม่ว่าโทรศัพท์จะใช้ฟอนต์อะไรก็ตาม ฟอนต์จะถูกดาวน์โหลดหนึ่งครั้งจากคลังข้อมูลของ WM Keyboard (195 KB) ในครั้งแรกที่ปุ่มต้องการใช้ ฟอนต์พม่าที่คุณเลือกภายใต้หัวข้อลักษณะที่ปรากฏจะยังคงแสดงเป็นอันดับแรก</string>
+    <string name="languages_zawgyi_key_font_info">โทรศัพท์ที่ตั้งค่าสำหรับ Zawgyi จะมีฟอนต์ Zawgyi แทนที่ฟอนต์พม่า และฟอนต์นั้นจะแสดงตัวอักษร Unicode ในลำดับที่ผิด ปุ่มและคำแนะนำของคีย์บอร์ดเป็น Unicode ดังนั้นบนโทรศัพท์ดังกล่าวจึงอาจดูเหมือนพัง เมื่อเปิดตัวเลือกนี้ คีย์บอร์ดจะวาดภาษาพม่าด้วยสำเนา Noto Sans Myanmar ของตัวเอง ซึ่งเป็นฟอนต์ Unicode ไม่ว่าโทรศัพท์จะใช้ฟอนต์อะไรก็ตาม ฟอนต์จะถูกดาวน์โหลดหนึ่งครั้งจากคลังข้อมูลของ Syntax (195 KB) ในครั้งแรกที่ปุ่มต้องการใช้ ฟอนต์พม่าที่คุณเลือกภายใต้หัวข้อลักษณะที่ปรากฏจะยังคงแสดงเป็นอันดับแรก</string>
     <string name="languages_zawgyi_key_font_subtitle">วาดปุ่มกดภาษาพม่าใน Noto Sans Myanmar สำหรับโทรศัพท์ที่ใช้ฟอนต์ Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">แบบอักษรคีย์ Unicode</string>
     <string name="launcherappicons_caption">แตะแอปเพื่อเลือกไอคอนอื่นจากชุดไอคอนที่ติดตั้งไว้ ไอคอนที่ชุดไอคอนกำหนดให้แอปจะแสดงขึ้นมาก่อน</string>
@@ -7860,8 +7860,8 @@
     <string name="link_update_available_versioned">เวอร์ชัน %1$s อยู่บน %2$s โปรดอัปเดตแล้วเปิดลิงก์อีกครั้ง</string>
     <string name="link_update_check_failed">การตรวจสอบเวอร์ชันใหม่ล้มเหลว</string>
     <string name="link_update_checking">กำลังตรวจสอบเวอร์ชันใหม่…</string>
-    <string name="link_update_lead_row">ลิงก์นี้เปิดการตั้งค่าที่ WM Keyboard %1$s ไม่มี</string>
-    <string name="link_update_lead_screen">ลิงก์นี้จะเปิดหน้าจอที่ WM Keyboard %1$s ไม่มี</string>
+    <string name="link_update_lead_row">ลิงก์นี้เปิดการตั้งค่าที่ Syntax %1$s ไม่มี</string>
+    <string name="link_update_lead_screen">ลิงก์นี้จะเปิดหน้าจอที่ Syntax %1$s ไม่มี</string>
     <string name="link_update_missing_body">ลิงก์ระบุว่าเวอร์ชัน %1$s มีฟีเจอร์นี้ ดังนั้นการอัปเดตจึงไม่ช่วยอะไร ลิงก์อาจมีข้อผิดพลาด หรือการตั้งค่าถูกย้ายหรือถูกลบออกไปแล้ว</string>
     <string name="link_update_no_updater">แอปเวอร์ชันนี้ไม่สามารถตรวจสอบการอัปเดตได้ โปรดมองหาเวอร์ชันใหม่จากแหล่งที่คุณดาวน์โหลดแอป หรือในส่วนการปล่อยเวอร์ชันบน GitHub</string>
     <string name="link_update_no_updater_versioned">แอปเวอร์ชันนี้ไม่สามารถตรวจสอบการอัปเดตได้ โปรดรับเวอร์ชัน %1$s หรือใหม่กว่าจากแหล่งที่คุณดาวน์โหลดแอป หรือจากหน้า Releases บน GitHub</string>
@@ -7912,7 +7912,7 @@
     <string name="location_lookup_address_info">คีย์บอร์ดจะส่งจุดตำแหน่งตามความแม่นยำที่คุณเลือกไปยังเซิร์ฟเวอร์ที่อยู่หนึ่งครั้งต่อการแชร์หนึ่งครั้ง เซิร์ฟเวอร์เริ่มต้นคือ Nominatim จาก OpenStreetMap หากปิดไว้ จะไม่มีข้อมูลเกี่ยวกับตำแหน่งของคุณออกจากโทรศัพท์จนกว่าคุณจะส่งข้อความด้วยตัวเอง</string>
     <string name="location_lookup_address_subtitle">แสดงถนนและเมือง ไม่ใช่แค่ตัวเลข</string>
     <string name="location_lookup_address_title">ค้นหาที่อยู่</string>
-    <string name="location_map_link_card">หน้าเว็บ WM Keyboard พร้อมปุ่มสำหรับแผนที่แต่ละแห่ง</string>
+    <string name="location_map_link_card">หน้าเว็บ Syntax พร้อมปุ่มสำหรับแผนที่แต่ละแห่ง</string>
     <string name="location_map_link_geo">ลิงก์ geo: เปิดแอปแผนที่ของผู้ใช้เอง</string>
     <string name="location_map_link_info">บริการแผนที่ที่จะเปิดเมื่อลิงก์ตำแหน่งที่แชร์ ค่าเริ่มต้นคือ Google Maps</string>
     <string name="location_map_link_subtitle">แผนที่ที่ลิงก์ที่แชร์เปิดขึ้น</string>
@@ -7967,15 +7967,15 @@
     <string name="lookup_screen_off">เปิดการอ่านหน้าจอเพื่อค้นหาคำบนหน้าจอ</string>
     <string name="lookup_selection">ค้นหา \"%1$s\"</string>
     <string name="lookup_settings_anki_auto">อัตโนมัติ</string>
-    <string name="lookup_settings_anki_auto_desc">ไปที่สำรับทันทีเมื่อ AnkiDroid อนุญาตให้ WM Keyboard เพิ่มข้อมูลเข้าไป มิฉะนั้นจะไปที่ตัวแก้ไขของ AnkiDroid พร้อมกรอกข้อมูลให้</string>
+    <string name="lookup_settings_anki_auto_desc">ไปที่สำรับทันทีเมื่อ AnkiDroid อนุญาตให้ Syntax เพิ่มข้อมูลเข้าไป มิฉะนั้นจะไปที่ตัวแก้ไขของ AnkiDroid พร้อมกรอกข้อมูลให้</string>
     <string name="lookup_settings_anki_direct">ตรงไปยังสำรับ</string>
-    <string name="lookup_settings_anki_direct_desc">ตรงไปยังสำรับ ครั้งแรกที่ใช้ WM Keyboard จะขอสิทธิ์จาก AnkiDroid</string>
+    <string name="lookup_settings_anki_direct_desc">ตรงไปยังสำรับ ครั้งแรกที่ใช้ Syntax จะขอสิทธิ์จาก AnkiDroid</string>
     <string name="lookup_settings_anki_editor">ตัวแก้ไขของ AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">ตัวแก้ไขโน้ตของ AnkiDroid จะเปิดขึ้นพร้อมข้อมูลที่กรอกไว้ และคุณสามารถบันทึกโน้ตได้ที่นั่น โดยไม่ต้องใช้สิทธิ์เพิ่มเติม</string>
     <string name="lookup_settings_anki_info">วิธีการส่งคำไปยัง AnkiDroid เป็นบัตรคำศัพท์ \"ตรงไปที่สำรับ\" จะเพิ่มบัตรโดยไม่ต้องมีขั้นตอนเพิ่มเติมและจะขออนุญาตจาก AnkiDroid ในครั้งแรก \"ตัวแก้ไขของ AnkiDroid\" จะเปิดโน้ตที่มีข้อมูลกรอกไว้แล้วเพื่อให้คุณตรวจสอบและบันทึก \"อัตโนมัติ\" จะใช้ตัวแรกเมื่อ AnkiDroid อนุญาต และใช้ตัวแก้ไขในกรณีอื่น ค่าเริ่มต้นคืออัตโนมัติ</string>
     <string name="lookup_settings_anki_subtitle">วิธีการส่งคำศัพท์ไปยัง AnkiDroid</string>
     <string name="lookup_settings_anki_title">เพิ่มไปยัง Anki</string>
-    <string name="lookup_settings_deck_hint">สร้างขึ้นในการใช้งานครั้งแรก และจะมีการสร้างประเภทโน้ตที่ชื่อ WM Keyboard Look-up ด้วย</string>
+    <string name="lookup_settings_deck_hint">สร้างขึ้นในการใช้งานครั้งแรก และจะมีการสร้างประเภทโน้ตที่ชื่อ Syntax Look-up ด้วย</string>
     <string name="lookup_settings_deck_title">สำรับ AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">ไม่บังคับ รับคีย์ที่ api.forvo.com เพื่อเพิ่มเสียงของ Forvo จะไม่มีการใส่คีย์นี้ลงในการสำรองข้อมูล</string>
     <string name="lookup_settings_forvo_title">คีย์ API สำหรับ Forvo</string>
@@ -7997,7 +7997,7 @@
     <string name="lookup_settings_tap_title">แตะคำบนหน้าจอ</string>
     <string name="lookup_translations">คำแปล</string>
     <string name="lookup_voice_forvo">Forvo: %1$s</string>
-    <string name="media_listener_label">การควบคุมสื่อของ WM Keyboard</string>
+    <string name="media_listener_label">การควบคุมสื่อของ Syntax</string>
     <string name="models_cancel_download_desc">ยกเลิกการดาวน์โหลด</string>
     <string name="models_catalog_hide_desc">ซ่อนรายการโมเดล</string>
     <string name="models_catalog_show_desc">แสดงรายการโมเดล</string>
@@ -8374,7 +8374,7 @@
     <string name="musicapps_off_body">เครื่องหมายถูกเหล่านี้จะไม่มีผลจนกว่าเครื่องมือสื่อจะเปิดอยู่และตั้งค่าให้ปักหมุดตัวเองขณะเล่นเพลง</string>
     <string name="musicapps_other_group">แอปอื่นๆ</string>
     <string name="musicapps_players_group">เครื่องเล่น</string>
-    <string name="musicapps_reset_subtitle">คืนค่าเครื่องเล่น WM Keyboard ticks ในการติดตั้งใหม่</string>
+    <string name="musicapps_reset_subtitle">คืนค่าเครื่องเล่น Syntax ticks ในการติดตั้งใหม่</string>
     <string name="musicapps_reset_title">รีเซ็ตเป็นรายการที่มาพร้อมกับแอป</string>
     <string name="musicapps_search_empty">ไม่มีแอปที่ติดตั้งไว้ตรงกับรายการนั้น</string>
     <string name="musicapps_search_hint">ค้นหาแอปที่ติดตั้งไว้</string>
@@ -9129,7 +9129,7 @@
     <string name="onboarding_persona_title">ทำให้เป็นของคุณ</string>
     <string name="onboarding_recommended_badge">แนะนำ</string>
     <string name="onboarding_restore_action">กู้คืนข้อมูลสำรอง</string>
-    <string name="onboarding_restore_info">ย้ายจากโทรศัพท์หรือคีย์บอร์ดอื่นใช่ไหม? การสำรองข้อมูลจาก WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys หรือ AnySoftKeyboard จะตั้งค่าทุกอย่างให้ และแอปจะข้ามคำถามไป</string>
+    <string name="onboarding_restore_info">ย้ายจากโทรศัพท์หรือคีย์บอร์ดอื่นใช่ไหม? การสำรองข้อมูลจาก Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys หรือ AnySoftKeyboard จะตั้งค่าทุกอย่างให้ และแอปจะข้ามคำถามไป</string>
     <string name="onboarding_restored_info">กู้คืนข้อมูลสำรองของคุณแล้ว เปิดคีย์บอร์ดด้านบน จากนั้นกดเสร็จสิ้น</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">ปัดอย่างรวดเร็วเพื่อเลื่อนเคอร์เซอร์ กดค้างไว้แล้วปัดเพื่อเปลี่ยนภาษา</string>
     <string name="onboarding_spacebar_cursor_language_title">เคอร์เซอร์และภาษา</string>
@@ -9165,9 +9165,9 @@
     <string name="onboarding_weather_fahrenheit_subtitle">ปิดการทำงานนี้เพื่อดูอุณหภูมิในหน่วยเซลเซียส</string>
     <string name="onboarding_weather_fahrenheit_title">ฟาเรนไฮต์</string>
     <string name="onboarding_welcome_offline_info">การพิมพ์ทำงานแบบออฟไลน์ คุณไม่ต้องดาวน์โหลดหรือตั้งค่าอะไรก่อน เครื่องมือ AI โมเดลเสียง และคีย์ API เป็นตัวเลือกเสริม และคุณสามารถเพิ่มภายหลังได้</string>
-    <string name="onboarding_welcome_required">เปิดใช้งาน WM Keyboard และเลือกเพื่อดำเนินการต่อ กดข้ามที่ด้านบนของหน้าจอเพื่อตั้งค่าในภายหลัง</string>
+    <string name="onboarding_welcome_required">เปิดใช้งาน Syntax และเลือกเพื่อดำเนินการต่อ กดข้ามที่ด้านบนของหน้าจอเพื่อตั้งค่าในภายหลัง</string>
     <string name="onboarding_welcome_subtitle">เพียงสองขั้นตอน คุณก็พร้อมพิมพ์แล้ว</string>
-    <string name="onboarding_welcome_title">ยินดีต้อนรับสู่ WM Keyboard</string>
+    <string name="onboarding_welcome_title">ยินดีต้อนรับสู่ Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">การบีบอัดไฟล์เสียงที่อัปโหลด</string>
     <string name="panel_layout_editor_caption">กดเซลล์เพื่อเปลี่ยน เซลล์ส่วนประกอบจะเก็บส่วนที่ใช้งานจริงของแผงควบคุม แถวที่มีส่วนประกอบจะใช้ความสูงร่วมกับแถวคีย์ที่เหลือ</string>
@@ -9247,11 +9247,11 @@
     <string name="paperless_wifi_only_info">การสแกนจะอัปโหลดผ่าน Wi-Fi หรือการเชื่อมต่ออื่นที่ไม่คิดค่าบริการข้อมูลเท่านั้น หากใช้ข้อมูลมือถือจะรอในโทรศัพท์และอัปโหลดภายหลัง</string>
     <string name="paperless_wifi_only_subtitle">การสแกนรอเครือข่ายที่ไม่จำกัดปริมาณข้อมูล</string>
     <string name="paperless_wifi_only_title">อัปโหลดผ่าน Wi-Fi เท่านั้น</string>
-    <string name="passthrough_service_label">ท่าทางสัมผัสของ WM Keyboard</string>
+    <string name="passthrough_service_label">ท่าทางสัมผัสของ Syntax</string>
     <string name="phone_sync_background_info">หากไม่มีฟีเจอร์นี้ โทรศัพท์จะเชื่อมต่อกันเฉพาะในขณะที่แป้นพิมพ์เปิดอยู่บนอุปกรณ์ทั้งสอง หรือในขณะที่ KDE Connect ทำงานอยู่เบื้องหลังบนอุปกรณ์เครื่องใดเครื่องหนึ่ง เมื่อเปิดใช้งาน โทรศัพท์เครื่องนี้จะเปิดลิงก์ KDE Connect เป็นเวลาประมาณ 45 วินาที ทุกๆ 15 นาที ในขณะที่เชื่อมต่อ Wi-Fi ข้อมูลที่รอการซิงค์จากโทรศัพท์อีกเครื่องหรือส่งไปจะถูกส่งผ่านหากโทรศัพท์เครื่องนั้นกำลังรอรับข้อมูลอยู่ในขณะนั้นด้วย ดังนั้นควรเปิดใช้งานบนอุปกรณ์ทั้งสอง Android จะเป็นผู้กำหนดเวลาที่การตรวจสอบจะทำงานจริงๆ และอาจขยายระยะเวลาออกไปเมื่อโทรศัพท์ไม่ได้ใช้งาน ดังนั้นจึงช่วยเพิ่มโอกาสในการเชื่อมต่อมากกว่าที่จะรับประกันได้ ฟีเจอร์นี้ใช้แบตเตอรี่เล็กน้อย ปิดใช้งานโดยค่าเริ่มต้น</string>
     <string name="phone_sync_background_subtitle">ประมาณ 45 วินาทีทุกๆ 15 นาทีผ่าน Wi-Fi เพื่อให้โทรศัพท์เชื่อมต่อกับคีย์บอร์ดที่ปิดอยู่ได้</string>
     <string name="phone_sync_background_title">ค้นหาในเบื้องหลัง</string>
-    <string name="phone_sync_info">ทำเครื่องหมายที่โทรศัพท์หรือแท็บเล็ตที่คุณจับคู่ผ่าน KDE Connect แล้วทั้งสองเครื่องจะส่งไฟล์ซิงค์หากันโดยตรงผ่าน Wi-Fi ของคุณ โดยไม่มีเซิร์ฟเวอร์คั่นกลาง การเปลี่ยนแปลงจะถูกผสานด้วยกฎเกณฑ์เดียวกันกับตำแหน่งอื่นๆ การเปลี่ยนแปลงจะรออยู่บนโทรศัพท์แต่ละเครื่องจนกว่าอีกเครื่องหนึ่งจะอยู่ในระยะ จากนั้นจึงส่ง โทรศัพท์ทั้งสองเครื่องต้องเปิดใช้งานพร้อมกัน: โดยเปิดแป้นพิมพ์ไว้ทั้งสองเครื่อง หรือเปิดใช้ตัวเลือกค้นหาในพื้นหลัง ไม่มีสิ่งใดคั่นกลางที่เก็บไฟล์ไว้ในขณะที่เครื่องใดเครื่องหนึ่งปิดอยู่หรือไม่อยู่ในระยะ ดังนั้นเครื่องนั้นจะได้รับข้อมูลทั้งหมดในครั้งถัดไปที่อุปกรณ์ทั้งสองพบกัน หากคุณต้องการให้การเปลี่ยนแปลงส่งไปถึงโทรศัพท์ที่ไม่เคยเชื่อมต่อ Wi-Fi เดียวกัน ให้เพิ่มตำแหน่งที่ทั้งสองเครื่องสามารถเข้าถึงได้ เช่น โฟลเดอร์ WebDAV หรือคอมพิวเตอร์ที่ติดตั้ง WM Keyboard และจับคู่กับทั้งสองเครื่อง</string>
+    <string name="phone_sync_info">ทำเครื่องหมายที่โทรศัพท์หรือแท็บเล็ตที่คุณจับคู่ผ่าน KDE Connect แล้วทั้งสองเครื่องจะส่งไฟล์ซิงค์หากันโดยตรงผ่าน Wi-Fi ของคุณ โดยไม่มีเซิร์ฟเวอร์คั่นกลาง การเปลี่ยนแปลงจะถูกผสานด้วยกฎเกณฑ์เดียวกันกับตำแหน่งอื่นๆ การเปลี่ยนแปลงจะรออยู่บนโทรศัพท์แต่ละเครื่องจนกว่าอีกเครื่องหนึ่งจะอยู่ในระยะ จากนั้นจึงส่ง โทรศัพท์ทั้งสองเครื่องต้องเปิดใช้งานพร้อมกัน: โดยเปิดแป้นพิมพ์ไว้ทั้งสองเครื่อง หรือเปิดใช้ตัวเลือกค้นหาในพื้นหลัง ไม่มีสิ่งใดคั่นกลางที่เก็บไฟล์ไว้ในขณะที่เครื่องใดเครื่องหนึ่งปิดอยู่หรือไม่อยู่ในระยะ ดังนั้นเครื่องนั้นจะได้รับข้อมูลทั้งหมดในครั้งถัดไปที่อุปกรณ์ทั้งสองพบกัน หากคุณต้องการให้การเปลี่ยนแปลงส่งไปถึงโทรศัพท์ที่ไม่เคยเชื่อมต่อ Wi-Fi เดียวกัน ให้เพิ่มตำแหน่งที่ทั้งสองเครื่องสามารถเข้าถึงได้ เช่น โฟลเดอร์ WebDAV หรือคอมพิวเตอร์ที่ติดตั้ง Syntax และจับคู่กับทั้งสองเครื่อง</string>
     <string name="phone_sync_kde_off">KDE Connect ปิดอยู่ เปิดเครื่องมือเพื่อซิงค์กับโทรศัพท์</string>
     <string name="phone_sync_pair_title">จับคู่โทรศัพท์</string>
     <string name="phone_sync_status_done">เป็นปัจจุบันแล้ว ซิงค์ล่าสุดเมื่อ %1$s</string>
@@ -9260,7 +9260,7 @@
     <string name="phone_sync_status_reachable">เชื่อมต่อได้แล้ว เป็นปัจจุบัน</string>
     <string name="phone_sync_status_sent">ส่ง %1$s แล้ว กำลังรอการยืนยัน</string>
     <string name="phone_sync_status_waiting">การเปลี่ยนแปลงจาก %1$s กำลังรออยู่</string>
-    <string name="phone_sync_subtitle">ซิงค์โดยตรงกับโทรศัพท์เครื่องอื่นที่ใช้ WM Keyboard โดยไม่มีเซิร์ฟเวอร์คั่นกลาง</string>
+    <string name="phone_sync_subtitle">ซิงค์โดยตรงกับโทรศัพท์เครื่องอื่นที่ใช้ Syntax โดยไม่มีเซิร์ฟเวอร์คั่นกลาง</string>
     <string name="phone_sync_title">โทรศัพท์ผ่าน KDE Connect</string>
     <string name="phoneformats_add_action">เพิ่มรูปแบบ</string>
     <string name="phoneformats_add_body">พิมพ์หมายเลขโทรศัพท์ที่คุณคัดลอกบ่อยๆ แป้นพิมพ์จะสร้างรูปแบบจากหมายเลขนั้น คุณยังสามารถเขียนรูปแบบด้วยตัวเองได้: X คือตัวเลขใดก็ได้ และตัวเลขที่คุณพิมพ์ต้องตรงกัน</string>
@@ -9786,7 +9786,7 @@
     <string name="plugins_icons_pack_active_desc">ใช้งานอยู่</string>
     <string name="plugins_icons_pack_author_suffix">, โดย %1$s</string>
     <string name="plugins_icons_pack_builtin_name">ไอคอนในตัว</string>
-    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (แบบเส้นขอบ) ชุดที่มาพร้อมกับ WM Keyboard</string>
+    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (แบบเส้นขอบ) ชุดที่มาพร้อมกับ Syntax</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">แอปจะลบไอคอน %1$d รายการออกจากอุปกรณ์ของคุณ</item>
         <item quantity="other">แอปจะลบไอคอน %1$d รายการออกจากอุปกรณ์ของคุณ</item>
@@ -9832,7 +9832,7 @@
     <string name="plugins_install_actions_intro">จะเพิ่มสิ่งเหล่านี้ลงในแถบเหนือข้อความที่คุณเลือก:</string>
     <string name="plugins_install_checking_title">กำลังตรวจสอบปลั๊กอิน...</string>
     <string name="plugins_install_confirm_title">ติดตั้ง “%1$s” หรือไม่</string>
-    <string name="plugins_install_default_description">ปลั๊กอิน WM Keyboard</string>
+    <string name="plugins_install_default_description">ปลั๊กอิน Syntax</string>
     <string name="plugins_install_done_message">แอปติดตั้ง %1$s แล้ว</string>
     <string name="plugins_install_failed_error">แอปไม่สามารถติดตั้งปลั๊กอินนั้นได้</string>
     <string name="plugins_install_file_subtitle">เลือกไฟล์ .wmplugin</string>
@@ -9849,7 +9849,7 @@
     <string name="plugins_log_title">บันทึก</string>
     <string name="plugins_module_title">ปลั๊กอิน</string>
     <string name="plugins_new_since_update">การอัปเดตล่าสุดได้เพิ่ม: %1$s ปลั๊กอินเหล่านี้จะปิดอยู่จนกว่าคุณจะเปิดใช้งาน</string>
-    <string name="plugins_not_a_plugin_error">ไฟล์นั้นไม่ใช่ปลั๊กอินของ WM Keyboard</string>
+    <string name="plugins_not_a_plugin_error">ไฟล์นั้นไม่ใช่ปลั๊กอินของ Syntax</string>
     <string name="plugins_parked_delete">ลบข้อมูลที่ %1$s เก็บไว้</string>
     <string name="plugins_parked_delete_confirm_body">การดำเนินการนี้ไม่สามารถเลิกทำได้ การติดตั้งปลั๊กอินอีกครั้งจะเริ่มต้นด้วยข้อมูลที่ว่างเปล่า</string>
     <string name="plugins_parked_delete_confirm_title">ต้องการลบข้อมูลที่ %1$s เก็บไว้หรือไม่</string>
@@ -10070,7 +10070,7 @@
     <string name="privacy_lock_use_pin">ใช้ PIN</string>
     <string name="privacy_native_downloads_confirm_action">เปิดใช้งาน</string>
     <string name="privacy_native_downloads_confirm_title">ดาวน์โหลดไฟล์ที่ F-Droid ยังไม่ได้ตรวจสอบหรือไม่?</string>
-    <string name="privacy_native_downloads_info">รุ่น F-Droid นี้ไม่ได้รวมไลบรารีเนทีฟสำหรับฟีเจอร์บางอย่าง เช่น การพิมพ์ด้วยเสียงแบบออฟไลน์และการตรวจสอบไวยากรณ์ เมื่อเปิดการตั้งค่านี้ คีย์บอร์ดจะดาวน์โหลดไลบรารีในครั้งแรกที่ฟีเจอร์จำเป็นต้องใช้จากที่เก็บข้อมูล WM Keyboard บน GitHub การเปิดใช้งานนี้หมายความว่าคุณเลือกที่จะข้ามการตรวจสอบของ F-Droid เนื่องจาก F-Droid ไม่ได้เป็นผู้สร้างหรือตรวจสอบไฟล์เหล่านี้ ก่อนที่คีย์บอร์ดจะใช้ไฟล์ ระบบจะเปรียบเทียบไฟล์กับค่าเช็คซัมที่ฝังอยู่ในแอปนี้ นอกจากนี้ คุณยังสามารถนำเข้าไฟล์ด้วยตนเองได้จาก การตั้งค่า › เกี่ยวกับ › พื้นที่จัดเก็บ</string>
+    <string name="privacy_native_downloads_info">รุ่น F-Droid นี้ไม่ได้รวมไลบรารีเนทีฟสำหรับฟีเจอร์บางอย่าง เช่น การพิมพ์ด้วยเสียงแบบออฟไลน์และการตรวจสอบไวยากรณ์ เมื่อเปิดการตั้งค่านี้ คีย์บอร์ดจะดาวน์โหลดไลบรารีในครั้งแรกที่ฟีเจอร์จำเป็นต้องใช้จากที่เก็บข้อมูล Syntax บน GitHub การเปิดใช้งานนี้หมายความว่าคุณเลือกที่จะข้ามการตรวจสอบของ F-Droid เนื่องจาก F-Droid ไม่ได้เป็นผู้สร้างหรือตรวจสอบไฟล์เหล่านี้ ก่อนที่คีย์บอร์ดจะใช้ไฟล์ ระบบจะเปรียบเทียบไฟล์กับค่าเช็คซัมที่ฝังอยู่ในแอปนี้ นอกจากนี้ คุณยังสามารถนำเข้าไฟล์ด้วยตนเองได้จาก การตั้งค่า › เกี่ยวกับ › พื้นที่จัดเก็บ</string>
     <string name="privacy_native_downloads_title">ดาวน์โหลดไลบรารีคุณลักษณะ</string>
     <string name="privacy_on_device_info">การพิมพ์ทำงานบนอุปกรณ์นี้อย่างสมบูรณ์ รายการคำ การคาดเดา การแก้ไขอัตโนมัติ การทับศัพท์ และการค้นหาอีโมจิเป็นส่วนหนึ่งของแอป และไม่มีส่วนใดที่ต้องใช้การเชื่อมต่อเครือข่าย แอปไม่มีการเก็บข้อมูลทางไกลหรือการวิเคราะห์ใดๆ มีเพียงเครื่องมือบางอย่างเท่านั้นที่ใช้เครือข่าย และใช้เฉพาะในขณะที่คุณกดใช้งาน ได้แก่ การแปล สภาพอากาศ การค้นหาเว็บ การค้นหาภาพ GIF สติกเกอร์ การค้นหาพจนานุกรม และเครื่องมือ AI คุณสามารถปิดการใช้งานแต่ละรายการได้ที่หน้าจอเครื่องมือ</string>
     <string name="privacy_other_apps_group_title">แอปอื่นๆ</string>
@@ -10115,8 +10115,8 @@
     <string name="privacy_permissions_network_state_title">สถานะเครือข่าย</string>
     <string name="privacy_permissions_notifications_subtitle">การควบคุมสื่อบนแป้นพิมพ์ และรหัสผ่านแบบใช้ครั้งเดียวจากการแจ้งเตือนของคุณ</string>
     <string name="privacy_permissions_notifications_title">การเข้าถึงการแจ้งเตือน</string>
-    <string name="privacy_permissions_one_entry_info">แป้นพิมพ์มีบริการการเข้าถึงห้าบริการ ได้แก่ ท่าทางตัวอ่านหน้าจอ การอ่านหน้าจอด้วย AI แยกหน้าจอ ปุ่มระบบ และเถาส์สัมผัส แต่ละบริการแยกจากกันเพื่อให้คุณกำหนดสิทธิ์ที่จำเป็นเท่านั้น เมื่อเปิดใช้งานนี้ Android จะแสดงบริการ WM Keyboard รายการเดียวแทน และการเปิดใช้งานจะให้สิทธิ์ทั้งห้าอย่างแก่แป้นพิมพ์พร้อมกัน แต่ละส่วนจะทำงานเฉพาะเมื่อคุณใช้ฟีเจอร์นั้นๆ\n\n      การสลับจะซ่อนรายการเก่า ดังนั้นให้เปิดรายการใหม่ในการตั้งค่าการเข้าถึงของ Android หลังจากนั้น หากได้รับสิทธิ์การตั้งค่าความปลอดภัยผ่าน Shizuku หรือ root แป้นพิมพ์จะดำเนินการดังกล่าวให้คุณ</string>
-    <string name="privacy_permissions_one_entry_subtitle">แสดงรายการ WM Keyboard ครั้งเดียวในการตั้งค่าการเข้าถึงของ Android แทนที่จะแสดงครั้งเดียวต่อฟีเจอร์</string>
+    <string name="privacy_permissions_one_entry_info">แป้นพิมพ์มีบริการการเข้าถึงห้าบริการ ได้แก่ ท่าทางตัวอ่านหน้าจอ การอ่านหน้าจอด้วย AI แยกหน้าจอ ปุ่มระบบ และเถาส์สัมผัส แต่ละบริการแยกจากกันเพื่อให้คุณกำหนดสิทธิ์ที่จำเป็นเท่านั้น เมื่อเปิดใช้งานนี้ Android จะแสดงบริการ Syntax รายการเดียวแทน และการเปิดใช้งานจะให้สิทธิ์ทั้งห้าอย่างแก่แป้นพิมพ์พร้อมกัน แต่ละส่วนจะทำงานเฉพาะเมื่อคุณใช้ฟีเจอร์นั้นๆ\n\n      การสลับจะซ่อนรายการเก่า ดังนั้นให้เปิดรายการใหม่ในการตั้งค่าการเข้าถึงของ Android หลังจากนั้น หากได้รับสิทธิ์การตั้งค่าความปลอดภัยผ่าน Shizuku หรือ root แป้นพิมพ์จะดำเนินการดังกล่าวให้คุณ</string>
+    <string name="privacy_permissions_one_entry_subtitle">แสดงรายการ Syntax ครั้งเดียวในการตั้งค่าการเข้าถึงของ Android แทนที่จะแสดงครั้งเดียวต่อฟีเจอร์</string>
     <string name="privacy_permissions_one_entry_title">รายการการเข้าถึงหนึ่งรายการ</string>
     <string name="privacy_permissions_one_entry_turn_on">เปิดใช้รายการแป้นพิมพ์ WM ในการตั้งค่าการเข้าถึงของ Android</string>
     <string name="privacy_permissions_overlay_subtitle">ปุ่มลอยที่เปิดคีย์บอร์ดโดยไม่ต้องมีช่องข้อความ</string>
@@ -10142,7 +10142,7 @@
     <string name="privacy_permissions_vibrate_subtitle">การตอบสนองแบบสั่นเมื่อคุณกดปุ่ม</string>
     <string name="privacy_permissions_vibrate_title">การสั่น</string>
     <string name="privacy_qualcomm_licence_accept">ยอมรับและดาวน์โหลด</string>
-    <string name="privacy_qualcomm_licence_dialog_body">ในการรัน AI บน NPU แป้นพิมพ์จำเป็นต้องใช้รันไทม์ QNN ของ Qualcomm สำหรับชิปของโทรศัพท์คุณ (ประมาณ %1$s) แป้นพิมพ์จะดาวน์โหลดจากแพ็กเกจของ Qualcomm บน Maven Central ดังนั้น Qualcomm จึงมอบไฟล์เหล่านี้ให้คุณภายใต้ใบอนุญาต AI Stack ของตนเอง ไม่ใช่ WM Keyboard ใบอนุญาตระบุว่าคุณต้องมีอายุ 18 ปีขึ้นไปและยอมรับข้อกำหนดของใบอนุญาต</string>
+    <string name="privacy_qualcomm_licence_dialog_body">ในการรัน AI บน NPU แป้นพิมพ์จำเป็นต้องใช้รันไทม์ QNN ของ Qualcomm สำหรับชิปของโทรศัพท์คุณ (ประมาณ %1$s) แป้นพิมพ์จะดาวน์โหลดจากแพ็กเกจของ Qualcomm บน Maven Central ดังนั้น Qualcomm จึงมอบไฟล์เหล่านี้ให้คุณภายใต้ใบอนุญาต AI Stack ของตนเอง ไม่ใช่ Syntax ใบอนุญาตระบุว่าคุณต้องมีอายุ 18 ปีขึ้นไปและยอมรับข้อกำหนดของใบอนุญาต</string>
     <string name="privacy_qualcomm_licence_dialog_title">ใบอนุญาตของ Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU runtime</string>
     <string name="privacy_qualcomm_licence_view">ดูใบอนุญาต</string>
@@ -10434,7 +10434,7 @@
     <string name="py_diag_unknown_ui_argument">ui.%2$s ไม่มีอาร์กิวเมนต์ “%1$s”</string>
     <string name="py_diag_unknown_value">“%1$s” ไม่ใช่หนึ่งใน: %2$s</string>
     <string name="py_diag_unreachable">โค้ดนี้จะไม่ทำงาน: เนื่องจากอยู่หลังคำสั่ง return, raise, break หรือ continue</string>
-    <string name="py_diag_unsupported">ปลั๊กอิน WM Keyboard ไม่สามารถใช้ %1$s ได้</string>
+    <string name="py_diag_unsupported">ปลั๊กอิน Syntax ไม่สามารถใช้ %1$s ได้</string>
     <string name="py_diag_unused_local">“%1$s” มีการกำหนดค่าไว้แต่ไม่เคยถูกอ่าน</string>
     <string name="py_diag_unused_parameter">พารามิเตอร์ “%1$s” ไม่เคยถูกอ่าน</string>
     <string name="py_diag_use_instead">ไม่มี “%1$s” ที่นี่ ใช้ “%2$s” แทน</string>
@@ -11556,7 +11556,7 @@
         <item quantity="one">%1$d ไฟล์, %2$s</item>
         <item quantity="other">%1$d ไฟล์, %2$s</item>
     </plurals>
-    <string name="send_share_label">ส่งด้วย WM Keyboard</string>
+    <string name="send_share_label">ส่งด้วย Syntax</string>
     <string name="send_share_label_short">ส่งด้วย WMK</string>
     <string name="send_share_mode_link">ลิงก์</string>
     <string name="send_share_mode_nearby">ใกล้เคียง</string>
@@ -11568,9 +11568,9 @@
     <string name="send_share_sent">ส่งไปยัง %1$s แล้ว</string>
     <string name="send_share_share">แชร์</string>
     <string name="send_share_sheet_info">เพิ่ม \"ส่งด้วยแป้นพิมพ์ WM\" ไปยังแผ่นแชร์ของแอปอื่นๆ ข้างๆ แอปที่คุณแชร์ด้วย การตั้งค่านี้เปิดใช้งานโดยค่าเริ่มต้น</string>
-    <string name="send_share_sheet_subtitle">ส่งด้วย WM Keyboard ถัดจากแอปที่คุณแชร์ไป</string>
+    <string name="send_share_sheet_subtitle">ส่งด้วย Syntax ถัดจากแอปที่คุณแชร์ไป</string>
     <string name="send_share_sheet_title">แสดงในแผ่นแชร์ของแอปอื่น</string>
-    <string name="send_share_title">ส่งด้วย WM Keyboard</string>
+    <string name="send_share_title">ส่งด้วย Syntax</string>
     <string name="send_share_to">ถึง %1$s</string>
     <string name="send_share_unreadable">ไม่สามารถอ่านไฟล์เหล่านั้นได้</string>
     <string name="send_share_upload">อัปโหลด</string>
@@ -12547,7 +12547,7 @@
     </plurals>
     <string name="supporters_hero_none">ร่วมสนับสนุนเป็นคนแรก</string>
     <string name="supporters_hero_tagline">ฟรี ไม่มีโฆษณา และไม่มีระดับการชำระเงิน เพราะผู้คนเช่นนี้</string>
-    <string name="supporters_intro">WM Keyboard ฟรี ไม่มีโฆษณา และไม่มีระดับการชำระเงิน ผู้คนเหล่านี้สนับสนุนมันอยู่ดี เฉพาะชื่อที่แต่ละคนให้ไว้เท่านั้นที่แสดงที่นี่ รายการบนเว็บไซต์ยังแสดงสิ่งที่แต่ละคนมอบให้ด้วย</string>
+    <string name="supporters_intro">Syntax ฟรี ไม่มีโฆษณา และไม่มีระดับการชำระเงิน ผู้คนเหล่านี้สนับสนุนมันอยู่ดี เฉพาะชื่อที่แต่ละคนให้ไว้เท่านั้นที่แสดงที่นี่ รายการบนเว็บไซต์ยังแสดงสิ่งที่แต่ละคนมอบให้ด้วย</string>
     <string name="supporters_just_now">เมื่อสักครู่</string>
     <string name="supporters_kind_member">สมาชิก</string>
     <string name="supporters_kind_tip">ทิป</string>
@@ -12571,7 +12571,7 @@
     <string name="text_actions_group_language">ภาษา</string>
     <string name="text_actions_group_open">เปิดใน</string>
     <string name="text_actions_group_rewrite">เขียนใหม่</string>
-    <string name="text_actions_menu_label">WM Keyboard</string>
+    <string name="text_actions_menu_label">Syntax</string>
     <string name="text_actions_metered_ask">เปิดใช้งานโหมดประหยัดข้อมูลอยู่ ให้แตะที่การดำเนินการอีกครั้งเพื่อส่งข้อมูลนี้ผ่านเครือข่ายมือถือ</string>
     <string name="text_actions_open_translate_action">เครื่องมือแปลภาษา</string>
     <string name="text_actions_read_only_hint">แอปนี้ไม่รองรับการแก้ไขข้อความนี้ ให้คัดลอกผลลัพธ์ไปใช้งานแทน</string>
@@ -13165,7 +13165,7 @@
     <string name="theme_import_clink_subtitle">ไฟล์ .clinktheme</string>
     <string name="theme_import_damaged_error">นั่นคือธีมแป้นพิมพ์ WM แต่ไฟล์เสียหายหรือสมบูรณ์ไม่ครบถ้วน โปรดส่งออกอีกครั้ง จากนั้นส่งไฟล์ตัวจริงแทนที่จะเป็นข้อความ</string>
     <string name="theme_import_done_message">แอปนำเข้า %1$s แล้ว</string>
-    <string name="theme_import_file_subtitle">ธีม WM Keyboard หรือไฟล์ ZIP ที่มีหลายธีม</string>
+    <string name="theme_import_file_subtitle">ธีม Syntax หรือไฟล์ ZIP ที่มีหลายธีม</string>
     <string name="theme_import_file_title">ไฟล์ธีม</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">ไฟล์ธีม .flex</string>
@@ -13192,7 +13192,7 @@
     <string name="theme_import_row_title">นำเข้าธีม</string>
     <string name="theme_import_screenshot_subtitle">สี รูปทรงของปุ่ม และพื้นหลัง อ่านจากรูปภาพของแป้นพิมพ์</string>
     <string name="theme_import_unreadable_error">แอปไม่สามารถอ่านไฟล์ดังกล่าวได้ ไฟล์อาจมีขนาดใหญ่กว่า 64 MB หรือไม่มีอยู่อีกต่อไป</string>
-    <string name="theme_import_wrong_file_error">ไฟล์นั้นไม่ใช่ธีมของ WM Keyboard</string>
+    <string name="theme_import_wrong_file_error">ไฟล์นั้นไม่ใช่ธีมของ Syntax</string>
     <string name="theme_key_background_title">พื้นหลังปุ่ม</string>
     <string name="theme_key_border_title">ขอบปุ่ม</string>
     <string name="theme_key_caps_art_section_body">รูปภาพที่แสดงบนปุ่มเองแทนที่จะอยู่ด้านหลัง รูปภาพบนปุ่มจะตัดภาพพื้นหลังของธีมออกเป็นชิ้นๆ ชิ้นละหนึ่งปุ่มบนแต่ละปุ่ม และภาพเคลื่อนไหวจะเล่นต่อที่นั่น ตัวเลื่อนความเบลอของภาพใต้กระดานจะทำให้ชิ้นส่วนต่างๆ เบลอด้วย\n\n      รูปภาพธีมคือรูปภาพเดียวกับรูปภาพพื้นหลังใต้กระดาน หากคุณเปลี่ยนหรือลบรูปภาพนั้นในที่เดียว รูปภาพนั้นจะเปลี่ยนทั้งสองแห่ง เมื่อคุณเลือกรูปภาพที่นี่ รูปภาพนั้นจะไปอยู่บนปุ่ม และกระดานจะแสดงเฉพาะสีหรือการไล่ระดับสีระหว่างปุ่มเหล่านั้น ภาพพื้นหลังแนวนอน หากคุณตั้งค่าไว้ จะแทนที่ภาพนั้นบนปุ่มในแนวนอน</string>
@@ -13626,7 +13626,7 @@
     <string name="theme_skin_remove_action">นำภาพพื้นหลังปุ่มออก</string>
     <string name="theme_skin_section_body">ปุ่มที่วาดด้วยมือจากไฟล์: ปุ่มแต่ละประเภทจะถูกวาดเป็นเลเยอร์ของรูปทรงเวกเตอร์ ระบายสีด้วยสีของธีมเอง เลเยอร์ของไฟล์จะตรงกับเอกสารสกินของคีย์บอร์ด Kyng ภาพศิลป์ของปุ่มจะแทนที่สี วัสดุ และขอบของปุ่ม</string>
     <string name="theme_skin_section_title">ภาพศิลป์ของปุ่ม</string>
-    <string name="theme_skin_unreadable">ไฟล์นี้ไม่มีภาพคีย์อาร์ตที่ WM Keyboard สามารถอ่านได้</string>
+    <string name="theme_skin_unreadable">ไฟล์นี้ไม่มีภาพคีย์อาร์ตที่ Syntax สามารถอ่านได้</string>
     <string name="theme_sound_title">เสียงกดปุ่ม</string>
     <string name="theme_strip_sheet_title">แถบคำแนะนำ</string>
     <string name="theme_suggestion_bar_body">สีพื้นหลังของแถบด้านบนและด้านล่างของปุ่ม นี่คือแถบคำแนะนำ, แถบเครื่องมือ, แถวอีโมจิ, แถวสัญลักษณ์, แถบพจนานุกรม, แถบข้อความแฟนซี และมาโครการเลือก หากตั้งค่าเป็นอัตโนมัติ แถบจะแสดงสีของแป้นพิมพ์ หรือรูปภาพหรือการไล่ระดับสีของแป้นพิมพ์ คำบนแถบจะยังคงสีเดิมจากแป้นพิมพ์ หากคุณทำให้สีนี้แตกต่างจากแป้นพิมพ์มาก ให้ตั้งค่าข้อความคำแนะนำในกลุ่มแผงควบคุมและคำแนะนำด้วย</string>
@@ -13798,10 +13798,10 @@
     <string name="tool_open_page_subtitle">เปิดหน้าจอของตัวเองในแอปนี้</string>
     <string name="tool_open_screen_subtitle">เต็มหน้าจอ ในแบบที่ไอคอนหน้าจอหลักเปิดขึ้นมา</string>
     <string name="tool_open_title">เปิดนอกแป้นพิมพ์</string>
-    <string name="tool_screen_not_current">เครื่องมือนี้ทำงานภายใน WM Keyboard ตั้งค่าให้ WM Keyboard เป็นแป้นพิมพ์ของคุณเพื่อเปิดที่นี่</string>
-    <string name="tool_screen_starting">กำลังเริ่ม WM Keyboard…</string>
+    <string name="tool_screen_not_current">เครื่องมือนี้ทำงานภายใน Syntax ตั้งค่าให้ Syntax เป็นแป้นพิมพ์ของคุณเพื่อเปิดที่นี่</string>
+    <string name="tool_screen_starting">กำลังเริ่ม Syntax…</string>
     <string name="tool_shortcut_field_hint">ข้อความที่พิมพ์ด้วยเครื่องมือจะแสดงที่นี่</string>
-    <string name="tool_shortcut_not_current">เครื่องมือเปิดใน WM Keyboard ซึ่งไม่ใช่คีย์บอร์ดที่ใช้งานอยู่</string>
+    <string name="tool_shortcut_not_current">เครื่องมือเปิดใน Syntax ซึ่งไม่ใช่คีย์บอร์ดที่ใช้งานอยู่</string>
     <string name="tool_shortcut_switch_action">สลับแป้นพิมพ์</string>
     <string name="toolai_ai_action_append_info">ผลลัพธ์จะถูกเพิ่มต่อท้ายข้อความของคุณ ข้อความของคุณจะยังคงอยู่เหมือนเดิม หากปิดตัวเลือกนี้ ผลลัพธ์จะแทนที่ข้อความของคุณ</string>
     <string name="toolai_ai_action_append_subtitle">การแทนที่จะเพิ่มผลลัพธ์ต่อท้ายข้อความของคุณแทนที่จะวางทับในตำแหน่งเดิม</string>
@@ -13846,7 +13846,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">นำเข้าจาก WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">นำเข้าการกระทำของ WM Translate การนำเข้าอีกครั้งจะเป็นการอัปเดต</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate ไม่มีคำสั่งให้แชร์</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ไม่ตอบสนอง โปรดอัปเดต หรือเปิดการเชื่อมต่อกับ WM Keyboard</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ไม่ตอบสนอง โปรดอัปเดต หรือเปิดการเชื่อมต่อกับ Syntax</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">นำเข้า %1$d แอ็กชันจาก WM Translate แล้ว</item>
         <item quantity="other">นำเข้า %1$d แอ็กชันจาก WM Translate แล้ว</item>
@@ -13922,7 +13922,7 @@
     <string name="toolai_ai_builtin_wikipedia_subtitle">อ่านสรุปของบทความในภาษา Wikipedia ที่เครื่องมือสารานุกรมนี้ใช้อยู่</string>
     <string name="toolai_ai_builtin_wikipedia_title">วิกิพีเดีย</string>
     <string name="toolai_ai_builtin_wm_docs_subtitle">ค้นหาเอกสารของคีย์บอร์ดนี้เพื่อตอบคำถามเกี่ยวกับตัวคีย์บอร์ดเอง ส่งเฉพาะคำค้นหาไปยังเว็บไซต์เอกสาร</string>
-    <string name="toolai_ai_builtin_wm_docs_title">เอกสาร WM Keyboard</string>
+    <string name="toolai_ai_builtin_wm_docs_title">เอกสาร Syntax</string>
     <string name="toolai_ai_chat_delete_body">การดำเนินการนี้จะลบ %1$s คุณไม่สามารถเลิกทำได้</string>
     <string name="toolai_ai_chat_delete_many_body">แชทที่คุณเลือกจะถูกลบอย่างถาวร คุณไม่สามารถยกเลิกการกระทำนี้ได้</string>
     <plurals name="toolai_ai_chat_delete_many_title">
@@ -14105,9 +14105,9 @@
     <string name="toolai_ai_translate_to_hint">เช่น ภาษาอังกฤษ ภาษาเบงกาลี ภาษาญี่ปุ่น</string>
     <string name="toolai_ai_translate_to_label">ภาษาเป้าหมายสำหรับการดำเนินการแปล</string>
     <string name="toolai_api_key_yours_hint">แอปใช้คีย์ของคุณ</string>
-    <string name="toolai_assistant_info">แสดง WM Keyboard ในรายชื่อแอปผู้ช่วยดิจิทัลของ Android เมื่อเลือกแล้ว การกดปุ่มโฮมหรือปุ่มเปิดปิดค้างไว้ หรือการปัดขึ้นจากมุมด้านล่าง จะเป็นการเปิดเมนูสั้นๆ ทับแอปที่คุณใช้งานอยู่: ถามเกี่ยวกับหน้าจอ, อธิบายหน้าจอ, แปลภาษา, ค้นหาด้วยเสียง หรือเริ่มแชท แต่ละตัวเลือกจะเปิดแชท AI ด้วยโมเดลและเครื่องมือของ AI โดยจะไม่ส่งข้อมูลใดๆ จนกว่าคุณจะกดส่ง ข้อความบนหน้าจอจะถูกส่งไปก็ต่อเมื่อเปิดใช้งาน \"ใช้ข้อความจากหน้าจอ\" ในการตั้งค่าผู้ช่วยของ Android ในขณะที่ WM Keyboard ทำหน้าที่เป็นผู้ช่วย แอปนี้ยังทำหน้าที่เป็นระบบจดจำเสียงของโทรศัพท์ด้วย โดยใช้เอ็นจิ้นบนหน้าจอการพิมพ์ด้วยเสียง การเปิดใช้งานนี้จะไม่เปลี่ยนแปลงผู้ช่วยหลัก: เลือก WM Keyboard จากรายการด้านล่างนี้</string>
-    <string name="toolai_assistant_pick_hint">แตะแอปผู้ช่วยดิจิทัลในหน้านี้แล้วเลือก WM Keyboard</string>
-    <string name="toolai_assistant_pick_subtitle">เปิดการตั้งค่าของ Android ซึ่งสามารถเลือก WM Keyboard ได้</string>
+    <string name="toolai_assistant_info">แสดง Syntax ในรายชื่อแอปผู้ช่วยดิจิทัลของ Android เมื่อเลือกแล้ว การกดปุ่มโฮมหรือปุ่มเปิดปิดค้างไว้ หรือการปัดขึ้นจากมุมด้านล่าง จะเป็นการเปิดเมนูสั้นๆ ทับแอปที่คุณใช้งานอยู่: ถามเกี่ยวกับหน้าจอ, อธิบายหน้าจอ, แปลภาษา, ค้นหาด้วยเสียง หรือเริ่มแชท แต่ละตัวเลือกจะเปิดแชท AI ด้วยโมเดลและเครื่องมือของ AI โดยจะไม่ส่งข้อมูลใดๆ จนกว่าคุณจะกดส่ง ข้อความบนหน้าจอจะถูกส่งไปก็ต่อเมื่อเปิดใช้งาน \"ใช้ข้อความจากหน้าจอ\" ในการตั้งค่าผู้ช่วยของ Android ในขณะที่ Syntax ทำหน้าที่เป็นผู้ช่วย แอปนี้ยังทำหน้าที่เป็นระบบจดจำเสียงของโทรศัพท์ด้วย โดยใช้เอ็นจิ้นบนหน้าจอการพิมพ์ด้วยเสียง การเปิดใช้งานนี้จะไม่เปลี่ยนแปลงผู้ช่วยหลัก: เลือก Syntax จากรายการด้านล่างนี้</string>
+    <string name="toolai_assistant_pick_hint">แตะแอปผู้ช่วยดิจิทัลในหน้านี้แล้วเลือก Syntax</string>
+    <string name="toolai_assistant_pick_subtitle">เปิดการตั้งค่าของ Android ซึ่งสามารถเลือก Syntax ได้</string>
     <string name="toolai_assistant_pick_title">เลือกผู้ช่วยของโทรศัพท์</string>
     <string name="toolai_assistant_subtitle">ท่าทางผู้ช่วยจะเปิดเมนูการกระทำแชท AI</string>
     <string name="toolai_assistant_title">ใช้เป็นผู้ช่วยของโทรศัพท์</string>
@@ -14544,7 +14544,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">เก็บภาพเต็ม 4:3 แทนส่วนที่อยู่ในช่องมองภาพ</string>
     <string name="tooldetail_camera_fullframe_title">ส่งรูปภาพทั้งหมด</string>
     <string name="tooldetail_camera_gallery_info">การตั้งค่านี้ถูกปิดโดยค่าเริ่มต้น เนื่องจากรูปภาพที่คุณถ่ายที่นี่มักจะเป็นการส่งครั้งเดียวและไม่ใช่รูปภาพที่จะเก็บไว้ หากเปิด: แป้นพิมพ์จะคัดลอกทุกรูปภาพลงในแกลเลอรีและส่งไปด้วย</string>
-    <string name="tooldetail_camera_gallery_subtitle">เก็บรูปภาพไว้ใน Pictures/WM Keyboard ด้วย</string>
+    <string name="tooldetail_camera_gallery_subtitle">เก็บรูปภาพไว้ใน Pictures/Syntax ด้วย</string>
     <string name="tooldetail_camera_gallery_title">บันทึกลงในแกลเลอรี</string>
     <string name="tooldetail_camera_haptics_title">การสั่นตอบสนอง</string>
     <string name="tooldetail_camera_info">แป้นพิมพ์จะตัดรูปภาพให้เหลือเฉพาะสิ่งที่ช่องมองภาพแสดง บันทึกลงในที่จัดเก็บส่วนตัวของแอป และส่งไปยังแชท จะไม่มีข้อมูลใดๆ เข้าไปในแกลเลอรีของคุณ และกล้องจะทำงานเฉพาะในขณะที่เปิดเครื่องมืออยู่\n\n      เปิด \"ส่งรูปภาพทั้งหมด\" หากคุณต้องการรูปภาพขนาด 4:3 เต็มรูปแบบ ไม่ใช่แค่ส่วนที่อยู่ในช่องมองภาพ</string>
@@ -14726,8 +14726,8 @@
     <string name="tooldetail_doc_scan_builtin_info">ฟีเจอร์นี้จะเปิดโปรแกรมสแกนเอกสารในตัวของแป้นพิมพ์ ซึ่งจะช่วยค้นหาหน้ากระดาษจากภาพในกล้องหรือรูปถ่าย ช่วยให้คุณขยับมุมของกระดาษ ปรับภาพให้แบนราบ และปรับให้เป็นกระดาษสีขาวสะอาด ทั้งแบบสี สีเทา หรือขาวดำ หน้าที่สแกนแล้วจะถูกเปลี่ยนเป็นรูปภาพ แป้นพิมพ์จะนำรูปเหล่านั้นไปวางในแชทเหมือนรูปจากกล้องเมื่อคุณเปิดขึ้นมาใหม่ ทุกอย่างจะทำงานบนอุปกรณ์ของคุณโดยไม่ต้องอาศัย Google Play services</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">สแกนด้วยเครื่องสแกนของแป้นพิมพ์เองแทนที่จะใช้ของ Google</string>
     <string name="tooldetail_doc_scan_builtin_title">ใช้เครื่องสแกนในตัว</string>
-    <string name="tooldetail_doc_scan_gallery_info">บันทึกหน้าที่สแกนแต่ละหน้าลงใน Pictures/WM Keyboard ด้วย เพื่อให้คุณเก็บบันทึกสำเนาไว้หลังจากส่งแล้ว การตั้งค่านี้ถูกปิดไว้โดยค่าเริ่มต้น</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">เก็บหน้าเอกสารที่สแกนไว้ใน Pictures/WM Keyboard ด้วย</string>
+    <string name="tooldetail_doc_scan_gallery_info">บันทึกหน้าที่สแกนแต่ละหน้าลงใน Pictures/Syntax ด้วย เพื่อให้คุณเก็บบันทึกสำเนาไว้หลังจากส่งแล้ว การตั้งค่านี้ถูกปิดไว้โดยค่าเริ่มต้น</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">เก็บหน้าเอกสารที่สแกนไว้ใน Pictures/Syntax ด้วย</string>
     <string name="tooldetail_doc_scan_gallery_title">บันทึกลงในแกลเลอรี</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">เครื่องสแกนในตัวจะเปิดขึ้นแทนที่ปุ่ม เช่นเดียวกับเครื่องสแกนข้อความ และแอปจะยังคงมองเห็นได้เหนือเครื่องสแกน เมื่อปิดการตั้งค่านี้ เครื่องสแกนจะเปิดแบบเต็มหน้าจอ การตั้งค่านี้จะเปิดอยู่ตามค่าเริ่มต้น</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">เครื่องสเกอร์นในตัวจะเปิดขัดแทนที่ของปุ่ม เหมือนกับเครื่องสเกอร์นข้อความ ปิด: แสดงติเมล็ดเตียมฟูลสกรีม</string>
@@ -14814,7 +14814,7 @@
     <string name="tooldetail_grammar_giella_installed">เวอร์ชัน %1$s, %2$s ตรวจสอบก่อนเมื่อคีย์บอร์ดใช้ภาษานี้</string>
     <string name="tooldetail_grammar_giella_module_info">การตรวจสอบไวยากรณ์ GiellaLT เป็นส่วนเสริมของแป้นพิมพ์ โดยจะดาวน์โหลดมาพร้อมกับเครื่องมือตรวจสอบไวยากรณ์ตัวแรกที่คุณดาวน์โหลด</string>
     <string name="tooldetail_grammar_giella_size">ดาวน์โหลด %1$s, %2$s</string>
-    <string name="tooldetail_grammar_info">การตรวจสอบไวยากรณ์ทำงานบนอุปกรณ์ของคุณด้วยเอนจิน Harper ซึ่งเป็นตัวเดียวกับที่ใช้ใน harper-ls โดยทำงานแบบออฟไลน์และไม่อัปโหลดสิ่งที่คุณพิมพ์ เปิดเครื่องมือในขณะที่คุณเขียนเพื่อดูปัญหาพร้อมการแก้ไขในคลิกเดียว ชิปภาษาบนแผงควบคุมยังสามารถเปลี่ยนภาษาได้ด้วย\n\n      Harper ยังสามารถทำหน้าที่เป็นตัวตรวจสอบการสะกดคำของระบบ Android ได้อีกด้วย เส้นใต้และเมนูแก้ไขในแอปอื่นจะมาจากเครื่องมือนี้เช่นกัน ปุ่มด้านบนจะเปิดหน้าจอตัวตรวจสอบการสะกดคำของระบบ ให้เลือก WM Keyboard ที่นั่น โดยจะใช้ภาษาที่คุณเลือกไว้ด้านบน หากอุปกรณ์ของคุณซ่อนหน้าจอนั้นไว้ ปุ่มจะเปิดการตั้งค่าวิธีการป้อนข้อมูลแทน</string>
+    <string name="tooldetail_grammar_info">การตรวจสอบไวยากรณ์ทำงานบนอุปกรณ์ของคุณด้วยเอนจิน Harper ซึ่งเป็นตัวเดียวกับที่ใช้ใน harper-ls โดยทำงานแบบออฟไลน์และไม่อัปโหลดสิ่งที่คุณพิมพ์ เปิดเครื่องมือในขณะที่คุณเขียนเพื่อดูปัญหาพร้อมการแก้ไขในคลิกเดียว ชิปภาษาบนแผงควบคุมยังสามารถเปลี่ยนภาษาได้ด้วย\n\n      Harper ยังสามารถทำหน้าที่เป็นตัวตรวจสอบการสะกดคำของระบบ Android ได้อีกด้วย เส้นใต้และเมนูแก้ไขในแอปอื่นจะมาจากเครื่องมือนี้เช่นกัน ปุ่มด้านบนจะเปิดหน้าจอตัวตรวจสอบการสะกดคำของระบบ ให้เลือก Syntax ที่นั่น โดยจะใช้ภาษาที่คุณเลือกไว้ด้านบน หากอุปกรณ์ของคุณซ่อนหน้าจอนั้นไว้ ปุ่มจะเปิดการตั้งค่าวิธีการป้อนข้อมูลแทน</string>
     <string name="tooldetail_grammar_no_suggestions_info">ข้อผิดพลาดในการสะกดคำจะถูกขีดเส้นใต้ และการแตะจะไม่แสดงป๊อปอัปพร้อมการแก้ไข ใช้ตัวเลือกนี้หากคุณต้องการเห็นข้อผิดพลาดและแก้ไขด้วยตนเองเท่านั้น การตั้งค่านี้จะปิดอยู่โดยค่าเริ่มต้น</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">ทำเครื่องหมายคำสะกดผิดแต่ไม่เสนอคำแก้ไข</string>
     <string name="tooldetail_grammar_no_suggestions_title">ขีดเส้นใต้เท่านั้น ไม่มีป๊อปอัปแก้ไข</string>
@@ -15024,8 +15024,8 @@
     <string name="tooldetail_launcher_route_untested">ไม่ได้ตรวจสอบ</string>
     <string name="tooldetail_launcher_route_vivo">หน้าต่างขนาดเล็กของ vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">หน้าต่างขนาดเล็กของ Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">กำลังทำงาน แตะเพื่ออนุญาต WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">Shizuku ถูกตั้งค่าไม่ให้ถามอีก โปรดอนุญาต WM Keyboard ในรายการแอปของ Shizuku</string>
+    <string name="tooldetail_launcher_shizuku_allow">กำลังทำงาน แตะเพื่ออนุญาต Syntax</string>
+    <string name="tooldetail_launcher_shizuku_denied">Shizuku ถูกตั้งค่าไม่ให้ถามอีก โปรดอนุญาต Syntax ในรายการแอปของ Shizuku</string>
     <string name="tooldetail_launcher_shizuku_get">ให้แอปเปิดแบบลอยหรือแบ่งหน้าจอในโทรศัพท์ที่ไม่อนุญาต แตะเพื่อรับ Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">อนุญาตแล้ว หน้าต่างลอยและหน้าจอแยกสามารถใช้งานได้ในกรณีที่วิธีอื่นใช้ไม่ได้</string>
     <string name="tooldetail_launcher_shizuku_start">ติดตั้งแล้ว แต่ไม่ได้ทำงานอยู่ แตะเพื่อเปิดและเริ่มการทำงาน</string>
@@ -15124,7 +15124,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">แอปใดบ้างที่นับเป็นแอปเพลง เลือกไว้ %1$d รายการ</string>
     <string name="tooldetail_mediactl_apps_title">เครื่องเล่นเพลง</string>
     <string name="tooldetail_mediactl_group">การควบคุมสื่อ</string>
-    <string name="tooldetail_mediactl_info">Android อนุญาตให้แอปอ่านการเล่นสื่อของแอปอื่นผ่านตัวรับการแจ้งเตือนเท่านั้น ตัวรับ WM Keyboard ไม่ได้อ่านการแจ้งเตือนใดๆ เลย มันมีไว้เพื่อให้เครื่องมือสื่อสามารถค้นหาเซสชันที่มันควบคุมอยู่ได้</string>
+    <string name="tooldetail_mediactl_info">Android อนุญาตให้แอปอ่านการเล่นสื่อของแอปอื่นผ่านตัวรับการแจ้งเตือนเท่านั้น ตัวรับ Syntax ไม่ได้อ่านการแจ้งเตือนใดๆ เลย มันมีไว้เพื่อให้เครื่องมือสื่อสามารถค้นหาเซสชันที่มันควบคุมอยู่ได้</string>
     <string name="tooldetail_mediactl_pin_info">หมุดนี้เป็นเพียงชั่วคราว โดยจะไปอยู่ที่ท้ายแถบเครื่องมือ จะไม่ย้ายเครื่องมือที่คุณปักหมุดไว้เอง และจะหายไปเมื่อเครื่องเล่นปิดลง หากคุณปักหมุดเครื่องมือสื่อไว้แล้ว จะไม่มีการเปลี่ยนแปลงใดๆ</string>
     <string name="tooldetail_mediactl_pin_subtitle">วางเครื่องมือสื่อบนแถบเครื่องมือแยกต่างหากในขณะที่แอปเพลงกำลังเล่น</string>
     <string name="tooldetail_mediactl_pin_title">ปักหมุดขณะเล่นเพลง</string>
@@ -15444,8 +15444,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">ซ่อมแซมรหัสที่เสียหายได้ประมาณ 7% เก็บข้อความได้มากที่สุด</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">ซ่อมแซมได้ประมาณ 15% เหมาะสำหรับรหัสบนหน้าจอ</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">ซ่อมแซมข้อมูลได้ประมาณ 25% เหมาะสำหรับรหัสที่คุณต้องการพิมพ์ออกมา</string>
-    <string name="tooldetail_qr_gen_gallery_info">บันทึกรหัสแต่ละโค้ดที่คุณสร้างลงใน Pictures/WM Keyboard ด้วย การตั้งค่านี้ปิดอยู่โดยค่าเริ่มต้น</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">และเก็บรหัสที่สร้างไว้ใน Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">บันทึกรหัสแต่ละโค้ดที่คุณสร้างลงใน Pictures/Syntax ด้วย การตั้งค่านี้ปิดอยู่โดยค่าเริ่มต้น</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">และเก็บรหัสที่สร้างไว้ใน Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">บันทึกลงในแกลเลอรี</string>
     <string name="tooldetail_qr_gen_send_image_desc">เป็นรูปภาพธรรมดาเสมอ ซึ่งทุกแอปสามารถรับได้</string>
     <string name="tooldetail_qr_gen_send_info">แอปแชทบางแอปจะแสดงรูปภาพที่ได้รับแบบธรรมดาโดยไม่มีกรอบข้อความ ซึ่งอาจดูเหมือนสติกเกอร์แม้ว่าจะถูกส่งมาเป็นรูปภาพก็ตาม โหมดสติกเกอร์จะเสนอประเภทสติกเกอร์ของ WhatsApp แทนในกรณีที่แอปนั้นรองรับ</string>
@@ -15526,7 +15526,7 @@
     <string name="tooldetail_remote_pair_lg">ดูที่ทีวี: ระบบจะถามว่าต้องการยอมรับแป้นพิมพ์ WM หรือไม่ เลือก ยอมรับ ด้วยรีโมทของทีวีเอง</string>
     <string name="tooldetail_remote_pair_refused">ทีวีปฏิเสธ ลองอีกครั้งและกดยอมรับบนทีวี</string>
     <string name="tooldetail_remote_pair_roku_blocked">Roku ปฏิเสธรีโมท บน Roku ให้เปิด การตั้งค่า ระบบ การตั้งค่าระบบขั้นสูง ควบคุมด้วยแอปมือถือ และอนุญาตการเข้าถึงเครือข่าย</string>
-    <string name="tooldetail_remote_pair_samsung">ดูที่ทีวี: จะมีคำถามว่าต้องการอนุญาต WM Keyboard หรือไม่ เลือก \"อนุญาต\" ด้วยรีโมทของทีวีเอง</string>
+    <string name="tooldetail_remote_pair_samsung">ดูที่ทีวี: จะมีคำถามว่าต้องการอนุญาต Syntax หรือไม่ เลือก \"อนุญาต\" ด้วยรีโมทของทีวีเอง</string>
     <string name="tooldetail_remote_pair_timed_out">ไม่มีใครตอบรับบนทีวีทันเวลา ลองอีกครั้งและยอมรับคำขอ</string>
     <string name="tooldetail_remote_pair_title">จับคู่ %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">ไม่มีการตอบกลับจากที่อยู่นั้น โปรดตรวจสอบว่าทีวีเปิดอยู่และเชื่อมต่อ Wi-Fi เดียวกันกับโทรศัพท์เครื่องนี้</string>
@@ -15668,8 +15668,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">ไม่สามารถดึงข้อมูลรายการได้ โปรดพิมพ์ที่อยู่ของเซิร์ฟเวอร์ภายใต้การตั้งค่าแทน</string>
     <string name="tooldetail_speed_run_group">การทำงาน</string>
     <string name="tooldetail_speed_run_info">การทดสอบความเร็วจะส่งสัญญาณไปยังเซิร์ฟเวอร์สิบครั้ง จากนั้นจะดาวน์โหลดตามเวลาที่ตั้งไว้ที่นี่ และอัปโหลดตามเวลาเท่ากัน ตัวเลขหลักที่ปรากฏจะตัดการโอนถ่ายส่วนแรกออกไป 1 ใน 5 เนื่องจากเป็นการช่วงที่การเชื่อมต่อกำลังเริ่มทำงาน</string>
-    <string name="tooldetail_speed_save_gallery_info">สำเนาของการ์ดทุกใบที่คุณส่งจะถูกบันทึกไว้ใน Pictures/WM Keyboard ปุ่มบันทึกบนแผงควบคุมจะบันทึกการ์ดไม่ว่าจะเปิดการตั้งค่านี้หรือไม่ก็ตาม การตั้งค่านี้ถูกปิดไว้โดยค่าเริ่มต้น</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">สำเนาของการ์ดทุกใบที่คุณส่งจะถูกบันทึกลงใน Pictures/WM Keyboard ปุ่มบันทึกของแผงควบคุมจะบันทึกการ์ดหนึ่งใบไม่ว่าตัวเลือกนี้จะเปิดอยู่หรือไม่ก็ตาม</string>
+    <string name="tooldetail_speed_save_gallery_info">สำเนาของการ์ดทุกใบที่คุณส่งจะถูกบันทึกไว้ใน Pictures/Syntax ปุ่มบันทึกบนแผงควบคุมจะบันทึกการ์ดไม่ว่าจะเปิดการตั้งค่านี้หรือไม่ก็ตาม การตั้งค่านี้ถูกปิดไว้โดยค่าเริ่มต้น</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">สำเนาของการ์ดทุกใบที่คุณส่งจะถูกบันทึกลงใน Pictures/Syntax ปุ่มบันทึกของแผงควบคุมจะบันทึกการ์ดหนึ่งใบไม่ว่าตัวเลือกนี้จะเปิดอยู่หรือไม่ก็ตาม</string>
     <string name="tooldetail_speed_save_gallery_title">บันทึกการ์ดที่ส่งไปยังคลังภาพ</string>
     <string name="tooldetail_speed_send_mode_image">รูปภาพ</string>
     <string name="tooldetail_speed_send_mode_info">วิธีการส่งการ์ดขนาดสติกเกอร์ สติกเกอร์จะแสดงขนาดใหญ่พร้อมพื้นหลังใส ในแอปที่รองรับสติกเกอร์ รูปภาพจะใช้ได้ในทุกแอป การ์ดขนาดอื่นๆ จะถูกส่งเป็นรูปภาพเสมอ</string>
@@ -15822,7 +15822,7 @@
     <string name="tooldetail_todo_sync_done">ซิงค์แล้ว เข้า %1$d ออก %2$d ลบออก %3$d</string>
     <string name="tooldetail_todo_sync_failed">การซิงค์ล้มเหลว: %1$s</string>
     <string name="tooldetail_todo_sync_group">การซิงค์แอปงานที่ต้องทำ</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard อ่านและเขียนรายการผ่านแอปงานในโทรศัพท์เครื่องนี้ มันไม่เคยเชื่อมต่อกับเซิร์ฟเวอร์ของคุณโดยตรง โดย DAVx5 จะเป็นตัวจัดการในเรื่องนั้นตามกำหนดเวลาของมันเอง งานที่คุณเพิ่มที่นี่จะปรากฏในแอปงาน และงานที่คุณเพิ่มที่นั่นจะปรากฏที่นี่ การทำเครื่องหมาย แก้ไข และลบข้อมูลจะซิงค์กันทั้งสองฝั่ง ขั้นตอนย่อยจะคงเป็นขั้นตอนย่อย รายการสิ่งที่ต้องทำไม่มีการแจ้งเตือน ดังนั้นการแจ้งเตือนที่ตั้งไว้ในแอปงานจะยังคงอยู่ที่นั่น ไม่รองรับ jtx Board เนื่องจากผู้ให้บริการแอปดังกล่าวตอบกลับเฉพาะอะแดปเตอร์การซิงค์เท่านั้น และการเปลี่ยนแปลงที่เขียนด้วยวิธีนั้นจะไม่ถูกส่งไปยังเซิร์ฟเวอร์</string>
+    <string name="tooldetail_todo_sync_info">Syntax อ่านและเขียนรายการผ่านแอปงานในโทรศัพท์เครื่องนี้ มันไม่เคยเชื่อมต่อกับเซิร์ฟเวอร์ของคุณโดยตรง โดย DAVx5 จะเป็นตัวจัดการในเรื่องนั้นตามกำหนดเวลาของมันเอง งานที่คุณเพิ่มที่นี่จะปรากฏในแอปงาน และงานที่คุณเพิ่มที่นั่นจะปรากฏที่นี่ การทำเครื่องหมาย แก้ไข และลบข้อมูลจะซิงค์กันทั้งสองฝั่ง ขั้นตอนย่อยจะคงเป็นขั้นตอนย่อย รายการสิ่งที่ต้องทำไม่มีการแจ้งเตือน ดังนั้นการแจ้งเตือนที่ตั้งไว้ในแอปงานจะยังคงอยู่ที่นั่น ไม่รองรับ jtx Board เนื่องจากผู้ให้บริการแอปดังกล่าวตอบกลับเฉพาะอะแดปเตอร์การซิงค์เท่านั้น และการเปลี่ยนแปลงที่เขียนด้วยวิธีนั้นจะไม่ถูกส่งไปยังเซิร์ฟเวอร์</string>
     <string name="tooldetail_todo_sync_last">ซิงค์ล่าสุดเมื่อ %1$s</string>
     <string name="tooldetail_todo_sync_never">ยังไม่ได้ซิงค์</string>
     <string name="tooldetail_todo_sync_no_list">รายการงานหายไปแล้ว โปรดเลือกรายการอื่น</string>
@@ -17745,8 +17745,8 @@
     <string name="update_action_later">ไม่ใช่ตอนนี้</string>
     <string name="update_action_notes">มีอะไรใหม่</string>
     <string name="update_action_update">อัปเดตทันที</string>
-    <string name="update_card_available_body">มี WM Keyboard เวอร์ชันใหม่กว่าบน Play Store ระบบจะดาวน์โหลดในพื้นหลัง และคุณสามารถเลือกเวลาที่จะติดตั้งได้</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s อยู่บน %2$s คุณสามารถเลือกเวลาที่จะดาวน์โหลดและติดตั้งได้</string>
+    <string name="update_card_available_body">มี Syntax เวอร์ชันใหม่กว่าบน Play Store ระบบจะดาวน์โหลดในพื้นหลัง และคุณสามารถเลือกเวลาที่จะติดตั้งได้</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s อยู่บน %2$s คุณสามารถเลือกเวลาที่จะดาวน์โหลดและติดตั้งได้</string>
     <string name="update_card_available_title">มีการอัปเดตใหม่</string>
     <string name="update_card_downloading_title">กำลังดาวน์โหลดการอัปเดต</string>
     <string name="update_card_installing_body">แอปจะรีสตาร์ทในอีกสักครู่</string>
@@ -17950,7 +17950,7 @@
     <string name="vocab_pack_translations_collapse_desc">ซ่อนภาษาคำแปล</string>
     <string name="vocab_pack_translations_expand_desc">แสดงภาษาที่แปล</string>
     <string name="vocab_pack_translations_summary">คำแปล · %1$d จาก %2$d ภาษา</string>
-    <string name="vocab_packs_available_info">รายการคำศัพท์จากคลังข้อมูล WM Keyboard พร้อมคำจำกัดความ การออกเสียง และตัวอย่างจาก Wiktionary และ WordNet</string>
+    <string name="vocab_packs_available_info">รายการคำศัพท์จากคลังข้อมูล Syntax พร้อมคำจำกัดความ การออกเสียง และตัวอย่างจาก Wiktionary และ WordNet</string>
     <string name="vocab_packs_available_title">พร้อมให้ดาวน์โหลด</string>
     <string name="vocab_packs_import_subtitle">ไฟล์ .wmvocab.json ตามที่แอปส่งออกรายการ</string>
     <string name="vocab_packs_import_title">นำเข้าไฟล์ชุดคำศัพท์</string>
@@ -18158,7 +18158,7 @@
     <string name="voice_input_error_no_speech">ไม่ได้ยินเสียงใดๆ</string>
     <string name="voice_input_error_other">ไม่สามารถประมวลผลคำพูดได้</string>
     <string name="voice_input_error_permission">คีย์บอร์ด WM จำเป็นต้องได้รับอนุญาตให้ใช้ไมโครโฟน</string>
-    <string name="voice_input_label">การป้อนข้อมูลด้วยเสียงของ WM Keyboard</string>
+    <string name="voice_input_label">การป้อนข้อมูลด้วยเสียงของ Syntax</string>
     <string name="voice_input_listening">กำลังฟัง...</string>
     <string name="voice_input_mic">ไมโครโฟน แตะเพื่อเสร็จสิ้น</string>
     <string name="voice_input_retry">ลองอีกครั้ง</string>
@@ -18335,7 +18335,7 @@
     <string name="voice_suppress_symbols_subtitle">ละสัญลักษณ์ที่ตัวแปลงเสียงพูดเขียน เช่น @ $ และ %</string>
     <string name="voice_suppress_symbols_title">ระงับสัญลักษณ์</string>
     <string name="voice_system_info">การจดจำเสียงใช้ระบบจดจำเสียงของอุปกรณ์ของคุณ บน Android 12 ขึ้นไป ระบบจะทำงานบนอุปกรณ์ของคุณเมื่อติดตั้งโมเดลภาษาแล้ว หากไม่ได้ติดตั้ง เสียงจะถูกส่งไปยังบริการจดจำเสียงขณะที่คุณพูด กดไมโครโฟนค้างไว้เพื่อพูดแบบวอล์คกี้ทอล์คกี้ ระบบจะหยุดเมื่อคุณปล่อย</string>
-    <string name="voice_system_input_info">แสดง WM Keyboard ไว้ในแอปป้อนข้อมูลด้วยเสียงของ Android เพื่อให้ไมโครโฟนในช่องค้นหาของเบราว์เซอร์ แอปบันทึกย่อ หรือตัวเปิดแอปสามารถใช้เอ็นจิ้นที่ตั้งค่าไว้ในหน้านี้ได้โดยไม่ต้องเปิดแป้นพิมพ์ แต่ละภาษาจะใช้เอ็นจิ้นของตนเอง เช่นเดียวกับที่นี่ การเปิดใช้งานนี้จะไม่เปลี่ยนการป้อนข้อมูลด้วยเสียงของโทรศัพท์ ให้เลือก WM Keyboard ใต้แถวด้านล่าง หากใช้ตัวจดจำเสียงของโทรศัพท์เป็นเอ็นจิ้น คำขอจะถูกส่งไปที่นั่น การปิดใช้งานนี้จะทำให้ WM Keyboard ออกจากรายการ</string>
+    <string name="voice_system_input_info">แสดง Syntax ไว้ในแอปป้อนข้อมูลด้วยเสียงของ Android เพื่อให้ไมโครโฟนในช่องค้นหาของเบราว์เซอร์ แอปบันทึกย่อ หรือตัวเปิดแอปสามารถใช้เอ็นจิ้นที่ตั้งค่าไว้ในหน้านี้ได้โดยไม่ต้องเปิดแป้นพิมพ์ แต่ละภาษาจะใช้เอ็นจิ้นของตนเอง เช่นเดียวกับที่นี่ การเปิดใช้งานนี้จะไม่เปลี่ยนการป้อนข้อมูลด้วยเสียงของโทรศัพท์ ให้เลือก Syntax ใต้แถวด้านล่าง หากใช้ตัวจดจำเสียงของโทรศัพท์เป็นเอ็นจิ้น คำขอจะถูกส่งไปที่นั่น การปิดใช้งานนี้จะทำให้ Syntax ออกจากรายการ</string>
     <string name="voice_system_input_pick_hint">แตะการป้อนข้อมูลด้วยเสียงบนหน้านี้แล้วเลือกแป้นพิมพ์ WM</string>
     <string name="voice_system_input_pick_subtitle">เปิดการตั้งค่าของ Android ซึ่งสามารถเลือกแป้นพิมพ์ WM ได้</string>
     <string name="voice_system_input_pick_title">เลือกการป้อนข้อมูลด้วยเสียงของโทรศัพท์</string>

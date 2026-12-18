@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Järjestelmän oletus (%1$s)</string>
     <string name="about_app_language_title">Sovelluksen kieli</string>
     <string name="about_app_title">Sovellus</string>
-    <string name="about_bug_report_email_subject">WM Keyboard -vikaraportti</string>
+    <string name="about_bug_report_email_subject">Syntax -vikaraportti</string>
     <string name="about_bundled_addis_scribe_used">Offline-tilassa toimivat Sherpan mallit amharalle, tigrinjalle, afaan oromolle ja swahilille, ladataan pyynnöstä</string>
     <string name="about_bundled_aiowebostv_used">LG-television rekisteröinti näkyy, kun television kaukosäädin muodostaa pariliitoksen sen kanssa</string>
     <string name="about_bundled_androidx_used">Käyttöliittymätyökalupakki, navigointi, DataStore, CameraX ja automaattinen täyttö</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Lukee QR-koodeja ja viivakoodeja laitteella ilman Googlen palveluita (natiivikirjasto)</string>
     <string name="about_community_body">Telegram-ryhmä on nopein paikka kysyä kysymyksiä, nähdä mitä muut ovat tehneet ja kuulla julkaisuista ensimmäisenä. Virheilmoitukset lähetetään edelleen GitHubiin, jossa niitä voidaan seurata korjaukseen asti. Kosketa ja pidä tiliä pohjassa kopioidaksesi sen linkin.</string>
     <string name="about_community_title">Yhteisö</string>
-    <string name="about_data_packs_body">Sovellus lataa datapaketit WM Keyboard -datavarastosta, kun tarvitset niitä. Jokainen paketti säilyttää lähdekoodinsa lisenssin, asensitpa sen tai et.</string>
+    <string name="about_data_packs_body">Sovellus lataa datapaketit Syntax -datavarastosta, kun tarvitset niitä. Jokainen paketti säilyttää lähdekoodinsa lisenssin, asensitpa sen tai et.</string>
     <string name="about_data_title">Tiedot ja diagnostiikka</string>
     <string name="about_debug_info_subtitle">Mitä edessä oleva kenttä pyysi näppäimistöltä virheraporttiin liittämistä varten</string>
     <string name="about_debug_info_title">Vianmääritystiedot</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Ongelma on parempi ensimmäinen valinta. Toisella henkilöllä voi olla sama ongelma. Sähköposti on myös hyvä, jos raporttisi on yksityinen. Lähetä molemmissa tapauksissa yllä oleva diagnostiikkateksti raporttisi mukana. Se kertoo, mikä koontiversio ja laite on kyseessä, eikä se koskaan sisällä kirjoittamaasi tekstiä.</string>
     <string name="about_feedback_title">Palaute</string>
     <string name="about_follow_subtitle">Vinkkejä, uusia ominaisuuksia ja lyhyitä videoita</string>
-    <string name="about_follow_title">Seuraa WM Keyboardia</string>
-    <string name="about_free_software_body">WM Keyboard on vapaa ohjelmisto. Voit käyttää sitä, muuttaa sitä ja antaa sen muille ihmisille. Sinun on säilytettävä tekijänoikeusilmoitus ja lisenssiteksti sen mukana.</string>
+    <string name="about_follow_title">Seuraa Syntaxia</string>
+    <string name="about_free_software_body">Syntax on vapaa ohjelmisto. Voit käyttää sitä, muuttaa sitä ja antaa sen muille ihmisille. Sinun on säilytettävä tekijänoikeusilmoitus ja lisenssiteksti sen mukana.</string>
     <string name="about_launcher_name_info">Tämä muuttaa vain kuvakkeen alla olevan nimen sovellusvalikossa ja aloitusnäytössä. Kaikkialla muualla, kuten Androidin sovellusasetuksissa, näppäimistöluettelossa ja sovelluskaupoissa, sovellus säilyttää koko nimensä. Jos avasit sovelluksen sen kuvakkeesta, tämä näyttö avautuu uudelleen, kun muutat nimeä. Käynnistimellä voi kestää muutama sekunti uuden nimen näyttämisessä. Jos kuvake katoaa aloitusnäytöltä, lisää se uudelleen sovellusvalikosta.</string>
-    <string name="about_launcher_name_subtitle">Näytä \"WMK\" sovelluskuvakkeen alla, ei \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Näytä \"WMK\" sovelluskuvakkeen alla, ei \"Syntax\"</string>
     <string name="about_launcher_name_title">Lyhyt sovelluksen nimi</string>
     <string name="about_launcher_shown_info">Poista tämä käytöstä poistaaksesi kuvakkeen. Näppäimistö toimii edelleen, ja nämä asetukset ovat yhä helposti saatavilla: näppäimistön asetusnäppäin, näppäimistön merkintä Androidin näppäimistöasetuksissa tai asetuslinkki. Pitkän painalluksen pikakuvakkeet poistuvat kuvakkeen mukana. Android 10:ssä ja uudemmissa Android saattaa palauttaa kuvakkeen, joka avaa sovellustietosivun, koska se tekee niin jokaiselle asennetulle sovellukselle, jolla ei ole omaa kuvaketta. Vain puhelimen mukana tulleet sovellukset välttyvät tältä. Voit estää tämän kaikilta sovelluksilta suorittamalla tietokoneelta komennon: adb shell settings put global show_hidden_icon_apps_enabled 0.</string>
     <string name="about_launcher_shown_subtitle">Sovelluskuvake sovellusvalikossa ja aloitusnäytössä</string>
@@ -259,7 +259,7 @@
     <string name="about_setting_links_subtitle">Kopioi verkkolinkki, joka avaa yhden asetuksen</string>
     <string name="about_setting_links_title">Asetuslinkit</string>
     <string name="about_settings_app_title">Asetussovellus</string>
-    <string name="about_share_blurb">Kokeile WM Keyboardia, erittäin hyvää näppäimistösovellusta!</string>
+    <string name="about_share_blurb">Kokeile Syntaxia, erittäin hyvää näppäimistösovellusta!</string>
     <string name="about_share_chooser_title">Jaa WM-näppäimistö</string>
     <string name="about_share_fdroid_link">Jaa F-Droid-linkki</string>
     <string name="about_share_github_link">Jaa GitHub-linkki</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Kieli</item>
         <item quantity="other">Kielet</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Tämä lisäosa vaatii uudemman version WM Keyboardista.</string>
+    <string name="addon_detail_needs_newer_app">Tämä lisäosa vaatii uudemman version Syntaxista.</string>
     <string name="addon_detail_not_found">Sovellus ei löydä kyseistä lisäosaa. Arkisto on mahdollisesti muuttunut.</string>
     <string name="addon_detail_offline_body">Tämä näyttö näyttää tiedot, jotka sovellus tallensi asennushetkellä. Sovellus ei voi lukea arkistoa nyt, joten se ei voi tarkistaa päivityksiä.</string>
     <string name="addon_detail_plugins_off_body">Liitännäiset ovat pois päältä. Ota käyttöön \"Salli liitännäiset\" kohdassa Työkalut › Liitännäiset. Asenna sitten tämä lisäosa.\n      Työkalupalkin Liitännäiset-työkalu on eri asetus. Se ohjaa vain sitä, missä paneeli avautuu.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Heilahdus</string>
     <string name="animations_zoom_label">Lähennys</string>
     <string name="animations_zoom_pop_label">Lähennysponnahdus</string>
-    <string name="app_name">WM-näppäimistö</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Valitse työkalu ja vahvista, mihin käynnistysohjelma sen sijoittaa</string>
     <string name="app_shortcuts_home_add_title">Lisää työkalu aloitusnäyttöön</string>
     <string name="app_shortcuts_home_group">Kotinäyttö</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">Kansio sähköpostitililläsi. Se vaatii IMAP-palvelimen ja salasanan.</string>
     <string name="backup_auto_dest_mega_desc">Kansio MEGA-palvelussasi, salattuna tällä puhelimella. Kirjaudu sisään sähköpostillasi ja salasanallasi</string>
     <string name="backup_auto_dest_nearby">Lähellä oleva laite</string>
-    <string name="backup_auto_dest_nearby_desc">Tietokone, jossa on WM Keyboard ja KDE Connect samassa verkossa. Luotu pariliitoksen yhteydessä</string>
+    <string name="backup_auto_dest_nearby_desc">Tietokone, jossa on Syntax ja KDE Connect samassa verkossa. Luotu pariliitoksen yhteydessä</string>
     <string name="backup_auto_dest_nfs_desc">Kansio verkko-NFS-viennissä. Edellyttää palvelinta ja vientipolkua</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Microsoft-tilisi, sovelluskansiossa</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Testataan...</string>
     <string name="backup_location_type_subtitle">Minne varmuuskopiot tulisi tallentaa?</string>
     <string name="backup_location_type_title">Lisää sijainti</string>
-    <string name="backup_locations_info">Jokainen automaattinen varmuuskopio tallennetaan sijainteihin, jotka olet valinnut kohdassa Automaattinen varmuuskopiointi. Synkronointi käyttää sijainteja, jotka olet valinnut kohdassa Synkronoi laitteet. Mitään ei lähetetä WM Keyboard -palvelimelle.</string>
+    <string name="backup_locations_info">Jokainen automaattinen varmuuskopio tallennetaan sijainteihin, jotka olet valinnut kohdassa Automaattinen varmuuskopiointi. Synkronointi käyttää sijainteja, jotka olet valinnut kohdassa Synkronoi laitteet. Mitään ei lähetetä Syntax -palvelimelle.</string>
     <string name="backup_locations_title">Sijainnit</string>
     <string name="backup_mega_info">MEGA salaa jokaisen tämän puhelimen tiedoston ennen sen lähettämistä, kuten MEGA-sovellus tekee. Sovellus pitää kirjautumisistunnon, ei salasanaasi. Voit lopettaa sen sulkemalla istunnon MEGAn turvallisuusasetuksissa.</string>
     <string name="backup_move_word_desc">Siirrä %1$s kieleen</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Useimmat kotiverkon NAS-laitteet tekevät oman suojavarmenteensa, jota mikään taho ei ole allekirjoittanut. Kun tämä on päällä, sovellus hyväksyy kyseisen varmenteen, muistaa ensimmäisestä yhteydestä saadun ja hylkää myöhemmin toisen varmenteen. Pidä tämä pois päältä palvelimella, jolla on allekirjoitettu varmenne.</string>
     <string name="backup_nas_own_cert_subtitle">Useimmat kotiverkon NAS-laitteet käyttävät itse luomaansa varmennetta. Sovellus muistaa ensimmäisen yhteyden varmenteen ja hylkää myöhemmät muut varmenteet.</string>
     <string name="backup_nas_own_cert_title">Hyväksy NAS-laitteen varmenne</string>
-    <string name="backup_nas_path_hint_qnap">NAS:n alusta alkaen jaetusta kansiosta, esimerkiksi /Public/WM Keyboard. Sovellus luo jaetun kansion alapuolella olevat kansiot.</string>
-    <string name="backup_nas_path_hint_synology">NAS-laitteen juuresta. /home/Drive on Synology Drive -kansiosi, joten /home/Drive/WM Keyboard sijoittaa varmuuskopiot sinne. Sovellus luo puuttuvat kansiot automaattisesti.</string>
+    <string name="backup_nas_path_hint_qnap">NAS:n alusta alkaen jaetusta kansiosta, esimerkiksi /Public/Syntax. Sovellus luo jaetun kansion alapuolella olevat kansiot.</string>
+    <string name="backup_nas_path_hint_synology">NAS-laitteen juuresta. /home/Drive on Synology Drive -kansiosi, joten /home/Drive/Syntax sijoittaa varmuuskopiot sinne. Sovellus luo puuttuvat kansiot automaattisesti.</string>
     <string name="backup_nas_server_hint_qnap">Esimerkiksi nas.local tai 192.168.1.20. Sovellus käyttää HTTPS:ää portissa 443, jos et kirjoita porttia. myQNAPcloud-linkit eivät toimi.</string>
     <string name="backup_nas_server_hint_synology">Esimerkiksi nas.local tai 192.168.1.20:5001. Sovellus käyttää HTTPS:ää portissa 5001, jos et kirjoita porttia. QuickConnect-osoitteet eivät toimi.</string>
     <string name="backup_nas_server_label">Osoite</string>
@@ -1596,8 +1596,8 @@
     <string name="backup_nfs_port_label">NFS-portti</string>
     <string name="backup_nfs_ports_hint">0 pyytää palvelinta. Vaihda tämä vain, jos palvelimella ei ole porttimappingia.</string>
     <string name="backup_nfs_uid_label">Käyttäjätunnus</string>
-    <string name="backup_not_a_backup">Tiedosto ei ole WM Keyboard -varmuuskopio.</string>
-    <string name="backup_not_a_settings_backup">Tiedosto ei ole WM Keyboard -asetusten varmuuskopio.</string>
+    <string name="backup_not_a_backup">Tiedosto ei ole Syntax -varmuuskopio.</string>
+    <string name="backup_not_a_settings_backup">Tiedosto ei ole Syntax -asetusten varmuuskopio.</string>
     <string name="backup_pause_day">1 päivä</string>
     <string name="backup_pause_dialog_title">Kuinka pitkäksi aikaa keskeytetään?</string>
     <string name="backup_pause_hour">1 tunti</string>
@@ -1635,7 +1635,7 @@
     <string name="backup_profile_paste">Liitä koodi</string>
     <string name="backup_profile_paste_failed">Leikepöydällä ei ole pariliitoskoodia.</string>
     <string name="backup_profile_separated">Android 17 ja uudemmat pitävät eri profiilieni sovellukset erillään. Jotta nämä kaksi kopiota löytävät toisensa, suorita tämä komento kerran tietokoneelta adb:n kautta. Toinen profiili näyttää oman komentonsa: suorita sekin. Käynnistä sitten puhelin uudelleen.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Toinen profiili ei vastannut. Avaa sen lukitus, avaa siellä WM Keyboard ja varmista, että se synkronoi saman koodin kautta Toinen profiili -vaihtoehdon kanssa.</string>
+    <string name="backup_profile_test_failed">Toinen profiili ei vastannut. Avaa sen lukitus, avaa siellä Syntax ja varmista, että se synkronoi saman koodin kautta Toinen profiili -vaihtoehdon kanssa.</string>
     <string name="backup_profile_test_ok">Se toimii. Toinen profiili vastasi.</string>
     <string name="backup_proton_captcha">Proton haluaa varmistaa, että olet ihminen. Kirjaudu sisään kerran osoitteessa proton.me tämän verkon selaimella ja yritä sitten uudelleen täällä.</string>
     <string name="backup_proton_info">Proton Drive salaa jokaisen tämän puhelimen tiedoston, kuten Proton-sovellukset tekevät. Protonilla ei vielä ole julkista rajapintaa tämän kaltaisille sovelluksille, joten Proton voi muuttaa sitä, ja varmuuskopiot saattavat pysähtyä, kunnes sovellus päivitetään. Sovellus säilyttää kirjautumisistunnon ja avainsalasanasi suojatussa muodossa, ei salasanaasi.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Jaa muutokset muiden laitteidesi kanssa</string>
     <string name="backup_sync_enabled_title">Synkronoi tämä laite</string>
     <string name="backup_sync_error_memory">Tältä laitteelta loppui muisti synkronoinnin aikana. Poista tarrat tai teemat valinnasta kohdassa Mitä synkronoidaan ja yritä synkronointia uudelleen.</string>
-    <string name="backup_sync_error_newer">Toinen laite käyttää WM Keyboardin uudempaa versiota, ja sen muutokset on suojattu tavalla, jota tämä versio ei voi avata. Päivitä sovellus tällä laitteella.</string>
+    <string name="backup_sync_error_newer">Toinen laite käyttää Syntaxin uudempaa versiota, ja sen muutokset on suojattu tavalla, jota tämä versio ei voi avata. Päivitä sovellus tällä laitteella.</string>
     <string name="backup_sync_error_passphrase">Toinen laite käyttää eri salasanaa. Käytä samaa salasanaa jokaisessa laitteessa.</string>
     <string name="backup_sync_error_too_big">Liian suuri tälle laitteelle synkronoitavaksi: %1$s. Kaikki muu synkronoitiin.</string>
     <string name="backup_sync_error_too_big_remote">Tiedosto toisesta laitteesta on liian suuri tämän laitteen luettavaksi, joten sen muutokset jätettiin pois. Poista tarrojen tai teemojen valinta kyseisestä laitteesta.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Pidä näppäimistösi samana kaikilla laitteillasi</string>
     <string name="backup_sync_needs_target">Valitse sijainti Synkronoinnista.</string>
     <string name="backup_sync_paired_info">Paritettu tietokone muodostuu tähän sijainniksi, Lähistöllä oleva laite, ja se on valittu. Synkronoi tämä laite on kytketty päälle sen kanssa. Laitteet lähettävät synkronointitiedostonsa toisilleen molempien ollessa samassa verkossa ja näppäimistön ollessa auki.</string>
-    <string name="backup_sync_paired_subtitle">Tietokone, jossa on WM Keyboard ja joka on pariliitetty KDE Connectin kautta, synkronoi tämän puhelimen kanssa</string>
+    <string name="backup_sync_paired_subtitle">Tietokone, jossa on Syntax ja joka on pariliitetty KDE Connectin kautta, synkronoi tämän puhelimen kanssa</string>
     <string name="backup_sync_paired_title">Synkronoi pariliitettyjen laitteiden kanssa</string>
     <string name="backup_sync_screen_subtitle">Pidä laitteesi synkronoituna</string>
     <string name="backup_sync_secrets_info">Synkronoi myös palveluiden API-avaimet ja salasanat, jotta sinun ei tarvitse kirjoittaa niitä uudelleen jokaisella laitteella. Ne on salattu salasanalla ennen kuin ne poistuvat puhelimesta. Tämä asetus on oletuksena pois päältä.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Painoarvo</string>
     <string name="bergamot_module_title">Firefox Translations -moottori</string>
     <string name="chewing_module_title">Chewing Zhuyin -moottori</string>
-    <string name="clink_community_file_body">Clink antaa yhteisökohteensa vain Clink-sovellukselle, joten WM Keyboard ei voi ladata tätä. Vie se Clinkistä (tai pyydä tiedosto sen jakaneelta) ja tuo se sitten tänne.</string>
+    <string name="clink_community_file_body">Clink antaa yhteisökohteensa vain Clink-sovellukselle, joten Syntax ei voi ladata tätä. Vie se Clinkistä (tai pyydä tiedosto sen jakaneelta) ja tuo se sitten tänne.</string>
     <string name="clink_community_file_group">Tuodaan sisään</string>
     <string name="clink_community_import_subtitle">.clinktheme- tai .clinklayout-tiedosto tai Clinkin JSON</string>
     <string name="clink_community_import_title">Tuo Clink-tiedosto</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Teema</string>
     <string name="clink_community_loading">Haetaan kohdetta Clinkin yhteisösivulta…</string>
     <string name="clink_community_not_found">Tämä kohde ei ole enää Clinkin yhteisösivulla tai se on liian alhaalla luettelossa löydettäväksi.</string>
-    <string name="clink_community_not_importable">WM Keyboard tuo Clink-teemoja ja -asetteluja. Tällaisella tuotteella ei ole vastinetta täällä, joten sen tiedostoa ei tuoda.</string>
+    <string name="clink_community_not_importable">Syntax tuo Clink-teemoja ja -asetteluja. Tällaisella tuotteella ei ole vastinetta täällä, joten sen tiedostoa ei tuoda.</string>
     <string name="clink_community_open_page">Avaa Clinkin yhteisösivu</string>
     <string name="clink_community_title">Clinkiltä</string>
     <string name="clink_community_unknown_author">joku</string>
@@ -1958,7 +1958,7 @@
     <string name="clip_detects_test_result">Löytyi:\n      %1$s</string>
     <string name="clip_detects_test_title">Kokeile tunnistuksia</string>
     <string name="clip_share_added">Lisätty näppäimistön leikepöydälle</string>
-    <string name="clip_share_label">Lisää WM Keyboardin leikepöydälle</string>
+    <string name="clip_share_label">Lisää Syntaxin leikepöydälle</string>
     <string name="clip_share_label_short">Lisää WMK-leikepöydälle</string>
     <string name="clipboard_backspace_undoes_paste_info">Tämä asetukset on käytössä oletuksena. Heti liittämisen jälkeen yksi askelpalautus poistaa kaiken, mitä liitit. Tämä toimii Liitä-näppäimellä ja -työkalulla, leikepöytäpaneelin tai ehdotuspalkin leikkeellä sekä kaomojilla tai muulla tekstillä, jonka näppäimistöpaneeli lisäsi. Kun kirjoitat, siirrät kursoria tai vaihdat tekstikenttää, askelpalautus poistaa jälleen yhden merkin kerrallaan. Se ei toimi sovelluksen omasta valikosta tehdylle liittämiselle eikä päätteessä.</string>
     <string name="clipboard_backspace_undoes_paste_subtitle">Yksi askelpalautus liittämisen jälkeen poistaa kaiken liitetyn tekstin</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">Näppäimistö lukee etualalla olevan sovelluksen kopiointihetkellä käyttöoikeuksien kautta. Joillakin kopioilla ei ole lähdesovellusta, esimerkiksi taustasynkronoinnista tehdyllä kopiolla. Mikään sovelluksen käytöstäsi ei poistu laitteeltasi.</string>
     <string name="clipboard_track_source_subtitle">Tallenna, mistä sovelluksesta leike on peräisin. Paina ja pidä leikettä painettuna nähdäksesi sen. Tämä vaatii käyttöoikeuden käyttöoikeuksiin</string>
     <string name="clipboard_track_source_title">Näytä lähdesovellus</string>
-    <string name="clipboard_trim_copies_info">Leikepöydän historia jättää pois kopioimasi tekstin ympärillä olevat välilyönnit ja rivinvaihdot, mutta järjestelmän leikepöytä pitää ne, joten liittäminen sovelluksen omasta valikosta voi tuoda ne takaisin. Tämän asetuksen ollessaan päällä ne poistuvat myös järjestelmän leikepöydän pelkästä tekstistä, riippumatta siitä, mitä Muuta järjestelmän leikepöytääkin sanoo. Teksti, jossa on useampi kuin yksi rivi, menettää vain sitä edeltävät tyhjät rivit ja pitää ensimmäistä riviä edeltävät välilyönnit, jotta kopioitu koodi pysyy rivissä. Koodi, joka on kopioitu yhtenä rivinä, menettää sisennyksensä. Mikään tekstin sisällä ei muutu, ja vain välilyöntejä sisältävä kopio pysyy sellaisenaan. Samoin muotoiltu teksti, joka menettäisi muotoilunsa, kuvat, tiedostot, linkit, joita sovellus ei kopioi pelkkänä tekstinä, kopiot, jotka on merkitty tai jotka näyttävät salasanalta, salasanakentässä tehdyt kopiot ja kopiot, jotka näppäimistö pitää yksityisinä. Tämä toimii vain, kun WM Keyboard on näppäimistösi ja leikepöydän historia on päällä, ei silloin, kun inkognito keskeyttää sen tai puhelin on lukittu. Android 13:ssa ja uudemmissa puhelimen kopiointiesikatselu voi päivittyä tai ilmestyä uudelleen leikatun tekstin kanssa. Android 12:sta lähtien leikattu teksti lasketaan kopioiduksi WM Keyboardista, joten sen liittäminen takaisin sovellukseen, josta se tuli, voi näyttää Androidin viestin siitä, että sovellus liitti leikepöydältäsi. Tämä asetus on pois päältä oletuksena.</string>
+    <string name="clipboard_trim_copies_info">Leikepöydän historia jättää pois kopioimasi tekstin ympärillä olevat välilyönnit ja rivinvaihdot, mutta järjestelmän leikepöytä pitää ne, joten liittäminen sovelluksen omasta valikosta voi tuoda ne takaisin. Tämän asetuksen ollessaan päällä ne poistuvat myös järjestelmän leikepöydän pelkästä tekstistä, riippumatta siitä, mitä Muuta järjestelmän leikepöytääkin sanoo. Teksti, jossa on useampi kuin yksi rivi, menettää vain sitä edeltävät tyhjät rivit ja pitää ensimmäistä riviä edeltävät välilyönnit, jotta kopioitu koodi pysyy rivissä. Koodi, joka on kopioitu yhtenä rivinä, menettää sisennyksensä. Mikään tekstin sisällä ei muutu, ja vain välilyöntejä sisältävä kopio pysyy sellaisenaan. Samoin muotoiltu teksti, joka menettäisi muotoilunsa, kuvat, tiedostot, linkit, joita sovellus ei kopioi pelkkänä tekstinä, kopiot, jotka on merkitty tai jotka näyttävät salasanalta, salasanakentässä tehdyt kopiot ja kopiot, jotka näppäimistö pitää yksityisinä. Tämä toimii vain, kun Syntax on näppäimistösi ja leikepöydän historia on päällä, ei silloin, kun inkognito keskeyttää sen tai puhelin on lukittu. Android 13:ssa ja uudemmissa puhelimen kopiointiesikatselu voi päivittyä tai ilmestyä uudelleen leikatun tekstin kanssa. Android 12:sta lähtien leikattu teksti lasketaan kopioiduksi Syntaxista, joten sen liittäminen takaisin sovellukseen, josta se tuli, voi näyttää Androidin viestin siitä, että sovellus liitti leikepöydältäsi. Tämä asetus on pois päältä oletuksena.</string>
     <string name="clipboard_trim_copies_subtitle">Pelkän tekstin ympärillä olevat välilyönnit ja rivinvaihdot poistetaan myös järjestelmän leikepöydältä</string>
     <string name="clipboard_trim_copies_title">Rajaa kopioitua tekstiä</string>
     <string name="clipboard_tuck_after_expired">Kun sen aika loppuu</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Kun otat kuvakaappauksen tästä sovelluksesta, palautelomake avautuu kyseinen kuvakaappaus liitettynä ja lähetysvalmiina. Mitään ei lähetetä ennen kuin painat lähetä. Tämä asetuksena on oletusarvoisesti pois päältä.</string>
     <string name="feedback_screenshot_needs_14">Edellyttää Android 14:ää tai uudempaa, joka ilmoittaa sovellukselle, kun siitä otetaan kuvakaappaus</string>
     <string name="feedback_screenshot_not_saved">Näyttökuvaa ei voitu tallentaa tällä Android-versiolla. Ota näyttökuva liittääksesi sen itse.</string>
-    <string name="feedback_screenshot_saved">Kuvakaappaus on tallennettu galleriaasi Kuvat › WM Keyboard -kansioon. Liitä se ongelmaraporttiin sieltä.</string>
+    <string name="feedback_screenshot_saved">Kuvakaappaus on tallennettu galleriaasi Kuvat › Syntax -kansioon. Liitä se ongelmaraporttiin sieltä.</string>
     <string name="feedback_screenshot_subtitle">Kuvakaappauksen ottaminen tästä sovelluksesta avaa palautelomakkeen kyseisen näytön kera</string>
     <string name="feedback_screenshot_title">Kuvakaappaus palautteen lähettämistä varten</string>
     <string name="feedback_send_email">Sähköposti</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">Mitä haluat kertoa meille?</string>
     <string name="feedback_title">Lähetä palautetta</string>
     <string name="feedback_topic_copied">Raporttisi on kopioitu. Liitä se avautuvaan aiheeseen.</string>
-    <string name="feedback_topic_copied_with_picture">Ilmoituksesi on kopioitu, ja näyttökuva löytyy kansiosta Kuvat › WM Keyboard. Liitä teksti avautuvaan aiheeseen ja liitä kuva mukaan.</string>
+    <string name="feedback_topic_copied_with_picture">Ilmoituksesi on kopioitu, ja näyttökuva löytyy kansiosta Kuvat › Syntax. Liitä teksti avautuvaan aiheeseen ja liitä kuva mukaan.</string>
     <string name="field_name_clipboard_entities">Kopioidut fragmentit</string>
     <string name="field_name_clipboard_list">Leikepöydän historia</string>
     <string name="field_name_clipboard_search">Leikepöydän haku</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Automaattiset varmuuskopiot menevät myös tänne</string>
     <string name="files_servers_files_only">Vain tiedostot, ei automaattisia varmuuskopioita</string>
     <string name="files_servers_group">Palvelimet ja pilvipalvelut</string>
-    <string name="files_servers_info">Tiedostot-työkalu luettelee nämä Paikat-kohdassa, jossa voit avata, lisätä, nimetä uudelleen ja siirtää tiedostoja niillä. Ne jakavat yhden luettelon Varmuuskopion sijaintien kanssa: varmuuskopiointia varten määritetty sijainti näkyy täällä, ja tähän lisäämäsi sijainti saa automaattiset varmuuskopiot vain, jos valitset sen Automaattinen varmuuskopiointi -kohdassa. Mikään ei mene WM Keyboard -palvelimelle.</string>
+    <string name="files_servers_info">Tiedostot-työkalu luettelee nämä Paikat-kohdassa, jossa voit avata, lisätä, nimetä uudelleen ja siirtää tiedostoja niillä. Ne jakavat yhden luettelon Varmuuskopion sijaintien kanssa: varmuuskopiointia varten määritetty sijainti näkyy täällä, ja tähän lisäämäsi sijainti saa automaattiset varmuuskopiot vain, jos valitset sen Automaattinen varmuuskopiointi -kohdassa. Mikään ei mene Syntax -palvelimelle.</string>
     <string name="files_servers_remove_body">Sovellus unohtaa kirjautumistiedot siihen ja lopettaa sen käytön tiedostoja ja varmuuskopioita varten. Mitään palvelimella olevaa ei poisteta.</string>
     <string name="files_servers_subtitle">Omat palvelimesi ja pilvitilisi Tiedostot-työkalun Sijainnit-kohdassa</string>
     <string name="files_servers_title">Palvelimet ja pilvipalvelut</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">Kelluvan painikkeen koko. Isompaa painiketta on helpompi osua, mutta se peittää enemmän alla olevasta sovelluksesta.</string>
     <string name="floating_button_size_subtitle">Kuinka suuri painike on</string>
     <string name="floating_button_size_title">Koko</string>
-    <string name="floating_button_stay_away_info">Android pysäyttää WM Keyboardin, kun valitset toisen näppäimistön, ja painike poistuu sen mukana. Tämän ollessa päällä järjestelmäpainikkeiden palvelu piirtää sen sijaan painikkeen. Näppäimistön tai työkalun avaaminen siitä siirtyy ensin takaisin WM Keyboardiin ja tekee sitten sen, mitä painoit. Järjestelmäpainikkeet ja sovelluksen avaaminen toimivat ilman vaihtamista.</string>
+    <string name="floating_button_stay_away_info">Android pysäyttää Syntaxin, kun valitset toisen näppäimistön, ja painike poistuu sen mukana. Tämän ollessa päällä järjestelmäpainikkeiden palvelu piirtää sen sijaan painikkeen. Näppäimistön tai työkalun avaaminen siitä siirtyy ensin takaisin Syntaxiin ja tekee sitten sen, mitä painoit. Järjestelmäpainikkeet ja sovelluksen avaaminen toimivat ilman vaihtamista.</string>
     <string name="floating_button_stay_away_subtitle">Pidä painike näytöllä, kun vaihdat toiseen näppäimistöön</string>
     <string name="floating_button_stay_away_subtitle_service">Vaatii, että järjestelmäpainikkeiden palvelu on päällä Androidin helppokäyttöasetuksissa</string>
     <string name="floating_button_stay_away_title">Pysy muiden näppäimistöjen kanssa</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Napauta kuvaa</string>
     <string name="gh_change_button">Vaihda kotia</string>
     <string name="gh_choose_button">Valitse koti</string>
-    <string name="gh_revoke_note">Jos haluat peruuttaa pääsyn Googlen puolella, poista WM Keyboard Google-tilisi kolmannen osapuolen sovelluksista tai Google Home -sovelluksen linkitetyistä sovelluksista.</string>
+    <string name="gh_revoke_note">Jos haluat peruuttaa pääsyn Googlen puolella, poista Syntax Google-tilisi kolmannen osapuolen sovelluksista tai Google Home -sovelluksen linkitetyistä sovelluksista.</string>
     <string name="gh_unavailable">Google Home -rajapinnat eivät ole tässä versiossa, tai Play-palvelut puuttuvat tästä puhelimesta.</string>
     <string name="grammar_module_title">Kieliopintarkistaja</string>
     <string name="ha_ai_tools_subtitle">Keskustelun työkalut sisältävät kotisi; jokainen kysyy ennen kuin toimii</string>
@@ -4488,7 +4488,7 @@
     <string name="home_screen_theme_edit_title">Muokkaa teemaa</string>
     <string name="home_screen_themes_title">Näppäimistöteemat</string>
     <string name="home_search_desc">Hakuasetukset</string>
-    <string name="home_setup_active_body">WM Keyboard on aktiivinen näppäimistösi.</string>
+    <string name="home_setup_active_body">Syntax on aktiivinen näppäimistösi.</string>
     <string name="home_setup_disabled_body">Ota WM-näppäimistö käyttöön järjestelmän asetuksista. Valitse se sitten näppäimistöksesi.</string>
     <string name="home_setup_enable_action">Ota näppäimistö käyttöön</string>
     <string name="home_setup_enabled_body">WM-näppäimistö on päällä. Paina alla olevaa painiketta vaihtaaksesi siihen.</string>
@@ -4554,7 +4554,7 @@
     <string name="import_choose_another">Valitse toinen tiedosto</string>
     <string name="import_clink_done">Sovellus tallensi kohteen %1$s. Avaa Teemat tarkastellaksesi sitä.</string>
     <string name="import_clink_file_body">Tämä on teema Clinkistä. Sovellus tallentaa sen omana teemanasi eikä vaihda siihen.</string>
-    <string name="import_clink_protected_body">Tämä on pakattu Clink-vienti. Clink salaa nämä, jotta vain Clink avaa ne, eikä WM Keyboard riko sitä. Clinkin teematietojen teemat GitHubissa ovat tavallisia tiedostoja ja tuodaan sellaisenaan: lisää yksi lisäosatietovarastona tai lataa sen .clinktheme-tiedosto.</string>
+    <string name="import_clink_protected_body">Tämä on pakattu Clink-vienti. Clink salaa nämä, jotta vain Clink avaa ne, eikä Syntax riko sitä. Clinkin teematietojen teemat GitHubissa ovat tavallisia tiedostoja ja tuodaan sellaisenaan: lisää yksi lisäosatietovarastona tai lataa sen .clinktheme-tiedosto.</string>
     <string name="import_clink_unreadable_body">Sovellus ei voi lukea sitä Clink-teemana. Avaa Clinkissä teemavalikko ja valitse Vie, ja valitse sitten sen tallentama .clinktheme-tiedosto.</string>
     <string name="import_csv_body">Tämä on tekstinpätkien taulukko. Sovellus lisää ne omiisi kansioon nimeltä %1$s, jotta voit poistaa ne kaikki käytöstä kerralla.</string>
     <string name="import_csv_folder_fallback">Tuotu</string>
@@ -4581,7 +4581,7 @@
     <string name="import_encrypted_body">Salasana suojaa tämän varmuuskopion. Sovellus ei voi näyttää sisältöä ennen kuin avaat sen. Kun se on avattu, sovellus kysyy uudelleen ennen kuin se muuttaa mitään.</string>
     <string name="import_encrypted_failed">Sovellus ei voinut avata varmuuskopiota. Salasana on väärä tai tiedosto on vioittunut. Mikään laitteellasi ei muuttunut.</string>
     <string name="import_encrypted_label">Salasana</string>
-    <string name="import_encrypted_newer">Tämän varmuuskopion on tehnyt WM Keyboardin uudempi versio, joka sulkee sen tavalla, jota tämä versio ei voi avata. Päivitä sovellus ja tuo se sitten uudelleen. Mikään laitteessasi ei muuttunut.</string>
+    <string name="import_encrypted_newer">Tämän varmuuskopion on tehnyt Syntaxin uudempi versio, joka sulkee sen tavalla, jota tämä versio ei voi avata. Päivitä sovellus ja tuo se sitten uudelleen. Mikään laitteessasi ei muuttunut.</string>
     <string name="import_encrypted_title">Avataanko varmuuskopio?</string>
     <string name="import_espanso_body">Tämä on Espanso-tiedosto. Sovellus lisää sen tekstinpätkät omiisi kansioon nimeltä %1$s, jotta voit poistaa ne kaikki käytöstä kerralla.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4745,23 +4745,23 @@
     <string name="import_language_model_done">Kielimalli kohteelle %1$s tuotu</string>
     <string name="import_language_model_error">Näppäimistö ei voi lukea tätä mallia. Se saattaa olla peräisin näppäimistön uudemmasta versiosta tai olla vahingoittunut.</string>
     <string name="import_layout_body">Sovellus lisää asettelun asetteluihisi. Asettelu pysyy pois päältä. Käytä sitä ottamalla se käyttöön Kielissä.</string>
-    <string name="import_link_archive_body">Tämä linkki on arkisto, joka sisältää useamman kuin yhden tiedoston, jonka WM Keyboard voi tuoda.</string>
+    <string name="import_link_archive_body">Tämä linkki on arkisto, joka sisältää useamman kuin yhden tiedoston, jonka Syntax voi tuoda.</string>
     <string name="import_link_archive_title">Valitse tiedosto arkistosta</string>
     <string name="import_link_confirm_artifact">Tämä linkki on koontiversio (build artifact).</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub ei salli sovelluksen ladata artefaktia ilman tiliä, joten tämä tapahtuu %1$s-palvelun kautta, jota WM Keyboard ei hallinnoi. Käyttääksesi GitHubia suoraan, lisää tunnus Lisäosat-näytöllä.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard käyttää GitHub-tunnistettasi sen hakemiseen.</string>
-    <string name="import_link_confirm_file">WM Keyboard lataa tiedoston %1$s osoitteesta %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard kysyy palvelulta %1$s, mitä tämä linkki sisältää. Mitään ei tuoda ennen kuin vahvistat sen.</string>
-    <string name="import_link_confirm_signal">Tämä linkki on Signal-tarrapaketti. WM Keyboard hakee paketin osoitteesta %1$s ja näyttää sen sinulle. Mitään ei lisätä ennen kuin vahvistat sen.</string>
-    <string name="import_link_confirm_telegram">Tämä linkki on Telegram-tarrasetti. WM Keyboard hakee setin osoitteesta %1$s bottitunnuksellasi ja näyttää sen sinulle. Mitään ei lisätä ennen kuin vahvistat sen.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub ei salli sovelluksen ladata artefaktia ilman tiliä, joten tämä tapahtuu %1$s-palvelun kautta, jota Syntax ei hallinnoi. Käyttääksesi GitHubia suoraan, lisää tunnus Lisäosat-näytöllä.</string>
+    <string name="import_link_confirm_artifact_token">Syntax käyttää GitHub-tunnistettasi sen hakemiseen.</string>
+    <string name="import_link_confirm_file">Syntax lataa tiedoston %1$s osoitteesta %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax kysyy palvelulta %1$s, mitä tämä linkki sisältää. Mitään ei tuoda ennen kuin vahvistat sen.</string>
+    <string name="import_link_confirm_signal">Tämä linkki on Signal-tarrapaketti. Syntax hakee paketin osoitteesta %1$s ja näyttää sen sinulle. Mitään ei lisätä ennen kuin vahvistat sen.</string>
+    <string name="import_link_confirm_telegram">Tämä linkki on Telegram-tarrasetti. Syntax hakee setin osoitteesta %1$s bottitunnuksellasi ja näyttää sen sinulle. Mitään ei lisätä ennen kuin vahvistat sen.</string>
     <string name="import_link_error_download">Lataus ei valmistunut.</string>
-    <string name="import_link_error_insecure">WM Keyboard tuo tietoja vain https-osoitteista.</string>
-    <string name="import_link_error_network">WM Keyboard ei saa yhteyttä tähän linkkiin.</string>
+    <string name="import_link_error_insecure">Syntax tuo tietoja vain https-osoitteista.</string>
+    <string name="import_link_error_network">Syntax ei saa yhteyttä tähän linkkiin.</string>
     <string name="import_link_error_not_a_link">Jakamassasi sisällössä ei ole verkko-osoitetta.</string>
-    <string name="import_link_error_nothing">Tämä linkki ei sisällä mitään, mitä WM Keyboard voi tuoda.</string>
+    <string name="import_link_error_nothing">Tämä linkki ei sisällä mitään, mitä Syntax voi tuoda.</string>
     <string name="import_link_field_label">Linkki</string>
     <string name="import_link_label">Tuo linkistä</string>
-    <string name="import_link_pick_other_body">Mikään näistä ei ole WM Keyboardin omia tiedostomuotoja. Voit silti valita yhden, ja WM Keyboard lukee sen nähdäkseen, mikä se on.</string>
+    <string name="import_link_pick_other_body">Mikään näistä ei ole Syntaxin omia tiedostomuotoja. Voit silti valita yhden, ja Syntax lukee sen nähdäkseen, mikä se on.</string>
     <string name="import_link_pick_title">Valitse tiedosto</string>
     <string name="import_link_progress_bytes">%1$s / %2$s</string>
     <string name="import_link_progress_title">Haetaan tiedostoa</string>
@@ -4771,7 +4771,7 @@
     <string name="import_link_row_subtitle">Liitä teeman, asettelun, paketin tai arkiston osoite</string>
     <string name="import_link_row_title">Tuo linkistä</string>
     <string name="import_link_title">Tuodaanko linkistä?</string>
-    <string name="import_link_token_body">Tunniste on valinnainen. WM Keyboard tarvitsee sellaisen vain koontiversioiden artefakteille ja yksityisten arkistojen tiedostoille. Se lähetetään vain GitHubiin, sitä ei koskaan lisätä varmuuskopioon, ja voit poistaa sen täältä milloin tahansa.</string>
+    <string name="import_link_token_body">Tunniste on valinnainen. Syntax tarvitsee sellaisen vain koontiversioiden artefakteille ja yksityisten arkistojen tiedostoille. Se lähetetään vain GitHubiin, sitä ei koskaan lisätä varmuuskopioon, ja voit poistaa sen täältä milloin tahansa.</string>
     <string name="import_link_token_label">Tunniste</string>
     <string name="import_link_token_set">Aseta</string>
     <string name="import_link_token_title">GitHub-tunniste</string>
@@ -4796,10 +4796,10 @@
     <string name="import_multiling_title">Multiling O -näppäimistöstä</string>
     <string name="import_name_label">Nimi</string>
     <string name="import_name_title">Tuodaanko %1$s?</string>
-    <string name="import_not_a_backup">Tämä tiedosto ei ole WM Keyboard -varmuuskopio.</string>
-    <string name="import_not_a_plugin">Tiedosto ei ole WM Keyboard -liitännäinen.</string>
-    <string name="import_not_a_settings_backup">Tämä tiedosto ei ole WM Keyboard -asetusten varmuuskopio.</string>
-    <string name="import_not_a_sticker_pack">Tiedosto ei ole WM Keyboard -tarrapaketti.</string>
+    <string name="import_not_a_backup">Tämä tiedosto ei ole Syntax -varmuuskopio.</string>
+    <string name="import_not_a_plugin">Tiedosto ei ole Syntax -liitännäinen.</string>
+    <string name="import_not_a_settings_backup">Tämä tiedosto ei ole Syntax -asetusten varmuuskopio.</string>
+    <string name="import_not_a_sticker_pack">Tiedosto ei ole Syntax -tarrapaketti.</string>
     <string name="import_offline_app_language_body">%1$s sisältää sovelluksen tekstin toisella kielellä. Tuonti asentaa sen, jotta sovellus voi näyttää kyseisen kielen.</string>
     <string name="import_offline_app_language_title">Asennetaanko käyttöliittymän kieli?</string>
     <string name="import_offline_body">%1$s sisältää tiedostoja, jotka näppäimistö yleensä lataa, kuten sanalistoja, sanapareja tai emojien nimiä. Tuonti asentaa ne.</string>
@@ -5147,7 +5147,7 @@
     <string name="import_telegram_bot_section_title">Botti</string>
     <string name="import_telegram_botfather_subtitle">Avaa @BotFather Telegramissa tai selaimessasi</string>
     <string name="import_telegram_botfather_title">Luo botti @BotFatherin avulla</string>
-    <string name="import_telegram_caption">Telegram antaa tarrapakettinsa muille sovelluksille vain botin kautta. Botti on ilmainen Telegram-tili ohjelmille, ja sellaisen luominen vie minuutin. WM Keyboard käyttää bottiasi paketin hakemiseen. Se ei käytä omaa Telegram-tiliäsi eikä tee botilla mitään muuta. Animoiduista ja videopohjaisista tarroista tulee animoituja tarroja, joita voit lähettää jokaisessa sovelluksessa. Lisäämästäsi paketista tulee yksi omista paketeistasi. Tarrat pysyvät niiden tekijän omaisuutena, joten lisää vain paketteja, joita saat käyttää.</string>
+    <string name="import_telegram_caption">Telegram antaa tarrapakettinsa muille sovelluksille vain botin kautta. Botti on ilmainen Telegram-tili ohjelmille, ja sellaisen luominen vie minuutin. Syntax käyttää bottiasi paketin hakemiseen. Se ei käytä omaa Telegram-tiliäsi eikä tee botilla mitään muuta. Animoiduista ja videopohjaisista tarroista tulee animoituja tarroja, joita voit lähettää jokaisessa sovelluksessa. Lisäämästäsi paketista tulee yksi omista paketeistasi. Tarrat pysyvät niiden tekijän omaisuutena, joten lisää vain paketteja, joita saat käyttää.</string>
     <string name="import_telegram_chooser_label">Lisää tarroja WM-näppäimistöön</string>
     <string name="import_telegram_downloading">Ladataan %1$d/%2$d</string>
     <string name="import_telegram_error_bad_token">Telegram ei hyväksy bottitunnustasi. Kopioi se uudelleen @BotFather-palvelusta.</string>
@@ -5308,7 +5308,7 @@
     <string name="kdeconnect_clipboard_send_info">Salasanoja ja koodeja ei koskaan lähetetä automaattisesti. Mitään ei lähetetä salasanakentästä tai silloin, kun incognito-tila keskeyttää leikepöydän käytön. Lähetä-välilehti voi silti lähettää leikepöydän sisällön, kun pyydät sitä.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Tähän kopioitu teksti on valmis liitettäväksi sinne</string>
     <string name="kdeconnect_clipboard_send_title">Lähetä tämän puhelimen leikepöytä</string>
-    <string name="kdeconnect_codes_info">Kun koodi saapuu ilmoituksena, puhelin lähettää vain koodin pariliitetylle tietokoneelle, ei koskaan itse viestiä. Tietokoneen WM Keyboard tarjoaa sitä kohdistimen yläpuolella, ja KDE Connect -työpöytäsovellus näyttää sen ilmoituksena. Kaikki pysyy paikallisverkossasi. Tämä vaatii, että ilmoitusten koodien luku on päällä kohdassa Kirjoittaminen, sillä se lukee ilmoitukset.</string>
+    <string name="kdeconnect_codes_info">Kun koodi saapuu ilmoituksena, puhelin lähettää vain koodin pariliitetylle tietokoneelle, ei koskaan itse viestiä. Tietokoneen Syntax tarjoaa sitä kohdistimen yläpuolella, ja KDE Connect -työpöytäsovellus näyttää sen ilmoituksena. Kaikki pysyy paikallisverkossasi. Tämä vaatii, että ilmoitusten koodien luku on päällä kohdassa Kirjoittaminen, sillä se lukee ilmoitukset.</string>
     <string name="kdeconnect_codes_subtitle">Tänne saapuva vahvistuskoodi tarjotaan myös tietokoneella</string>
     <string name="kdeconnect_codes_title">Lähetä kertakäyttökoodeja</string>
     <string name="kdeconnect_device_battery">Akkuraportti</string>
@@ -5324,7 +5324,7 @@
     <string name="kdeconnect_devices_nearby">Lähellä</string>
     <string name="kdeconnect_devices_nearby_empty">Etsitään… Avaa KDE Connect tietokoneella</string>
     <string name="kdeconnect_devices_off">Ota KDE Connect käyttöön etsiäksesi tietokoneita</string>
-    <string name="kdeconnect_devices_pair_code_info">WMK Desktopia käyttävä tietokone näyttää pariliitoskoodin kohdassa Varmuuskopiointi ja palautus › Synkronoi laitteet › Yhdistä puhelin. Osoita puhelimen kameralla koodia ja avaa linkki: WM Keyboard avautuu tähän ja muodostaa pariliitoksen ilman vertailtavaa koodia.</string>
+    <string name="kdeconnect_devices_pair_code_info">WMK Desktopia käyttävä tietokone näyttää pariliitoskoodin kohdassa Varmuuskopiointi ja palautus › Synkronoi laitteet › Yhdistä puhelin. Osoita puhelimen kameralla koodia ja avaa linkki: Syntax avautuu tähän ja muodostaa pariliitoksen ilman vertailtavaa koodia.</string>
     <string name="kdeconnect_devices_paired">Pariliitetty</string>
     <string name="kdeconnect_devices_screen_subtitle">Paritetut tietokoneet ja lähistöllä olevat</string>
     <string name="kdeconnect_devices_subtitle">%1$d pariliitetty</string>
@@ -5395,8 +5395,8 @@
     <string name="kdeconnect_pipeline_info">Pois päältä: tietokoneen lähettämä teksti kirjoitetaan täsmälleen sellaisenaan. Päällä: pöydällä oleva latinalainen näppäimistö kirjoittaa bengalia Avron kautta, ja ehdotukset sekä automaattinen korjaus ovat käytössä.</string>
     <string name="kdeconnect_pipeline_subtitle">Suorita sen näppäimet tämän näppäimistön asettelun kautta, kuten laitteistonäppäimistöllä</string>
     <string name="kdeconnect_pipeline_title">Käytä näppäimistön kieltä</string>
-    <string name="kdeconnect_receive_files_info">Paritetun tietokoneen lähettämät tiedostot tallennetaan Lataukset-kansioon WM Keyboard -kansioon ja lisätään leikepöydän historiaan. Tämä asetus on oletuksena päällä.</string>
-    <string name="kdeconnect_receive_files_subtitle">Tallennettu Lataukset-kansioon, WM Keyboardiin ja lisätty leikepöydän historiaan</string>
+    <string name="kdeconnect_receive_files_info">Paritetun tietokoneen lähettämät tiedostot tallennetaan Lataukset-kansioon Syntax -kansioon ja lisätään leikepöydän historiaan. Tämä asetus on oletuksena päällä.</string>
+    <string name="kdeconnect_receive_files_subtitle">Tallennettu Lataukset-kansioon, Syntaxiin ja lisätty leikepöydän historiaan</string>
     <string name="kdeconnect_receive_files_title">Vastaanota tiedostoja</string>
     <string name="kdeconnect_refresh">Päivitä</string>
     <string name="kdeconnect_remote_typing_info">Antaa pariksi liitetyn tietokoneen näppäimistön kirjoittaa tämän puhelimen tekstikenttään. Se toimii silloin, kun tämä näppäimistö näkyy, ja sen piilottamisen jälkeen niin kauan kuin kenttä, jossa avasit sen, pysyy valittuna, jotta pääte voi käyttää koko näyttöä. Toisen sovelluksen tai kentän avaaminen lopettaa sen, kunnes näppäimistö tulee uudelleen näkyviin. Se ei toimi koskaan puhelimen ollessa lukittuna.</string>
@@ -5753,7 +5753,7 @@
     <string name="langemoji_emoji_added_import_none">Ei lisättävää. Näppäimistössä on jo kaikki tämän tiedoston emojit.</string>
     <string name="langemoji_emoji_added_import_subtitle">Lisää jokainen emoji, jota näppäimistössä ei vielä ole, luettelosta unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Tuo emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Jokainen Unicode-julkaisu lisää uusia emojeita. Kunnes WM Keyboardin päivitys sisältää ne, voit lisätä ne täällä. Lisätty emoji näkyy emojipaneelin välilehden lopussa. Voit etsiä sitä nimen ja avainsanojen perusteella, merkitä sen suosikiksi, ja se näkyy Viimeisimmissä. Kun päivitys sisältää emojin, sen rivi täällä kertoo siitä ja voit poistaa sen. Lisätyt emojit menevät varmuuskopioihisi ja synkronoituvat asetustesi kanssa.</string>
+    <string name="langemoji_emoji_added_info">Jokainen Unicode-julkaisu lisää uusia emojeita. Kunnes Syntaxin päivitys sisältää ne, voit lisätä ne täällä. Lisätty emoji näkyy emojipaneelin välilehden lopussa. Voit etsiä sitä nimen ja avainsanojen perusteella, merkitä sen suosikiksi, ja se näkyy Viimeisimmissä. Kun päivitys sisältää emojin, sen rivi täällä kertoo siitä ja voit poistaa sen. Lisätyt emojit menevät varmuuskopioihisi ja synkronoituvat asetustesi kanssa.</string>
     <string name="langemoji_emoji_added_keywords_hint">Erota ne pilkuilla. Haku löytää emojin sen nimen ja näiden sanojen perusteella.</string>
     <string name="langemoji_emoji_added_keywords_label">Avainsanat</string>
     <string name="langemoji_emoji_added_list_title">Lisäämäsi emojit</string>
@@ -5864,7 +5864,7 @@
     <string name="langemoji_emoji_grid_size_info">Emoji-paneeliin mahtuu niin monta saraketta kuin sen leveys sallii, ja jokainen solu on vähintään tämän levyinen. Pienempi koko mahduttaa enemmän emojeja yhdelle näytölle. Suurempi koko levittää niitä, jolloin niitä on helpompi painaa. Kun alla oleva emojikoko vaatii enemmän tilaa kuin tämä, solut kasvavat sen mukaan.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Emoji-ruudukon kunkin solun vähimmäisleveys. Pienempi koko mahdollistaa useamman sarakkeen</string>
     <string name="langemoji_emoji_grid_size_title">Ruudukon koko</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Vanhemmissa laitteissa ja joillakin merkeillä on emojifontti, joka on vanhempi kuin uusimmat emojit. Nämä emojit näkyvät tyhjänä \"tofu\"-ruutuna. Tämä asetus piilottaa kaikki emojit, joita laitteesi emojifontti ei osaa piirtää. Jos haluat nähdä ne kaikki, aseta yllä oleva emojifontti tilaan \"Google\" (Noto Color Emoji). Voit myös asentaa täydellisen emojifontin lisäosista, kuten Twemoji tai OpenMoji. WM Keyboardilla ei ole omaa emojifonttia. Se käyttää fonttia, jonka valitset tästä.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Vanhemmissa laitteissa ja joillakin merkeillä on emojifontti, joka on vanhempi kuin uusimmat emojit. Nämä emojit näkyvät tyhjänä \"tofu\"-ruutuna. Tämä asetus piilottaa kaikki emojit, joita laitteesi emojifontti ei osaa piirtää. Jos haluat nähdä ne kaikki, aseta yllä oleva emojifontti tilaan \"Google\" (Noto Color Emoji). Voit myös asentaa täydellisen emojifontin lisäosista, kuten Twemoji tai OpenMoji. Syntaxilla ei ole omaa emojifonttia. Se käyttää fonttia, jonka valitset tästä.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Yllä valitsemasi fontti kattaa vain ne emojit, joiden kanssa se on luotu. Yleensä vain uusimmassa julkaisussa on uusimmat emojit. Näppäimistö ei piilota näitä emojeita. Se piirtää jokaisen laitteesi emojifontilla, joten näet ne edelleen, mutta toisella tyylillä.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Ohita emojit, jotka näkyvät tyhjänä laatikkona paneelissa, haussa ja ehdotuksissa</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Piilota emojit, joita laitteesi ei voi näyttää</string>
@@ -6057,7 +6057,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Lisää kieli</string>
     <string name="langemoji_lang_app_name_first_info">Tämä asettaa sovelluksen nimen kielen edelle vaihtimen etiketissä. Android päättää, miten etiketti ja sovelluksen nimi muotoillaan, kuten kumpi on lihavoitu tai harmaa. Tämä asetus muuttaa vain etiketin tekstiä, ei muotoilua.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Merkintä lukee \"WM Keyboard · &lt;kieli&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Merkintä lukee \"Syntax · &lt;kieli&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Näytä sovelluksen nimi ensin</string>
     <string name="langemoji_lang_app_rule_add">Aseta sovelluksen kieli</string>
     <string name="langemoji_lang_app_rule_info">Valitse sovellus ja kieli, jolla sen pitäisi avautua, tai Muista viimeisin. Sääntö ohittaa sovelluskohtaisen Muista kieli -asetuksen kyseisen sovelluksen osalta. Voit silti vaihtaa kieltä kirjoittaessasi siellä, ja sääntö astuu uudelleen voimaan, kun palaat toisesta sovelluksesta.</string>
@@ -6086,7 +6086,7 @@
     <string name="langemoji_lang_keymaps_title">Näppäimistöasettelut</string>
     <string name="langemoji_lang_metered_subtitle">Asetettu tiedonsäästötilassa muiden latausten ohella</string>
     <string name="langemoji_lang_metered_title">Lataukset mobiilidatalla</string>
-    <string name="langemoji_lang_os_switcher_info">Näppäimistö rekisteröi jokaisen käyttöön ottamasi asettelun Androidin syöttötavan alatyypiksi. Järjestelmän \"Valitse syöttötapa\" -näkymä listaa ne, ja voit vaihtaa niiden välillä siellä. Kytke tämä pois päältä, jos haluat pitää kielen vaihdon vain näppäimistön sisällä 🌐-näppäimellä, välilyönnin pyyhkäisyllä tai valitsimella. Näppäimistö ei silloin anna alatyypejä järjestelmälle, ja näkymä listaa sen nimellä \"WM Keyboard\" yhden kielen nimen sijaan.\n\n      Kielen rekisteröinti ja sen vaihdettavaksi tekeminen ovat kaksi eri asiaa. Android listaa vain kielet, jotka jokin ottaa käyttöön. Siihen asti Android valitsee ne itse laitteesi kielistä, ja se valitsee yleensä yhden. Android 14:ssä ja uudemmissa näppäimistö ottaa ne kaikki käyttöön puolestasi. Vanhemmissa versioissa valitse ne käsin järjestelmän asetuksista alla olevan rivin kautta.</string>
+    <string name="langemoji_lang_os_switcher_info">Näppäimistö rekisteröi jokaisen käyttöön ottamasi asettelun Androidin syöttötavan alatyypiksi. Järjestelmän \"Valitse syöttötapa\" -näkymä listaa ne, ja voit vaihtaa niiden välillä siellä. Kytke tämä pois päältä, jos haluat pitää kielen vaihdon vain näppäimistön sisällä 🌐-näppäimellä, välilyönnin pyyhkäisyllä tai valitsimella. Näppäimistö ei silloin anna alatyypejä järjestelmälle, ja näkymä listaa sen nimellä \"Syntax\" yhden kielen nimen sijaan.\n\n      Kielen rekisteröinti ja sen vaihdettavaksi tekeminen ovat kaksi eri asiaa. Android listaa vain kielet, jotka jokin ottaa käyttöön. Siihen asti Android valitsee ne itse laitteesi kielistä, ja se valitsee yleensä yhden. Android 14:ssä ja uudemmissa näppäimistö ottaa ne kaikki käyttöön puolestasi. Vanhemmissa versioissa valitse ne käsin järjestelmän asetuksista alla olevan rivin kautta.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Lisää jokainen kieli järjestelmän syöttötavan vaihtajaan</string>
     <string name="langemoji_lang_os_switcher_title">Listaa kielet Androidin vaihtajassa</string>
     <string name="langemoji_lang_per_app_title">Sovelluskohtainen kieli</string>
@@ -6549,7 +6549,7 @@
     <string name="languages_phonetic_english_switch_title">Kytke ehdotuspalkki päälle</string>
     <string name="languages_phonetic_english_title">Kirjoita englanninkielisiä sanoja englanniksi</string>
     <string name="languages_phonetic_guide_action">Avaa opas</string>
-    <string name="languages_phonetic_guide_subtitle">Jokainen sääntö esimerkkeineen WM Keyboard -verkkosivustolla</string>
+    <string name="languages_phonetic_guide_subtitle">Jokainen sääntö esimerkkeineen Syntax -verkkosivustolla</string>
     <string name="languages_phonetic_guide_title">Koko opas</string>
     <string name="languages_phonetic_siblings_info">Foneettinen kirjoittaminen on joustavaa, joten välilyöntiä painettaessa näppäimistö voi korvata kirjoittamasi sanan sanakirjan sanalla, joka kuulostaa samalta. Esimerkiksi \"asi\" muuttuu muotoon \"আছি\", joka on yleisempi sana. Tämä tapahtuu, vaikka automaattinen korjaus olisi pois päältä, koska se on osa %1$s-kielen kirjoitustapaa. Poista tämä käytöstä, jos haluat aina täsmälleen kirjoitussääntöjen mukaisen lopputuloksen. Sanakirjan sanat näkyvät edelleen ehdotuspalkissa, joten voit valita niitä sieltä. Tunnetuilla kirjoitusasuilla on omat asetuksensa yllä.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Kirjoita asi saadaksesi আছি, älä আসি</string>
@@ -6763,7 +6763,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Zawgyi-painike burmalaisissa näppäimistöasetteluissa kirjoittaa tekstiä Zawgyi-fonteille</string>
     <string name="languages_zawgyi_allowed_title">Salli Zawgyi-tuloste</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Zawgyi-asetuksilla varustetussa puhelimessa on Zawgyi-fontti Myanmar-fontin tilalla, ja kyseinen fontti näyttää Unicode-merkit väärässä järjestyksessä. Näppäimistön näppäimet ja ehdotukset ovat Unicode-muodossa, joten tällaisessa puhelimessa ne voivat näyttää rikkinäisiltä. Kun tämä on päällä, näppäimistö piirtää burman kielen omalla kopiollaan Noto Sans Myanmar -fontista, joka on Unicode-fontti, riippumatta siitä, mitä fonttia puhelin käyttää. Fontti ladataan kerran WM Keyboardin tietovarastosta (195 kt) ensimmäisellä kerralla, kun näppäimet tarvitsevat sitä. Ulkoasu-asetuksissa valitsemasi Myanmar-fontti on edelleen ensisijainen.</string>
+    <string name="languages_zawgyi_key_font_info">Zawgyi-asetuksilla varustetussa puhelimessa on Zawgyi-fontti Myanmar-fontin tilalla, ja kyseinen fontti näyttää Unicode-merkit väärässä järjestyksessä. Näppäimistön näppäimet ja ehdotukset ovat Unicode-muodossa, joten tällaisessa puhelimessa ne voivat näyttää rikkinäisiltä. Kun tämä on päällä, näppäimistö piirtää burman kielen omalla kopiollaan Noto Sans Myanmar -fontista, joka on Unicode-fontti, riippumatta siitä, mitä fonttia puhelin käyttää. Fontti ladataan kerran Syntaxin tietovarastosta (195 kt) ensimmäisellä kerralla, kun näppäimet tarvitsevat sitä. Ulkoasu-asetuksissa valitsemasi Myanmar-fontti on edelleen ensisijainen.</string>
     <string name="languages_zawgyi_key_font_subtitle">Piirrä burman kielen näppäimet Noto Sans Myanmar -fontilla puhelimelle, jonka oma fontti on Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Unicoden näppäimistöfontti</string>
     <string name="launcherappicons_caption">Napauta sovellusta valitaksesi sille uuden kuvakkeen mistä tahansa asennetusta paketista. Paketin omat sovellukselle antamat kuvakkeet ovat ensisijaisia.</string>
@@ -7863,8 +7863,8 @@
     <string name="link_update_available_versioned">Versio %1$s on kohdassa %2$s. Päivitä ja avaa linkki sitten uudelleen.</string>
     <string name="link_update_check_failed">Uudemman version tarkistus epäonnistui.</string>
     <string name="link_update_checking">Etsitään uudempaa versiota…</string>
-    <string name="link_update_lead_row">Tämä linkki avaa asetuksen, jota WM Keyboard %1$s ei sisällä.</string>
-    <string name="link_update_lead_screen">Tämä linkki avaa näytön, jota WM Keyboard %1$s ei sisällä.</string>
+    <string name="link_update_lead_row">Tämä linkki avaa asetuksen, jota Syntax %1$s ei sisällä.</string>
+    <string name="link_update_lead_screen">Tämä linkki avaa näytön, jota Syntax %1$s ei sisällä.</string>
     <string name="link_update_missing_body">Linkin mukaan versio %1$s sisältää sen, joten päivitys ei auta. Linkissä voi olla virhe, tai asetus on siirretty tai poistettu.</string>
     <string name="link_update_no_updater">Tämä sovelluskopio ei voi tarkistaa päivityksiä. Etsi uudempi versio paikasta, josta latasit sovelluksen, tai GitHubin julkaisuista.</string>
     <string name="link_update_no_updater_versioned">Tämä sovelluskopio ei voi tarkistaa päivityksiä. Hanki versio %1$s tai uudempi sieltä, mistä hankit sovelluksen, tai GitHubin julkaisuista.</string>
@@ -7915,7 +7915,7 @@
     <string name="location_lookup_address_info">Näppäimistö lähettää sijaintisi valitsemallasi tarkkuudella osoitepalvelimelle kerran jokaisen jaon yhteydessä. Oletuspalvelin on OpenStreetMapin Nominatim. Kun tämä on pois päältä, mitään sijaintitietojasi ei lähde puhelimesta ennen kuin lähetät tekstin itse.</string>
     <string name="location_lookup_address_subtitle">Näytä katu ja kaupunki, ei vain numeroita</string>
     <string name="location_lookup_address_title">Etsi osoite</string>
-    <string name="location_map_link_card">WM Keyboard -sivu, jossa on painike jokaiselle kartalle</string>
+    <string name="location_map_link_card">Syntax -sivu, jossa on painike jokaiselle kartalle</string>
     <string name="location_map_link_geo">geo: linkki, avaa lukijan oman karttasovelluksen</string>
     <string name="location_map_link_info">Karttapalvelu, jonka jaettu sijaintilinkki avaa. Oletusarvo on Google Maps.</string>
     <string name="location_map_link_subtitle">Kartta, jonka jaettu linkki avaa</string>
@@ -7972,13 +7972,13 @@
     <string name="lookup_settings_anki_auto">Automaattinen</string>
     <string name="lookup_settings_anki_auto_desc">Suoraan pakkaan, kun AnkiDroid antaa WM-näppäimistön lisätä siihen, muuten AnkiDroidin täytettyyn editoriin</string>
     <string name="lookup_settings_anki_direct">Suoraan pakkaan</string>
-    <string name="lookup_settings_anki_direct_desc">Suoraan pakkaan. Ensimmäisellä kerralla WM Keyboard pyytää lupaa AnkiDroid-sovellukselta.</string>
+    <string name="lookup_settings_anki_direct_desc">Suoraan pakkaan. Ensimmäisellä kerralla Syntax pyytää lupaa AnkiDroid-sovellukselta.</string>
     <string name="lookup_settings_anki_editor">AnkiDroidin muokkain</string>
     <string name="lookup_settings_anki_editor_desc">AnkiDroidin muistiinpanoeditori avautuu täytettynä, ja tallennat muistiinpanon siellä. Ei vaadi lupia.</string>
     <string name="lookup_settings_anki_info">Miten sana siirtyy AnkiDroidiin muistikorttina. Suoraan pakkaan lisää kortin ilman lisävaiheita ja pyytää AnkiDroidin lupaa ensimmäisellä kerralla. AnkiDroidin muokkausruutu avautuu täytetyllä muistiinpanolla, jotta voit tarkistaa ja tallentaa sen. Automaattinen käyttää ensimmäistä, kun AnkiDroid sallii sen, ja muokkausruutua muuten. Oletusarvo on Automaattinen.</string>
     <string name="lookup_settings_anki_subtitle">Miten sana siirtyy AnkiDroidiin</string>
     <string name="lookup_settings_anki_title">Lisää Ankiin</string>
-    <string name="lookup_settings_deck_hint">Luodaan ensimmäisellä käyttökerralla. Myös muistiinpanotyyppi nimeltä WM Keyboard Look-up luodaan.</string>
+    <string name="lookup_settings_deck_hint">Luodaan ensimmäisellä käyttökerralla. Myös muistiinpanotyyppi nimeltä Syntax Look-up luodaan.</string>
     <string name="lookup_settings_deck_title">AnkiDroid-pakka</string>
     <string name="lookup_settings_forvo_hint">Valinnainen. Hanki avain osoitteesta api.forvo.com lisätäksesi Forvon äänet. Sitä ei koskaan sisällytetä varmuuskopioon.</string>
     <string name="lookup_settings_forvo_title">Forvo API-avain</string>
@@ -8000,7 +8000,7 @@
     <string name="lookup_settings_tap_title">Napauta sanaa näytöllä</string>
     <string name="lookup_translations">Käännökset</string>
     <string name="lookup_voice_forvo">Forvo: %1$s</string>
-    <string name="media_listener_label">WM Keyboard -mediasäätimet ja kertakäyttökoodit</string>
+    <string name="media_listener_label">Syntax -mediasäätimet ja kertakäyttökoodit</string>
     <string name="models_cancel_download_desc">Peruuta lataus</string>
     <string name="models_catalog_hide_desc">Piilota malliluettelo</string>
     <string name="models_catalog_show_desc">Näytä malliluettelo</string>
@@ -8377,7 +8377,7 @@
     <string name="musicapps_off_body">Nämä valinnat eivät tee mitään, ennen kuin mediatyökalu on päällä ja asetettu kiinnittymään musiikin soidessa.</string>
     <string name="musicapps_other_group">Muut sovellukset</string>
     <string name="musicapps_players_group">Soittimet</string>
-    <string name="musicapps_reset_subtitle">Palauttaa soittimien WM Keyboard -valinnat uuden asennuksen yhteydessä</string>
+    <string name="musicapps_reset_subtitle">Palauttaa soittimien Syntax -valinnat uuden asennuksen yhteydessä</string>
     <string name="musicapps_reset_title">Palauta toimitettuun luetteloon</string>
     <string name="musicapps_search_empty">Yksikään asennettu sovellus ei vastaa hakua.</string>
     <string name="musicapps_search_hint">Etsi asennettuja sovelluksia</string>
@@ -8947,7 +8947,7 @@
         <item quantity="other">%1$d osoitetta luettelona</item>
     </plurals>
     <string name="offline_import_avro_done">Työpöytä-Avron sanakirja banglan ehdokaslistaa varten</string>
-    <string name="offline_import_bergamot_browser_note">Nämä linkit vievät WM Keyboardin kopioon Mozillan tiedostoista GitHubissa, ja ne avautuvat missä tahansa selaimessa.</string>
+    <string name="offline_import_bergamot_browser_note">Nämä linkit vievät Syntaxin kopioon Mozillan tiedostoista GitHubissa, ja ne avautuvat missä tahansa selaimessa.</string>
     <string name="offline_import_bergamot_subtitle">Kolme tai neljä suunnan tiedostoa haettuna toiselta laitteelta kerralla</string>
     <string name="offline_import_bergamot_waiting">Pidtetään kohteelle %1$s. Se tarvitsee silti muut tiedostonsa tai Firefox Translations -kirjaston</string>
     <string name="offline_import_busy">Saman tiedoston lataus on käynnissä. Yritä uudelleen, kun se on valmis.</string>
@@ -9131,7 +9131,7 @@
     <string name="onboarding_persona_title">Tee siitä omasi</string>
     <string name="onboarding_recommended_badge">Suositeltu</string>
     <string name="onboarding_restore_action">Palauta varmuuskopio</string>
-    <string name="onboarding_restore_info">Siirrytkö toisesta puhelimesta tai näppäimistöstä? Varmuuskopio WM Keyboardista, HeliBoardista, LeanTypesta, FUTO Keyboardista, FlorisBoardista, CleverKeysistä tai AnySoftKeyboardista määrittää kaiken valmiiksi, ja sovellus ohittaa kysymykset.</string>
+    <string name="onboarding_restore_info">Siirrytkö toisesta puhelimesta tai näppäimistöstä? Varmuuskopio Syntaxista, HeliBoardista, LeanTypesta, FUTO Keyboardista, FlorisBoardista, CleverKeysistä tai AnySoftKeyboardista määrittää kaiken valmiiksi, ja sovellus ohittaa kysymykset.</string>
     <string name="onboarding_restored_info">Varmuuskopiosi on palautettu. Ota näppäimistö käyttöön ylhäältä ja paina sitten Valmis.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Nopea pyyhkäisy liikuttaa kohdistinta. Paina ja pidä pohjassa, pyyhkäise sitten vaihtaaksesi kieltä</string>
     <string name="onboarding_spacebar_cursor_language_title">Kohdistin ja kieli</string>
@@ -9249,7 +9249,7 @@
     <string name="paperless_wifi_only_info">Skannaukset lähetetään vain Wi-Fi-verkossa tai muulla yhteydellä, joka ei kuluta datakiintiötä. Mobiilidatalla ne odottavat puhelimessa ja ladataan myöhemmin.</string>
     <string name="paperless_wifi_only_subtitle">Skannaukset odottavat mittaamatonta verkkoa</string>
     <string name="paperless_wifi_only_title">Lataa vain Wi-Fi-verkossa</string>
-    <string name="passthrough_service_label">WM Keyboard -eleet</string>
+    <string name="passthrough_service_label">Syntax -eleet</string>
     <string name="phone_sync_background_info">Ilman tätä puhelimet tapaavat vain silloin, kun näppäimistö on auki molemmissa tai kun KDE Connect pysyy päällä taustalla yhdessä niistä. Sen avulla tämä puhelin muodostaa KDE Connect -yhteytensä noin 45 sekunniksi 15 minuutin välein ollessaan Wi-Fi-verkossa. Mikä tahansa toista puhelinta odottava tai siltä tuleva asia ylittää, jos kyseinen puhelin kuuntelee silloin myös, joten kytke se päälle molemmissa. Android päättää, milloin tarkistus todella suoritetaan ja pidentää aikaväliä puhelimen ollessa jouten, joten se tekee tapaamisesta todennäköisemmän eikä varman. Se kuluttaa hieman akkua. Oletuksena pois päältä.</string>
     <string name="phone_sync_background_subtitle">Noin 45 sekuntia 15 minuutin välein Wi-Fi-verkossa, jotta puhelimet voivat synkronoida näppäimistön ollessa kiinni</string>
     <string name="phone_sync_background_title">Etsi niitä taustalta</string>
@@ -9262,7 +9262,7 @@
     <string name="phone_sync_status_reachable">Tavoitettavissa nyt, ajan tasalla</string>
     <string name="phone_sync_status_sent">Lähetetty %1$s, odotetaan vahvistusta</string>
     <string name="phone_sync_status_waiting">Muutokset kohteesta %1$s odottavat sitä</string>
-    <string name="phone_sync_subtitle">Synkronoi suoraan toisen WM Keyboardia käyttävän puhelimen kanssa ilman välistäpalvelinta</string>
+    <string name="phone_sync_subtitle">Synkronoi suoraan toisen Syntaxia käyttävän puhelimen kanssa ilman välistäpalvelinta</string>
     <string name="phone_sync_title">Puhelimet KDE Connectin kautta</string>
     <string name="phoneformats_add_action">Lisää muoto</string>
     <string name="phoneformats_add_body">Kirjoita puhelinnumero, jota kopioit usein. Näppäimistö luo siitä muodon. Voit myös kirjoittaa muodon itse: X on mikä tahansa numero, ja kirjoittamasi numeron on täsmättävä.</string>
@@ -9744,7 +9744,7 @@
         <item quantity="one">Sovellus toi kohteen %1$s, jossa on %2$d kuvake.</item>
         <item quantity="other">Sovellus toi kohteen %1$s, jossa on %2$d kuvaketta.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Tiedosto ei ole WM Keyboard -kuvakepakkaus.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Tiedosto ei ole Syntax -kuvakepakkaus.</string>
     <string name="plugins_icons_import_read_error">Sovellus ei voinut lukea kyseistä tiedostoa.</string>
     <string name="plugins_icons_import_repairs_intro">Sovellus muutti tätä tuonnin yhteydessä:</string>
     <string name="plugins_icons_import_subtitle">Avaa jonkun jakaman .wmicons-tiedoston</string>
@@ -9851,7 +9851,7 @@
     <string name="plugins_log_title">Loki</string>
     <string name="plugins_module_title">Liitännäiset</string>
     <string name="plugins_new_since_update">Viimeisin päivitys lisäsi: %1$s. Ne ovat pois päältä, kunnes otat ne käyttöön.</string>
-    <string name="plugins_not_a_plugin_error">Tämä tiedosto ei ole WM Keyboard -liitännäinen.</string>
+    <string name="plugins_not_a_plugin_error">Tämä tiedosto ei ole Syntax -liitännäinen.</string>
     <string name="plugins_parked_delete">Poista tiedot, jotka %1$s säilytti</string>
     <string name="plugins_parked_delete_confirm_body">Tätä ei voi perua. Liitännäisen asentaminen uudelleen aloittaa sen tyhjänä.</string>
     <string name="plugins_parked_delete_confirm_title">Poistetaanko tiedot, jotka %1$s säilytti?</string>
@@ -10072,7 +10072,7 @@
     <string name="privacy_lock_use_pin">Käytä PIN-koodia</string>
     <string name="privacy_native_downloads_confirm_action">Ota käyttöön</string>
     <string name="privacy_native_downloads_confirm_title">Ladataanko tiedostoja, joita F-Droid ei ole tarkistanut?</string>
-    <string name="privacy_native_downloads_info">Tämä F-Droid-versio jättää pois natiivikirjastot, joita tarvitaan joihinkin ominaisuuksiin, kuten offline-puhekirjoitukseen ja kieliopin tarkistukseen. Kun tämä asetus on päällä, näppäimistö lataa kirjaston ensimmäisellä kerralla, kun ominaisuus sitä tarvitsee, WM Keyboardin GitHub-tietovarastosta. Ottamalla tämän käyttöön valitset ohittaa F-Droidin tarkistukset: F-Droid ei ole rakentanut tai tarkistanut näitä tiedostoja. Ennen kuin näppäimistö käyttää tiedostoa, se vertaa tiedostoa sovellukseen sisäänrakennettuun tarkistussummaan. Voit myös tuoda tiedostot itse kohdasta Asetukset › Tietoja › Tallennustila.</string>
+    <string name="privacy_native_downloads_info">Tämä F-Droid-versio jättää pois natiivikirjastot, joita tarvitaan joihinkin ominaisuuksiin, kuten offline-puhekirjoitukseen ja kieliopin tarkistukseen. Kun tämä asetus on päällä, näppäimistö lataa kirjaston ensimmäisellä kerralla, kun ominaisuus sitä tarvitsee, Syntaxin GitHub-tietovarastosta. Ottamalla tämän käyttöön valitset ohittaa F-Droidin tarkistukset: F-Droid ei ole rakentanut tai tarkistanut näitä tiedostoja. Ennen kuin näppäimistö käyttää tiedostoa, se vertaa tiedostoa sovellukseen sisäänrakennettuun tarkistussummaan. Voit myös tuoda tiedostot itse kohdasta Asetukset › Tietoja › Tallennustila.</string>
     <string name="privacy_native_downloads_title">Lataa ominaisuuskirjastot</string>
     <string name="privacy_on_device_info">Kirjoittaminen toimii täysin tällä laitteella. Sanalistat, ennustaminen, automaattinen korjaus, translitterointi ja emojihaku ovat osa sovellusta, eikä mikään niistä vaadi verkkoyhteyttä. Sovellus ei kerää sinusta mitään eikä sillä ole omaa analytiikkaa. Käsinkirjoitus, tekstin skannaus ja QR-skannaus perustuvat Googlen ML Kitiin, joka raportoi omia diagnostiikkatietojaan Googlelle käytön aikana. Vain työkalu käyttää verkkoa, ja vain sillä hetkellä kun painat sitä: kääntäminen, sää, verkkohaku, kuvahaku, GIF-kuvat, tarrat, sanakirjahaku ja tekoälytyökalut. Voit poistaa jokaisen niistä käytöstä Työkalut-näytöllä.</string>
     <string name="privacy_other_apps_group_title">Muut sovellukset</string>
@@ -10117,10 +10117,10 @@
     <string name="privacy_permissions_network_state_title">Verkon tila</string>
     <string name="privacy_permissions_notifications_subtitle">Median hallinta näppäimistöllä ja kertakäyttökoodit ilmoituksistasi</string>
     <string name="privacy_permissions_notifications_title">Ilmoitusten käyttöoikeus</string>
-    <string name="privacy_permissions_one_entry_info">Näppäimistöllä on viisi esteettömyyspalvelua: näytönlukijan eleet, tekoälyn näytönluku, jaettu näyttö, järjestelmäpainikkeet ja kosketushiiri. Jokainen on erillinen, jotta voit antaa sille vain tarvittavat oikeudet. Kun tämä on päällä, Android luetteloi sen sijaan yhden WM Keyboard -palvelun, ja sen ottaminen käyttöön antaa näppäimistölle kaikki viisi voimaa kerralla. Jokainen osa toimii edelleen vain silloin, kun käytät sen ominaisuutta.\n\n      Vaihtaminen piilottaa vanhat merkinnät, joten ota uusi käyttöön Androidin esteettömyysasetuksissa sen jälkeen. Jos Write secure settings on myönnetty Shizukun tai rootin kautta, näppäimistö tekee sen puolestasi.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Listaa WM Keyboard kerran Androidin esteettömyysasetuksissa sen sijaan, että se listattaisiin kerran per ominaisuus</string>
+    <string name="privacy_permissions_one_entry_info">Näppäimistöllä on viisi esteettömyyspalvelua: näytönlukijan eleet, tekoälyn näytönluku, jaettu näyttö, järjestelmäpainikkeet ja kosketushiiri. Jokainen on erillinen, jotta voit antaa sille vain tarvittavat oikeudet. Kun tämä on päällä, Android luetteloi sen sijaan yhden Syntax -palvelun, ja sen ottaminen käyttöön antaa näppäimistölle kaikki viisi voimaa kerralla. Jokainen osa toimii edelleen vain silloin, kun käytät sen ominaisuutta.\n\n      Vaihtaminen piilottaa vanhat merkinnät, joten ota uusi käyttöön Androidin esteettömyysasetuksissa sen jälkeen. Jos Write secure settings on myönnetty Shizukun tai rootin kautta, näppäimistö tekee sen puolestasi.</string>
+    <string name="privacy_permissions_one_entry_subtitle">Listaa Syntax kerran Androidin esteettömyysasetuksissa sen sijaan, että se listattaisiin kerran per ominaisuus</string>
     <string name="privacy_permissions_one_entry_title">Yksi esteettömyysmerkintä</string>
-    <string name="privacy_permissions_one_entry_turn_on">Ota käyttöön WM Keyboard -merkintä Androidin helppokäyttöisyysasetuksissa</string>
+    <string name="privacy_permissions_one_entry_turn_on">Ota käyttöön Syntax -merkintä Androidin helppokäyttöisyysasetuksissa</string>
     <string name="privacy_permissions_overlay_subtitle">Kelluva painike, joka avaa näppäimistön ilman tekstikenttää</string>
     <string name="privacy_permissions_overlay_title">Näytä muiden sovellusten päällä</string>
     <string name="privacy_permissions_runtime_group_title">Käyttöoikeudet</string>
@@ -10144,7 +10144,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Värinäpalaute näppäintä painettaessa</string>
     <string name="privacy_permissions_vibrate_title">Värinä</string>
     <string name="privacy_qualcomm_licence_accept">Hyväksy ja lataa</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Tekoälyn suorittamiseksi NPU-yksikössä näppäimistö tarvitsee puhelimesi sirulle tarkoitetun Qualcommin QNN-ajonaikaisen ympäristön (noin %1$s). Näppäimistö lataa sen Qualcommin omasta paketista Maven Centralista, joten Qualcomm tarjoaa nämä tiedostot AI Stack -lisenssinsä alaisena, ei WM Keyboard. Lisenssi edellyttää, että olet vähintään 18-vuotias ja hyväksyt sen ehdot.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Tekoälyn suorittamiseksi NPU-yksikössä näppäimistö tarvitsee puhelimesi sirulle tarkoitetun Qualcommin QNN-ajonaikaisen ympäristön (noin %1$s). Näppäimistö lataa sen Qualcommin omasta paketista Maven Centralista, joten Qualcomm tarjoaa nämä tiedostot AI Stack -lisenssinsä alaisena, ei Syntax. Lisenssi edellyttää, että olet vähintään 18-vuotias ja hyväksyt sen ehdot.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcommin lisenssi</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU -ajonaikainen ympäristö</string>
     <string name="privacy_qualcomm_licence_view">Näytä lisenssi</string>
@@ -10436,7 +10436,7 @@
     <string name="py_diag_unknown_ui_argument">Kohteella ui.%2$s ei ole argumenttia “%1$s”.</string>
     <string name="py_diag_unknown_value">\"%1$s\" ei ole mikään seuraavista: %2$s.</string>
     <string name="py_diag_unreachable">Tätä koodia ei suoriteta koskaan: se tulee return-, raise-, break- tai continue-lausekkeen jälkeen.</string>
-    <string name="py_diag_unsupported">WM Keyboardin lisäosat eivät voi käyttää kohdetta %1$s.</string>
+    <string name="py_diag_unsupported">Syntaxin lisäosat eivät voi käyttää kohdetta %1$s.</string>
     <string name="py_diag_unused_local">Muuttujalle ”%1$s” on annettu arvo, mutta sitä ei koskaan lueta.</string>
     <string name="py_diag_unused_parameter">Parametria ”%1$s” ei lueta koskaan.</string>
     <string name="py_diag_use_instead">\"%1$s\" ei ole olemassa täällä. Käytä \"%2$s\".</string>
@@ -11572,7 +11572,7 @@
     <string name="send_share_sheet_info">Lisää Lähetä WM-näppäimistöllä -toiminnon muiden sovellusten jakonäkymään jaettavien sovellusten viereen. Tämä asetus on käytössä oletuksena.</string>
     <string name="send_share_sheet_subtitle">Lähetä WM-näppäimistöllä, niiden sovellusten rinnalla, joihin jaat.</string>
     <string name="send_share_sheet_title">Näytä muiden sovellusten jakamisvalikoissa</string>
-    <string name="send_share_title">Lähetä WM Keyboardilla</string>
+    <string name="send_share_title">Lähetä Syntaxilla</string>
     <string name="send_share_to">Vastaanottajalle %1$s</string>
     <string name="send_share_unreadable">Kyseisiä tiedostoja ei voitu lukea.</string>
     <string name="send_share_upload">Lataa</string>
@@ -12549,7 +12549,7 @@
     </plurals>
     <string name="supporters_hero_none">Ole ensimmäinen, joka osallistuu</string>
     <string name="supporters_hero_tagline">Ilmainen, ilman mainoksia tai maksullisia tasoja, tällaisten ihmisten ansiosta.</string>
-    <string name="supporters_intro">WM Keyboard on ilmainen, ilman mainoksia tai maksullisia tasoja. Nämä ihmiset tukivat sitä silti. Vain kunkin antama nimi näkyy tässä. Verkkosivuston luettelo näyttää myös, mitä kukin antoi.</string>
+    <string name="supporters_intro">Syntax on ilmainen, ilman mainoksia tai maksullisia tasoja. Nämä ihmiset tukivat sitä silti. Vain kunkin antama nimi näkyy tässä. Verkkosivuston luettelo näyttää myös, mitä kukin antoi.</string>
     <string name="supporters_just_now">Juuri nyt</string>
     <string name="supporters_kind_member">Jäsen</string>
     <string name="supporters_kind_tip">Tippi</string>
@@ -13164,9 +13164,9 @@
         <item quantity="other">Tuodaan teemoja: %d luettu tähän mennessä</item>
     </plurals>
     <string name="theme_import_clink_subtitle">.clinktheme-tiedosto</string>
-    <string name="theme_import_damaged_error">Tämä on WM Keyboard -teema, mutta tiedosto on vioittunut tai puutteellinen. Vie se uudelleen ja lähetä itse tiedosto tekstin sijaan.</string>
+    <string name="theme_import_damaged_error">Tämä on Syntax -teema, mutta tiedosto on vioittunut tai puutteellinen. Vie se uudelleen ja lähetä itse tiedosto tekstin sijaan.</string>
     <string name="theme_import_done_message">Sovellus toi kohteen %1$s.</string>
-    <string name="theme_import_file_subtitle">WM Keyboard -teema tai ZIP-tiedosto, joka sisältää useita</string>
+    <string name="theme_import_file_subtitle">Syntax -teema tai ZIP-tiedosto, joka sisältää useita</string>
     <string name="theme_import_file_title">Teematiedosto</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">.flex-teematiedosto</string>
@@ -13193,7 +13193,7 @@
     <string name="theme_import_row_title">Tuo teema</string>
     <string name="theme_import_screenshot_subtitle">Värit, näppäinten muoto ja tausta luetaan näppäimistön kuvasta</string>
     <string name="theme_import_unreadable_error">Sovellus ei voinut lukea kyseistä tiedostoa. Se saattaa olla suurempi kuin 64 Mt tai sitä ei enää ole.</string>
-    <string name="theme_import_wrong_file_error">Tiedosto ei ole WM Keyboard -teema.</string>
+    <string name="theme_import_wrong_file_error">Tiedosto ei ole Syntax -teema.</string>
     <string name="theme_key_background_title">Näppäimen tausta</string>
     <string name="theme_key_border_title">Näppäimen reunus</string>
     <string name="theme_key_caps_art_section_body">Avaimissa itsessään näkyvä kuva eikä niiden takana. Näppäimillä oleva kuva leikkaa teeman taustakuvan paloihin, yhden jokaiselle näppäimelle, ja animoitu kuva jatkaa toistamista siellä. Lautasen alla oleva kuvan sumennusliukusäädin sumentaa myös palat.\n\n      Teemakuva on sama kuva kuin taustakuva laudan alla. Jos muutat tai poistat sen yhdessä paikassa, se muuttuu molemmissa. Kun valitset sellaisen täältä, se menee näppäimille, ja lauta näyttää niiden välissä vain värinsä tai liukuvärinsä. Vaakasuuntainen taustakuva, jos olet asettanut sellaisen, korvaa sen näppäimillä vaakasuunnassa.</string>
@@ -13627,7 +13627,7 @@
     <string name="theme_skin_remove_action">Poista avainteos</string>
     <string name="theme_skin_section_body">Käsin piirretyt näppäimet tiedostosta: jokainen näppäintyyppi piirretty vektorimuotojen kerroksina, väritetty teeman omilla väreillä. Tiedostoasettelu vastaa Kyng-näppäimistön ulkoasudokumentteja. Näppäingrafiikka korvaa näppäinten värit, materiaalin ja reunuksen.</string>
     <string name="theme_skin_section_title">Näppäintaide</string>
-    <string name="theme_skin_unreadable">Tässä tiedostossa ei ole näppäingrafiikkaa, jota WM Keyboard voisi lukea.</string>
+    <string name="theme_skin_unreadable">Tässä tiedostossa ei ole näppäingrafiikkaa, jota Syntax voisi lukea.</string>
     <string name="theme_sound_title">Näppäinääni</string>
     <string name="theme_strip_sheet_title">Ehdotuspalkki</string>
     <string name="theme_suggestion_bar_body">Näppäinten ylä- ja alapuolella olevien palkkien takana oleva väri. Tämä on ehdotuspalkki, työkalupalkkirivi, emojirivi, symbolirivi, sanakirjapalkki, hienojen tekstien palkki ja valintamakrot. Automaattisessa tilassa palkit näyttävät taustavärin, taustakuvan tai liukuvärin. Palkin sanat säilyttävät värinsä taustasta. Jos teet tästä väristä hyvin erilaisen kuin taustasta, aseta myös ehdotusteksti Paneelit ja ehdotukset -ryhmässä.</string>
@@ -13847,7 +13847,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Tuo WM Translatesta</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Siirtää WM Translate -toiminnot. Uudelleentuonti päivittää ne.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translatella ei ole jaettavia toimintoja.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ei vastannut. Päivitä se tai ota sen WM Keyboard -yhteys käyttöön.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ei vastannut. Päivitä se tai ota sen Syntax -yhteys käyttöön.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Tuotu %1$d toiminto WM Translaten kautta.</item>
         <item quantity="other">Tuotu %1$d toimintoa WM Translaten kautta.</item>
@@ -14106,8 +14106,8 @@
     <string name="toolai_ai_translate_to_hint">Esimerkiksi englanti, bengali, japani</string>
     <string name="toolai_ai_translate_to_label">Käännös-toiminnon kohdekieli</string>
     <string name="toolai_api_key_yours_hint">Sovellus käyttää omaa avaintasi</string>
-    <string name="toolai_assistant_info">Lisää WM Keyboardin Androidin digitaalisten avustajasovellusten joukkoon. Kun se on valittu, pitkä painallus koti- tai virtapainikkeesta tai pyyhkäisy alareunasta ylöspäin avaa pienen valikon käytössä olevan sovelluksen päälle: kysy näytöstä, selitä se, käännä se, kysy äänellä tai aloita keskustelu. Jokainen avaa tekoälykeskustelun tekoälytyökalun malleilla ja työkaluilla, eikä mitään lähetetä ennen kuin lähetät sen. Näytön teksti siirtyy mukaan vain silloin, kun \"Käytä näyttöruudun tekstiä\" on päällä Androidin avustaja-asetuksissa. Vaikka WM Keyboard on avustaja, se on myös puheentunnistin, joka käyttää Äänikirjoitusnäytön moottoreita. Tämän kytkeminen päälle ei muuta avustajaa: valitse WM Keyboard alta.</string>
-    <string name="toolai_assistant_pick_hint">Napauta Digitaalinen avustaja -sovellusta tällä sivulla ja valitse WM Keyboard</string>
+    <string name="toolai_assistant_info">Lisää Syntaxin Androidin digitaalisten avustajasovellusten joukkoon. Kun se on valittu, pitkä painallus koti- tai virtapainikkeesta tai pyyhkäisy alareunasta ylöspäin avaa pienen valikon käytössä olevan sovelluksen päälle: kysy näytöstä, selitä se, käännä se, kysy äänellä tai aloita keskustelu. Jokainen avaa tekoälykeskustelun tekoälytyökalun malleilla ja työkaluilla, eikä mitään lähetetä ennen kuin lähetät sen. Näytön teksti siirtyy mukaan vain silloin, kun \"Käytä näyttöruudun tekstiä\" on päällä Androidin avustaja-asetuksissa. Vaikka Syntax on avustaja, se on myös puheentunnistin, joka käyttää Äänikirjoitusnäytön moottoreita. Tämän kytkeminen päälle ei muuta avustajaa: valitse Syntax alta.</string>
+    <string name="toolai_assistant_pick_hint">Napauta Digitaalinen avustaja -sovellusta tällä sivulla ja valitse Syntax</string>
     <string name="toolai_assistant_pick_subtitle">Avaa Androidin asetukset, joista WM-näppäimistö voidaan valita</string>
     <string name="toolai_assistant_pick_title">Valitse puhelimen avustaja</string>
     <string name="toolai_assistant_subtitle">Avustajaelejälki avaa tekoälyn keskustelutoimintojen valikon</string>
@@ -14262,7 +14262,7 @@
     <string name="toolai_strip_suggest_chars_info">Kuinka monta merkkiä kursorin ennen lähetetään mallille jokaisessa pyynnössä. Enemmän tekstiä antaa mallille enemmän työstettävää ja johtaa parempiin ehdotuksiin. Vähemmän tekstiä on nopeampaa, ja vähemmän kirjoittamastasi tiedosta lähetetään.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Kuinka monta merkkiä ennen kohdistinta kukin pyyntö lähettää</string>
     <string name="toolai_strip_suggest_chars_title">Lähetettävä teksti</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Lähettää myös ruudulla näkyvät viimeisimmät viestit, jotta ehdotukset sopivat keskusteluun ja tyhjä viestikenttä saa vastauksen alun. Vaatii WM Keyboard AI -ruudunlukuun liittyvän palvelun.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Lähettää myös ruudulla näkyvät viimeisimmät viestit, jotta ehdotukset sopivat keskusteluun ja tyhjä viestikenttä saa vastauksen alun. Vaatii Syntax AI -ruudunlukuun liittyvän palvelun.</string>
     <string name="toolai_strip_suggest_chat_title">Käytä näytöllä olevaa chattia</string>
     <string name="toolai_strip_suggest_composing_delay_title">Odota ennen kesken sanan kysymistä</string>
     <string name="toolai_strip_suggest_composing_info">Näppäimistö pyytää mallilta ehdotuksia myös sanan kesken sekä kiina- tai japanikielisen lukutavan muuntamista varten. Tämä lähettää paljon enemmän pyyntöjä, mikä maksaa enemmän maksullisen palveluntarjoajan kanssa. Malli, joka perustelee vastauksensa ennen vastaamistaan, on tähän liian hidas, ja se ohitetaan.</string>
@@ -14545,7 +14545,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Säilytä koko 4:3-kuva etsimessä näkyvän osan sijaan</string>
     <string name="tooldetail_camera_fullframe_title">Lähetä koko kuva</string>
     <string name="tooldetail_camera_gallery_info">Tämä asetus on oletuksena pois päältä, koska täällä ottamasi valokuvat ovat yleensä kertakäyttöisiä eivätkä tallennettavia kuvia. Päällä: näppäimistö kopioi jokaisen valokuvan galleriaan ja lähettää sen myös.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Pidä valokuvat myös kansiossa Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Pidä valokuvat myös kansiossa Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Tallenna galleriaan</string>
     <string name="tooldetail_camera_haptics_title">Haptinen palaute</string>
     <string name="tooldetail_camera_info">Näppäimistö rajaa kuvat etsimen näyttämään alueeseen, tallentaa ne sovelluksen yksityiseen tallennustilaan ja lähettää ne keskusteluun. Mitään ei mene galleriaasi, ja kamera on käynnissä vain työkalun ollessa auki.\n\n      Ota käyttöön \"Lähetä koko kuva\", jos haluat täyden 4:3-kuvan etsimessä näkyvän osan sijaan.</string>
@@ -14727,8 +14727,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Tämä avaa näppäimistön oman asiakirjaskannerin. Se etsii sivun kamerakuvasta tai valokuvasta, antaa sinun siirtää sen kulmia, suoristaa sen ja voi puhdistaa sen valkoiseksi paperiksi värillisenä, harmaasävyisenä tai mustavalkoisena. Skannatut sivut palautuvat kuvina. Näppäimistö lisää ne keskusteluun kuin kamerakuvan, kun se avautuu uudelleen. Kaikki toimii laitteellasi ilman Google Play -palveluita.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Skannaa näppäimistön omalla skannerilla Googlen skannerin sijaan</string>
     <string name="tooldetail_doc_scan_builtin_title">Käytä sisäänrakennettua skanneria</string>
-    <string name="tooldetail_doc_scan_gallery_info">Tallentaa myös jokaisen skannatun sivun kansioon Pictures/WM Keyboard, joten säilytät kopion sen lähettämisen jälkeen. Tämä asetus on oletuksena pois päältä.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Säilytä skannatut sivut myös kansiossa Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Tallentaa myös jokaisen skannatun sivun kansioon Pictures/Syntax, joten säilytät kopion sen lähettämisen jälkeen. Tämä asetus on oletuksena pois päältä.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Säilytä skannatut sivut myös kansiossa Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Tallenna galleriaan</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Sisäänrakennettu skanneri avautuu näppäinten tilalle tekstiskannerin tavoin, ja sovellus pysyy näkyvissä sen yläpuolella. Tämän ollessa pois päältä skanneri avautuu koko näytölle. Tämä asetus on oletuksena päällä.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Sisäänrakennettu skanneri avautuu näppäinten tilalle, kuten tekstiskannerikin. Pois: koko näyttö</string>
@@ -14815,7 +14815,7 @@
     <string name="tooldetail_grammar_giella_installed">Versio %1$s, %2$s. Tarkistaa ensin, kun näppäimistö on tällä kielellä.</string>
     <string name="tooldetail_grammar_giella_module_info">GiellaLT-kieliopin tarkistus on näppäimistön lisäosa. Se ladataan ensimmäisen lataamasi kielioppientarkistimen mukana.</string>
     <string name="tooldetail_grammar_giella_size">%1$s lataus, %2$s</string>
-    <string name="tooldetail_grammar_info">Kieliopin tarkistus toimii laitteellasi Harper-moottorilla, samalla joka on harper-ls:n takana. Se toimii offline-tilassa eikä lataa mitään kirjoittamaasi. Avaa työkalu kirjoittaessasi nähdäksesi ongelmat ja korjataksesi ne yhdellä painalluksella. Paneelin murrevalinta muuttaa myös murretta.\n\n      Harper voi toimia myös Androidin järjestelmän oikeinkirjoituksen tarkistajana. Alleviivaukset ja korjausvalikot muissa sovelluksissa tulevat silloin myös siltä. Yllä oleva painike avaa järjestelmän oikeinkirjoituksen tarkistusnäytön. Valitse sieltä WM Keyboard. Se noudattaa yllä valitsemaasi murretta. Jos laitteesi piilottaa kyseisen näytön, painike avaa sen sijaan syöttötavan asetukset.</string>
+    <string name="tooldetail_grammar_info">Kieliopin tarkistus toimii laitteellasi Harper-moottorilla, samalla joka on harper-ls:n takana. Se toimii offline-tilassa eikä lataa mitään kirjoittamaasi. Avaa työkalu kirjoittaessasi nähdäksesi ongelmat ja korjataksesi ne yhdellä painalluksella. Paneelin murrevalinta muuttaa myös murretta.\n\n      Harper voi toimia myös Androidin järjestelmän oikeinkirjoituksen tarkistajana. Alleviivaukset ja korjausvalikot muissa sovelluksissa tulevat silloin myös siltä. Yllä oleva painike avaa järjestelmän oikeinkirjoituksen tarkistusnäytön. Valitse sieltä Syntax. Se noudattaa yllä valitsemaasi murretta. Jos laitteesi piilottaa kyseisen näytön, painike avaa sen sijaan syöttötavan asetukset.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Oikeinkirjoitusvirheet on alleviivattu, eik  niit  napauttamalla n yt  ponnahdusikkunaa korjauksilla. K yt  t t , jos haluat vain n hd  virheet ja korjata ne itse. T m  asetus on poissa k yt st  oletuksena.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Merkitse kirjoitusvirheet, mutta älä tarjoa korjauksia</string>
     <string name="tooldetail_grammar_no_suggestions_title">Vain alleviivaus, ei korjauksen ponnahdusikkunaa</string>
@@ -15125,7 +15125,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Mitkä sovellukset lasketaan musiikiksi. %1$d valittu</string>
     <string name="tooldetail_mediactl_apps_title">Musiikkisoittimet</string>
     <string name="tooldetail_mediactl_group">Median hallinta</string>
-    <string name="tooldetail_mediactl_info">Android sallii sovellusten lukea muiden sovellusten toistoa vain ilmoitusten kuuntelijan kautta. WM Keyboard -kuuntelija ei lue ilmoituksia lainkaan. Se on olemassa vain, jotta mediatyökalu voi löytää ohjaamansa istunnon.</string>
+    <string name="tooldetail_mediactl_info">Android sallii sovellusten lukea muiden sovellusten toistoa vain ilmoitusten kuuntelijan kautta. Syntax -kuuntelija ei lue ilmoituksia lainkaan. Se on olemassa vain, jotta mediatyökalu voi löytää ohjaamansa istunnon.</string>
     <string name="tooldetail_mediactl_pin_info">Kiinnitys on väliaikainen. Se menee työkalupalkin loppuun, se ei koskaan siirrä itse kiinnittämiäsi työkaluja, ja se katoaa, kun soitin katoaa. Jos olet jo kiinnittänyt mediatyökalun, mikään ei muutu.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Aseta mediatyökalu työkalupalkkiin omaksi painikkeekseen musiikkisovelluksen toiston ajaksi</string>
     <string name="tooldetail_mediactl_pin_title">Kiinnitä musiikin soidessa</string>
@@ -15446,7 +15446,7 @@
     <string name="tooldetail_qr_gen_ecc_m_desc">Korjaa noin 15 %. Hyvä näytöllä olevalle koodille</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Korjaa noin 25 %. Hyvä tulostettavalle koodille</string>
     <string name="tooldetail_qr_gen_gallery_info">Tallentaa myös jokaisen tekemäsi koodin kansioon Kuvat/WM-näppäimistö. Tämä asetus on pois päältä oletuksena.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Pidä luodut koodit myös kansiossa Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Pidä luodut koodit myös kansiossa Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Tallenna galleriaan</string>
     <string name="tooldetail_qr_gen_send_image_desc">Aina tavallinen kuva, jonka jokainen sovellus hyväksyy</string>
     <string name="tooldetail_qr_gen_send_info">Jotkin chat-sovellukset näyttävät saapuvan kuvan tavallisena kuvana ilman puhekuplaa. Se voi näyttää tarralta, vaikka se lähetettiin kuvana. Tarratila tarjoaa WhatsApp-tarratyypin, jos sovellus tukee sitä.</string>
@@ -15669,8 +15669,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Listaa ei voitu hakea. Kirjoita palvelimen osoite Asetusten alla.</string>
     <string name="tooldetail_speed_run_group">Suoritus</string>
     <string name="tooldetail_speed_run_info">Suoritus pingaa palvelinta kymmenen kertaa, lataa sitten tässä asetetun ajan ja lähettää sitten saman ajan. Otsikkonumerot jättävät pois kunkin siirron ensimmäisen viidenneksen, jolloin yhteydet ovat vielä avautumassa.</string>
-    <string name="tooldetail_speed_save_gallery_info">Kopio jokaisesta lähettämästäsi kortista tallennetaan hakemistoon Pictures/WM Keyboard. Paneelin Tallenna-painike tallentaa kortin riippumatta siitä, onko tämä päällä vai ei. Tämä asetus on oletuksena pois päältä.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Kopio jokaisesta lähettämästäsi kortista tallennetaan Pictures/WM Keyboard -kansioon. Paneelin Tallenna-painike tallentaa yhden riippumatta siitä, onko tämä päällä vai ei.</string>
+    <string name="tooldetail_speed_save_gallery_info">Kopio jokaisesta lähettämästäsi kortista tallennetaan hakemistoon Pictures/Syntax. Paneelin Tallenna-painike tallentaa kortin riippumatta siitä, onko tämä päällä vai ei. Tämä asetus on oletuksena pois päältä.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Kopio jokaisesta lähettämästäsi kortista tallennetaan Pictures/Syntax -kansioon. Paneelin Tallenna-painike tallentaa yhden riippumatta siitä, onko tämä päällä vai ei.</string>
     <string name="tooldetail_speed_save_gallery_title">Tallenna lähetetyt kortit galleriaan</string>
     <string name="tooldetail_speed_send_mode_image">Kuva</string>
     <string name="tooldetail_speed_send_mode_info">Miten tarrakokoinen kortti lähetetään. Tarra näkyy suurena läpinäkyvällä taustalla sovelluksissa, jotka tukevat tarroja. Kuva toimii kaikissa sovelluksissa. Muiden kokoiset kortit lähetetään aina kuvina.</string>
@@ -15823,7 +15823,7 @@
     <string name="tooldetail_todo_sync_done">Synkronoitu. %1$d sisään, %2$d ulos, %3$d poistettu.</string>
     <string name="tooldetail_todo_sync_failed">Synkronointi epäonnistui: %1$s</string>
     <string name="tooldetail_todo_sync_group">Tehtäväsovelluksen synkronointi</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard lukee ja kirjoittaa listaa tämän puhelimen tehtäväsovelluksen kautta. Se ei koskaan muodosta yhteyttä palvelimeesi itse; DAVx5 tekee sen oman aikataulunsa mukaisesti. Tänne lisäämäsi tehtävät näkyvät tehtäväsovelluksessa, ja sinne lisäämäsi tehtävät näkyvät täällä. Valinnat, muokkaukset ja poistot synkronoituvat molempiin suuntiin. Vaiheet pysyvät vaiheina. Tehtävälistassa ei ole muistutuksia, joten tehtäväsovellukseen asetettu muistutus pysyy siellä. jtx Boardia ei tueta. Sen tarjoaja vastaa vain synkronointisovittimiin, eikä näin kirjoitettu muutos koskaan tavoita palvelinta.</string>
+    <string name="tooldetail_todo_sync_info">Syntax lukee ja kirjoittaa listaa tämän puhelimen tehtäväsovelluksen kautta. Se ei koskaan muodosta yhteyttä palvelimeesi itse; DAVx5 tekee sen oman aikataulunsa mukaisesti. Tänne lisäämäsi tehtävät näkyvät tehtäväsovelluksessa, ja sinne lisäämäsi tehtävät näkyvät täällä. Valinnat, muokkaukset ja poistot synkronoituvat molempiin suuntiin. Vaiheet pysyvät vaiheina. Tehtävälistassa ei ole muistutuksia, joten tehtäväsovellukseen asetettu muistutus pysyy siellä. jtx Boardia ei tueta. Sen tarjoaja vastaa vain synkronointisovittimiin, eikä näin kirjoitettu muutos koskaan tavoita palvelinta.</string>
     <string name="tooldetail_todo_sync_last">Viimeksi synkronoitu %1$s</string>
     <string name="tooldetail_todo_sync_never">Ei vielä synkronoitu</string>
     <string name="tooldetail_todo_sync_no_list">Tehtävälista on kadonnut. Valitse toinen.</string>
@@ -16117,7 +16117,7 @@
     <string name="tooldetail_wiki_source_title">Mistä haetaan</string>
     <string name="tooldetail_wmcalendar_backend_app">WM-kalenteri</string>
     <string name="tooldetail_wmcalendar_backend_device">Puhelimen kalenteri</string>
-    <string name="tooldetail_wmcalendar_backend_info">Puhelimen kalenteri on mikä tahansa kalenteri, jonka tilisi synkronoivat puhelimeen, ja se vaatii kalenterin käyttöoikeuden. WM Calendar ei vaadi täällä mitään käyttöoikeutta: näppäimistö kysyy sovellukselta, joka vastaa vain todelliselle WM Keyboardille. WM Calendarin tapahtumia muutetaan ja poistetaan WM Calendarissa; Avaa sovelluksessa vie sinut sinne. Jos WM Calendar poistetaan, työkalu palaa puhelimen kalenteriin.</string>
+    <string name="tooldetail_wmcalendar_backend_info">Puhelimen kalenteri on mikä tahansa kalenteri, jonka tilisi synkronoivat puhelimeen, ja se vaatii kalenterin käyttöoikeuden. WM Calendar ei vaadi täällä mitään käyttöoikeutta: näppäimistö kysyy sovellukselta, joka vastaa vain todelliselle Syntaxille. WM Calendarin tapahtumia muutetaan ja poistetaan WM Calendarissa; Avaa sovelluksessa vie sinut sinne. Jos WM Calendar poistetaan, työkalu palaa puhelimen kalenteriin.</string>
     <string name="tooldetail_wmcalendar_backend_subtitle">Mitä kalenteria työkalu näyttää ja johon se lisää uusia tapahtumia.</string>
     <string name="tooldetail_wmcalendar_backend_title">Tapahtumat lähteestä</string>
     <string name="tooldetail_wmcalendar_images_info">Kuva luetaan puhelimessa moottorilla, jota OCR-työkalu käyttäisi ensimmäiselle lukukelpoiselle näppäimistökielellesi: ML Kit, PaddleOCR tai Tesseract-paketti. Online-lukijaa ei koskaan pyydetä, eikä mitään ladata sitä varten: jos puhelimessa ei ole valmista moottoria, WM Calendarille ilmoitetaan luvun epäonnistuneen. Vain aidolle WM Calendarille vastataan, ja vain kuvalle, jonka se jakaa omista tiedostoistaan.</string>
@@ -17283,7 +17283,7 @@
     <string name="typing_smart_chips_info">Kun työkalu voi vastata kirjoittamaasi tekstiin, ehdotuspalkki tarjoaa vastauksen sanavaihtoehtojen sijaan. Paina vastausta kirjoittaaksesi tuloksen. Paina sen oikealla puolella olevaa painiketta avataksesi koko työkalun samoilla numeroilla. Näppäimistö tunnistaa kaiken laitteellasi. Se lataa vain valuuttakurssit, ja vasta kun olet kirjoittanut summan valuuttana.</string>
     <string name="typing_smart_chips_subtitle">Vastaa summiin, muunnoksiin ja työkalujen avainsanoihin ehdotuspalkissa</string>
     <string name="typing_smart_chips_title">Älykkäät ehdotukset</string>
-    <string name="typing_smart_colours_info">Heksakoodi risulla (#) tai CSS-väri, kuten rgb() tai oklch(), kirjoitettuna kirjoittamasi tekstin loppuun, lähetetään WM Chromalle, joka nimeää sen ja kirjoittaa sen valitsemissasi muodoissa. Napautus kirjoittaa ensimmäisen koodin tilalle, ja painallus ja pito näyttää seuraavan. Heksakoodi, joka koostuu vain kirjaimista, kuten #bad tai #cafe, tulkitaan hashtaginut. Mitään ei tapahdu, ellei WM Chroma ole asennettuna ja sen \"Työskentele WM Keyboardin kanssa\" -kytkin ole päällä.</string>
+    <string name="typing_smart_colours_info">Heksakoodi risulla (#) tai CSS-väri, kuten rgb() tai oklch(), kirjoitettuna kirjoittamasi tekstin loppuun, lähetetään WM Chromalle, joka nimeää sen ja kirjoittaa sen valitsemissasi muodoissa. Napautus kirjoittaa ensimmäisen koodin tilalle, ja painallus ja pito näyttää seuraavan. Heksakoodi, joka koostuu vain kirjaimista, kuten #bad tai #cafe, tulkitaan hashtaginut. Mitään ei tapahdu, ellei WM Chroma ole asennettuna ja sen \"Työskentele Syntaxin kanssa\" -kytkin ole päällä.</string>
     <string name="typing_smart_colours_subtitle">Kirjoita #3b82f6 ja nauha tarjoaa sen toisessa muodossa, nimettynä. Vaatii WM Chroman</string>
     <string name="typing_smart_colours_title">Muunna värikoodeja</string>
     <string name="typing_smart_contact_message_ask">Kysy joka kerta</string>
@@ -17746,8 +17746,8 @@
     <string name="update_action_later">Ei nyt</string>
     <string name="update_action_notes">Mitä uutta</string>
     <string name="update_action_update">Päivitä nyt</string>
-    <string name="update_card_available_body">Uudempi versio WM Keyboardista on saatavilla osoitteessa %1$s. Voit itse valita, milloin lataat ja asennat sen.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s on versiossa %2$s. Sinä valitset, milloin lataat ja asennat sen.</string>
+    <string name="update_card_available_body">Uudempi versio Syntaxista on saatavilla osoitteessa %1$s. Voit itse valita, milloin lataat ja asennat sen.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s on versiossa %2$s. Sinä valitset, milloin lataat ja asennat sen.</string>
     <string name="update_card_available_title">Päivitys saatavilla</string>
     <string name="update_card_downloading_title">Ladataan päivitystä</string>
     <string name="update_card_installing_body">Sovellus käynnistyy hetken kuluttua uudelleen.</string>
@@ -17844,7 +17844,7 @@
     <string name="video_gif_used_whole">Koko video käytetään.</string>
     <string name="video_gif_working">Jos piilotat tämän, GIF luodaan silti. Voit tarkistaa edistymisen tai peruuttaa toiminnon avaamalla Offline-GIF-pakettien näytön.</string>
     <string name="video_gif_working_more">Seuraava video tulee tämän jälkeen.</string>
-    <string name="video_gif_working_shared">Tämä ikkuna pysyy avoimena, kunnes GIF on valmis, koska WM Keyboard saattaa käyttää jaettua videota vain sen ollessa auki. Voit siirtyä toiseen sovellukseen. Jos Android sulkee tämän ikkunan ensin, mitään ei lisätä.</string>
+    <string name="video_gif_working_shared">Tämä ikkuna pysyy avoimena, kunnes GIF on valmis, koska Syntax saattaa käyttää jaettua videota vain sen ollessa auki. Voit siirtyä toiseen sovellukseen. Jos Android sulkee tämän ikkunan ensin, mitään ei lisätä.</string>
     <string name="vocab_add_antonyms_label">Antonyymit, pilkulla erotettuna</string>
     <string name="vocab_add_definition_label">Määritelmä</string>
     <string name="vocab_add_example_label">Esimerkkilause</string>
@@ -17951,7 +17951,7 @@
     <string name="vocab_pack_translations_collapse_desc">Piilota käännöskielet</string>
     <string name="vocab_pack_translations_expand_desc">Näytä käännöskielet</string>
     <string name="vocab_pack_translations_summary">Käännökset · %1$d / %2$d kieltä</string>
-    <string name="vocab_packs_available_info">Sanastoluettelot WM Keyboard -tietovarastosta, sisältäen määritelmät, ääntämiset ja esimerkit Wiktionarysta ja WordNetistä.</string>
+    <string name="vocab_packs_available_info">Sanastoluettelot Syntax -tietovarastosta, sisältäen määritelmät, ääntämiset ja esimerkit Wiktionarysta ja WordNetistä.</string>
     <string name="vocab_packs_available_title">Ladattavissa</string>
     <string name="vocab_packs_import_subtitle">.wmvocab.json-tiedosto, kuten sovellus vie listan</string>
     <string name="vocab_packs_import_title">Tuo pakettitiedosto</string>
@@ -18158,7 +18158,7 @@
     <string name="voice_input_error_no_engine">Mikään puhemoottori ei ole valmis tälle kielelle. Lataa malli tai määritä palvelin Puhekirjoitus-kohdassa.</string>
     <string name="voice_input_error_no_speech">Puhetta ei kuultu</string>
     <string name="voice_input_error_other">Sanoista ei saatu selvää</string>
-    <string name="voice_input_error_permission">WM Keyboard tarvitsee mikrofonin käyttöoikeuden</string>
+    <string name="voice_input_error_permission">Syntax tarvitsee mikrofonin käyttöoikeuden</string>
     <string name="voice_input_label">WM-näppäimistön puhesyöte</string>
     <string name="voice_input_listening">Kuunnellaan…</string>
     <string name="voice_input_mic">Mikrofoni. Viimeistele napauttamalla</string>
@@ -18336,8 +18336,8 @@
     <string name="voice_suppress_symbols_subtitle">Jätä pois tunnistajan kirjoittamat symbolit, kuten @, $ ja %</string>
     <string name="voice_suppress_symbols_title">Poista symbolit käytöstä</string>
     <string name="voice_system_info">Tunnistus käyttää laitteesi puheentunnistinta. Android 12:ssa ja uudemmissa se toimii laitteellasi, kun kielimalli on asennettu. Jos ei ole, ääni menee tunnistuspalveluun puhuessasi. Paina ja pidä mikrofonia pohjassa puhuaksesi radiopuhelintyylisesti. Se pysähtyy, kun päästät irti.</string>
-    <string name="voice_system_input_info">Luettelee WM Keyboardin Androidin äänisyöttösovellusten joukossa, jotta selaimen hakupalkin, muistiinpanosovelluksen tai käynnistyksen mikrofoni voi käyttää tällä näytöllä määritettyjä moottoreita ilman, että näppäimistö on auki. Jokainen kieli käyttää omaa moottoriaan, kuten tässäkin. Tämän ottaminen käyttöön ei muuta puhelimen äänisyöttöä: valitse WM Keyboard alla olevan rivin alta. Puhelimen tunnistimen toimiessa moottorina pyynnöt menevät sille. Kytke tämä pois päältä, ja WM Keyboard poistuu luettelosta.</string>
-    <string name="voice_system_input_pick_hint">Napauta puhesyötettä tällä sivulla ja valitse WM Keyboard</string>
+    <string name="voice_system_input_info">Luettelee Syntaxin Androidin äänisyöttösovellusten joukossa, jotta selaimen hakupalkin, muistiinpanosovelluksen tai käynnistyksen mikrofoni voi käyttää tällä näytöllä määritettyjä moottoreita ilman, että näppäimistö on auki. Jokainen kieli käyttää omaa moottoriaan, kuten tässäkin. Tämän ottaminen käyttöön ei muuta puhelimen äänisyöttöä: valitse Syntax alla olevan rivin alta. Puhelimen tunnistimen toimiessa moottorina pyynnöt menevät sille. Kytke tämä pois päältä, ja Syntax poistuu luettelosta.</string>
+    <string name="voice_system_input_pick_hint">Napauta puhesyötettä tällä sivulla ja valitse Syntax</string>
     <string name="voice_system_input_pick_subtitle">Avaa Androidin asetukset, joista WM-näppäimistön voi valita</string>
     <string name="voice_system_input_pick_title">Valitse puhelimen äänisyöte</string>
     <string name="voice_system_input_subtitle">Tarjoa näppäimistön äänimoottoreita puhelimen äänisyötteenä</string>

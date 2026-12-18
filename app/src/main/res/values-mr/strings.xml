@@ -159,7 +159,7 @@
     <string name="about_follow_title">WM कीबोर्ड फॉलो करा</string>
     <string name="about_free_software_body">WM कीबोर्ड हे मोफत सॉफ्टवेअर आहे. तुम्ही ते वापरू शकता, बदलू शकता आणि इतर लोकांना देऊ शकता. तुम्ही कॉपीराइट सूचना आणि परवाना मजकूर त्यासोबत ठेवणे आवश्यक आहे.</string>
     <string name="about_launcher_name_info">हे फक्त तुमच्या ॲप ड्रॉवर आणि होम स्क्रीनवरील आयकॉनच्या खालील नाव बदलते. इतर सर्व ठिकाणी, जसे की अँड्रॉइड ॲप सेटिंग्ज, कीबोर्ड सूची आणि ॲप स्टोअर्समध्ये, ॲप त्याचे पूर्ण नाव कायम ठेवते. जर तुम्ही ॲप त्याच्या आयकॉनवरून उघडले असेल, तर तुम्ही नाव बदलल्यावर ही स्क्रीन पुन्हा उघडते. नवीन नाव दाखवण्यासाठी तुमच्या लाँचरला काही सेकंद लागू शकतात. जर आयकॉन तुमच्या होम स्क्रीनवरून निघून गेला, तर तो ॲप ड्रॉवरमधून पुन्हा जोडा.</string>
-    <string name="about_launcher_name_subtitle">ॲप आयकॉनखाली \"WM Keyboard\" ऐवजी \"WMK\" दाखवा</string>
+    <string name="about_launcher_name_subtitle">ॲप आयकॉनखाली \"Syntax\" ऐवजी \"WMK\" दाखवा</string>
     <string name="about_launcher_name_title">लहान ॲप नाव</string>
     <string name="about_launcher_shown_info">चिन्ह काढून टाकण्यासाठी हे बंद करा. कीबोर्ड काम करत राहील आणि या सेटिंग्ज अजूनही एका टॅपवर उपलब्ध आहेत: कीबोर्डवरील सेटिंग्ज की, अँड्रॉइडच्या कीबोर्ड सेटिंग्जमधील कीबोर्डची एन्ट्री किंवा सेटिंग्ज लिंक. चिन्हावरील लाँग-प्रेस शॉर्टकट देखील त्यासोबत जातील. अँड्रॉइड १० आणि नवीन आवृत्तीवर, अँड्रॉइड त्याऐवजी ॲप माहिती पृष्ठ उघडणारे चिन्ह परत ठेवू शकते, कारण ते स्वतःचे चिन्ह नसलेल्या प्रत्येक स्थापित ॲपसाठी असे करते. फक्त फोनसोबत आलेली ॲप्स यातून सुटतात. प्रत्येक ॲपसाठी हे थांबवण्यासाठी, संगणकावरून adb shell settings put global show_hidden_icon_apps_enabled 0 रन करा.</string>
     <string name="about_launcher_shown_subtitle">तुमच्या ॲप ड्रॉवरमधील आणि होम स्क्रीनवरील ॲप आयकॉन</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">थरथरणे</string>
     <string name="animations_zoom_label">झूम</string>
     <string name="animations_zoom_pop_label">झूम पॉप</string>
-    <string name="app_name">WM कीबोर्ड</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">एक साधन निवडा, नंतर तुमचा लाँचर ते कुठे ठेवतो याची पुष्टी करा</string>
     <string name="app_shortcuts_home_add_title">मुख्य स्क्रीनवर एक साधन जोडा</string>
     <string name="app_shortcuts_home_group">होम स्क्रीन</string>
@@ -1575,8 +1575,8 @@
     <string name="backup_nas_own_cert_info">घरातील नेटवर्कवरील बहुतेक NAS बॉक्स स्वतःचे सुरक्षा प्रमाणपत्र तयार करतात, ज्यावर कोणत्याही अधिकाराने स्वाक्षरी केलेली नाही. हे चालू असताना, ॲप ते प्रमाणपत्र स्वीकारते, पहिल्या कनेक्शनचे लक्षात ठेवते आणि नंतर वेगळे प्रमाणपत्र नाकारते. स्वाक्षरी केलेले प्रमाणपत्र असलेल्या सर्व्हरसाठी हे बंद ठेवा.</string>
     <string name="backup_nas_own_cert_subtitle">होम नेटवर्कवरील बहुतेक NAS बॉक्स स्वतः तयार केलेले प्रमाणपत्र वापरतात. ॲप पहिल्या कनेक्शनचे प्रमाणपत्र लक्षात ठेवते आणि नंतर दुसरे प्रमाणपत्र नाकारते.</string>
     <string name="backup_nas_own_cert_title">NAS चे प्रमाणपत्र स्वीकारा</string>
-    <string name="backup_nas_path_hint_qnap">NAS च्या शीर्ष Miधून, सामायिक केलेल्या फोल्डरपासून सुरू करून, उदाहरणार्थ /Public/WM Keyboard. अॅप शेअरच्या खाली फोल्डर बनवतो.</string>
-    <string name="backup_nas_path_hint_synology">NAS च्या शीर्षस्थानापासून. /home/Drive हे तुमचे Synology Drive आहे, त्यामुळे /home/Drive/WM Keyboard बॅकअप तिथे ठेवते. शेवटचे फोल्डर नसतील तर ॲप ते बनवते.</string>
+    <string name="backup_nas_path_hint_qnap">NAS च्या शीर्ष Miधून, सामायिक केलेल्या फोल्डरपासून सुरू करून, उदाहरणार्थ /Public/Syntax. अॅप शेअरच्या खाली फोल्डर बनवतो.</string>
+    <string name="backup_nas_path_hint_synology">NAS च्या शीर्षस्थानापासून. /home/Drive हे तुमचे Synology Drive आहे, त्यामुळे /home/Drive/Syntax बॅकअप तिथे ठेवते. शेवटचे फोल्डर नसतील तर ॲप ते बनवते.</string>
     <string name="backup_nas_server_hint_qnap">उदाहरणार्थ, nas.local किंवा 192.168.1.20. तुम्ही कोणताही पोर्ट न दिल्यास ॲप पोर्ट 443 वर HTTPS वापरतो. myQNAPcloud लिंक्स काम करत नाहीत.</string>
     <string name="backup_nas_server_hint_synology">उदाहरणार्थ, nas.local किंवा 192.168.1.20:5001. तुम्ही पोर्ट न दिल्यास ॲप पोर्ट 5001 वर HTTPS वापरते. QuickConnect पत्ते कार्य करत नाहीत.</string>
     <string name="backup_nas_server_label">पत्ता</string>
@@ -3514,7 +3514,7 @@
     <string name="feedback_screenshot_info">जेव्हा तुम्ही या ॲपचा स्क्रीनशॉट घेता, तेव्हा तो स्क्रीनशॉट जोडलेला फीडबॅक फॉर्म पाठवण्यासाठी तयार उघडतो. तुम्ही पाठवा दापेपर्यंत काहीही पाठवले जात नाही. ही सेटिंग डीफॉल्टनुसार बंद असते.</string>
     <string name="feedback_screenshot_needs_14">Android 14 किंवा नंतरच्या आवृत्तीची आवश्यकता आहे, जी एखादे ॲप स्क्रीनशॉटमध्ये असते तेव्हा त्याला सांगते</string>
     <string name="feedback_screenshot_not_saved">या अँड्रॉइड आवृत्तीवर स्क्रीन सेव्ह करता आली नाही. ते स्वतः जोडण्यासाठी स्क्रीनशॉट घ्या.</string>
-    <string name="feedback_screenshot_saved">स्क्रीन तुमच्या गॅलरीत, Pictures › WM Keyboard मध्ये जतन केली आहे. तिथून समस्येसोबत ती जोडा.</string>
+    <string name="feedback_screenshot_saved">स्क्रीन तुमच्या गॅलरीत, Pictures › Syntax मध्ये जतन केली आहे. तिथून समस्येसोबत ती जोडा.</string>
     <string name="feedback_screenshot_subtitle">या ॲपचा स्क्रीनशॉट घेतल्यास त्या स्क्रीनसह अभिप्राय फॉर्म उघडतो</string>
     <string name="feedback_screenshot_title">अभिप्राय पाठवण्यासाठी स्क्रीनशॉट</string>
     <string name="feedback_send_email">ईमेल</string>
@@ -3535,7 +3535,7 @@
     <string name="feedback_text_label">तुम्हाला आम्हाला काय सांगायचे आहे?</string>
     <string name="feedback_title">अभिप्राय पाठवा</string>
     <string name="feedback_topic_copied">तुमचा अहवाल कॉपी केला आहे. तो उघडणाऱ्या विषयात पेस्ट करा.</string>
-    <string name="feedback_topic_copied_with_picture">तुमचा अहवाल कॉपी केला आहे आणि स्क्रीन Pictures › WM Keyboard मध्ये आहे. उघडलेल्या विषयात मजकूर पेस्ट करा आणि चित्र संलग्न करा.</string>
+    <string name="feedback_topic_copied_with_picture">तुमचा अहवाल कॉपी केला आहे आणि स्क्रीन Pictures › Syntax मध्ये आहे. उघडलेल्या विषयात मजकूर पेस्ट करा आणि चित्र संलग्न करा.</string>
     <string name="field_name_clipboard_entities">कॉपी केलेले तुकडे</string>
     <string name="field_name_clipboard_list">क्लिपबोर्ड इतिहास</string>
     <string name="field_name_clipboard_search">क्लिपबोर्ड शोध</string>
@@ -9118,7 +9118,7 @@
     <string name="onboarding_persona_title">ते तुमचे बनवा</string>
     <string name="onboarding_recommended_badge">शिफारस केलेले</string>
     <string name="onboarding_restore_action">बॅकअप रिस्टोर करा</string>
-    <string name="onboarding_restore_info">दुसऱ्या फोनवरून किंवा कीबोर्डवरून येत आहात? WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys किंवा AnySoftKeyboard कडील बॅकअप सर्व काही सेट करतो आणि ॲप प्रश्न वगळते.</string>
+    <string name="onboarding_restore_info">दुसऱ्या फोनवरून किंवा कीबोर्डवरून येत आहात? Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys किंवा AnySoftKeyboard कडील बॅकअप सर्व काही सेट करतो आणि ॲप प्रश्न वगळते.</string>
     <string name="onboarding_restored_info">तुमचा बॅकअप रिस्टोर झाला आहे. वरील कीबोर्ड चालू करा, त्यानंतर \'पूर्ण करा\' दाबा.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">एक जलद स्वाइप कर्सर हलवते. भाषा बदलण्यासाठी दाबा आणि धरून ठेवा, नंतर स्वाइप करा</string>
     <string name="onboarding_spacebar_cursor_language_title">कर्सर आणि भाषा</string>
@@ -9249,7 +9249,7 @@
     <string name="phone_sync_status_reachable">आता पोहोचण्याच्या टप्प्यात, अप टू डेट</string>
     <string name="phone_sync_status_sent">%1$s पाठवले, पुष्टीकरणाची वाट पाहत आहे</string>
     <string name="phone_sync_status_waiting">%1$s मधील बदल त्याची वाट पाहत आहेत</string>
-    <string name="phone_sync_subtitle">बीचमध्ये कोणतीही सर्व्हर नसताना, डब्ल्यूएम कीबोर्ड (WM Keyboard) चालवणाऱ्या दुसऱ्या फोनशी थेट सिंक करा</string>
+    <string name="phone_sync_subtitle">बीचमध्ये कोणतीही सर्व्हर नसताना, डब्ल्यूएम कीबोर्ड (Syntax) चालवणाऱ्या दुसऱ्या फोनशी थेट सिंक करा</string>
     <string name="phone_sync_title">केडीई कनेक्ट वरील फोन</string>
     <string name="phoneformats_add_action">फॉर्मॅट जोडा</string>
     <string name="phoneformats_add_body">तुम्ही वारंवार कॉपी करता तो फोन नंबर टाइप करा. कीबोर्ड त्यावरून फॉरमॅट तयार करतो. तुम्ही स्वतःही फॉरमॅट लिहू शकता: X हा कोणताही अंक आहे आणि तुम्ही टाइप केलेला अंक जुळलाच पाहिजे.</string>
@@ -14530,7 +14530,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">व्ह्यूफाइंडरमधील भागाऐवजी पूर्ण 4:3 चित्र ठेवा</string>
     <string name="tooldetail_camera_fullframe_title">संपूर्ण फोटो पाठवा</string>
     <string name="tooldetail_camera_gallery_info">हे सेटिंग डीफॉल्टनुसार बंद असते, कारण तुम्ही घेतलेले फोटो सहसा एकदाच पाठवण्यासाठी असतात आणि जतन करण्यासाठी नसतात. चालू: कीबोर्ड प्रत्येक फोटो गॅलरीमध्ये कॉपी करतो आणि तो पाठवतो देखील.</string>
-    <string name="tooldetail_camera_gallery_subtitle">फोटो Pictures/WM Keyboard मध्ये देखील ठेवा</string>
+    <string name="tooldetail_camera_gallery_subtitle">फोटो Pictures/Syntax मध्ये देखील ठेवा</string>
     <string name="tooldetail_camera_gallery_title">गॅलरीत सेव्ह करा</string>
     <string name="tooldetail_camera_haptics_title">हॅप्टिक्स</string>
     <string name="tooldetail_camera_info">कीबोर्ड फोटोला व्ह्यूफाइंडरमध्ये दिसणाऱ्या भागापर्यंत कापतो, त्यांना ॲपच्या खाजगी स्टोरेजमध्ये सेव्ह करतो आणि चॅटमध्ये पाठवतो. काहीही तुमच्या गॅलरीत जात नाही आणि कॅमेरा फक्त टूल उघडे असतानाच चालतो. जर तुम्हाला पूर्ण 4:3 चित्र हवे असेल आणि फक्त व्ह्यूफाइंडरमधील भाग नको असेल, तर “संपूर्ण फोटो पाठवा” चालू करा.</string>
@@ -14712,8 +14712,8 @@
     <string name="tooldetail_doc_scan_builtin_info">हे कीबोर्डचे स्वतःचे डॉक्युमेंट स्कॅनर उघडते. हे कॅमेरा चित्रात किंवा फोटोमध्ये पृष्ठ शोधते, तुम्हाला त्याचे कोपरे हलवू देते, ते सपाट करते आणि ते रंगीत, राखाडी किंवा काळ्या-पांढऱ्या रंगात पांढऱ्या कागदाप्रमाणे साफ करू शकते. स्कॅन केलेले पृष्ठे प्रतिमा म्हणून परत येतात. कीबोर्ड पुन्हा उघडल्यावर ते कॅमेरा फोटोप्रमाणे चॅटमध्ये टाकतो. सर्व काही Google Play सेवांशिवाय, तुमच्या डिव्हाइसवर चालते.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Google च्या स्कॅनरऐवजी कीबोर्डच्या स्वतःच्या स्कॅनरने स्कॅन करा</string>
     <string name="tooldetail_doc_scan_builtin_title">इन-बिल्ट स्कॅनर वापरा</string>
-    <string name="tooldetail_doc_scan_gallery_info">प्रत्येक स्कॅन केलेले पृष्ठ Pictures/WM Keyboard वर देखील सेव्ह करते, जेणेकरून पाठवल्यानंतर तुम्ही प्रत ठेवाल. हे सेटिंग डीफॉल्टनुसार बंद आहे.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">स्कॅन केलेली पृष्ठे Pictures/WM Keyboard मध्ये देखील ठेवा</string>
+    <string name="tooldetail_doc_scan_gallery_info">प्रत्येक स्कॅन केलेले पृष्ठ Pictures/Syntax वर देखील सेव्ह करते, जेणेकरून पाठवल्यानंतर तुम्ही प्रत ठेवाल. हे सेटिंग डीफॉल्टनुसार बंद आहे.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">स्कॅन केलेली पृष्ठे Pictures/Syntax मध्ये देखील ठेवा</string>
     <string name="tooldetail_doc_scan_gallery_title">गॅलरीत सेव्ह करा</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">मजकूर स्कॅनरप्रमाणे, इन-बिल्ट स्कॅनर की च्या जागी उघडतो आणि ॲप त्या वर दृश्यमान राहतो. हे बंद असल्यास, स्कॅनर पूर्ण स्क्रीनवर उघडतो. हे सेटिंग डीफॉल्टनुसार चालू असते.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">मजकूर स्कॅनर प्रमाणेच, इन-बिल्ट स्कॅनर कीजच्या जागी उघडतो. बंद: पूर्ण स्क्रीन</string>
@@ -15430,8 +15430,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">खराब झालेल्या कोडपैकी सुमारे ७% दुरुस्त करते. सर्वात जास्त मजकूर साठवते</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">सुमारे १५% दुरुस्त करते. स्क्रीनवरील कोडसाठी चांगले</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">सुमारे २५% दुरुस्त करते. तुम्ही प्रिंट केलेल्या कोडसाठी चांगले</string>
-    <string name="tooldetail_qr_gen_gallery_info">तुम्ही तयार केलेला प्रत्येक कोड Pictures/WM Keyboard मध्ये देखील सेव्ह करतो. ही सेटिंग डीफॉल्टनुसार बंद असते.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">तयार केलेले कोड Pictures/WM Keyboard मध्ये देखील ठेवा</string>
+    <string name="tooldetail_qr_gen_gallery_info">तुम्ही तयार केलेला प्रत्येक कोड Pictures/Syntax मध्ये देखील सेव्ह करतो. ही सेटिंग डीफॉल्टनुसार बंद असते.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">तयार केलेले कोड Pictures/Syntax मध्ये देखील ठेवा</string>
     <string name="tooldetail_qr_gen_gallery_title">गॅलरीमध्ये सेव्ह करा</string>
     <string name="tooldetail_qr_gen_send_image_desc">नेहमी एक साधी प्रतिमा, जी प्रत्येक ॲप स्वीकारते</string>
     <string name="tooldetail_qr_gen_send_info">काही चॅट ॲप्स बबलशिवाय साधी येणारी प्रतिमा काढतात. ती स्टिकरसारखी दिसू शकते, जरी ती प्रतिमा म्हणून पाठवली गेली असली तरीही. स्टिकर मोड त्याऐवजी व्हॉट्सॲप स्टिकर प्रकार ऑफर करतो, जिथे ॲप त्याला सपोर्ट करते.</string>
@@ -15654,8 +15654,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">यादी मिळवता आली नाही. त्याऐवजी सेटअप अंतर्गत सर्व्हरचा पत्ता टाइप करा.</string>
     <string name="tooldetail_speed_run_group">रन</string>
     <string name="tooldetail_speed_run_info">एक रन सर्व्हरला दहा वेळा पिंग करते, त्यानंतर येथे सेट केलेल्या वेळेसाठी डाउनलोड करते, आणि नंतर त्याच वेळेसाठी अपलोड करते. हेडलाईन आकडे प्रत्येक ट्रान्सफरचा पहिला पाचवा भाग वगळतात, जिथे कनेक्शन अजूनही उघडत असतात.</string>
-    <string name="tooldetail_speed_save_gallery_info">तुम्ही पाठवलेल्या प्रत्येक कार्डची प्रत Pictures/WM Keyboard मध्ये जतन केली जाते. हे चालू असो वा नसो, पॅनलवरील सेव्ह बटण कार्ड सेव्ह करते. हे सेटिंग डीफॉल्टनुसार बंद असते.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">तुम्ही पाठवलेल्या प्रत्येक कार्डची एक प्रत Pictures/WM Keyboard मध्ये जाते. पॅनेलचे \'सेव्ह\' बटण हे सेटिंग चालू असो वा नसो, कार्ड सेव्ह करते.</string>
+    <string name="tooldetail_speed_save_gallery_info">तुम्ही पाठवलेल्या प्रत्येक कार्डची प्रत Pictures/Syntax मध्ये जतन केली जाते. हे चालू असो वा नसो, पॅनलवरील सेव्ह बटण कार्ड सेव्ह करते. हे सेटिंग डीफॉल्टनुसार बंद असते.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">तुम्ही पाठवलेल्या प्रत्येक कार्डची एक प्रत Pictures/Syntax मध्ये जाते. पॅनेलचे \'सेव्ह\' बटण हे सेटिंग चालू असो वा नसो, कार्ड सेव्ह करते.</string>
     <string name="tooldetail_speed_save_gallery_title">पाठवलेली कार्डे गॅलरीत जतन करा</string>
     <string name="tooldetail_speed_send_mode_image">चित्र</string>
     <string name="tooldetail_speed_send_mode_info">स्टिकर आकाराचे कार्ड कसे पाठवले जाते. स्टिकर्स स्वीकारणाऱ्या ॲप्समध्ये स्टिकर स्पष्ट पार्श्वभूमीसह मोठे दिसते. चित्र प्रत्येक ॲपमध्ये कार्य करते. इतर आकारांची कार्डे नेहमी चित्राच्या रूपात पाठवली जातात.</string>
@@ -16116,7 +16116,7 @@
     <string name="tooldetail_wmcalendar_share_title">WM कॅलेंडरसह AI शेअर करा</string>
     <string name="tooldetail_wmchroma_get_subtitle">हे साधन WM क्रोमा वर तयार केले आहे, एक वेगळा रंग निवडकर्ता, जो स्थापित केलेला नाही</string>
     <string name="tooldetail_wmchroma_get_title">WM क्रोम मिळवा</string>
-    <string name="tooldetail_wmchroma_open_subtitle">पॅलेट, अलीकडील रंग आणि स्क्रीन पिक WM Chroma मधून येतात. सेटिंग्स, सिस्टिम अंतर्गत असलेले त्याचे \'Work with WM Keyboard\' स्विच लिंक चालू आणि बंद करते</string>
+    <string name="tooldetail_wmchroma_open_subtitle">पॅलेट, अलीकडील रंग आणि स्क्रीन पिक WM Chroma मधून येतात. सेटिंग्स, सिस्टिम अंतर्गत असलेले त्याचे \'Work with Syntax\' स्विच लिंक चालू आणि बंद करते</string>
     <string name="tooldetail_wmchroma_open_title">डब्लूएम क्रोमा उघडा</string>
     <string name="tooldetail_wmnotes_missing">WM Notes स्थापित केलेले नाही. त्यासह, या नोट्स WM Notes मध्ये देखील वाचल्या आणि बदलल्या जाऊ शकतात.</string>
     <string name="tooldetail_wmnotes_share_follow">टप्प्यात रहा</string>
@@ -17265,7 +17265,7 @@
     <string name="typing_smart_chips_info">जेव्हा एखादे साधन तुम्ही टाईप केलेल्या मजकुराचे उत्तर देऊ शकते, तेव्हा सूचना पट्टी शब्द उमेदवारांऐवजी उत्तर देते. निकाल टाईप करण्यासाठी उत्तर दाबा. त्याच संख्यांसह पूर्ण साधन उघडण्यासाठी त्याच्या उजवीकडील बटण दाबा. कीबोर्ड तुमच्या डिव्हाइसवरील सर्व काही ओळखतो. तो फक्त विनिमय दर डाउनलोड करतो, आणि तेही तुम्ही चलनात रक्कम टाईप केल्यानंतरच.</string>
     <string name="typing_smart_chips_subtitle">सूचना पट्टीमध्ये बेरीज, रूपांतरणे आणि टूल कीवर्डची उत्तरे द्या</string>
     <string name="typing_smart_chips_title">स्मार्ट चिप्स</string>
-    <string name="typing_smart_colours_info"># सह हॅक्स कोड, किंवा rgb() किंवा oklch() सारखा CSS रंग, तुम्ही लिहिल्यानंतर शेवटी टाईप केला, तो WM क्रोमाकडे पाठवला जातो, जो त्याला नाव देतो आणि तुम्ही तिथे निवडलेल्या फॉरमॅटमध्ये लिहितो. एक टॅप कोडच्या जागी पहिला टाईप करतो, आणि दाबून धरल्याने पुढचा दिसतो. #bad किंवा #cafe सारखे फक्त अक्षरांनी बनवलेले हॅक्स, हॅशटॅग म्हणून वाचले जातात. WM क्रोमा इन्स्टॉल केल्याशिवाय आणि त्याचे \'Work with WM Keyboard\' स्विच चालू केल्याशिवाय काहीही घडत नाही.</string>
+    <string name="typing_smart_colours_info"># सह हॅक्स कोड, किंवा rgb() किंवा oklch() सारखा CSS रंग, तुम्ही लिहिल्यानंतर शेवटी टाईप केला, तो WM क्रोमाकडे पाठवला जातो, जो त्याला नाव देतो आणि तुम्ही तिथे निवडलेल्या फॉरमॅटमध्ये लिहितो. एक टॅप कोडच्या जागी पहिला टाईप करतो, आणि दाबून धरल्याने पुढचा दिसतो. #bad किंवा #cafe सारखे फक्त अक्षरांनी बनवलेले हॅक्स, हॅशटॅग म्हणून वाचले जातात. WM क्रोमा इन्स्टॉल केल्याशिवाय आणि त्याचे \'Work with Syntax\' स्विच चालू केल्याशिवाय काहीही घडत नाही.</string>
     <string name="typing_smart_colours_subtitle">#3b82f6 टाइप करा आणि पट्टी ते दुसऱ्या स्वरूपात, नावा, मध्ये ऑफर करते. WM Chroma आवश्यक आहे</string>
     <string name="typing_smart_colours_title">रंग कोड रूपांतरित करा</string>
     <string name="typing_smart_contact_message_ask">प्रत्येक वेळी विचारणा करा</string>

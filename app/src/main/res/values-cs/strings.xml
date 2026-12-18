@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Výchozí systémový (%1$s)</string>
     <string name="about_app_language_title">Jazyk aplikace</string>
     <string name="about_app_title">Aplikace</string>
-    <string name="about_bug_report_email_subject">Hlášení chyby WM Keyboard</string>
+    <string name="about_bug_report_email_subject">Hlášení chyby Syntax</string>
     <string name="about_bundled_addis_scribe_used">Modely Offline Sherpy pro amharštinu, tigrinštinu, afaan oromo a svahilštinu, stažené na vyžádání</string>
     <string name="about_bundled_aiowebostv_used">Registrace televizoru LG se zobrazí, když s ním spárujete dálkový ovladač</string>
     <string name="about_bundled_androidx_used">Sada nástrojů uživatelského rozhraní, navigace, DataStore, CameraX a automatické doplňování</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Čte QR kódy a čárové kódy v zařízení bez služeb Google (nativní knihovna)</string>
     <string name="about_community_body">Skupina na Telegramu je nejrychlejším místem, kde se můžete na cokoli zeptat, podívat se, co vytvořili ostatní, a dozvědět se o novém vydání jako první. Chyby stále hlašte na GitHubu, kde je lze sledovat až do vyřešení. Klepnutím a podržením účtu zkopírujete jeho odkaz.</string>
     <string name="about_community_title">Komunita</string>
-    <string name="about_data_packs_body">Aplikace stahuje datové balíčky z datového úložiště WM Keyboard, když je potřebujete. Každý balíček si zachovává licenci svého zdroje, bez ohledu na to, zda jej nainstalujete či nikoliv.</string>
+    <string name="about_data_packs_body">Aplikace stahuje datové balíčky z datového úložiště Syntax, když je potřebujete. Každý balíček si zachovává licenci svého zdroje, bez ohledu na to, zda jej nainstalujete či nikoliv.</string>
     <string name="about_data_title">Data a diagnostika</string>
     <string name="about_debug_info_subtitle">Co pole v aplikaci vyžadovalo po klávesnici pro vložení do hlášení o chybě</string>
     <string name="about_debug_info_title">Ladicí informace</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Problém je lepší první volba. Někdo jiný může mít stejný problém. E-mail je také dobrý, pokud je vaše hlášení soukromé. V obou případech pošlete se svým hlášením i výše uvedený text diagnostiky. Říká, o jaký build a zařízení se jedná, a nikdy neobsahuje text, který jste napsali.</string>
     <string name="about_feedback_title">Zpětná vazba</string>
     <string name="about_follow_subtitle">Tipy, nové funkce a krátká videa</string>
-    <string name="about_follow_title">Sledovat WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard je svobodný software. Můžete jej používat, měnit a poskytovat dalším lidem. Musíte u něj zachovat oznámení o autorských právech a text licence.</string>
+    <string name="about_follow_title">Sledovat Syntax</string>
+    <string name="about_free_software_body">Syntax je svobodný software. Můžete jej používat, měnit a poskytovat dalším lidem. Musíte u něj zachovat oznámení o autorských právech a text licence.</string>
     <string name="about_launcher_name_info">Toto změní pouze název pod ikonou v seznamu aplikací a na domovské obrazovce. Všude jinde, například v nastavení aplikací systému Android, v seznamu klávesnic a v obchodech s aplikacemi, si aplikace ponechá svůj plný název. Pokud jste aplikaci otevřeli z její ikony, tato obrazovka se při změně názvu znovu otevře. Může trvat několik sekund, než váš spouštěč zobrazí nový název. Pokud ikona z domovské obrazovky zmizí, přidejte ji znovu ze seznamu aplikací.</string>
-    <string name="about_launcher_name_subtitle">Zobrazit pod ikonou aplikace „WMK“ místo „WM Keyboard“</string>
+    <string name="about_launcher_name_subtitle">Zobrazit pod ikonou aplikace „WMK“ místo „Syntax“</string>
     <string name="about_launcher_name_title">Krátký název aplikace</string>
     <string name="about_launcher_shown_info">Vypnutím této volby ikonu skryjete. Klávesnice bude nadále fungovat a k těmto nastavením se stále dostanete jedním klepnutím: přes klávesu nastavení na klávesnici, přes položku klávesnice v nastavení klávesnice systému Android nebo přes odkaz na nastavení. Zástupci pro dlouhé stisknutí na ikoně zmizí spolu s ní. V systému Android 10 a novějším může Android místo toho vrátit ikonu, která otevírá stránku s informacemi o aplikaci, protože to dělá pro každou nainstalovanou aplikaci, která nemá vlastní ikonu. Vyhýbají se tomu pouze aplikace, které byly součástí telefonu. Chcete-li to zastavit pro všechny aplikace, spusťte z počítače příkaz adb shell settings put global show_hidden_icon_apps_enabled 0.</string>
     <string name="about_launcher_shown_subtitle">Ikona aplikace v seznamu aplikací a na domovské obrazovce</string>
@@ -259,12 +259,12 @@
     <string name="about_setting_links_subtitle">Zkopírujte webový odkaz, který otevře jedno nastavení</string>
     <string name="about_setting_links_title">Odkazy nastavení</string>
     <string name="about_settings_app_title">Aplikace Nastavení</string>
-    <string name="about_share_blurb">Vyzkoušejte WM Keyboard, velmi dobrou aplikaci klávesnice!</string>
+    <string name="about_share_blurb">Vyzkoušejte Syntax, velmi dobrou aplikaci klávesnice!</string>
     <string name="about_share_chooser_title">Sdílet klávesnici WM</string>
     <string name="about_share_fdroid_link">Sdílet odkaz na F-Droid</string>
     <string name="about_share_github_link">Sdílet odkaz na GitHub</string>
     <string name="about_share_play_link">Sdílet odkaz na Obchod Play</string>
-    <string name="about_social_cd">WM Keyboard na %1$s, %2$s</string>
+    <string name="about_social_cd">Syntax na %1$s, %2$s</string>
     <string name="about_source_title">Zdrojový kód</string>
     <string name="about_storage_subtitle">Podívejte se, co aplikace uchovává ve vašem zařízení, a smažte to</string>
     <string name="about_storage_title">Úložiště</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Jazyk</item>
         <item quantity="other">Jazyky</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Tento doplněk vyžaduje novější verzi klávesnice WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Tento doplněk vyžaduje novější verzi klávesnice Syntax.</string>
     <string name="addon_detail_not_found">Aplikace nemůže tento doplněk najít. Repozitář se pravděpodobně změnil.</string>
     <string name="addon_detail_offline_body">Tato obrazovka zobrazuje data, která aplikace uložila při instalaci. Aplikace nyní nemůže číst úložiště, takže nemůže kontrolovat aktualizace.</string>
     <string name="addon_detail_plugins_off_body">Pluginy jsou vypnuté. Zapněte „Povolit pluginy“ v Nástroje › Pluginy. Poté nainstalujte tento doplněk.\n      Nástroj Pluginy na panelu nástrojů je jiné nastavení. Ovládá pouze to, kde se panel otevírá.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Kývání</string>
     <string name="animations_zoom_label">Přibblížit</string>
     <string name="animations_zoom_pop_label">Vyskakovací přiblížení</string>
-    <string name="app_name">WM Klávesnice</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Vyberte nástroj a potvrďte, kam jej spouštěč umístí</string>
     <string name="app_shortcuts_home_add_title">Přidat nástroj na domovskou obrazovku</string>
     <string name="app_shortcuts_home_group">Domovská obrazovka</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Zkratka %1$s · klepnutím ji upravíte v Androidu</string>
     <string name="backup_android_shortcuts_off">Klávesnice je nenabízí, když je vypnutá možnost Rozbalit zkratky slov v Android slovníku</string>
     <string name="backup_android_shortcuts_title">V osobním slovníku systému Android</string>
-    <string name="backup_android_unavailable_body">Android sdílí svůj osobní slovník pouze s používanou klávesnicí. Nastavte WM Keyboard jako svou aktuální klávesnici a zkuste to znovu.</string>
+    <string name="backup_android_unavailable_body">Android sdílí svůj osobní slovník pouze s používanou klávesnicí. Nastavte Syntax jako svou aktuální klávesnici a zkuste to znovu.</string>
     <string name="backup_android_unavailable_title">Slovník systému Android není k dispozici</string>
     <string name="backup_auto_charging_info">Takhle aplikace fungovala vždy. Vypněte tuto možnost, pokud své zařízení málokdy necháváte nabíjet dostatečně dlouho, protože záloha, která nikdy nenajde nabíječku, nikdy neproběhne a vy o tom nebudete vědět. Samotný proces kopírování trvá několik sekund, takže spotřebovává jen minimální množství baterie.</string>
     <string name="backup_auto_charging_subtitle">Počkat, až bude zařízení připojeno k nabíječce</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">Složka ve vašem e-mailovém účtu. Vyžaduje IMAP server a heslo</string>
     <string name="backup_auto_dest_mega_desc">Složka ve vašem úložišti MEGA, šifrovaná v tomto telefonu. Přihlaste se svým e-mailem a heslem</string>
     <string name="backup_auto_dest_nearby">Zařízení v blízkosti</string>
-    <string name="backup_auto_dest_nearby_desc">Počítač s WM Keyboard přes KDE Connect ve stejné síti. Vytvořeno při spárování</string>
+    <string name="backup_auto_dest_nearby_desc">Počítač s Syntax přes KDE Connect ve stejné síti. Vytvořeno při spárování</string>
     <string name="backup_auto_dest_nfs_desc">Složka v exportu NFS ve vaší síti. Vyžaduje server a cestu k exportu</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Váš účet Microsoft, ve složce aplikace</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Testování…</string>
     <string name="backup_location_type_subtitle">Kam se mají zálohy ukládat?</string>
     <string name="backup_location_type_title">Přidat umístění</string>
-    <string name="backup_locations_info">Každá automatická záloha směřuje do umístění, která zaškrtnete v Automatickém zálohování. Synchronizace využívá umístění, která zaškrtnete v Synchronizovaných zařízeních. Žádná data nejdou na server WM Keyboard.</string>
+    <string name="backup_locations_info">Každá automatická záloha směřuje do umístění, která zaškrtnete v Automatickém zálohování. Synchronizace využívá umístění, která zaškrtnete v Synchronizovaných zařízeních. Žádná data nejdou na server Syntax.</string>
     <string name="backup_locations_title">Umístění</string>
     <string name="backup_mega_info">Služba MEGA zašifruje každý soubor v tomto telefonu před jeho odesláním, stejně jako to dělá aplikace MEGA. Aplikace uchovává relaci přihlášení, nikoli vaše heslo. Chcete-li ji ukončit, zavřete relaci v nastavení zabezpečení služby MEGA.</string>
     <string name="backup_move_word_desc">Přesunout %1$s do jazyka</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Většina NAS úložišť v domácí síti vytváří vlastní bezpečnostní certifikát, který žádná autorita nepodepsala. S touto zapnutou volbou aplikace tento certifikát přijme, zapamatuje si ten z prvního připojení a později odmítne jiný. Pro server s podepsaným certifikátem tuto volbu vypněte.</string>
     <string name="backup_nas_own_cert_subtitle">Většina NAS úložišť v domácí síti používá vlastní certifikát. Aplikace si pamatuje certifikát z prvního připojení a pozdější změny odmítne.</string>
     <string name="backup_nas_own_cert_title">Přijmout certifikát NAS</string>
-    <string name="backup_nas_path_hint_qnap">Od horní části síťového úložiště NAS, začínající sdílenou složkou, například /Public/WM Keyboard. Aplikace vytvoří složky pod touto sdílenou složkou.</string>
-    <string name="backup_nas_path_hint_synology">Od kořene NAS. /home/Drive je váš Synology Drive, takže /home/Drive/WM Keyboard tam uloží zálohy. Aplikace vytvoří chybějící složky na konci cesty.</string>
+    <string name="backup_nas_path_hint_qnap">Od horní části síťového úložiště NAS, začínající sdílenou složkou, například /Public/Syntax. Aplikace vytvoří složky pod touto sdílenou složkou.</string>
+    <string name="backup_nas_path_hint_synology">Od kořene NAS. /home/Drive je váš Synology Drive, takže /home/Drive/Syntax tam uloží zálohy. Aplikace vytvoří chybějící složky na konci cesty.</string>
     <string name="backup_nas_server_hint_qnap">Například nas.local nebo 192.168.1.20. Pokud nezadáte port, aplikace použije protokol HTTPS na portu 443. Odkazy myQNAPcloud nefungují.</string>
     <string name="backup_nas_server_hint_synology">Například nas.local nebo 192.168.1.20:5001. Pokud nezadáte port, aplikace použije protokol HTTPS na portu 5001. Adresy QuickConnect nefungují.</string>
     <string name="backup_nas_server_label">Adresa</string>
@@ -1596,7 +1596,7 @@
     <string name="backup_nfs_port_label">NFS port</string>
     <string name="backup_nfs_ports_hint">0 se zeptá serveru. Změňte pouze v případě, že server nemá portmapper.</string>
     <string name="backup_nfs_uid_label">Uživatelské ID</string>
-    <string name="backup_not_a_backup">Tento soubor není zálohou WM Keyboard.</string>
+    <string name="backup_not_a_backup">Tento soubor není zálohou Syntax.</string>
     <string name="backup_not_a_settings_backup">Tento soubor není zálohou nastavení klávesnice WM.</string>
     <string name="backup_pause_day">1 den</string>
     <string name="backup_pause_dialog_title">Pozastavit na jak dlouho?</string>
@@ -1872,7 +1872,7 @@
     <string name="backup_sync_nav_subtitle">Mějte stejnou klávesnici na všech svých zařízeních</string>
     <string name="backup_sync_needs_target">Označte umístění v Sync through.</string>
     <string name="backup_sync_paired_info">Spárovaný počítač se zde zobrazí jako lokalita \"Zařízení v blízkosti\" a bude zaškrtnutý. U něj je zapnuto \"Synchronizovat toto zařízení\". Zařízení si vzájemně odesílají soubory synchronizace, pokud jsou obě na stejné síti a klávesnice je otevřená.</string>
-    <string name="backup_sync_paired_subtitle">Počítač s WM Keyboard, který spárujete přes KDE Connect, se synchronizuje s tímto telefonem</string>
+    <string name="backup_sync_paired_subtitle">Počítač s Syntax, který spárujete přes KDE Connect, se synchronizuje s tímto telefonem</string>
     <string name="backup_sync_paired_title">Synchronizace se spárovanými zařízeními</string>
     <string name="backup_sync_screen_subtitle">Udržujte svá zařízení v synchronizaci</string>
     <string name="backup_sync_secrets_info">Také synchronizuje vaše klíče API a hesla pro služby, takže je nemusíte znovu zadávat na každém zařízení. Než opustí telefon, jsou šifrována heslem. Toto nastavení je ve výchozím nastavení vypnuto.</string>
@@ -1928,7 +1928,7 @@
     <string name="backup_word_weight_label">Váha</string>
     <string name="bergamot_module_title">Překladový engine Firefoxu</string>
     <string name="chewing_module_title">Strojek Chewing Zhuyin</string>
-    <string name="clink_community_file_body">Clink poskytuje své komunitní položky pouze aplikaci Clink, takže klávesnice WM Keyboard nemůže tuto položku stáhnout. Exportujte ji z aplikace Clink (nebo požádejte osobu, která ji sdílela, o soubor) a poté tento soubor importujte sem.</string>
+    <string name="clink_community_file_body">Clink poskytuje své komunitní položky pouze aplikaci Clink, takže klávesnice Syntax nemůže tuto položku stáhnout. Exportujte ji z aplikace Clink (nebo požádejte osobu, která ji sdílela, o soubor) a poté tento soubor importujte sem.</string>
     <string name="clink_community_file_group">Importování</string>
     <string name="clink_community_import_subtitle">Soubor .clinktheme nebo .clinklayout, nebo JSON od Clinku</string>
     <string name="clink_community_import_title">Importovat soubor Clink</string>
@@ -1941,7 +1941,7 @@
     <string name="clink_community_kind_theme">Motiv</string>
     <string name="clink_community_loading">Vyhledávání položky na komunitní stránce Clink…</string>
     <string name="clink_community_not_found">Tato položka již není na komunitní stránce Clink k dispozici nebo je v seznamu příliš hluboko.</string>
-    <string name="clink_community_not_importable">WM Keyboard importuje motivy a rozvržení Clink. Tento typ položky zde nemá protějšek, proto se její soubor neimportuje.</string>
+    <string name="clink_community_not_importable">Syntax importuje motivy a rozvržení Clink. Tento typ položky zde nemá protějšek, proto se její soubor neimportuje.</string>
     <string name="clink_community_open_page">Otevřít komunitní stránku aplikace Clink</string>
     <string name="clink_community_title">Z Clink</string>
     <string name="clink_community_unknown_author">někdo</string>
@@ -2264,7 +2264,7 @@
     <string name="clipboard_track_source_info">Klávesnice čte aplikaci v popředí v okamžiku kopírování prostřednictvím přístupu k používání. Některé kopie nemají zdrojovou aplikaci, například kopie ze synchronizace na pozadí. Nic o používání vašich aplikací neopouští vaše zařízení.</string>
     <string name="clipboard_track_source_subtitle">Zaznamenávat, ze které aplikace výstřižek pochází. Stisknutím a podržením výstřižku jej zobrazíte. Vyžaduje oprávnění pro přístup k používání</string>
     <string name="clipboard_track_source_title">Zobrazit zdrojovou aplikaci</string>
-    <string name="clipboard_trim_copies_info">Historie schránky vynechává mezery a zalomení řádků kolem textu, který zkopírujete, ale systémová schránka je uchovává, takže vložení z nabídky aplikace je může vrátit zpět. S tímto zapnutým nastavením se odstraní i z čistého textu v systémové schránce, bez ohledu na to, co říká Změnit také systémovou schránku. Text s více než jedním řádkem ztratí pouze prázdné řádky před ním a zachová mezery před prvním řádkem, takže zkopírovaný kód stále zarovnaný. Kód zkopírovaný jako jeden řádek ztrácí odsazení. Nic uvnitř textu se nemění a kopie obsahující pouze mezery zůstává tak, jak je. Totéž platí pro formátovaný text, který by ztratil své formátování, obrázky, soubory, odkazy, které aplikace nekopíruje jako čistý text, kopie označené nebo vypadající jako heslo, kopie vytvořené v poli hesla a kopie, které klávesnice uchovává jako soukromé. Funguje to pouze tehdy, když je WM Keyboard vaší klávesnicí a historie schránky je zapnutá, nikoli když ji inkognito pozastavuje nebo je telefon uzamčen. V systému Android 13 a novějším se náhled kopírování v telefonu může aktualizovat nebo znovu objevit s oříznutým textem. Od Androidu 12 se oříznutý text počítá jako zkopírovaný z WM Keyboard, takže jeho opětovné vložení do aplikace, ze které pochází, může zobrazit zprávu Androidu, že aplikace vložila obsah z vaší schránky. Toto nastavení je ve výchozím nastavení vypnuto.</string>
+    <string name="clipboard_trim_copies_info">Historie schránky vynechává mezery a zalomení řádků kolem textu, který zkopírujete, ale systémová schránka je uchovává, takže vložení z nabídky aplikace je může vrátit zpět. S tímto zapnutým nastavením se odstraní i z čistého textu v systémové schránce, bez ohledu na to, co říká Změnit také systémovou schránku. Text s více než jedním řádkem ztratí pouze prázdné řádky před ním a zachová mezery před prvním řádkem, takže zkopírovaný kód stále zarovnaný. Kód zkopírovaný jako jeden řádek ztrácí odsazení. Nic uvnitř textu se nemění a kopie obsahující pouze mezery zůstává tak, jak je. Totéž platí pro formátovaný text, který by ztratil své formátování, obrázky, soubory, odkazy, které aplikace nekopíruje jako čistý text, kopie označené nebo vypadající jako heslo, kopie vytvořené v poli hesla a kopie, které klávesnice uchovává jako soukromé. Funguje to pouze tehdy, když je Syntax vaší klávesnicí a historie schránky je zapnutá, nikoli když ji inkognito pozastavuje nebo je telefon uzamčen. V systému Android 13 a novějším se náhled kopírování v telefonu může aktualizovat nebo znovu objevit s oříznutým textem. Od Androidu 12 se oříznutý text počítá jako zkopírovaný z Syntax, takže jeho opětovné vložení do aplikace, ze které pochází, může zobrazit zprávu Androidu, že aplikace vložila obsah z vaší schránky. Toto nastavení je ve výchozím nastavení vypnuto.</string>
     <string name="clipboard_trim_copies_subtitle">Mezery a zalomení řádků kolem prostého textu se odstraní také ze schránky systému</string>
     <string name="clipboard_trim_copies_title">Oříznout zkopírovaný text</string>
     <string name="clipboard_tuck_after_expired">Když vyprší jeho čas</string>
@@ -3172,7 +3172,7 @@
     <string name="emojimix_send_title">Odeslat jako</string>
     <string name="emojimix_sources_address_info">Pomocí Přidat zdroj vložte adresu. Může jít o seznam mixů, který obsahuje dva emoji a adresu obrázku každého z nich. Může to být adresa jednoho obrázku mixu: klávesnice z ní odvodí ostatní adresy a k určení existujících mixů potřebuje také seznam. Může to být také mixér, který na libovolné dva emoji odpoví jejich mixem: vložte jeden příklad nebo napište {left} a {right} tam, kam patří emoji. Import souboru rovněž přebírá seznam uložený v tomto telefonu. Klávesnice se připojuje pouze k adresám v přidaných zdrojích.</string>
     <string name="emojimix_sources_empty">Chcete-li toto použít, přidejte zdroj.</string>
-    <string name="emojimix_sources_info">WM Keyboard neobsahuje žádné mixy. Zdroj je místo, odkud je získává, a vy si můžete přidat vlastní. Můžete importovat obrázky mixů jako soubor zip nebo složku. Pojmenujte každý obrázek podle jeho dvou emotikonů, například 1f603_1f601.png nebo 😃_😁.png. Importované obrázky se zkopírují do tohoto telefonu a fungují bez připojení.</string>
+    <string name="emojimix_sources_info">Syntax neobsahuje žádné mixy. Zdroj je místo, odkud je získává, a vy si můžete přidat vlastní. Můžete importovat obrázky mixů jako soubor zip nebo složku. Pojmenujte každý obrázek podle jeho dvou emotikonů, například 1f603_1f601.png nebo 😃_😁.png. Importované obrázky se zkopírují do tohoto telefonu a fungují bez připojení.</string>
     <string name="emojimix_sources_title">Zdroje</string>
     <string name="emojimix_style_chip_label">Jeden čip</string>
     <string name="emojimix_style_info">Způsob, jakým lišta návrhů nabízí kombinace emoji. Miniatury zobrazují malé obrázky kombinací přímo na liště. Jeden čip zobrazuje jediné tlačítko, které kombinace otevře. Řádek nahoře přidává nad lištu samostatný řádek kombinací. Výchozí možností jsou Miniatury.</string>
@@ -3326,7 +3326,7 @@
     <string name="expander_target_community_body">Odešlete jejich složku do repozitáře doplňků komunity na GitHubu, aby si ji mohl kdokoli nainstalovat.</string>
     <string name="expander_target_espanso">Soubor shody Espanso</string>
     <string name="expander_target_espanso_body">Soubor .yml, který se vloží do složky shody Espanso v počítači.</string>
-    <string name="expander_target_native">Soubor WM Keyboard</string>
+    <string name="expander_target_native">Soubor Syntax</string>
     <string name="expander_target_native_body">Zachová vše, včetně složek a toho, které úryvky se ptají jako první.</string>
     <string name="expander_target_package">Balíček Espanso</string>
     <string name="expander_target_package_body">Soubor .zip, který můžete nainstalovat do počítače nebo sdílet s ostatními.</string>
@@ -3521,7 +3521,7 @@
     <string name="feedback_screenshot_info">Když pořídíte snímek obrazovky této aplikace, otevře se formulář pro zpětnou vazbu s přiloženým snímkem obrazovky, který je připraven k odeslání. Nic se neodesílá, dokud nestisknete tlačítko Odeslat. Toto nastavení je ve výchozím nastavení vypnuté.</string>
     <string name="feedback_screenshot_needs_14">Vyžaduje Android 14 nebo novější, který aplikaci sdělí, když je zachycena na snímku obrazovky</string>
     <string name="feedback_screenshot_not_saved">Obrazovku se v této verzi systému Android nepodařilo uložit. Pořiďte snímek obrazovky a přiložte jej sami.</string>
-    <string name="feedback_screenshot_saved">Snímek obrazovky je uložen ve vaší galerii ve složce Obrázky › WM Keyboard. Odtud jej můžete připojit k hlášení problému.</string>
+    <string name="feedback_screenshot_saved">Snímek obrazovky je uložen ve vaší galerii ve složce Obrázky › Syntax. Odtud jej můžete připojit k hlášení problému.</string>
     <string name="feedback_screenshot_subtitle">Pořízení snímku obrazovky této aplikace otevře formulář zpětné vazby s touto obrazovkou</string>
     <string name="feedback_screenshot_title">Snímek obrazovky pro odeslání zpětné vazby</string>
     <string name="feedback_send_email">E-mail</string>
@@ -3577,7 +3577,7 @@
     <string name="files_servers_backups_too">Automatické zálohy patří také sem</string>
     <string name="files_servers_files_only">Pouze soubory, žádné automatické zálohy</string>
     <string name="files_servers_group">Servery a cloudy</string>
-    <string name="files_servers_info">Nástroj Soubory je řadí pod Místa, kde je můžete otevírat, přidávat, přejmenovávat a přesouvat soubory na nich. Sdílejí jeden seznam s umístěními v Záloze: umístění, které nastavíte pro zálohy, se zobrazí zde, a to, které přidáte zde, bude mít automatické zálohy pouze v případě, že je zaškrtnete v Automatické záloze. Na server WM Keyboard se neodesílá nic.</string>
+    <string name="files_servers_info">Nástroj Soubory je řadí pod Místa, kde je můžete otevírat, přidávat, přejmenovávat a přesouvat soubory na nich. Sdílejí jeden seznam s umístěními v Záloze: umístění, které nastavíte pro zálohy, se zobrazí zde, a to, které přidáte zde, bude mít automatické zálohy pouze v případě, že je zaškrtnete v Automatické záloze. Na server Syntax se neodesílá nic.</string>
     <string name="files_servers_remove_body">Aplikace zapomene, jak se k němu přihlásit, a přestane jej používat pro soubory a zálohy. Nic na serveru není smazáno.</string>
     <string name="files_servers_subtitle">Vaše vlastní servery a cloudové účty v části Místa v nástroji Soubory</string>
     <string name="files_servers_title">Servery a cloudy</string>
@@ -3772,7 +3772,7 @@
     <string name="floating_button_size_info">Velikost plovoucího tlačítka. Větší tlačítko se lépe trefuje a zabírá více místa z aplikace pod ním.</string>
     <string name="floating_button_size_subtitle">Jak velká je tlačítko</string>
     <string name="floating_button_size_title">Velikost</string>
-    <string name="floating_button_stay_away_info">Android ukončí klávesnici WM Keyboard, když vyberete jinou klávesnici, a tlačítko zmizí s ní. Pokud je toto zapnuto, tlačítko místo toho vykresluje služba systémových tlačítek. Otevření klávesnice nebo nástroje z ní nejprve přepne zpět na klávesnici WM Keyboard a poté provede to, co jste stiskli. Systémová tlačítka a otevření aplikace fungují bez přepínání.</string>
+    <string name="floating_button_stay_away_info">Android ukončí klávesnici Syntax, když vyberete jinou klávesnici, a tlačítko zmizí s ní. Pokud je toto zapnuto, tlačítko místo toho vykresluje služba systémových tlačítek. Otevření klávesnice nebo nástroje z ní nejprve přepne zpět na klávesnici Syntax a poté provede to, co jste stiskli. Systémová tlačítka a otevření aplikace fungují bez přepínání.</string>
     <string name="floating_button_stay_away_subtitle">Ponechat tlačítko na obrazovce po přepnutí na jinou klávesnici</string>
     <string name="floating_button_stay_away_subtitle_service">Vyžaduje zapnutou službu systémových tlačítek v nastavení přístupnosti systému Android</string>
     <string name="floating_button_stay_away_title">Zůstat s ostatními klávesnicemi</string>
@@ -4172,7 +4172,7 @@
     <string name="gallery_tap_title">Klepněte na fotografii</string>
     <string name="gh_change_button">Změnit domov</string>
     <string name="gh_choose_button">Vybrat domov</string>
-    <string name="gh_revoke_note">Chcete-li přístup odebrat na straně Googlu, odstraňte WM Keyboard v nastavení svého účtu Google v sekci aplikací třetích stran nebo v propojených aplikacích v aplikaci Google Home.</string>
+    <string name="gh_revoke_note">Chcete-li přístup odebrat na straně Googlu, odstraňte Syntax v nastavení svého účtu Google v sekci aplikací třetích stran nebo v propojených aplikacích v aplikaci Google Home.</string>
     <string name="gh_unavailable">Rozhraní Google Home API nejsou v tomto sestavení obsažena nebo v tomto telefonu chybí služby Play.</string>
     <string name="grammar_module_title">Kontrola gramatiky</string>
     <string name="ha_ai_tools_subtitle">Nástroje chatu zahrnují vaše domovy; každý se před provedením akce zeptá</string>
@@ -4490,7 +4490,7 @@
     <string name="home_screen_theme_edit_title">Upravit motiv</string>
     <string name="home_screen_themes_title">Motivy klávesnice</string>
     <string name="home_search_desc">Nastavení vyhledávání</string>
-    <string name="home_setup_active_body">WM Keyboard je vaše aktivní klávesnice.</string>
+    <string name="home_setup_active_body">Syntax je vaše aktivní klávesnice.</string>
     <string name="home_setup_disabled_body">Zapněte klávesnici WM v nastavení systému. Poté ji vyberte jako svou klávesnici.</string>
     <string name="home_setup_enable_action">Zapnout klávesnici</string>
     <string name="home_setup_enabled_body">Klávesnice WM je zapnutá. Stiskněte tlačítko níže pro přepnutí na ni.</string>
@@ -4556,7 +4556,7 @@
     <string name="import_choose_another">Vybrat jiný soubor</string>
     <string name="import_clink_done">Aplikace uložila položku %1$s. Otevřete Motivy a podívejte se na ni.</string>
     <string name="import_clink_file_body">Toto je motiv z aplikace Clink. Aplikace ho uloží jako váš motiv a nepřepne se na něj.</string>
-    <string name="import_clink_protected_body">Toto je zabalený export Clink. Clink je šifruje tak, že je otevírá pouze Clink, a WM Keyboard to neporušuje. Motivy z repozitářů motivů Clink na GitHubu jsou obyčejné soubory a importují se tak, jak jsou: přidejte jeden jako doplňkový repozitář nebo si stáhněte jeho soubor .clinktheme.</string>
+    <string name="import_clink_protected_body">Toto je zabalený export Clink. Clink je šifruje tak, že je otevírá pouze Clink, a Syntax to neporušuje. Motivy z repozitářů motivů Clink na GitHubu jsou obyčejné soubory a importují se tak, jak jsou: přidejte jeden jako doplňkový repozitář nebo si stáhněte jeho soubor .clinktheme.</string>
     <string name="import_clink_unreadable_body">Aplikace nedokáže tento soubor přečíst jako motiv aplikace Clink. V aplikaci Clink otevřete nabídku motivů, vyberte možnost Exportovat a zvolte uložený soubor .clinktheme.</string>
     <string name="import_csv_body">Toto je tabulka úryvků. Aplikace je přidá k vašim do složky s názvem %1$s, takže je můžete všechny najednou vypnout.</string>
     <string name="import_csv_folder_fallback">Importováno</string>
@@ -4583,7 +4583,7 @@
     <string name="import_encrypted_body">Tuto zálohu chrání heslo. Aplikace vám nemůže ukázat, co je uvnitř, dokud ji neotevřete. Po otevření se vás aplikace znovu zeptá, než cokoli změní.</string>
     <string name="import_encrypted_failed">Aplikaci se nepodařilo otevřít zálohu. Heslo je nesprávné nebo je soubor poškozen. Ve vašem zařízení se nic nezměnilo.</string>
     <string name="import_encrypted_label">Heslo</string>
-    <string name="import_encrypted_newer">Tato záloha byla vytvořena novější verzí klávesnice WM Keyboard, která ji zabezpečila způsobem, jejž tato verze nedokáže otevřít. Aktualizujte aplikaci a zkuste import opakovat. V zařízení nebylo nic změněno.</string>
+    <string name="import_encrypted_newer">Tato záloha byla vytvořena novější verzí klávesnice Syntax, která ji zabezpečila způsobem, jejž tato verze nedokáže otevřít. Aktualizujte aplikaci a zkuste import opakovat. V zařízení nebylo nic změněno.</string>
     <string name="import_encrypted_title">Otevřít zálohu?</string>
     <string name="import_espanso_body">Toto je soubor Espanso. Aplikace přidá své úryvky k vašim do složky s názvem %1$s, takže je můžete všechny najednou vypnout.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4747,23 +4747,23 @@
     <string name="import_language_model_done">Kontextový model pro %1$s byl importován</string>
     <string name="import_language_model_error">Klávesnice nemůže tento model přečíst. Může pocházet z novější verze klávesnice nebo být poškozen.</string>
     <string name="import_layout_body">Aplikace přidá rozvržení k vašim rozvržením. Rozvržení zůstane vypnuté. Chcete-li s ním psát, zapněte jej v Jazycích.</string>
-    <string name="import_link_archive_body">Tento odkaz je archiv s více než jedním souborem, který může WM Keyboard importovat.</string>
+    <string name="import_link_archive_body">Tento odkaz je archiv s více než jedním souborem, který může Syntax importovat.</string>
     <string name="import_link_archive_title">Vyberte soubor z archivu</string>
     <string name="import_link_confirm_artifact">Tento odkaz je artefakt sestavení.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub nedovoluje aplikaci stáhnout artefakt bez účtu, takže toto probíhá přes %1$s, službu, kterou WM Keyboard neprovozuje. Chcete-li používat GitHub přímo, přidejte token na obrazovce Doplňky.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard použije váš token GitHub k jeho získání.</string>
-    <string name="import_link_confirm_file">WM Keyboard stáhne %1$s z %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard se zeptá %1$s, co tento odkaz obsahuje. Nic se neimportuje, dokud to nepotvrdíte.</string>
-    <string name="import_link_confirm_signal">Tento odkaz je balíček nálepek Signal. WM Keyboard získá balíček z %1$s a zobrazí vám ho. Dokud to nepotvrdíte, nic se nepřidá.</string>
-    <string name="import_link_confirm_telegram">Tento odkaz je sada nálepek Telegramu. WM Keyboard získá sadu z %1$s pomocí vašeho tokenu bota a zobrazí vám ji. Nic se nepřidá, dokud to nepotvrdíte.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub nedovoluje aplikaci stáhnout artefakt bez účtu, takže toto probíhá přes %1$s, službu, kterou Syntax neprovozuje. Chcete-li používat GitHub přímo, přidejte token na obrazovce Doplňky.</string>
+    <string name="import_link_confirm_artifact_token">Syntax použije váš token GitHub k jeho získání.</string>
+    <string name="import_link_confirm_file">Syntax stáhne %1$s z %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax se zeptá %1$s, co tento odkaz obsahuje. Nic se neimportuje, dokud to nepotvrdíte.</string>
+    <string name="import_link_confirm_signal">Tento odkaz je balíček nálepek Signal. Syntax získá balíček z %1$s a zobrazí vám ho. Dokud to nepotvrdíte, nic se nepřidá.</string>
+    <string name="import_link_confirm_telegram">Tento odkaz je sada nálepek Telegramu. Syntax získá sadu z %1$s pomocí vašeho tokenu bota a zobrazí vám ji. Nic se nepřidá, dokud to nepotvrdíte.</string>
     <string name="import_link_error_download">Stahování nebylo dokončeno.</string>
-    <string name="import_link_error_insecure">WM Keyboard importuje pouze z adres https.</string>
+    <string name="import_link_error_insecure">Syntax importuje pouze z adres https.</string>
     <string name="import_link_error_network">Klávesnice WM se k tomuto odkazu nemůže připojit.</string>
     <string name="import_link_error_not_a_link">V tom, co jste sdíleli, není žádná webová adresa.</string>
     <string name="import_link_error_nothing">Tento odkaz neobsahuje nic, co by klávesnice WM mohla importovat.</string>
     <string name="import_link_field_label">Odkaz</string>
     <string name="import_link_label">Importovat z odkazu</string>
-    <string name="import_link_pick_other_body">Žádný z nich není ve formátu WM Keyboard. Přesto můžete jeden vybrat a WM Keyboard jej přečte, aby zjistila, o co jde.</string>
+    <string name="import_link_pick_other_body">Žádný z nich není ve formátu Syntax. Přesto můžete jeden vybrat a Syntax jej přečte, aby zjistila, o co jde.</string>
     <string name="import_link_pick_title">Vyberte soubor</string>
     <string name="import_link_progress_bytes">%1$s z %2$s</string>
     <string name="import_link_progress_title">Získávání souboru</string>
@@ -4773,7 +4773,7 @@
     <string name="import_link_row_subtitle">Vložte adresu motivu, rozvržení, balíčku nebo úložiště</string>
     <string name="import_link_row_title">Importovat z odkazu</string>
     <string name="import_link_title">Importovat z odkazu?</string>
-    <string name="import_link_token_body">Token je volitelný. WM Keyboard jej potřebuje pouze pro artefakty sestavení a pro soubory v soukromém úložišti. Odesílá se pouze na GitHub, nikdy se nevkládá do zálohy a můžete jej zde kdykoli odstranit.</string>
+    <string name="import_link_token_body">Token je volitelný. Syntax jej potřebuje pouze pro artefakty sestavení a pro soubory v soukromém úložišti. Odesílá se pouze na GitHub, nikdy se nevkládá do zálohy a můžete jej zde kdykoli odstranit.</string>
     <string name="import_link_token_label">Token</string>
     <string name="import_link_token_set">Nastavit</string>
     <string name="import_link_token_title">Token GitHubu</string>
@@ -4798,10 +4798,10 @@
     <string name="import_multiling_title">Z Multiling O Keyboard</string>
     <string name="import_name_label">Název</string>
     <string name="import_name_title">Importovat %1$s?</string>
-    <string name="import_not_a_backup">Tento soubor není zálohou WM Keyboard.</string>
+    <string name="import_not_a_backup">Tento soubor není zálohou Syntax.</string>
     <string name="import_not_a_plugin">Tento soubor není pluginem pro klávesnici WM.</string>
     <string name="import_not_a_settings_backup">Tento soubor není zálohou nastavení klávesnice WM.</string>
-    <string name="import_not_a_sticker_pack">Tento soubor není balíček nálepek WM Keyboard.</string>
+    <string name="import_not_a_sticker_pack">Tento soubor není balíček nálepek Syntax.</string>
     <string name="import_offline_app_language_body">%1$s obsahuje text aplikace v jiném jazyce. Import jej nainstaluje, aby aplikace mohla tento jazyk zobrazit.</string>
     <string name="import_offline_app_language_title">Nainstalovat jazyk rozhraní?</string>
     <string name="import_offline_body">%1$s obsahuje soubory, které si klávesnice běžně stahuje, jako jsou seznamy slov, dvojice slov nebo názvy emotikonů. Import je nainstaluje.</string>
@@ -4823,7 +4823,7 @@
     <string name="import_offline_rime_title">Nainstalovat schémata RIME?</string>
     <string name="import_offline_title">Nainstalovat jazykové soubory?</string>
     <string name="import_open_editor_action">Otevřít editor</string>
-    <string name="import_plugin_default_description">Plugin pro WM Keyboard.</string>
+    <string name="import_plugin_default_description">Plugin pro Syntax.</string>
     <string name="import_plugin_failed">Aplikaci se nepodařilo nainstalovat tento plugin.</string>
     <string name="import_plugin_install_title">Nainstalovat „%1$s“?</string>
     <string name="import_plugin_installed">Aplikace nainstalovala %1$s. Otevřete jej z nástroje Pluginy.</string>
@@ -4877,7 +4877,7 @@
     <string name="import_signal_downloading">Stahuje se %1$d z %2$d</string>
     <string name="import_signal_error_bad_key">Klíč v tomto odkazu neotevírá balíček. Požádejte o odkaz znovu.</string>
     <string name="import_signal_error_not_found">Signal nemá žádný balíček s tímto odkazem. Balíček byl odstraněn nebo odkaz není úplný.</string>
-    <string name="import_signal_gallery_subtitle">Otevře komunitní galerii ve vašem prohlížeči. Stiskněte \"Přidat do Signal\" u balíčku a poté vyberte WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Otevře komunitní galerii ve vašem prohlížeči. Stiskněte \"Přidat do Signal\" u balíčku a poté vyberte Syntax.</string>
     <string name="import_signal_gallery_title">Najít balíčky na signalstickers.org</string>
     <string name="import_signal_link_body">Vložte odkaz na balíček. Odkaz na balíček začíná signal.art/addstickers. Aplikace zobrazí balíček předtím, než ho přidá.</string>
     <string name="import_signal_link_error">Toto není odkaz na balíček nálepek Signal.</string>
@@ -5149,7 +5149,7 @@
     <string name="import_telegram_bot_section_title">Váš bot</string>
     <string name="import_telegram_botfather_subtitle">Otevře @BotFather v Telegramu nebo ve vašem prohlížeči</string>
     <string name="import_telegram_botfather_title">Vytvořte bota pomocí @BotFather</string>
-    <string name="import_telegram_caption">Telegram poskytuje své sady nálepek jiným aplikacím pouze prostřednictvím bota. Bot je bezplatný účet Telegramu pro programy a vytvoříte ho během minuty. WM Keyboard používá vašeho bota k získání sady. Nepoužívá váš vlastní účet Telegramu a s botem nic jiného nedělá. Animované a video nálepky se stanou animovanými nálepkami, které můžete posílat v každé aplikaci. Sada, kterou přidáte, se stane jedním z vašich vlastních balíčků. Nálepky zůstávají dílem osoby, která je vytvořila, proto přidávejte pouze sady, které můžete používat.</string>
+    <string name="import_telegram_caption">Telegram poskytuje své sady nálepek jiným aplikacím pouze prostřednictvím bota. Bot je bezplatný účet Telegramu pro programy a vytvoříte ho během minuty. Syntax používá vašeho bota k získání sady. Nepoužívá váš vlastní účet Telegramu a s botem nic jiného nedělá. Animované a video nálepky se stanou animovanými nálepkami, které můžete posílat v každé aplikaci. Sada, kterou přidáte, se stane jedním z vašich vlastních balíčků. Nálepky zůstávají dílem osoby, která je vytvořila, proto přidávejte pouze sady, které můžete používat.</string>
     <string name="import_telegram_chooser_label">Přidat nálepky do klávesnice WM</string>
     <string name="import_telegram_downloading">Stahuji %1$d z %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram nepřijímá váš token bota. Zkopírujte jej znovu z @BotFather.</string>
@@ -5183,7 +5183,7 @@
     <string name="import_unreadable_body">Soubor není k dispozici. Něco jej přesunulo nebo smazalo, nebo aplikace, která jej sdílela, k němu ukončila přístup.</string>
     <string name="import_unreadable_title">Aplikace nemůže tento soubor otevřít</string>
     <string name="import_unrecognized_body">Klávesnice nemůže tento soubor přečíst. Nejedná se o motiv, rozvržení, balíček úryvků, balíček nálepek, balíček ikon, plugin ani zálohu.</string>
-    <string name="import_unrecognized_title">Není to soubor WM Keyboard</string>
+    <string name="import_unrecognized_title">Není to soubor Syntax</string>
     <string name="import_vocab_body">„%1$s“ bylo přidáno do vašich balíčků slovní zásoby. Jeho slova získají karty, připomínky a kartičky.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">Importováno %d slovo.</item>
@@ -5327,7 +5327,7 @@
     <string name="kdeconnect_devices_nearby">V okolí</string>
     <string name="kdeconnect_devices_nearby_empty">Hledám… Otevřete KDE Connect v počítači</string>
     <string name="kdeconnect_devices_off">Zapněte KDE Connect pro vyhledání počítačů</string>
-    <string name="kdeconnect_devices_pair_code_info">Počítač s WMK Desktop zobrazuje párovací kód v části Zálohování a obnovení › Synchronizovat zařízení › Spárovat telefon. Namiřte na něj fotoaparát tohoto telefonu a otevřete odkaz: WM Keyboard se zde otevře a spáruje, bez nutnosti porovnávat kód.</string>
+    <string name="kdeconnect_devices_pair_code_info">Počítač s WMK Desktop zobrazuje párovací kód v části Zálohování a obnovení › Synchronizovat zařízení › Spárovat telefon. Namiřte na něj fotoaparát tohoto telefonu a otevřete odkaz: Syntax se zde otevře a spáruje, bez nutnosti porovnávat kód.</string>
     <string name="kdeconnect_devices_paired">Spárováno</string>
     <string name="kdeconnect_devices_screen_subtitle">Spárované počítače a ty v okolí</string>
     <string name="kdeconnect_devices_subtitle">%1$d spárováno</string>
@@ -5412,7 +5412,7 @@
     <string name="kdeconnect_share_connecting">Hledání počítače…</string>
     <string name="kdeconnect_share_label">Odeslat do počítače</string>
     <string name="kdeconnect_share_none">Žádný spárovaný počítač není dostupný</string>
-    <string name="kdeconnect_share_off">KDE Connect je ve WM Keyboard vypnuto</string>
+    <string name="kdeconnect_share_off">KDE Connect je ve Syntax vypnuto</string>
     <string name="kdeconnect_share_sending">Odesílání do %1$s…</string>
     <string name="kdeconnect_share_sent">Odesláno do %1$s</string>
     <string name="kdeconnect_share_sheet_info">Přidá váš spárovaný počítač do nabídky sdílení jiných aplikací, takže do něj můžete odeslat soubor nebo odkaz z libovolné aplikace. Zobrazí se až po spárování počítače. Toto nastavení je ve výchozím nastavení zapnuto.</string>
@@ -5755,7 +5755,7 @@
     <string name="langemoji_emoji_added_import_none">Není co přidat. Klávesnice již obsahuje všechny emotikony v tomto souboru.</string>
     <string name="langemoji_emoji_added_import_subtitle">Přidat každý emotikon, který klávesnice ještě nemá, ze seznamu na unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Importovat emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Každá verze Unicode přidává nové emotikony. Dokud je WM Keyboard neobsahuje v aktualizaci, můžete si je přidat zde. Přidaný emotikon se zobrazí na konci příslušné karty v panelu emotikonů. Můžete jej vyhledat podle názvu a klíčových slov, přidat mezi oblíbené a zobrazí se v sekci Nedávné. Když aktualizace daný emotikon obsahuje, bude to u něj zde uvedeno a budete jej moci smazat. Přidané emotikony se zahrnují do záloh a synchronizují s vaším nastavením.</string>
+    <string name="langemoji_emoji_added_info">Každá verze Unicode přidává nové emotikony. Dokud je Syntax neobsahuje v aktualizaci, můžete si je přidat zde. Přidaný emotikon se zobrazí na konci příslušné karty v panelu emotikonů. Můžete jej vyhledat podle názvu a klíčových slov, přidat mezi oblíbené a zobrazí se v sekci Nedávné. Když aktualizace daný emotikon obsahuje, bude to u něj zde uvedeno a budete jej moci smazat. Přidané emotikony se zahrnují do záloh a synchronizují s vaším nastavením.</string>
     <string name="langemoji_emoji_added_keywords_hint">Oddělte je čárkami. Vyhledávání najde emoji podle názvu a podle těchto slov.</string>
     <string name="langemoji_emoji_added_keywords_label">Klíčová slova</string>
     <string name="langemoji_emoji_added_list_title">Vaše přidané emoji</string>
@@ -5867,7 +5867,7 @@
     <string name="langemoji_emoji_grid_size_info">Panel emoji se přizpůsobí šířce obrazovky a každá buňka má minimálně tuto šířku. Menší velikost zobrazí více emoji na jedné obrazovce. Větší velikost je roztáhne a na každé se lépe klepe. Pokud velikost emoji níže vyžaduje více místa, buňky se zvětší, aby se do nich vešly.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Minimální šířka každé buňky v mřížce emoji. Menší velikost umožňuje zobrazení více sloupců.</string>
     <string name="langemoji_emoji_grid_size_title">Velikost mřížky</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Starší zařízení a některé značky mají písmo emoji, které je starší než nejnovější emoji. Tato emoji se pak zobrazují jako prázdný čtvereček „tofu“. Toto nastavení skryje všechna emoji, která písmo emoji vašeho zařízení nedokáže vykreslit. Chcete-li je vidět všechna, nastavte písmo emoji výše na „Google“ (Noto Color Emoji). Můžete si také nainstalovat kompletní písmo emoji z doplňků, jako je Twemoji nebo OpenMoji. WM Keyboard nemá vlastní písmo emoji. Používá písmo, které zde vyberete.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Starší zařízení a některé značky mají písmo emoji, které je starší než nejnovější emoji. Tato emoji se pak zobrazují jako prázdný čtvereček „tofu“. Toto nastavení skryje všechna emoji, která písmo emoji vašeho zařízení nedokáže vykreslit. Chcete-li je vidět všechna, nastavte písmo emoji výše na „Google“ (Noto Color Emoji). Můžete si také nainstalovat kompletní písmo emoji z doplňků, jako je Twemoji nebo OpenMoji. Syntax nemá vlastní písmo emoji. Používá písmo, které zde vyberete.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Písmo, které jste vybrali výše, pokrývá pouze emoji, se kterými bylo vytvořeno. Obvykle pouze nejnovější verze obsahuje nejnovější emoji. Klávesnice tyto emoji neskrývá. Vykresluje každé z nich v emoji písmu vašeho zařízení, takže je stále vidíte, ale v jiném stylu.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Přeskočit emotikony, které se v panelu, vyhledávání a návrzích zobrazují jako prázdný čtvereček</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Skrýt emoji, které vaše zařízení neumí zobrazit</string>
@@ -6060,7 +6060,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Přidat jazyk</string>
     <string name="langemoji_lang_app_name_first_info">Toto umístí název aplikace před jazyk v popisku přepínače. Android rozhoduje o tom, jak stylizuje popisek a název aplikace, například který z nich je tučný nebo šedý. Toto nastavení mění pouze text popisku, nikoliv styl.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Popisek zní „WM Keyboard · &lt;jazyk&gt;“</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Popisek zní „Syntax · &lt;jazyk&gt;“</string>
     <string name="langemoji_lang_app_name_first_title">Zobrazit nejprve název aplikace</string>
     <string name="langemoji_lang_app_rule_add">Nastavit jazyk pro aplikaci</string>
     <string name="langemoji_lang_app_rule_info">Vyberte aplikaci a jazyk, ve kterém se má otevřít, nebo Paměť posledního. Pravidlo má přednost před zapamatováním jazyka pro každou aplikaci. Jazyk můžete při psaní stále měnit a pravidlo se znovu uplatní při příštím přechodu z jiné aplikace.</string>
@@ -6089,7 +6089,7 @@
     <string name="langemoji_lang_keymaps_title">Rozložení kláves</string>
     <string name="langemoji_lang_metered_subtitle">Nastavte v Úspoře dat spolu s ostatními stahováními</string>
     <string name="langemoji_lang_metered_title">Stahování přes mobilní data</string>
-    <string name="langemoji_lang_os_switcher_info">Klávesnice registruje každé rozložení, které zapnete, jako podtyp metody zadávání Androidu. Systémová nabídka „Zvolit metodu zadávání“ je poté zobrazí a vy mezi nimi můžete přepínat. Vypněte toto nastavení, pokud chcete přepínání jazyků ponechat pouze uvnitř klávesnice pomocí klávesy 🌐, přejetím po mezerníku nebo pomocí výběru. Klávesnice pak systému nepředá žádné podtypy a v nabídce se zobrazí jako „WM Keyboard“ namísto názvu jednoho jazyka.\n\n      Registrace jazyka a jeho zpřístupnění pro přepínání jsou dvě různé věci. Android zobrazuje pouze jazyky, které jsou něčím aktivovány. Do té doby si je Android vybírá sám z jazyků vašeho zařízení a obvykle vybere jeden. V systému Android 14 a novějším je klávesnice aktivuje za vás. U starších verzí je vyberte ručně v nastavení systému v řádku níže.</string>
+    <string name="langemoji_lang_os_switcher_info">Klávesnice registruje každé rozložení, které zapnete, jako podtyp metody zadávání Androidu. Systémová nabídka „Zvolit metodu zadávání“ je poté zobrazí a vy mezi nimi můžete přepínat. Vypněte toto nastavení, pokud chcete přepínání jazyků ponechat pouze uvnitř klávesnice pomocí klávesy 🌐, přejetím po mezerníku nebo pomocí výběru. Klávesnice pak systému nepředá žádné podtypy a v nabídce se zobrazí jako „Syntax“ namísto názvu jednoho jazyka.\n\n      Registrace jazyka a jeho zpřístupnění pro přepínání jsou dvě různé věci. Android zobrazuje pouze jazyky, které jsou něčím aktivovány. Do té doby si je Android vybírá sám z jazyků vašeho zařízení a obvykle vybere jeden. V systému Android 14 a novějším je klávesnice aktivuje za vás. U starších verzí je vyberte ručně v nastavení systému v řádku níže.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Přidat každý jazyk do přepínače metod zadávání v systému</string>
     <string name="langemoji_lang_os_switcher_title">Seznam jazyků v přepínači Androidu</string>
     <string name="langemoji_lang_per_app_title">Jazyk pro jednotlivé aplikace</string>
@@ -6765,7 +6765,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Tlačítko Zawgyi v barmských rozloženích píše text pro písma Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Povolit výstup Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Telefon nastavený pro Zawgyi má místo barmského písma písmo Zawgyi, které zobrazuje znaky Unicode v nesprávném pořadí. Klávesy a návrhy klávesnice jsou v Unicode, takže na takovém telefonu mohou vypadat rozbitě. S touto zapnutou volbou klávesnice vykresluje barmštinu pomocí vlastní kopie Noto Sans Myanmar, což je písmo Unicode, bez ohledu na to, jaké písmo telefon používá. Písmo se při prvním použití kláves stáhne z datového úložiště WM Keyboard (195 KB). Barmské písmo, které jste vybrali v části Vzhled, má stále přednost.</string>
+    <string name="languages_zawgyi_key_font_info">Telefon nastavený pro Zawgyi má místo barmského písma písmo Zawgyi, které zobrazuje znaky Unicode v nesprávném pořadí. Klávesy a návrhy klávesnice jsou v Unicode, takže na takovém telefonu mohou vypadat rozbitě. S touto zapnutou volbou klávesnice vykresluje barmštinu pomocí vlastní kopie Noto Sans Myanmar, což je písmo Unicode, bez ohledu na to, jaké písmo telefon používá. Písmo se při prvním použití kláves stáhne z datového úložiště Syntax (195 KB). Barmské písmo, které jste vybrali v části Vzhled, má stále přednost.</string>
     <string name="languages_zawgyi_key_font_subtitle">Vykreslit barmské klávesy písmem Noto Sans Myanmar pro telefon, jehož vlastní písmo je Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Písmo klávesnice Unicode</string>
     <string name="launcherappicons_caption">Klepnutím na aplikaci pro ni vyberte jinou ikonu z libovolného nainstalovaného balíčku. Ikony, které aplikace poskytuje sama, mají přednost.</string>
@@ -7866,8 +7866,8 @@
     <string name="link_update_available_versioned">Verze %1$s je na %2$s. Aktualizujte a poté znovu otevřete odkaz.</string>
     <string name="link_update_check_failed">Kontrola novější verze selhala.</string>
     <string name="link_update_checking">Vyhledávám novější verzi…</string>
-    <string name="link_update_lead_row">Tento odkaz otevírá nastavení, které WM Keyboard %1$s nemá.</string>
-    <string name="link_update_lead_screen">Tento odkaz otevírá obrazovku, kterou WM Keyboard %1$s nemá.</string>
+    <string name="link_update_lead_row">Tento odkaz otevírá nastavení, které Syntax %1$s nemá.</string>
+    <string name="link_update_lead_screen">Tento odkaz otevírá obrazovku, kterou Syntax %1$s nemá.</string>
     <string name="link_update_missing_body">Odkaz uvádí, že verze %1$s to má, takže aktualizace nepomůže. Odkaz může obsahovat chybu, nebo bylo nastavení přesunuto či odstraněno.</string>
     <string name="link_update_no_updater">Tato kopie aplikace nemůže kontrolovat aktualizace. Hledejte novější verzi tam, kde jste aplikaci získali, nebo ve vydáních na GitHubu.</string>
     <string name="link_update_no_updater_versioned">Tato kopie aplikace nemůže vyhledávat aktualizace. Získejte verzi %1$s nebo novější tam, kde jste aplikaci získali, nebo z vydání na GitHubu.</string>
@@ -7918,7 +7918,7 @@
     <string name="location_lookup_address_info">Klávesnice odešle bod s vámi zvolenou přesností na server adres jednou pro každé sdílení. Výchozím serverem je Nominatim z OpenStreetMap. Pokud je vypnuto, nic o vaší poloze neopustí telefon, dokud text neodešlete sami.</string>
     <string name="location_lookup_address_subtitle">Zobrazit ulici a město, nejen čísla</string>
     <string name="location_lookup_address_title">Vyhledat adresu</string>
-    <string name="location_map_link_card">Stránka WM Keyboard s tlačítkem pro každou mapu</string>
+    <string name="location_map_link_card">Stránka Syntax s tlačítkem pro každou mapu</string>
     <string name="location_map_link_geo">geo: odkaz, otevře vlastní mapovou aplikaci čtenáře</string>
     <string name="location_map_link_info">Služba map, kterou otevře odkaz na sdílenou polohu. Výchozí možností jsou Mapy Google.</string>
     <string name="location_map_link_subtitle">Mapa, kterou sdílený odkaz otevírá</string>
@@ -7975,13 +7975,13 @@
     <string name="lookup_settings_anki_auto">Automaticky</string>
     <string name="lookup_settings_anki_auto_desc">Přímo do balíčku, když AnkiDroid umožní WM klávesnici přidávat, jinak do editoru AnkiDroidu, s vyplněnými údaji</string>
     <string name="lookup_settings_anki_direct">Přímo do balíčku</string>
-    <string name="lookup_settings_anki_direct_desc">Přímo do balíčku. Při prvním použití si WM Keyboard vyžádá oprávnění pro AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Přímo do balíčku. Při prvním použití si Syntax vyžádá oprávnění pro AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Editor AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">Otevře se editor poznámek AnkiDroid, vyplní se a vy poznámku uložíte. Nevyžaduje žádná oprávnění.</string>
     <string name="lookup_settings_anki_info">Jak slovo přechází do AnkiDroidu jako kartička. Možnost Rovnou do balíčku přidá kartičku bez dalšího kroku a poprvé si vyžádá oprávnění AnkiDroidu. Možnost Editor AnkiDroidu otevře vyplněnou poznámku, abyste ji mohli zkontrolovat a uložit. Možnost Automaticky používá první možnost, když ji AnkiDroid povolí, a jinak editor. Výchozí nastavení je Automaticky.</string>
     <string name="lookup_settings_anki_subtitle">Jak se slovo dostane do AnkiDroid</string>
     <string name="lookup_settings_anki_title">Přidat do Anki</string>
-    <string name="lookup_settings_deck_hint">Vytvořeno při prvním použití. Vytvoří se také typ poznámky s názvem WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">Vytvořeno při prvním použití. Vytvoří se také typ poznámky s názvem Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">Balíček AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Volitelné. Získejte klíč na api.forvo.com pro přidání hlasů služby Forvo. Nikdy se neukládá do zálohy.</string>
     <string name="lookup_settings_forvo_title">Klíč API Forvo</string>
@@ -8951,7 +8951,7 @@
         <item quantity="other">%1$d adres jako seznam</item>
     </plurals>
     <string name="offline_import_avro_done">Slovník Desktop Avro pro seznam kandidátů v bengálštině</string>
-    <string name="offline_import_bergamot_browser_note">Tyto odkazy vedou na kopii souborů Mozilla od WM Keyboard na GitHubu, která se otevře v libovolném prohlížeči.</string>
+    <string name="offline_import_bergamot_browser_note">Tyto odkazy vedou na kopii souborů Mozilla od Syntax na GitHubu, která se otevře v libovolném prohlížeči.</string>
     <string name="offline_import_bergamot_subtitle">Tři nebo čtyři soubory směru stažené na jiném zařízení najednou</string>
     <string name="offline_import_bergamot_waiting">Ponecháno pro %1$s. Stále vyžaduje ostatní soubory nebo knihovnu Firefox Translations</string>
     <string name="offline_import_busy">Probíhá stahování stejné položky. Zkuste to znovu, až bude hotové.</string>
@@ -9135,7 +9135,7 @@
     <string name="onboarding_persona_title">Přizpůsobte si ji</string>
     <string name="onboarding_recommended_badge">Doporučeno</string>
     <string name="onboarding_restore_action">Obnovit zálohu</string>
-    <string name="onboarding_restore_info">Přecházíte z jiného telefonu nebo klávesnice? Záloha z WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys nebo AnySoftKeyboard vše nastaví a aplikace přeskočí otázky.</string>
+    <string name="onboarding_restore_info">Přecházíte z jiného telefonu nebo klávesnice? Záloha z Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys nebo AnySoftKeyboard vše nastaví a aplikace přeskočí otázky.</string>
     <string name="onboarding_restored_info">Vaše záloha byla obnovena. Zapněte klávesnici výše a poté stiskněte Dokončit.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Rychlým přejetím posunete kurzor. Stiskněte a podržte, poté přejeďte pro změnu jazyka</string>
     <string name="onboarding_spacebar_cursor_language_title">Kurzor a jazyk</string>
@@ -9266,7 +9266,7 @@
     <string name="phone_sync_status_reachable">Nyní v dosahu, aktuální</string>
     <string name="phone_sync_status_sent">Odesláno %1$s, čeká se na potvrzení</string>
     <string name="phone_sync_status_waiting">Čeká se na změny z %1$s</string>
-    <string name="phone_sync_subtitle">Synchronizujte přímo s jiným telefonem se systémem WM Keyboard bez prostředníčku serveru</string>
+    <string name="phone_sync_subtitle">Synchronizujte přímo s jiným telefonem se systémem Syntax bez prostředníčku serveru</string>
     <string name="phone_sync_title">Telefony přes KDE Connect</string>
     <string name="phoneformats_add_action">Přidat formát</string>
     <string name="phoneformats_add_body">Zadejte telefonní číslo, které často kopírujete. Klávesnice z něj vytvoří formát. Formát můžete také napsat sami: X je libovolná číslice a zadaná číslice se musí shodovat.</string>
@@ -9748,7 +9748,7 @@
         <item quantity="one">Aplikace importovala %1$s s %2$d ikonou.</item>
         <item quantity="other">Aplikace importovala %1$s s %2$d ikonami.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Tento soubor není balíček ikon WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Tento soubor není balíček ikon Syntax.</string>
     <string name="plugins_icons_import_read_error">Aplikace nemohla tento soubor přečíst.</string>
     <string name="plugins_icons_import_repairs_intro">Aplikace při importu změnila toto:</string>
     <string name="plugins_icons_import_subtitle">Otevře soubor .wmicons, který někdo sdílel</string>
@@ -9855,7 +9855,7 @@
     <string name="plugins_log_title">Protokol</string>
     <string name="plugins_module_title">Zásuvné moduly</string>
     <string name="plugins_new_since_update">Poslední aktualizace přidala: %1$s. Jsou vypnuté, dokud je nezapnete.</string>
-    <string name="plugins_not_a_plugin_error">Tento soubor není pluginem pro WM Keyboard.</string>
+    <string name="plugins_not_a_plugin_error">Tento soubor není pluginem pro Syntax.</string>
     <string name="plugins_parked_delete">Smazat data, která uchoval %1$s</string>
     <string name="plugins_parked_delete_confirm_body">Tuto akci nelze vrátit zpět. Opětovná instalace modulu plug-in jej spustí prázdný.</string>
     <string name="plugins_parked_delete_confirm_title">Smazat data, která %1$s uchovával?</string>
@@ -10076,7 +10076,7 @@
     <string name="privacy_lock_use_pin">Použít PIN</string>
     <string name="privacy_native_downloads_confirm_action">Zapnout</string>
     <string name="privacy_native_downloads_confirm_title">Stáhnout soubory, které F-Droid nezkontroloval?</string>
-    <string name="privacy_native_downloads_info">Tato verze z F-Droidu neobsahuje nativní knihovny pro některé funkce, jako je offline hlasové psaní a kontrola gramatiky. S tímto zapnutým nastavením si klávesnice stáhne knihovnu při prvním použití dané funkce z datového úložiště WM Keyboard na GitHubu. Zapnutím této volby souhlasíte s obejitím kontrol F-Droidu: F-Droid tyto soubory nevytvořil ani nekontroloval. Před použitím souboru klávesnice porovná soubor s kontrolním součtem, který je součástí této aplikace. Soubory můžete také importovat sami v Nastavení › O aplikaci › Úložiště.</string>
+    <string name="privacy_native_downloads_info">Tato verze z F-Droidu neobsahuje nativní knihovny pro některé funkce, jako je offline hlasové psaní a kontrola gramatiky. S tímto zapnutým nastavením si klávesnice stáhne knihovnu při prvním použití dané funkce z datového úložiště Syntax na GitHubu. Zapnutím této volby souhlasíte s obejitím kontrol F-Droidu: F-Droid tyto soubory nevytvořil ani nekontroloval. Před použitím souboru klávesnice porovná soubor s kontrolním součtem, který je součástí této aplikace. Soubory můžete také importovat sami v Nastavení › O aplikaci › Úložiště.</string>
     <string name="privacy_native_downloads_title">Stáhnout knihovny funkcí</string>
     <string name="privacy_on_device_info">Psaní funguje plně v tomto zařízení. Seznamy slov, predikce, automatické opravy, transliterace a vyhledávání emoji jsou součástí aplikace a žádná z nich nepotřebuje připojení k síti. Aplikace o vás nic neshromažďuje a nemá vlastní analytiku. Psaní rukou, skenování textu a skenování QR kódů jsou postaveny na sadě ML Kit od Googlu, která během jejich používání odesílá Googlu vlastní diagnostiku. Síť používá pouze nástroj, a to pouze v okamžiku, kdy jej stisknete: překlad, počasí, vyhledávání na webu, vyhledávání obrázků, GIFy, nálepky, vyhledávání ve slovníku a nástroje AI. Každý z nich můžete vypnout na obrazovce Nástroje.</string>
     <string name="privacy_other_apps_group_title">Ostatní aplikace</string>
@@ -10121,10 +10121,10 @@
     <string name="privacy_permissions_network_state_title">Stav sítě</string>
     <string name="privacy_permissions_notifications_subtitle">Ovládací prvky médií na klávesnici a jednorázové kódy z vašich oznámení</string>
     <string name="privacy_permissions_notifications_title">Přístup k oznámením</string>
-    <string name="privacy_permissions_one_entry_info">Klávesnice má pět služeb usnadnění: gesta čtečky obrazovky, AI čtení obrazovky, rozdělenou obrazovku, systémová tlačítka a dotykovou myš. Každá z nich je samostatná, takže jí můžete udělit pouze taková oprávnění, jaká potřebuje. Když je tato možnost zapnutá, Android místo toho zobrazuje jednu službu WM Keyboard a její zapnutí poskytne klávesnici všech pět funkcí najednou. Každá část funguje pouze tehdy, když použijete její funkci.\n\n      Přepnutím se staré položky skryjí, takže novou službu musíte následně zapnout v nastavení usnadnění v Androidu. Pokud máte prostřednictvím Shizuku nebo rootu uděleno oprávnění pro zápis zabezpečeného nastavení, klávesnice to provede za vás.</string>
+    <string name="privacy_permissions_one_entry_info">Klávesnice má pět služeb usnadnění: gesta čtečky obrazovky, AI čtení obrazovky, rozdělenou obrazovku, systémová tlačítka a dotykovou myš. Každá z nich je samostatná, takže jí můžete udělit pouze taková oprávnění, jaká potřebuje. Když je tato možnost zapnutá, Android místo toho zobrazuje jednu službu Syntax a její zapnutí poskytne klávesnici všech pět funkcí najednou. Každá část funguje pouze tehdy, když použijete její funkci.\n\n      Přepnutím se staré položky skryjí, takže novou službu musíte následně zapnout v nastavení usnadnění v Androidu. Pokud máte prostřednictvím Shizuku nebo rootu uděleno oprávnění pro zápis zabezpečeného nastavení, klávesnice to provede za vás.</string>
     <string name="privacy_permissions_one_entry_subtitle">Zobrazovat klávesnici WM v nastavení usnadnění systému Android jednou namísto jedné položky pro každou funkci</string>
     <string name="privacy_permissions_one_entry_title">Jedna položka usnadnění</string>
-    <string name="privacy_permissions_one_entry_turn_on">Zapněte položku WM Keyboard v nastavení usnadnění v systému Android</string>
+    <string name="privacy_permissions_one_entry_turn_on">Zapněte položku Syntax v nastavení usnadnění v systému Android</string>
     <string name="privacy_permissions_overlay_subtitle">Plovoucí tlačítko, které otevře klávesnici bez textového pole</string>
     <string name="privacy_permissions_overlay_title">Zobrazovat přes ostatní aplikace</string>
     <string name="privacy_permissions_runtime_group_title">Oprávnění</string>
@@ -10148,7 +10148,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptická odezva při stisknutí klávesy</string>
     <string name="privacy_permissions_vibrate_title">Vibrace</string>
     <string name="privacy_qualcomm_licence_accept">Přijmout a stáhnout</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Pro spuštění AI na NPU potřebuje klávesnice runtime QNN od Qualcommu pro čip vašeho telefonu (přibližně %1$s). Klávesnice jej stahuje z vlastního balíčku Qualcommu na Maven Central, takže vám Qualcomm poskytuje tyto soubory pod svou licencí AI Stack License, nikoli WM Keyboard. Licence říká, že vám musí být 18 let nebo více a že přijímáte její podmínky.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Pro spuštění AI na NPU potřebuje klávesnice runtime QNN od Qualcommu pro čip vašeho telefonu (přibližně %1$s). Klávesnice jej stahuje z vlastního balíčku Qualcommu na Maven Central, takže vám Qualcomm poskytuje tyto soubory pod svou licencí AI Stack License, nikoli Syntax. Licence říká, že vám musí být 18 let nebo více a že přijímáte její podmínky.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Licence Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Runtime Qualcomm NPU</string>
     <string name="privacy_qualcomm_licence_view">Zobrazit licenci</string>
@@ -11562,7 +11562,7 @@
         <item quantity="one">%1$d soubor, %2$s</item>
         <item quantity="other">%1$d souborů, %2$s</item>
     </plurals>
-    <string name="send_share_label">Odeslat pomocí WM Keyboard</string>
+    <string name="send_share_label">Odeslat pomocí Syntax</string>
     <string name="send_share_label_short">Odeslat pomocí WMK</string>
     <string name="send_share_mode_link">Odkaz</string>
     <string name="send_share_mode_nearby">V okolí</string>
@@ -11576,7 +11576,7 @@
     <string name="send_share_sheet_info">Přidá funkci Odeslat pomocí klávesnice WM do nabídky sdílení v jiných aplikacích vedle aplikací, do kterých sdílíte. Toto nastavení je ve výchozím nastavení zapnuto.</string>
     <string name="send_share_sheet_subtitle">Odesílejte pomocí klávesnice WM, vedle aplikací, které sdílíte.</string>
     <string name="send_share_sheet_title">Zobrazit v nabídkách sdílení jiných aplikací</string>
-    <string name="send_share_title">Odeslat pomocí WM Keyboard</string>
+    <string name="send_share_title">Odeslat pomocí Syntax</string>
     <string name="send_share_to">Komu %1$s</string>
     <string name="send_share_unreadable">Tyto soubory nebylo možné přečíst.</string>
     <string name="send_share_upload">Nahrát</string>
@@ -12592,7 +12592,7 @@
     <string name="text_actions_settings_show_ask_ai">Zeptat se AI na tabulce</string>
     <string name="text_actions_settings_show_look_up">Vyhledat na listu</string>
     <string name="text_actions_settings_show_note">Uložit jako poznámku na listu</string>
-    <string name="text_actions_settings_show_subtitle">Zobrazit toto tlačítko na panelu, který klávesnice WM Keyboard otevře z nabídky výběru</string>
+    <string name="text_actions_settings_show_subtitle">Zobrazit toto tlačítko na panelu, který klávesnice Syntax otevře z nabídky výběru</string>
     <string name="text_actions_settings_show_translate">Přeložit na listu</string>
     <string name="text_actions_settings_translate_info">Přidá WM Překladač do nabídky, kterou jiné aplikace zobrazují pro vybraný text. Klepnutím otevřete překlad výběru přímo. Nástroj Překladač musí být zapnutý. Toto nastavení je ve výchozím nastavení vypnuté.</string>
     <string name="text_actions_settings_translate_subtitle">Položka, která se otevře přímo v překladu. Vyžaduje nástroj Překladač</string>
@@ -13632,7 +13632,7 @@
     <string name="theme_skin_remove_action">Odstranit grafiku kláves</string>
     <string name="theme_skin_section_body">Ručně kreslené klávesy ze souboru: každý druh klávesy je vykreslen jako vrstvy vektorových tvarů, obarvené vlastními barvami motivu. Rozvržení souboru odpovídá dokumentům vzhledu klávesnice Kyng. Grafika kláves nahrazuje barvy, materiál a okraj kláves.</string>
     <string name="theme_skin_section_title">Vzhled kláves</string>
-    <string name="theme_skin_unreadable">Tento soubor neobsahuje klíčovou grafiku, kterou by klávesnice WM Keyboard mohla přečíst.</string>
+    <string name="theme_skin_unreadable">Tento soubor neobsahuje klíčovou grafiku, kterou by klávesnice Syntax mohla přečíst.</string>
     <string name="theme_sound_title">Zvuk kláves</string>
     <string name="theme_strip_sheet_title">Pruh návrhů</string>
     <string name="theme_suggestion_bar_body">Barva za pruhy nad a pod klávesami. Toto je lišta návrhů, řádek nástrojů, řádek emoji, řádek symbolů, lišta slovníku, lišta ozdobného textu a výběrová makra. Při nastavení na Auto pruhy zobrazují barvu klávesnice, nebo obrázek či přechod klávesnice. Slova na liště si zachovávají svou barvu z klávesnice. Pokud tuto barvu nastavíte velmi odlišnou od klávesnice, nastavte také Text návrhů ve skupině Panely a návrhy.</string>
@@ -13807,7 +13807,7 @@
     <string name="tool_screen_not_current">Tento nástroj běží uvnitř WM Klávesnice. Nastavte WM Klávesnici jako svou klávesnici, abyste ji mohli otevřít zde.</string>
     <string name="tool_screen_starting">Spouští se klávesnice WM…</string>
     <string name="tool_shortcut_field_hint">Text, který nástroj napíše, se objeví zde</string>
-    <string name="tool_shortcut_not_current">Nástroj se otevírá v klávesnici WM Keyboard, která není aktuálně používanou klávesnicí</string>
+    <string name="tool_shortcut_not_current">Nástroj se otevírá v klávesnici Syntax, která není aktuálně používanou klávesnicí</string>
     <string name="tool_shortcut_switch_action">Přepnout klávesnici</string>
     <string name="toolai_ai_action_append_info">Výsledek se přidá za váš text. Váš text zůstane tak, jak je. Pokud je toto vypnuto, výsledek nahradí váš text.</string>
     <string name="toolai_ai_action_append_subtitle">Nahradit přidá výsledek za váš text namísto jeho nahrazení</string>
@@ -13852,7 +13852,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Importovat z WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Přenese akce z WM Translate. Opětovným importem je aktualizujete.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate nemá žádné akce ke sdílení.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">Aplikace WM Translate neodpověděla. Aktualizujte ji nebo zapněte její připojení k WM Keyboard.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">Aplikace WM Translate neodpověděla. Aktualizujte ji nebo zapněte její připojení k Syntax.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Byla importována %1$d akce z WM Translate.</item>
         <item quantity="other">Bylo importováno %1$d akcí z WM Translate.</item>
@@ -14267,7 +14267,7 @@
     <string name="toolai_strip_suggest_chars_info">Kolik znaků před kurzorem jde s každým požadavkem do modelu. Více textu dává modelu více podkladů pro práci a poskytuje lepší návrhy. Méně textu je rychlejší a méně toho, co píšete, se odesílá.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Kolik znaků před kurzorem každý požadavek odešle</string>
     <string name="toolai_strip_suggest_chars_title">Text k odeslání</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Odesílá také poslední zprávy na obrazovce, aby návrhy odpovídaly konverzaci a prázdné pole zprávy získalo začátek odpovědi. Vyžaduje službu čtení obrazovky WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Odesílá také poslední zprávy na obrazovce, aby návrhy odpovídaly konverzaci a prázdné pole zprávy získalo začátek odpovědi. Vyžaduje službu čtení obrazovky Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Použít chat na obrazovce</string>
     <string name="toolai_strip_suggest_composing_delay_title">Počkat před dotazem uprostřed slova</string>
     <string name="toolai_strip_suggest_composing_info">Klávesnice se model ptá také uprostřed slova a pro převod čínského nebo japonského čtení. To odesílá mnohem více požadavků, což u placeného poskytovatele stojí více. Model, který před odpovědí uvažuje, je na to příliš pomalý a je přeskočen.</string>
@@ -14551,7 +14551,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Ponechat celý snímek 4:3 namísto části v hledáčku</string>
     <string name="tooldetail_camera_fullframe_title">Odeslat celou fotku</string>
     <string name="tooldetail_camera_gallery_info">Toto nastavení je ve výchozím stavu vypnuto, protože fotografie, které zde pořídíte, jsou obvykle jednorázové a nejsou určeny k uchování. Zapnuto: klávesnice zkopíruje každou fotografii do galerie a také ji odešle.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Také uchovávat fotky v Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Také uchovávat fotky v Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Uložit do galerie</string>
     <string name="tooldetail_camera_haptics_title">Haptická odezva</string>
     <string name="tooldetail_camera_info">Klávesnice ořízne fotografie na to, co zobrazuje hledáček, uloží je do soukromého úložiště aplikace a odešle je do chatu. Nic nejde do vaší galerie a fotoaparát běží pouze tehdy, když je nástroj otevřený.\n\n      Zapněte „Odeslat celou fotku“, pokud chcete plný obrázek 4:3 a ne pouze část v hledáčku.</string>
@@ -14733,8 +14733,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Toto otevře vlastní skener dokumentů klávesnice. Najde stránku na obrázku z fotoaparátu nebo fotce, umožní vám posunout její rohy, vyrovná ji a může ji vyčistit na bílý papír v barvě, šedé nebo černobílé. Naskenované stránky se vrátí jako obrázky. Klávesnice je vloží do chatu jako fotku z fotoaparátu, když se znovu otevře. Vše běží ve vašem zařízení, bez služeb Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Skenovat pomocí vlastního skeneru klávesnice namísto skeneru od Googlu</string>
     <string name="tooldetail_doc_scan_builtin_title">Použít vestavěný skener</string>
-    <string name="tooldetail_doc_scan_gallery_info">Také uloží každou naskenovanou stránku do adresáře Pictures/WM Keyboard, takže si po odeslání ponecháte kopii. Toto nastavení je ve výchozím nastavení vypnuté.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Skenované stránky ukládat také do Obrázky/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Také uloží každou naskenovanou stránku do adresáře Pictures/Syntax, takže si po odeslání ponecháte kopii. Toto nastavení je ve výchozím nastavení vypnuté.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Skenované stránky ukládat také do Obrázky/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Uložit do galerie</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Vestavěný skener se otevře namísto kláves (podobně jako textový skener) a aplikace zůstane viditelná nad ním. Pokud je tato možnost vypnutá, skener se otevře na celou obrazovku. Toto nastavení je ve výchozím nastavení zapnuté.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Vestavěný skener se otevře namísto kláves, podobně jako textový skener. Vypnuto: celá obrazovka</string>
@@ -14821,7 +14821,7 @@
     <string name="tooldetail_grammar_giella_installed">Verze %1$s, %2$s. Kontroluje nejdříve, když je klávesnice v tomto jazyce.</string>
     <string name="tooldetail_grammar_giella_module_info">Gramatická kontrola GiellaLT je doplňková část klávesnice. Stáhne se s prvním gramatickým korektorem, který si stáhnete.</string>
     <string name="tooldetail_grammar_giella_size">Stažení: %1$s, %2$s</string>
-    <string name="tooldetail_grammar_info">Kontrola gramatiky běží ve vašem zařízení pomocí enginu Harper, stejného, který stojí za harper-ls. Funguje offline a nenahrává nic, co napíšete. Otevřete nástroj během psaní a uvidíte problémy s opravami na jedno stisknutí. Přepínač dialektu na panelu také mění dialekt.\n\n      Harper může také fungovat jako systémová kontrola pravopisu v Androidu. Podtržení a nabídky oprav v jiných aplikacích pak pocházejí také od něj. Tlačítko výše otevře obrazovku systémové kontroly pravopisu. Tam vyberte WM Keyboard. Následuje dialekt, který vyberete výše. Pokud vaše zařízení tuto obrazovku skrývá, tlačítko místo toho otevře nastavení metody vstupu.</string>
+    <string name="tooldetail_grammar_info">Kontrola gramatiky běží ve vašem zařízení pomocí enginu Harper, stejného, který stojí za harper-ls. Funguje offline a nenahrává nic, co napíšete. Otevřete nástroj během psaní a uvidíte problémy s opravami na jedno stisknutí. Přepínač dialektu na panelu také mění dialekt.\n\n      Harper může také fungovat jako systémová kontrola pravopisu v Androidu. Podtržení a nabídky oprav v jiných aplikacích pak pocházejí také od něj. Tlačítko výše otevře obrazovku systémové kontroly pravopisu. Tam vyberte Syntax. Následuje dialekt, který vyberete výše. Pokud vaše zařízení tuto obrazovku skrývá, tlačítko místo toho otevře nastavení metody vstupu.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Pravopisné chyby jsou podtrženy a klepnutí na některou z nich nezobrazí vyskakovací okno s opravami. Tuto možnost použijte, pokud chcete chyby pouze vidět a opravit si je sami. Toto nastavení je ve výchozím nastavení vypnuto.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Označit pravopisné chyby, ale nenabízet opravy</string>
     <string name="tooldetail_grammar_no_suggestions_title">Pouze podtržení, bez vyskakovacího okna s opravou</string>
@@ -15032,7 +15032,7 @@
     <string name="tooldetail_launcher_route_vivo">Malé okno vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Malé okno Xiaomi</string>
     <string name="tooldetail_launcher_shizuku_allow">Spuštěno. Klepnutím povolíte WM klávesnici</string>
-    <string name="tooldetail_launcher_shizuku_denied">Aplikaci Shizuku bylo zakázáno se znovu ptát. Povolte WM Keyboard v seznamu aplikací Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_denied">Aplikaci Shizuku bylo zakázáno se znovu ptát. Povolte Syntax v seznamu aplikací Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Umožňuje aplikacím otevírat se plovoucí nebo rozdělené na telefonech, které to odmítají. Klepnutím získáte aplikaci Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Povoleno. Plovoucí okna a rozdělená obrazovka je mohou používat tam, kde nic jiného nefunguje</string>
     <string name="tooldetail_launcher_shizuku_start">Nainstalováno, není spuštěno. Klepnutím otevřete a spusťte</string>
@@ -15131,7 +15131,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Které aplikace se počítají jako hudba. %1$d vybráno</string>
     <string name="tooldetail_mediactl_apps_title">Hudební přehrávače</string>
     <string name="tooldetail_mediactl_group">Ovládání médií</string>
-    <string name="tooldetail_mediactl_info">Android umožňuje aplikaci číst přehrávání jiných aplikací pouze prostřednictvím posluchače oznámení. Posluchač, kterého WM Keyboard registruje, nečte žádná oznámení. Existuje proto, aby nástroj pro média mohl najít relaci, kterou řídí.</string>
+    <string name="tooldetail_mediactl_info">Android umožňuje aplikaci číst přehrávání jiných aplikací pouze prostřednictvím posluchače oznámení. Posluchač, kterého Syntax registruje, nečte žádná oznámení. Existuje proto, aby nástroj pro média mohl najít relaci, kterou řídí.</string>
     <string name="tooldetail_mediactl_pin_info">Špendlík je dočasný. Umístí se na konec panelu nástrojů, nikdy nepřesouvá nástroje, které jste si sami připnuli, a zmizí, když zmizí přehrávač. Pokud jste již připnuli mediální nástroj, nic se nezmění.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Umístit nástroj médií na panel nástrojů samostatně, když hraje hudební aplikace</string>
     <string name="tooldetail_mediactl_pin_title">Připnout při přehrávání hudby</string>
@@ -15451,8 +15451,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Opraví přibližně 7 % poškozeného kódu. Pojme nejvíce textu</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Opraví přibližně 15 %. Vhodné pro kód na obrazovce</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Opraví přibližně 25 %. Vhodné pro kód, který tisknete</string>
-    <string name="tooldetail_qr_gen_gallery_info">Také ukládá každý vytvořený kód do složky Pictures/WM Keyboard. Toto nastavení je ve výchozím nastavení vypnuté.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Také ukládat vygenerované kódy do Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Také ukládá každý vytvořený kód do složky Pictures/Syntax. Toto nastavení je ve výchozím nastavení vypnuté.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Také ukládat vygenerované kódy do Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Uložit do galerie</string>
     <string name="tooldetail_qr_gen_send_image_desc">Vždy jako prostý obrázek, který přijme každá aplikace</string>
     <string name="tooldetail_qr_gen_send_info">Některé chatovací aplikace vykreslují prostý příchozí obrázek bez bubliny. To může vypadat jako nálepka, i když byl odeslán jako obrázek. Režim nálepek nabízí místo toho typ nálepky WhatsApp, pokud jej aplikace podporuje.</string>
@@ -15533,7 +15533,7 @@
     <string name="tooldetail_remote_pair_lg">Podívejte se na TV: ptá se, zda přijmout klávesnici WM. Zvolte Přijmout vlastním ovladačem TV.</string>
     <string name="tooldetail_remote_pair_refused">Televize odpověděla ne. Zkuste to znovu a přijměte na TV.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Zařízení Roku odmítá ovladače. Otevřete v zařízení Roku položky Nastavení, Systém, Pokročilá nastavení systému, Ovládání mobilními aplikacemi a povolte přístup k síti.</string>
-    <string name="tooldetail_remote_pair_samsung">Podívejte se na TV: zobrazí se dotaz, zda povolit aplikaci WM Keyboard. Zvolte možnost Povolit pomocí vlastního ovladače televizoru.</string>
+    <string name="tooldetail_remote_pair_samsung">Podívejte se na TV: zobrazí se dotaz, zda povolit aplikaci Syntax. Zvolte možnost Povolit pomocí vlastního ovladače televizoru.</string>
     <string name="tooldetail_remote_pair_timed_out">Nikdo včas neodpověděl na TV. Zkuste to znovu a potvrďte výzvu.</string>
     <string name="tooldetail_remote_pair_title">Spárovat %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Na této adrese nikdo neodpovídá. Zkontrolujte, zda je TV zapnutá a připojená ke stejné Wi-Fi jako tento telefon.</string>
@@ -15675,8 +15675,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Seznam se nepodařilo načíst. Zadejte adresu serveru v Nastavení.</string>
     <string name="tooldetail_speed_run_group">Běh</string>
     <string name="tooldetail_speed_run_info">Test desetkrát pingne na server, poté stahuje po zde nastavenou dobu a následně stejnou dobu nahrává. Hlavní čísla nezahrnují první pětinu každého přenosu, kdy se spojení stále navazuje.</string>
-    <string name="tooldetail_speed_save_gallery_info">Kopie každé karty, kterou odešlete, se uloží do složky Pictures/WM Keyboard. Tlačítko Uložit na panelu uloží kartu bez ohledu na to, zda je tato funkce zapnutá, či nikoliv. Toto nastavení je ve výchozím nastavení vypnuté.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Kopie každé karty, kterou odešlete, se uloží do Pictures/WM Keyboard. Tlačítko Uložit na panelu uloží jednu bez ohledu na to, zda je toto zapnuto.</string>
+    <string name="tooldetail_speed_save_gallery_info">Kopie každé karty, kterou odešlete, se uloží do složky Pictures/Syntax. Tlačítko Uložit na panelu uloží kartu bez ohledu na to, zda je tato funkce zapnutá, či nikoliv. Toto nastavení je ve výchozím nastavení vypnuté.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Kopie každé karty, kterou odešlete, se uloží do Pictures/Syntax. Tlačítko Uložit na panelu uloží jednu bez ohledu na to, zda je toto zapnuto.</string>
     <string name="tooldetail_speed_save_gallery_title">Uložit odeslané karty do galerie</string>
     <string name="tooldetail_speed_send_mode_image">Obrázek</string>
     <string name="tooldetail_speed_send_mode_info">Jak se odesílá karta o velikosti samolepky. Samolepka se zobrazuje jako velká s průhledným pozadím v aplikacích, které podporují samolepky. Obrázek funguje v každé aplikaci. Karty jiných velikostí se vždy odesílají jako obrázky.</string>
@@ -16123,7 +16123,7 @@
     <string name="tooldetail_wiki_source_title">Kde hledat</string>
     <string name="tooldetail_wmcalendar_backend_app">Kalendář WM</string>
     <string name="tooldetail_wmcalendar_backend_device">Kalendář v telefonu</string>
-    <string name="tooldetail_wmcalendar_backend_info">Kalendář v telefonu představuje každý kalendář, který vaše účty synchronizují do telefonu, a vyžaduje přístup ke kalendáři. WM Kalendář zde přístup nevyžaduje: klávesnice se ptá aplikace, která odpovídá pouze skutečné klávesnici WM Keyboard. Události z WM Kalendáře se mění a mažou v WM Kalendáři; Otevřít v aplikaci vás tam přesměruje. Pokud bude WM Kalendář odinstalován, nástroj se vrátí k kalendáři telefonu.</string>
+    <string name="tooldetail_wmcalendar_backend_info">Kalendář v telefonu představuje každý kalendář, který vaše účty synchronizují do telefonu, a vyžaduje přístup ke kalendáři. WM Kalendář zde přístup nevyžaduje: klávesnice se ptá aplikace, která odpovídá pouze skutečné klávesnici Syntax. Události z WM Kalendáře se mění a mažou v WM Kalendáři; Otevřít v aplikaci vás tam přesměruje. Pokud bude WM Kalendář odinstalován, nástroj se vrátí k kalendáři telefonu.</string>
     <string name="tooldetail_wmcalendar_backend_subtitle">Který kalendář nástroj zobrazuje a do kterého přidává nové události.</string>
     <string name="tooldetail_wmcalendar_backend_title">Události z</string>
     <string name="tooldetail_wmcalendar_images_info">Obrázek je čten v telefonu enginem, který by nástroj OCR použil pro váš první jazyk klávesnice, který lze číst: ML Kit, PaddleOCR nebo balíček Tesseract. Online čtečka se nikdy nepoužívá a nic se pro ni stahuje: bez připraveného enginu v telefonu se WM kalendáři nahlásí, že čtení selhalo. Odpovídá se pouze skutečnému WM kalendáři a pouze pro obrázek, který sdílí ze svých vlastních souborů.</string>
@@ -17750,8 +17750,8 @@
     <string name="update_action_later">Teď ne</string>
     <string name="update_action_notes">Co je nového</string>
     <string name="update_action_update">Aktualizovat nyní</string>
-    <string name="update_card_available_body">Novější verze WM Keyboard je na %1$s. Sami si zvolíte, kdy ji stáhnete a kdy nainstalujete.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s je ve verzi %2$s. Sami si zvolíte, kdy ji stáhnete a kdy nainstalujete.</string>
+    <string name="update_card_available_body">Novější verze Syntax je na %1$s. Sami si zvolíte, kdy ji stáhnete a kdy nainstalujete.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s je ve verzi %2$s. Sami si zvolíte, kdy ji stáhnete a kdy nainstalujete.</string>
     <string name="update_card_available_title">Aktualizace je k dispozici</string>
     <string name="update_card_downloading_title">Stahování aktualizace</string>
     <string name="update_card_installing_body">Aplikace se za chvíli restartuje.</string>
@@ -17848,7 +17848,7 @@
     <string name="video_gif_used_whole">Použije se celé video.</string>
     <string name="video_gif_working">Pokud toto skryjete, GIF se bude nadále vytvářet. Chcete-li zkontrolovat postup nebo jej zrušit, otevřete obrazovku offline balíčků GIF.</string>
     <string name="video_gif_working_more">Další video následuje po tomto.</string>
-    <string name="video_gif_working_shared">Toto okno zůstane otevřené, dokud nebude GIF hotový, protože WM Keyboard může sdílené video používat pouze po dobu, kdy je otevřené. Můžete přepnout do jiné aplikace. Pokud Android toto okno zavře dříve, nic se nepřidá.</string>
+    <string name="video_gif_working_shared">Toto okno zůstane otevřené, dokud nebude GIF hotový, protože Syntax může sdílené video používat pouze po dobu, kdy je otevřené. Můžete přepnout do jiné aplikace. Pokud Android toto okno zavře dříve, nic se nepřidá.</string>
     <string name="vocab_add_antonyms_label">Antonyma, oddělená čárkou</string>
     <string name="vocab_add_definition_label">Definice</string>
     <string name="vocab_add_example_label">Příklad věty</string>
@@ -17957,7 +17957,7 @@
     <string name="vocab_pack_translations_collapse_desc">Skrýt překladové jazyky</string>
     <string name="vocab_pack_translations_expand_desc">Zobrazit překladové jazyky</string>
     <string name="vocab_pack_translations_summary">Překlady · %1$d z %2$d jazyků</string>
-    <string name="vocab_packs_available_info">Seznamy slov z datového úložiště WM Keyboard, s definicemi, výslovností a příklady z Wiktionary a WordNet.</string>
+    <string name="vocab_packs_available_info">Seznamy slov z datového úložiště Syntax, s definicemi, výslovností a příklady z Wiktionary a WordNet.</string>
     <string name="vocab_packs_available_title">K dispozici ke stažení</string>
     <string name="vocab_packs_import_subtitle">Soubor .wmvocab.json, protože aplikace exportuje seznam</string>
     <string name="vocab_packs_import_title">Importovat soubor balíčku</string>
@@ -18165,7 +18165,7 @@
     <string name="voice_input_error_no_speech">Nic nebylo slyšet</string>
     <string name="voice_input_error_other">Nepodařilo se rozpoznat slova</string>
     <string name="voice_input_error_permission">Klávesnice WM vyžaduje oprávnění k použití mikrofonu</string>
-    <string name="voice_input_label">Hlasové zadávání WM Keyboard</string>
+    <string name="voice_input_label">Hlasové zadávání Syntax</string>
     <string name="voice_input_listening">Poslouchám…</string>
     <string name="voice_input_mic">Mikrofon. Klepnutím ukončíte</string>
     <string name="voice_input_retry">Zkusit znovu</string>
@@ -18342,7 +18342,7 @@
     <string name="voice_suppress_symbols_subtitle">Vynechat symboly, které rozpoznávač píše, jako je @ $ a %</string>
     <string name="voice_suppress_symbols_title">Potlačit symboly</string>
     <string name="voice_system_info">Rozpoznávání využívá rozpoznávač řeči vašeho zařízení. V systému Android 12 a novějším běží v zařízení, pokud je nainstalován jazykový model. Pokud není, zvuk se při mluvení odesílá do služby rozpoznávání. Stiskněte a podržte mikrofon pro mluvení ve stylu vysílačky. Zastaví se, když jej pustíte.</string>
-    <string name="voice_system_input_info">Uvádí klávesnici WM Keyboard mezi aplikacemi pro hlasový vstup v systému Android, takže mikrofon ve vyhledávacím poli prohlížeče, v aplikaci pro poznámky nebo ve spouštěči může používat moduly nastavené na této obrazovce, aniž by byla klávesnice otevřená. Každý jazyk používá vlastní modul, stejně jako zde. Zapnutím této funkce se nezmění hlasový vstup telefonu: vyberte klávesnici WM Keyboard v řádku níže. S rozpoznávačem telefonu jako modulem k němu směřují požadavky. Tuto funkci vypněte a klávesnice WM Keyboard ze seznamu zmizí.</string>
+    <string name="voice_system_input_info">Uvádí klávesnici Syntax mezi aplikacemi pro hlasový vstup v systému Android, takže mikrofon ve vyhledávacím poli prohlížeče, v aplikaci pro poznámky nebo ve spouštěči může používat moduly nastavené na této obrazovce, aniž by byla klávesnice otevřená. Každý jazyk používá vlastní modul, stejně jako zde. Zapnutím této funkce se nezmění hlasový vstup telefonu: vyberte klávesnici Syntax v řádku níže. S rozpoznávačem telefonu jako modulem k němu směřují požadavky. Tuto funkci vypněte a klávesnice Syntax ze seznamu zmizí.</string>
     <string name="voice_system_input_pick_hint">Klepněte na Hlasový vstup na této stránce a vyberte klávesnici WM</string>
     <string name="voice_system_input_pick_subtitle">Otevře nastavení systému Android, kde lze vybrat klávesnici WM</string>
     <string name="voice_system_input_pick_title">Vybrat hlasový vstup telefonu</string>

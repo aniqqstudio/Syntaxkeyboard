@@ -156,10 +156,10 @@
     <string name="about_feedback_body">דיווח על בעיה הוא הבחירה הראשונה הטובה יותר. ייתכן שלאדם אחר תהיה אותה בעיה. דוא\"ל הוא גם אפשרות טובה אם הדיווח שלך פרטי. בשני המקרים, שלח את טקסט האבחון שלמעלה עם הדיווח שלך. הוא מציין איזו גרסה ואיזה מכשיר זה, והוא לעולם לא מכיל את הטקסט שהקלדת.</string>
     <string name="about_feedback_title">משוב</string>
     <string name="about_follow_subtitle">טיפים, תכונות חדשות וסרטונים קצרים</string>
-    <string name="about_follow_title">עקוב אחר WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard היא תוכנה חופשית. באפשרותך להשתמש בה, לשנות אותה ולהפיץ אותה לאחרים. עליך לשמור על הודעת זכויות היוצרים ועל טקסט הרישיון המצורפים אליה.</string>
+    <string name="about_follow_title">עקוב אחר Syntax</string>
+    <string name="about_free_software_body">Syntax היא תוכנה חופשית. באפשרותך להשתמש בה, לשנות אותה ולהפיץ אותה לאחרים. עליך לשמור על הודעת זכויות היוצרים ועל טקסט הרישיון המצורפים אליה.</string>
     <string name="about_launcher_name_info">זה משנה רק את השם מתחת לאייקון, במגירת האפליקציות ובמסך הבית שלך. בכל מקום אחר, כמו בהגדרות האפליקציות של אנדרואיד, ברשימת המקלדות ובחנויות האפליקציות, האפליקציה שומרת על שמה המלא. אם פתחת את האפליקציה מהאייקון שלה, מסך זה ייפתח שוב כשתשנה את השם. למשגר שלך עשויות לקחת כמה שניות להציג את השם החדש. אם האייקון נעלם ממסך הבית, הוסף אותו שוב ממגירת האפליקציות.</string>
-    <string name="about_launcher_name_subtitle">הצג \"WMK\" מתחת לאייקון האפליקציה, לא \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">הצג \"WMK\" מתחת לאייקון האפליקציה, לא \"Syntax\"</string>
     <string name="about_launcher_name_title">שם אפליקציה קצר</string>
     <string name="about_launcher_shown_info">כבה הגדרה זו כדי להסיר את האייקון. המקלדת תמשיך לעבוד, ועדיין ניתן יהיה לגשת להגדרות אלו בלחיצה אחת: דרך מקש ההגדרות במקלדת, דרך הרישום של המקלדת בהגדרות המקלדת של אנדרואיד, או באמצעות קישור הגדרות. קיצורי הדרך בלחיצה ארוכה על האייקון יוסרו גם הם. בגרסאות אנדרואיד 10 ומעלה, המערכת עלולה להחזיר אייקון שפותח את דף פרטי האפליקציה במקום, שכן כך היא פועלת עבור כל אפליקציה מותקנת שאין לה אייקון משלה. רק אפליקציות שהגיעו עם המכשיר מהיצרן פטורות מכך. כדי למנוע זאת עבור כל האפליקציות, הרץ את הפקודה adb shell settings put global show_hidden_icon_apps_enabled 0 ממחשב.</string>
     <string name="about_launcher_shown_subtitle">סמל האפליקציה במגירת האפליקציות ובמסך הבית שלך</string>
@@ -258,7 +258,7 @@
     <string name="about_setting_links_subtitle">העתק קישור אינטרנט שפותח הגדרה אחת</string>
     <string name="about_setting_links_title">קישורי הגדרות</string>
     <string name="about_settings_app_title">אפליקציית ההגדרות</string>
-    <string name="about_share_blurb">נסה את WM Keyboard, אפליקציית מקלדת מצוינת!</string>
+    <string name="about_share_blurb">נסה את Syntax, אפליקציית מקלדת מצוינת!</string>
     <string name="about_share_chooser_title">שתף את מקלדת WM</string>
     <string name="about_share_fdroid_link">שתף את הקישור ל-F-Droid</string>
     <string name="about_share_github_link">שתף את הקישור ל-GitHub</string>
@@ -388,7 +388,7 @@
         <item quantity="one">שפה</item>
         <item quantity="other">שפות</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">תוסף זה דורש גרסה חדשה יותר של WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">תוסף זה דורש גרסה חדשה יותר של Syntax.</string>
     <string name="addon_detail_not_found">האפליקציה לא מצליחה למצוא את התוסף הזה. ייתכן שהמאגר השתנה.</string>
     <string name="addon_detail_offline_body">מסך זה מציג את הנתונים שהאפליקציה שמרה בזמן ההתקנה. האפליקציה אינה יכולה לקרוא את המאגר כעת, לכן היא אינה יכולה לבדוק עדכונים.</string>
     <string name="addon_detail_plugins_off_body">תוספים כבויים. הפעל את \"אפשר תוספים\" תחת כלים › תוספים. לאחר מכן התקן תוסף זה.\n      כלי התוספים בסרגל הכלים הוא הגדרה שונה. הוא שולט רק היכן הלוח נפתח.</string>
@@ -603,7 +603,7 @@
     <string name="animations_wobble_label">רעידה</string>
     <string name="animations_zoom_label">קירוב</string>
     <string name="animations_zoom_pop_label">קפיצת זום</string>
-    <string name="app_name">מקלדת WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">בחר כלי ואז אשר היכן שמשגר היישומים שלך ממקם אותו</string>
     <string name="app_shortcuts_home_add_title">הוסף כלי למסך הבית</string>
     <string name="app_shortcuts_home_group">מסך הבית</string>
@@ -1027,7 +1027,7 @@
     <string name="backup_android_shortcut_subtitle">קיצור דרך %1$s · הקש כדי לערוך אותו ב-Android</string>
     <string name="backup_android_shortcuts_off">המקלדת אינה מציעה אלו כל עוד האפשרות \'החжב קיצורי דרך של מילון אנדרואיד\' כבויה</string>
     <string name="backup_android_shortcuts_title">במילון האישי של אנדרואיד</string>
-    <string name="backup_android_unavailable_body">אנדרואיד משתפת את המילון האישי שלה רק עם המקלדת שבשימוש. הפוך את WM Keyboard למקלדת הנוכחית שלך, ואז נסה שוב.</string>
+    <string name="backup_android_unavailable_body">אנדרואיד משתפת את המילון האישי שלה רק עם המקלדת שבשימוש. הפוך את Syntax למקלדת הנוכחית שלך, ואז נסה שוב.</string>
     <string name="backup_android_unavailable_title">המילון של Android אינו זמין</string>
     <string name="backup_auto_charging_info">זה מה שהאפליקציה תמיד עשתה. כבה זאת אם לעיתים רחוקות אתה מטעין את המכשיר למשך זמן מספיק, מכיוון שגיבוי שלעולם לא מוצא מטען לעולם לא ירוץ, ושום דבר לא יודיע לך שזה לא קרה. העבודה עצמה היא כמה שניות של העתקה, כך שהיא צורכת מעט סוללה.</string>
     <string name="backup_auto_charging_subtitle">המתן עד שהמכשיר שלך יהיה מחובר לחשמל</string>
@@ -1541,7 +1541,7 @@
     <string name="backup_location_testing">בודק...</string>
     <string name="backup_location_type_subtitle">לאן צריכים הגיבויים להגיע?</string>
     <string name="backup_location_type_title">הוסף מיקום</string>
-    <string name="backup_locations_info">כל גיבוי אוטומטי נשלח למיקומים שסימנת בגיבוי אוטומטי. סנכרון משתמש במיקומים שסימנת במכשירי סנכרון. שום דבר לא נשלח לשרת של WM Keyboard.</string>
+    <string name="backup_locations_info">כל גיבוי אוטומטי נשלח למיקומים שסימנת בגיבוי אוטומטי. סנכרון משתמש במיקומים שסימנת במכשירי סנכרון. שום דבר לא נשלח לשרת של Syntax.</string>
     <string name="backup_locations_title">מיקומים</string>
     <string name="backup_mega_info">MEGA מצפינה כל קובץ בטלפון זה לפני העלאתו, בדיוק כמו אפליקציית MEGA. האפליקציה שומרת את הפעלת ההתחברות, לא את הסיסמה שלך. כדי לסיים זאת, סגור את ההפעלה בהגדרות האבטחה של MEGA.</string>
     <string name="backup_move_word_desc">העבר את %1$s לשפה</string>
@@ -1565,8 +1565,8 @@
     <string name="backup_nas_own_cert_info">רוב קופסאות ה-NAS ברשת ביתית יוצרות אישור אבטחה משל עצמן, שאף רשות לא חתמה עליו. כשהאפשרות הזו פועלת, האפליקציה מקבלת את האישור הזה, זוכרת את האישור מהחיבור הראשון ומסרבת לאחר אחר בהמשך. השאר את זה כבוי עבור שרת שיש לו אישור חתום.</string>
     <string name="backup_nas_own_cert_subtitle">רוב קופסאות ה-NAS ברשת ביתית משתמשות באישור שהן יצרו בעצמן. האפליקציה זוכרת את האישור של החיבור הראשון ومסרבת לאחר שונה בהמשך.</string>
     <string name="backup_nas_own_cert_title">קבלת האישור של ה-NAS</string>
-    <string name="backup_nas_path_hint_qnap">מראש ה-NAS, החל מתיקייה משותפת, לדוגמה /Public/WM Keyboard. האפליקציה יוצרת את התיקיות תחת התיקייה המשותפת.</string>
-    <string name="backup_nas_path_hint_synology">מראש ה-NAS. /home/Drive הוא ה-Synology Drive שלך, כך ש-/home/Drive/WM Keyboard ממקם שם את הגיבויים. האפליקציה יוצרת את התיקיות האחרונות אם אינן נמצאות שם.</string>
+    <string name="backup_nas_path_hint_qnap">מראש ה-NAS, החל מתיקייה משותפת, לדוגמה /Public/Syntax. האפליקציה יוצרת את התיקיות תחת התיקייה המשותפת.</string>
+    <string name="backup_nas_path_hint_synology">מראש ה-NAS. /home/Drive הוא ה-Synology Drive שלך, כך ש-/home/Drive/Syntax ממקם שם את הגיבויים. האפליקציה יוצרת את התיקיות האחרונות אם אינן נמצאות שם.</string>
     <string name="backup_nas_server_hint_qnap">לדוגמה, nas.local או 192.168.1.20. האפליקציה משתמשת ב-HTTPS בפורט 443 אם לא תקליד פורט. קישורי myQNAPcloud אינם עובדים.</string>
     <string name="backup_nas_server_hint_synology">לדוהמה, nas.local או 192.168.1.20:5001. האפליקציה משתמשת ב-HTTPS בפורט 5001 אם לא תקליד פורט. כתובות QuickConnect לא עובדות.</string>
     <string name="backup_nas_server_label">כתובת</string>
@@ -1616,7 +1616,7 @@
     <string name="backup_profile_code_label">קוד צימוד</string>
     <string name="backup_profile_copy">העתק את הקוד</string>
     <string name="backup_profile_copy_command">העתק את הפקודה</string>
-    <string name="backup_profile_intro">הוסף פרופיל אחר ב-WM Keyboard במרחב הפרטי או בפרופיל העבודה שלך, ותן לשניהם את אותו הקוד. בזמן ששניהם פועלים, הם מעבירים זה לזה את קובצי הסנכרון שלהם בטלפון זה. שום דבר אינו יוצא מהטלפון.</string>
+    <string name="backup_profile_intro">הוסף פרופיל אחר ב-Syntax במרחב הפרטי או בפרופיל העבודה שלך, ותן לשניהם את אותו הקוד. בזמן ששניהם פועלים, הם מעבירים זה לזה את קובצי הסנכרון שלהם בטלפון זה. שום דבר אינו יוצא מהטלפון.</string>
     <string name="backup_profile_linked">מקשור לפרופיל השני כעת.</string>
     <string name="backup_profile_not_linked">לא מקושר כעת. הפרופיל האחר נעול, או שמקלדת WM שם אינה מסתנכרנת דרך פרופיל אחר.</string>
     <string name="backup_profile_paste">הדבק קוד</string>
@@ -1815,7 +1815,7 @@
     <string name="backup_sync_enabled_subtitle">שתף שינויים עם מכשירים אחרים שלך</string>
     <string name="backup_sync_enabled_title">סנכרן מכשיר זה</string>
     <string name="backup_sync_error_memory">למכשיר זה אזל הזיכרון בעת הסנכרון. בטל את הסימון של מדבקות או ערכות נושא במה שמסונכרן, ולאחר מכן סנכרן שוב.</string>
-    <string name="backup_sync_error_newer">מכשיר אחר מריץ גרסה חדשה יותר של WM Keyboard, והשינויים שלו חתומים באופן שגרסה זו אינה יכולה לפתוח. עדכן את האפליקציה במכשיר זה.</string>
+    <string name="backup_sync_error_newer">מכשיר אחר מריץ גרסה חדשה יותר של Syntax, והשינויים שלו חתומים באופן שגרסה זו אינה יכולה לפתוח. עדכן את האפליקציה במכשיר זה.</string>
     <string name="backup_sync_error_passphrase">מכשיר אחר משתמש בסיסמת גישה שונה. השתמש באותה סיסמת גישה בכל מכשיר.</string>
     <string name="backup_sync_error_too_big">גדול מכדי שמכשיר זה יסנכרן: %1$s. כל השאר סונכרן.</string>
     <string name="backup_sync_error_too_big_remote">קובץ ממכשיר אחר גדול מכדי שמכשיר זה יוכל לקרוא אותו, לכן השינויים בו הושטו החוצה. בטל את הסימון של מדבקות או ערכות נושא במכשיר ההוא.</string>
@@ -1857,7 +1857,7 @@
     <string name="backup_sync_nav_subtitle">שמור על המקלדת זהה בכל המכשירים שלך</string>
     <string name="backup_sync_needs_target">סמן מיקום בסנכרון.</string>
     <string name="backup_sync_paired_info">מחשב משויך הופך למיקום כאן, מכשיר קרוב, ומסומן ב-V. סנכרון מכשיר זה מופעל איתו. השניים שולחים זה לזה את קבצי הסנכרון שלהם בזמן ששניהם נמצאים באותה רשת והמקלדת פתוחה.</string>
-    <string name="backup_sync_paired_subtitle">מחשב עם WM Keyboard ששייכת באמצעות KDE Connect יסונכרן עם טלפון זה</string>
+    <string name="backup_sync_paired_subtitle">מחשב עם Syntax ששייכת באמצעות KDE Connect יסונכרן עם טלפון זה</string>
     <string name="backup_sync_paired_title">סנכרון עם מכשירים משויכים</string>
     <string name="backup_sync_screen_subtitle">שמור על המכשירים שלך מסונכרנים</string>
     <string name="backup_sync_secrets_info">מבצע סנכרון גם למפתחות ה-API ולסיסמאות שלך עבור שירותים, כך שלא תצטרך להקליד אותם מחדש בכל מכשיר. הם מוצפנים באמצעות סיסמה לפני שהם עוזבים את הטלפון. הגדרה זו כבויה כברירת מחדל.</string>
@@ -1925,7 +1925,7 @@
     <string name="clink_community_kind_sound">חבילת צלילים</string>
     <string name="clink_community_kind_theme">ערכת נושא</string>
     <string name="clink_community_not_found">פריט זה אינו נמצא עוד בדף הקהילה של Clink, או שהוא רחוק מדי במורד הרשימה מכדי למצוא אותו.</string>
-    <string name="clink_community_not_importable">WM Keyboard מייבא ערכות נושא ופריסות של Clink. לסוג פריט זה אין מקביל כאן, ולכן הקובץ שלו לא ייובא.</string>
+    <string name="clink_community_not_importable">Syntax מייבא ערכות נושא ופריסות של Clink. לסוג פריט זה אין מקביל כאן, ולכן הקובץ שלו לא ייובא.</string>
     <string name="clink_community_open_page">פתח את דף הקהילה של Clink</string>
     <string name="clink_community_title">מאת Clink</string>
     <string name="clink_community_unknown_author">מישהו</string>
@@ -3497,7 +3497,7 @@
     <string name="feedback_screenshot_info">כאשר תצלם מסך של אפליקציה זו, טופס המשוב ייפתח כשהצילום מצורף ומוכן לשליחה. דבר אינו נשלח עד שתלחץ על \"שלח\". הגדרה זו כבויה כברירת מחדל.</string>
     <string name="feedback_screenshot_needs_14">דורש אנדרואיד 14 או גרסה מתקדמת יותר, המעדכנת אפליקציה כאשר היא צולמה במסך</string>
     <string name="feedback_screenshot_not_saved">לא ניתן היה לשמור את מסך זה בגרסת אנדרואיד זו. צלם צילום מסך כדי לצרף אותו בעצמך.</string>
-    <string name="feedback_screenshot_saved">המסך נשמר בגלריה שלך, תחת Pictures › WM Keyboard. צרף אותו לבעיה משם.</string>
+    <string name="feedback_screenshot_saved">המסך נשמר בגלריה שלך, תחת Pictures › Syntax. צרף אותו לבעיה משם.</string>
     <string name="feedback_screenshot_subtitle">צילום מסך של אפליקציה זו פותח את טופס המשוב עם מסך זה</string>
     <string name="feedback_send_email">אימייל</string>
     <string name="feedback_send_github">בעיית GitHub</string>
@@ -4146,7 +4146,7 @@
     <string name="gallery_tap_title">הקש על תמונה</string>
     <string name="gh_change_button">שנה בית</string>
     <string name="gh_choose_button">בחירת בית</string>
-    <string name="gh_revoke_note">כדי לבטל את הגישה מצד Google, יש להסיר את WM Keyboard תחת האפליקציות של צד שלישי בחשבון ה-Google שלך, או באפליקציות המקושרות באפליקציית Google Home.</string>
+    <string name="gh_revoke_note">כדי לבטל את הגישה מצד Google, יש להסיר את Syntax תחת האפליקציות של צד שלישי בחשבון ה-Google שלך, או באפליקציות המקושרות באפליקציית Google Home.</string>
     <string name="gh_unavailable">ממשקי ה-API של Google Home אינם בגרסה זו, או ששירותי Play חסרים בטלפון זה.</string>
     <string name="grammar_module_title">בודק דקדוק</string>
     <string name="ha_ai_tools_subtitle">הכלים של הצ\'אט כוללים את הבתים שלך; כל אחד מהם שואל לפני שהוא פועל</string>
@@ -4465,7 +4465,7 @@
     <string name="home_screen_themes_title">ערכות נושא למקלדת</string>
     <string name="home_search_desc">הגדרות חיפוש</string>
     <string name="home_setup_active_body">מקלדת WM היא המקלדת הפעילה שלך.</string>
-    <string name="home_setup_disabled_body">הפעל את WM Keyboard בהגדרות המערכת. לאחר מכן בחר בו כמקלדת שלך.</string>
+    <string name="home_setup_disabled_body">הפעל את Syntax בהגדרות המערכת. לאחר מכן בחר בו כמקלדת שלך.</string>
     <string name="home_setup_enable_action">הפעל מקלדת</string>
     <string name="home_setup_enabled_body">מקלדת WM מופעלת. לחץ על הכפתור למטה כדי לעבור אליה.</string>
     <string name="home_setup_switch_action">החלף מקלדת</string>
@@ -4563,7 +4563,7 @@
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">זהו קובץ Espanso, אך האפליקציה לא הצליחה לקרוא ממנו קטעי טקסט.</string>
     <string name="import_espanso_title">אין מה לייבא</string>
-    <string name="import_file_label">ייבוא ל-WM Keyboard</string>
+    <string name="import_file_label">ייבוא ל-Syntax</string>
     <string name="import_file_unreadable">האפליקציה אינה יכולה לקרוא את הקובץ הזה.</string>
     <string name="import_flex_language_body">חבילת שפה זו של FlorisBoard מכילה את הטבלאות הבאות: %1$s. האפליקציה מתקינה את הראשונה שניתן להקליד איתה (Cangjie, Quick או Stroke).</string>
     <string name="import_flex_language_title">חבילת שפה מ-FlorisBoard</string>
@@ -4721,23 +4721,23 @@
     <string name="import_language_model_done">מודל ההקשר עבור %1$s יובא</string>
     <string name="import_language_model_error">המקלדת אינה יכולה לקרוא מודל זה. ייתכן שהוא מגרסה חדשה יותר של המקלדת או שהוא פגום.</string>
     <string name="import_layout_body">האפליקציה מוסיפה את הפריסה לפריסות שלך. הפריסה נשארת כבויה. כדי להקליד איתה, הפעל אותה תחת שפות.</string>
-    <string name="import_link_archive_body">קישור זה הוא ארכיון עם יותר מקובץ אחד ש-WM Keyboard יכול לייבא.</string>
+    <string name="import_link_archive_body">קישור זה הוא ארכיון עם יותר מקובץ אחד ש-Syntax יכול לייבא.</string>
     <string name="import_link_archive_title">בחירת קובץ מהארכיון</string>
     <string name="import_link_confirm_artifact">קישור זה הוא תוצר בנייה.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub אינו מאפשר לאפליקציה להוריד ארטיפקט ללא חשבון, לכן הפעולה מתבצעת דרך %1$s, שירות ש-WM Keyboard אינה מפעילה. כדי להשתמש ב-GitHub ישירות, יש להוסיף אסימון (token) במסך התוספים.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard ישתמש באסימון ה-GitHub שלך כדי להשיג זאת.</string>
-    <string name="import_link_confirm_file">WM Keyboard יוריד את %1$s מ-%2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard ישאל את %1$s מה מכיל הקישור הזה. שום דבר לא יובא עד שתאשר זאת.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub אינו מאפשר לאפליקציה להוריד ארטיפקט ללא חשבון, לכן הפעולה מתבצעת דרך %1$s, שירות ש-Syntax אינה מפעילה. כדי להשתמש ב-GitHub ישירות, יש להוסיף אסימון (token) במסך התוספים.</string>
+    <string name="import_link_confirm_artifact_token">Syntax ישתמש באסימון ה-GitHub שלך כדי להשיג זאת.</string>
+    <string name="import_link_confirm_file">Syntax יוריד את %1$s מ-%2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax ישאל את %1$s מה מכיל הקישור הזה. שום דבר לא יובא עד שתאשר זאת.</string>
     <string name="import_link_confirm_signal">קישור זה הוא חבילת מדבקות של Signal. מקלדת WM תוריד את החבילה מ-%1$s ותציג אותה בפניך. שום דבר לא יתווסף עד שתאשר זאת.</string>
     <string name="import_link_confirm_telegram">קישור זה הוא ערכת מדבקות של טלגרם. מקלדת WM תקבל את הערכה מ-%1$s עם אסימון הבוט שלך ותציג אותה בפניך. שום דבר לא יתווסף עד שתאשר זאת.</string>
     <string name="import_link_error_download">ההורדה לא הסתיימה.</string>
     <string name="import_link_error_insecure">מקלדת WM מייבאת רק מכתובות https.</string>
     <string name="import_link_error_network">מקלדת WM לא מצליחה להגיע לקישור הזה.</string>
     <string name="import_link_error_not_a_link">אין כתובת אינטרנט במה ששיתפת.</string>
-    <string name="import_link_error_nothing">קישור זה אינו מכיל דבר ש-WM Keyboard יכול לייבא.</string>
+    <string name="import_link_error_nothing">קישור זה אינו מכיל דבר ש-Syntax יכול לייבא.</string>
     <string name="import_link_field_label">קישור</string>
     <string name="import_link_label">ייבוא מקישור</string>
-    <string name="import_link_pick_other_body">אף אחד מאלה אינו בפורמט של WM Keyboard. אתה עדיין יכול לבחור אחד, ו-WM Keyboard יקרא אותו כדי לראות מה הוא.</string>
+    <string name="import_link_pick_other_body">אף אחד מאלה אינו בפורמט של Syntax. אתה עדיין יכול לבחור אחד, ו-Syntax יקרא אותו כדי לראות מה הוא.</string>
     <string name="import_link_pick_title">בחר קובץ</string>
     <string name="import_link_progress_bytes">%1$s מתוך %2$s</string>
     <string name="import_link_progress_title">מקבל את הקובץ</string>
@@ -4773,9 +4773,9 @@
     <string name="import_name_label">שם</string>
     <string name="import_name_title">לייבא את %1$s?</string>
     <string name="import_not_a_backup">הקובץ הזה אינו גיבוי של מקלדת WM.</string>
-    <string name="import_not_a_plugin">הקובץ הזה אינו תוסף של WM Keyboard.</string>
+    <string name="import_not_a_plugin">הקובץ הזה אינו תוסף של Syntax.</string>
     <string name="import_not_a_settings_backup">קובץ זה אינו גיבוי הגדרות של מקלדת WM.</string>
-    <string name="import_not_a_sticker_pack">הקובץ הזה אינו חבילת מדבקות של WM Keyboard.</string>
+    <string name="import_not_a_sticker_pack">הקובץ הזה אינו חבילת מדבקות של Syntax.</string>
     <string name="import_offline_app_language_body">%1$s מכיל את הטקסט של האפליקציה בשפה אחרת. ייבוא מתקין אותו, כך שהאפליקציה תוכל להציג את השפה הזו.</string>
     <string name="import_offline_app_language_title">להתקין שפת ממשק?</string>
     <string name="import_offline_body">%1$s מכיל קבצים שהמקלדת מורידה בדרך כלל, כגון רשימות מילים, זוגות מילים או שמות אימוג\'י. ייבוא מתקין אותם.</string>
@@ -4847,7 +4847,7 @@
     <string name="import_signal_adding">מוסיף %1$d מתוך %2$d</string>
     <string name="import_signal_author">מאת %1$s</string>
     <string name="import_signal_caption">ל-Signal אין חנות מדבקות. אדם משתף חבילה כקישור, והקישור מכיל את המפתח שפותח את המדבקות. האפליקציה מקבלת את החבילה מאחסון המדבקות של Signal. האפליקציה אינה משתמשת בחשבון Signal, ו-Signal אינה לומדת מי אתה. חבילה שאתה מוסיף הופכת לאחת החבילות שלך. המדבקות נשארות עבודתו של האדם שיצר אותן, לכן הוסף רק חבילות שאתה רשאי להשתמש בהן.</string>
-    <string name="import_signal_chooser_label">הוסף מדבקות ל-WM Keyboard</string>
+    <string name="import_signal_chooser_label">הוסף מדבקות ל-Syntax</string>
     <string name="import_signal_downloading">מוריד %1$d מתוך %2$d</string>
     <string name="import_signal_error_bad_key">המפתח בקישור זה אינו פותח את החבילה. בקש את הקישור שוב.</string>
     <string name="import_signal_error_not_found">ל-Signal אין חבילה עם קישור זה. החבילה הוסרה, או שהקישור אינו שלם.</string>
@@ -5373,7 +5373,7 @@
     <string name="kdeconnect_pipeline_subtitle">העברת המקשים דרך פריסת המקלדת הזו, כמו מקלדת חומרה</string>
     <string name="kdeconnect_pipeline_title">השתמש בשפת המקלדת</string>
     <string name="kdeconnect_receive_files_info">קבצים הנשלחים ממחשב משויך נשמרים בהורדות, בתיקיית מקלדת WM, ומתווספים להיסטוריית הלוח. הגדרה זו פעילה כברירת מחדל.</string>
-    <string name="kdeconnect_receive_files_subtitle">נשמר בתיקיית ההורדות, ב-WM Keyboard, והתווסף להיסטוריית הלוח</string>
+    <string name="kdeconnect_receive_files_subtitle">נשמר בתיקיית ההורדות, ב-Syntax, והתווסף להיסטוריית הלוח</string>
     <string name="kdeconnect_receive_files_title">קבלת קבצים</string>
     <string name="kdeconnect_refresh">רענן</string>
     <string name="kdeconnect_remote_typing_info">מאפשר למקלדת של מחשב משויך להקליד בשדה הטקסט בטלפון זה. היא פועלת בזמן שמקלדת זו מוצגת, ולאחר שתסתיר אותה, כל עוד השדה שפתחת אותה בו נשאר נבחר, כך שמסוף יכול להשתמש בכל המסך. פתיחת אפליקציה או שדה אחר מסיימת זאת עד שהמקלדת מוצגת שוב. זה לעולם לא עובד בזמן שהטלפון נעול.</string>
@@ -6062,7 +6062,7 @@
     <string name="langemoji_lang_keymaps_title">פריסות מקשים</string>
     <string name="langemoji_lang_metered_subtitle">הגדר ב\'חיסכון בנתונים\', יחד עם שאר ההורדות</string>
     <string name="langemoji_lang_metered_title">הורדות בנתונים ניידים</string>
-    <string name="langemoji_lang_os_switcher_info">המקלדת רושמת כל פריסה שאתה מפעיל כתת-סוג של שיטת קלט באנדרואיד. גיליון \"בחר שיטת קלט\" של המערכת מציג אותם, ותוכל לעבור ביניהם שם. כבה זאת כדי לשמור על החלפת שפות בתוך המקלדת בלבד, עם מקש 🌐, החלקה על מקש הרווח או הבורר. המקלדת לא תיתן אז תתי-סוגים למערכת, והגיליון יציג אותה כ-\"WM Keyboard\" במקום כשם שפה אחד.\n\n      רישום שפה והפיכתה לניתנת להחלפה הם שני דברים שונים. אנדרואיד מציגה רק את השפות שמשהו מפעיל. עד אז, אנדרואיד בוחרת אותן בעצמה מתוך השפות של המכשיר שלך, ובדרך כלל היא בוחרת אחת. בגרסאות אנדרואיד 14 ומעלה, המקלדת מפעילה את כולן עבורך. בגרסאות ישנות יותר, בחר אותן ידנית בהגדרות המערכת בשורה למטה.</string>
+    <string name="langemoji_lang_os_switcher_info">המקלדת רושמת כל פריסה שאתה מפעיל כתת-סוג של שיטת קלט באנדרואיד. גיליון \"בחר שיטת קלט\" של המערכת מציג אותם, ותוכל לעבור ביניהם שם. כבה זאת כדי לשמור על החלפת שפות בתוך המקלדת בלבד, עם מקש 🌐, החלקה על מקש הרווח או הבורר. המקלדת לא תיתן אז תתי-סוגים למערכת, והגיליון יציג אותה כ-\"Syntax\" במקום כשם שפה אחד.\n\n      רישום שפה והפיכתה לניתנת להחלפה הם שני דברים שונים. אנדרואיד מציגה רק את השפות שמשהו מפעיל. עד אז, אנדרואיד בוחרת אותן בעצמה מתוך השפות של המכשיר שלך, ובדרך כלל היא בוחרת אחת. בגרסאות אנדרואיד 14 ומעלה, המקלדת מפעילה את כולן עבורך. בגרסאות ישנות יותר, בחר אותן ידנית בהגדרות המערכת בשורה למטה.</string>
     <string name="langemoji_lang_os_switcher_subtitle">הוסף כל שפה למחליף שיטות הקלט של המערכת</string>
     <string name="langemoji_lang_os_switcher_title">הצג שפות בבורר השפות של אנדרואיד</string>
     <string name="langemoji_lang_per_app_title">שפה לפי אפליקציה</string>
@@ -6737,7 +6737,7 @@
     <string name="languages_zawgyi_allowed_subtitle">כפתור Zawgyi בפריסות בורמזיות כותב טקסט עבור גופני Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">אפשר פלט Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">טלפון שהוגדר עבור Zawgyi כולל גופן Zawgyi במקום גופן בורמזי, וגופן זה מציג אותיות Unicode בסדר שגוי. המקשים וההצעות של המקלדת הם ב-Unicode, לכן בטלפון כזה הם עשויים להיראות משובשים. כאשר אפשרות זו מופעלת, המקלדת מציגה בורמזית באמצעות עותק משלה של Noto Sans Myanmar, גופן Unicode, ללא קשר לגופן שבו משתמש הטלפון. הגופן מורד פעם אחת ממאגר הנתונים של WM Keyboard (195 KB) בפעם הראשונה שהמקשים זקוקים לו. גופן בורמזי שבחרת תחת \'מראה\' עדיין יקבל עדיפות.</string>
+    <string name="languages_zawgyi_key_font_info">טלפון שהוגדר עבור Zawgyi כולל גופן Zawgyi במקום גופן בורמזי, וגופן זה מציג אותיות Unicode בסדר שגוי. המקשים וההצעות של המקלדת הם ב-Unicode, לכן בטלפון כזה הם עשויים להיראות משובשים. כאשר אפשרות זו מופעלת, המקלדת מציגה בורמזית באמצעות עותק משלה של Noto Sans Myanmar, גופן Unicode, ללא קשר לגופן שבו משתמש הטלפון. הגופן מורד פעם אחת ממאגר הנתונים של Syntax (195 KB) בפעם הראשונה שהמקשים זקוקים לו. גופן בורמזי שבחרת תחת \'מראה\' עדיין יקבל עדיפות.</string>
     <string name="languages_zawgyi_key_font_subtitle">צייר את מקשי הבורמזית בגופן Noto Sans Myanmar עבור טלפון שהגופן המקורי שלו הוא Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">גופן מקלדת Unicode</string>
     <string name="launcherappicons_caption">הקש על אפליקציה כדי לבחור לה סמל אחר מכל ערכת נושא מותקנת. הסמלים שערכת הנושא עצמה מספקת לאפליקציה מופיעים ראשונים.</string>
@@ -7832,8 +7832,8 @@
     <string name="link_update_available_versioned">גרסה %1$s נמצאת ב-%2$s. עדכן, ולאחר מכן פתח את הקישור שוב.</string>
     <string name="link_update_check_failed">בדיקת גרסה חדשה נכשלה.</string>
     <string name="link_update_checking">מחפש גרסה חדשה יותר...</string>
-    <string name="link_update_lead_row">קישור זה פותח הגדרה שאין ב-WM Keyboard %1$s.</string>
-    <string name="link_update_lead_screen">קישור זה פותח מסך שאינו קיים ב-WM Keyboard %1$s.</string>
+    <string name="link_update_lead_row">קישור זה פותח הגדרה שאין ב-Syntax %1$s.</string>
+    <string name="link_update_lead_screen">קישור זה פותח מסך שאינו קיים ב-Syntax %1$s.</string>
     <string name="link_update_missing_body">הקישור מציין שגרסה %1$s כוללת זאת, לכן עדכון לא יעזור. הקישור עשוי להכיל טעות, או שההגדרה הועברה או הוסרה.</string>
     <string name="link_update_no_updater">עותק זה של האפליקציה אינו יכול לבדוק עדכונים. חפש גרסה חדשה יותר במקום שבו הורדת את האפליקציה, או בגרסאות ב-GitHub.</string>
     <string name="link_update_no_updater_versioned">עותק זה של האפליקציה אינו יכול לבדוק עדכונים. השג את גרסה %1$s או חדשה יותר מהמקום שבו הורדת את האפליקציה, או מהגרסאות ב-GitHub.</string>
@@ -7939,7 +7939,7 @@
     <string name="lookup_screen_off">הפעל את קריאת המסך כדי לחפש מילים על המסך</string>
     <string name="lookup_selection">חפש את “%1$s”</string>
     <string name="lookup_settings_anki_auto">אוטומטי</string>
-    <string name="lookup_settings_anki_auto_desc">עבור ישירות לחפיסה כאשר AnkiDroid מאפשר ל-WM Keyboard להוסיף אליה, אחרת עבור לעורך של AnkiDroid עם הנתונים מוזנים</string>
+    <string name="lookup_settings_anki_auto_desc">עבור ישירות לחפיסה כאשר AnkiDroid מאפשר ל-Syntax להוסיף אליה, אחרת עבור לעורך של AnkiDroid עם הנתונים מוזנים</string>
     <string name="lookup_settings_anki_direct">ישר לחפיסה</string>
     <string name="lookup_settings_anki_direct_desc">ישר לחפיסה. בפעם הראשונה, המקלדת WM תבקש הרשאה מ-AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">העורך של AnkiDroid</string>
@@ -7947,7 +7947,7 @@
     <string name="lookup_settings_anki_info">כיצד מילה עוברת ל-AnkiDroid ככרטיסייה. \'ישר לחפיסה\' מוסיף את הכרטיסייה ללא שלב נוסף, ומבקש הרשאה מ-AnkiDroid בפעם הראשונה. \'עורך AnkiDroid\' פותח את הפתק מלא, לבדיקה ושמירה. \'אוטומטי\' משתמש בראשון כאשר AnkiDroid מאפשר זאת, ובעורך בכל מקרה אחר. ברירת המחדל היא אוטומטי.</string>
     <string name="lookup_settings_anki_subtitle">כיצד מילה עוברת ל-AnkiDroid</string>
     <string name="lookup_settings_anki_title">הוסף ל-Anki</string>
-    <string name="lookup_settings_deck_hint">נוצר בשימוש הראשון. נוצר גם סוג פתק בשם WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">נוצר בשימוש הראשון. נוצר גם סוג פתק בשם Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">חפיסת AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">אופציונלי. קבל מפתח בכתובת api.forvo.com כדי להוסיף את הקולות של Forvo. המפתח לעולם אינו נכלל בגיבוי.</string>
     <string name="lookup_settings_forvo_title">מפתח API של Forvo</string>
@@ -9098,7 +9098,7 @@
     <string name="onboarding_persona_title">הפוך את זה לשלך</string>
     <string name="onboarding_recommended_badge">מומלץ</string>
     <string name="onboarding_restore_action">שחזור גיבוי</string>
-    <string name="onboarding_restore_info">עובר מטלפון או מקלדת אחרת? גיבוי מ-WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys או AnySoftKeyboard יגדיר הכל, והאפליקציה תדלג על השאלות.</string>
+    <string name="onboarding_restore_info">עובר מטלפון או מקלדת אחרת? גיבוי מ-Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys או AnySoftKeyboard יגדיר הכל, והאפליקציה תדלג על השאלות.</string>
     <string name="onboarding_restored_info">הגיבוי שלך שוחזר. הפעל את המקלדת למעלה, ולאחר מכן לחץ על סיום.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">החלקה מהירה מזיזה את הסמן. לחץ והחזק, ולאחר מכן החלק כדי לשנות שפה</string>
     <string name="onboarding_spacebar_cursor_language_title">סמן ושפה</string>
@@ -9220,7 +9220,7 @@
     <string name="phone_sync_background_info">בלעדי זה, הטלפונים נפגשים רק כאשר המקלדת פתוחה בשניהם, או בזמן ש-KDE Connect פועל ברקע באחד מהם. עם זה, טלפון זה מפעיל את קישור KDE Connect שלו במשך כ-45 שניות כל 15 דקות בזמן שהוא מחובר ל-Wi-Fi. כל דבר שממתין לטלפון האחר, או ממנו, עובר אם הטלפון האחר מאזין גם אז, לכן יש להפעיל זאת בשניהם. אנדרואיד מחליטה מתי הבדיקה פועלת באמת ומאריכה את המרווח בזמן שהטלפון במצב סרק, כך שהדבר הופך פגישה לסבירה יותר מאשר בטוחה. זה צורך מעט סוללה. כבוי כברירת מחדל.</string>
     <string name="phone_sync_background_subtitle">כ-45 שניות כל 15 דקות ב-Wi-Fi, כך שהטלפונים יוכלו להסתנכרן כשהמקלדת סגורה</string>
     <string name="phone_sync_background_title">חפש אותם ברקע</string>
-    <string name="phone_sync_info">סמן טלפון או טאבלט שציוות באמצעות KDE Connect, והם ישלחו זה לזה את קבצי הסנכרון ישירות דרך ה-Wi-Fi שלך, ללא שרת באמצע. שינויים ממוזגים לפי אותם כללים כמו כל מיקום אחר. שינוי ממתין בכל טלפון עד שהשני יהיה בטווח, ואז עובר. שתי הטלפונים חייבים להאזין בו זמנית: כשהמקלדת פתוחה בשניהם, או כאשר \'חפש אותם ברקע\' מופעל. שום דבר באמצע אינו מחזיק את הקבצים בזמן שאחד מהם כבוי או לא נמצא, כך שהוא מקבל הכל בפעם הבאה ששניהם נפגשים. אם אתה צריך ששינויים יגיעו לטלפון שלעולם אינו נמצא באותה רשת Wi-Fi, הוסף מיקום ששניהם יכולים להגיע אליו גם כן, כגון תיקיית WebDAV, או מחשב עם WM Keyboard משויך לשניהם.</string>
+    <string name="phone_sync_info">סמן טלפון או טאבלט שציוות באמצעות KDE Connect, והם ישלחו זה לזה את קבצי הסנכרון ישירות דרך ה-Wi-Fi שלך, ללא שרת באמצע. שינויים ממוזגים לפי אותם כללים כמו כל מיקום אחר. שינוי ממתין בכל טלפון עד שהשני יהיה בטווח, ואז עובר. שתי הטלפונים חייבים להאזין בו זמנית: כשהמקלדת פתוחה בשניהם, או כאשר \'חפש אותם ברקע\' מופעל. שום דבר באמצע אינו מחזיק את הקבצים בזמן שאחד מהם כבוי או לא נמצא, כך שהוא מקבל הכל בפעם הבאה ששניהם נפגשים. אם אתה צריך ששינויים יגיעו לטלפון שלעולם אינו נמצא באותה רשת Wi-Fi, הוסף מיקום ששניהם יכולים להגיע אליו גם כן, כגון תיקיית WebDAV, או מחשב עם Syntax משויך לשניהם.</string>
     <string name="phone_sync_kde_off">KDE Connect כבוי. הפעל/י את הכלי כדי לסנכרן עם טלפון</string>
     <string name="phone_sync_pair_title">צימוד טלפון</string>
     <string name="phone_sync_status_done">מעודכן, סונכרן לאחרונה ב-%1$s</string>
@@ -9229,7 +9229,7 @@
     <string name="phone_sync_status_reachable">בטווח כעת, מעודכן</string>
     <string name="phone_sync_status_sent">נשלח %1$s, ממתין לאישור</string>
     <string name="phone_sync_status_waiting">שינויים מ-%1$s ממתינים לו</string>
-    <string name="phone_sync_subtitle">סנכרן ישירות עם טלפון אחר המריץ את WM Keyboard, ללא שרת באמצע</string>
+    <string name="phone_sync_subtitle">סנכרן ישירות עם טלפון אחר המריץ את Syntax, ללא שרת באמצע</string>
     <string name="phone_sync_title">טלפונים דרך KDE Connect</string>
     <string name="phoneformats_add_action">הוסף פורמט</string>
     <string name="phoneformats_add_body">הקלד מספר טלפון שאתה מעתיק לעיתים קרובות. המקלדת תיצור ממנו פורמט. אתה יכול גם לכתוב פורמט בעצמך: X הוא כל ספרה, וספרה שאתה מקליד חייבת להתאים.</string>
@@ -9710,7 +9710,7 @@
         <item quantity="one">האפליקציה ייבאה את %1$s עם אייקון %2$d.</item>
         <item quantity="other">האפליקציה ייבאה את %1$s עם %2$d אייקונים.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">הקובץ הזה אינו חבילת אייקונים של WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">הקובץ הזה אינו חבילת אייקונים של Syntax.</string>
     <string name="plugins_icons_import_read_error">האפליקציה לא הצליחה לקרוא את הקובץ הזה.</string>
     <string name="plugins_icons_import_repairs_intro">האפליקציה שינתה את הדברים הבאים במהלך הייבוא:</string>
     <string name="plugins_icons_import_subtitle">פותח קובץ .wmicons שמישהו שיתף</string>
@@ -9817,7 +9817,7 @@
     <string name="plugins_log_title">יומן</string>
     <string name="plugins_module_title">תוספים</string>
     <string name="plugins_new_since_update">העדכון האחרון הוסיף: %1$s. הם כבויים עד שתפעיל אותם.</string>
-    <string name="plugins_not_a_plugin_error">הקובץ הזה אינו תוסף של WM Keyboard.</string>
+    <string name="plugins_not_a_plugin_error">הקובץ הזה אינו תוסף של Syntax.</string>
     <string name="plugins_parked_delete">מחק את הנתונים ש-%1$s שמר</string>
     <string name="plugins_parked_delete_confirm_body">לא ניתן לבטל פעולה זו. התקנת התוסף מחדש תפעיל אותו במצב ריק.</string>
     <string name="plugins_parked_delete_confirm_title">האם למחוק את הנתונים ששמר %1$s?</string>
@@ -10038,7 +10038,7 @@
     <string name="privacy_lock_use_pin">השתמש ב-PIN</string>
     <string name="privacy_native_downloads_confirm_action">הפעל</string>
     <string name="privacy_native_downloads_confirm_title">להוריד קבצים ש-F-Droid לא בדק?</string>
-    <string name="privacy_native_downloads_info">גרסת F-Droid זו משמיטה את הספריות המקוריות שמאחורי תכונות מסוימות, כגון הקלדה קולית לא מקוונת ובדיקת דקדוק. כאשר הגדרה זו מופעלת, המקלדת מורידה ספרייה בפעם הראשונה שהתכונה זקוקה לה, ממאגר הנתונים של WM Keyboard ב-GitHub. על ידי הפעלת אפשרות זו, אתה בוחר לעקוף את הבדיקות של F-Droid:‏ F-Droid לא בנה או סקר את הקבצים הללו. לפני שהמקלדת משתמשת בקובץ, היא משווה אותו עם סכום ביקורת (checksum) המובנה באפליקציה זו. ניתן גם לייבא את הקבצים בעצמך דרך הגדרות › אודות › אחסון.</string>
+    <string name="privacy_native_downloads_info">גרסת F-Droid זו משמיטה את הספריות המקוריות שמאחורי תכונות מסוימות, כגון הקלדה קולית לא מקוונת ובדיקת דקדוק. כאשר הגדרה זו מופעלת, המקלדת מורידה ספרייה בפעם הראשונה שהתכונה זקוקה לה, ממאגר הנתונים של Syntax ב-GitHub. על ידי הפעלת אפשרות זו, אתה בוחר לעקוף את הבדיקות של F-Droid:‏ F-Droid לא בנה או סקר את הקבצים הללו. לפני שהמקלדת משתמשת בקובץ, היא משווה אותו עם סכום ביקורת (checksum) המובנה באפליקציה זו. ניתן גם לייבא את הקבצים בעצמך דרך הגדרות › אודות › אחסון.</string>
     <string name="privacy_native_downloads_title">הורד ספריות תכונות</string>
     <string name="privacy_on_device_info">הקלדה פועלת במלואה במכשיר זה. רשימות המילים, החיזוי, התיקון האוטומטי, התעתיק וחיפוש האימוג\'י הם חלק מהאפליקציה, ואף אחד מהם אינו זקוק לחיבור לרשת. האפליקציה לא אוספת עליך דבר ואין לה ניתוח נתונים משלה. כתב יד, סריקת טקסט וסריקת QR מבוססים על ML Kit של גוגל, המדווח על אבחונים משלו לגוגל בזמן השימוש בהם. רק כלי משתמש ברשת, ורק ברגע שאתה לוחץ עליו: תרגום, מזג אוויר, חיפוש באינטרנט, חיפוש תמונות, קובצי GIF, מדבקות, חיפוש במילון וכלי בינה מלאכותית. ניתן לכבות כל אחד מהם במסך הכלים.</string>
     <string name="privacy_other_apps_group_title">אפליקציות אחרות</string>
@@ -10083,7 +10083,7 @@
     <string name="privacy_permissions_network_state_title">מצב רשת</string>
     <string name="privacy_permissions_notifications_subtitle">בקרות מדיה במקלדת, וקודים חד-פעמיים מההתראות שלך</string>
     <string name="privacy_permissions_notifications_title">גישה להתראות</string>
-    <string name="privacy_permissions_one_entry_info">במקלדת יש חמישה שירותי נגישות: מחוות קורא מסך, קריאת מסך מבוססת בינה מלאכותית, פיצול מסך, לחצני מערכת ועכבר מגע. כל אחד מהם נפרד כדי שתוכל לתת לו רק את הכוח שהוא צריך. כאשר אפשרות זו מופעלת, אנדרואיד מציגה במקום זאת שירות WM Keyboard יחיד, והפעלתו מעניקה למקלדת את כל חמשת הכוחות בבת אחת. כל חלק ממשיך לפעול רק כאשר אתה משתמש בתכונה שלו.\n\n      ההחלפה מסתירה את הערכים הישנים, לכן הפעל את הערך החדש בהגדרות הנגישות של אנדרואיד לאחר מכן. כאשר מוגדרות הגדרות אבטחה מאובטחות באמצעות Shizuku או root, המקלדת עושה זאת עבורך.</string>
+    <string name="privacy_permissions_one_entry_info">במקלדת יש חמישה שירותי נגישות: מחוות קורא מסך, קריאת מסך מבוססת בינה מלאכותית, פיצול מסך, לחצני מערכת ועכבר מגע. כל אחד מהם נפרד כדי שתוכל לתת לו רק את הכוח שהוא צריך. כאשר אפשרות זו מופעלת, אנדרואיד מציגה במקום זאת שירות Syntax יחיד, והפעלתו מעניקה למקלדת את כל חמשת הכוחות בבת אחת. כל חלק ממשיך לפעול רק כאשר אתה משתמש בתכונה שלו.\n\n      ההחלפה מסתירה את הערכים הישנים, לכן הפעל את הערך החדש בהגדרות הנגישות של אנדרואיד לאחר מכן. כאשר מוגדרות הגדרות אבטחה מאובטחות באמצעות Shizuku או root, המקלדת עושה זאת עבורך.</string>
     <string name="privacy_permissions_one_entry_subtitle">הצג את מקלדת WM פעם אחת בהגדרות הנגישות של Android, במקום פעם אחת לכל תכונה</string>
     <string name="privacy_permissions_one_entry_title">רשומת נגישות אחת</string>
     <string name="privacy_permissions_one_entry_turn_on">הפעל את פריט המקלדת של WM בהגדרות הנגישות של אנדרואיד</string>
@@ -10110,7 +10110,7 @@
     <string name="privacy_permissions_vibrate_subtitle">משוב רטט בעת לחיצה על מקש</string>
     <string name="privacy_permissions_vibrate_title">רטט</string>
     <string name="privacy_qualcomm_licence_accept">קבל והורד</string>
-    <string name="privacy_qualcomm_licence_dialog_body">כדי להריץ בינה מלאכותית על ה-NPU, המקלדת זקוקה לסביבת ההרצה QNN של קוואלקום עבור השבב שבטלפון שלך (כ-%1$s). המקלדת מורידה זאת מחבילה רשמית של קוואלקום ב-Maven Central, לכן קוואלקום מעמידה לרשותך קבצים אלה תחת רישיון ה-AI Stack שלה, ולא תחת רישיון WM Keyboard. הרישיון קובע שעליך להיות בן 18 ומעלה וכי אתה מסכים לתנאיו.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">כדי להריץ בינה מלאכותית על ה-NPU, המקלדת זקוקה לסביבת ההרצה QNN של קוואלקום עבור השבב שבטלפון שלך (כ-%1$s). המקלדת מורידה זאת מחבילה רשמית של קוואלקום ב-Maven Central, לכן קוואלקום מעמידה לרשותך קבצים אלה תחת רישיון ה-AI Stack שלה, ולא תחת רישיון Syntax. הרישיון קובע שעליך להיות בן 18 ומעלה וכי אתה מסכים לתנאיו.</string>
     <string name="privacy_qualcomm_licence_dialog_title">הרישיון של Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU runtime</string>
     <string name="privacy_qualcomm_licence_view">צפה ברישיון</string>
@@ -12509,7 +12509,7 @@
     </plurals>
     <string name="supporters_hero_none">היה הראשון לתרום</string>
     <string name="supporters_hero_tagline">חינם, ללא פרסומות וללא מסלול בתשלום, בזכות אנשים כמו אלו.</string>
-    <string name="supporters_intro">WM Keyboard הוא בחינם, ללא פרסומות וללא שכבת תשלום. אנשים אלו תמכו בו בכל זאת. רק השם שכל אחד נתן מוצג כאן. הרשימה באתר מציגה גם מה כל אחד נתן.</string>
+    <string name="supporters_intro">Syntax הוא בחינם, ללא פרסומות וללא שכבת תשלום. אנשים אלו תמכו בו בכל זאת. רק השם שכל אחד נתן מוצג כאן. הרשימה באתר מציגה גם מה כל אחד נתן.</string>
     <string name="supporters_just_now">ממש עכשיו</string>
     <string name="supporters_kind_member">חבר</string>
     <string name="supporters_kind_tip">טיפ</string>
@@ -12548,7 +12548,7 @@
     <string name="text_actions_settings_show_ask_ai">שאל את AI בגיליון</string>
     <string name="text_actions_settings_show_look_up">חפש בגיליון</string>
     <string name="text_actions_settings_show_note">שמור כהערה בגיליון</string>
-    <string name="text_actions_settings_show_subtitle">הצג את לחצן זה בגיליון ש-WM Keyboard פותח מתפריט הבחירה</string>
+    <string name="text_actions_settings_show_subtitle">הצג את לחצן זה בגיליון ש-Syntax פותח מתפריט הבחירה</string>
     <string name="text_actions_settings_show_translate">תרגם בגיליון</string>
     <string name="text_actions_settings_translate_info">מוסיף את WM Translate לתפריט שאפליקציות אחרות מציגות עבור טקסט נבחר. לחיצה פותחת את התרגום של הבחירה ישירות. כלי התרגום חייב להיות מופעל. הגדרה זו כבוי כברירת מחדל.</string>
     <string name="text_actions_settings_translate_subtitle">ערך שנפתח ישירות בתרגום. דורש את כלי התרגום</string>
@@ -13151,7 +13151,7 @@
     <string name="theme_import_row_subtitle">מתוך קובץ ערכת נושא, צילום מסך או מקלדת אחרת</string>
     <string name="theme_import_row_title">ייבוא ערכת נושא</string>
     <string name="theme_import_screenshot_subtitle">הצבעים, צורת המקשים והרקע, נקראים מתמונת מקלדת</string>
-    <string name="theme_import_wrong_file_error">קובץ זה אינו ערכת נושא של WM Keyboard.</string>
+    <string name="theme_import_wrong_file_error">קובץ זה אינו ערכת נושא של Syntax.</string>
     <string name="theme_key_background_title">רקע מקשים</string>
     <string name="theme_key_border_title">גבול מקש</string>
     <string name="theme_key_caps_art_section_body">תמונה המוצגת על גבי המקשים עצמו במקום מאחוריהם. תמונה על המקשים חותכת את תמונת הרקע של הערכה לחתיכות, אחת על כל מקש, ותמונה מונפשת ממשיכה לרוץ שם. מחוון טשטוש התמונה תחת לוח מקשים מטשטש גם את החתיכות.\n\n      תמונת הערכה היא אותה תמונה כמו תמונת הרקע תחת לוח מקשים. אם תשנה או תסיר אותה במקום אחד, היא תשתנה בשניהם. כאשר תבחר אחת כאן, היא תופיע על המקשים, ולוח המקשים יציג רק את הצבע או מעבר הצבע שביניהם. תמונת הרקע של הנוף, אם הגדרת כזו, תחליף אותה על המקשים במצב לרוחב.</string>
@@ -13579,7 +13579,7 @@
     <string name="theme_skin_remove_action">הסר אמנות מפתח</string>
     <string name="theme_skin_section_body">מקשים מצוירים ביד מקובץ: כל סוג של מקש מצויר כשכבות של צורות וקטוריות, צבועים בצבעים של ערכת הנושא עצמה. פריסת הקובץ תואמת למסמכי המעטפת של מקלדת Kyng. אמנות המקשים מחליפה את צבעי המקשים, החומר והמסגרת.</string>
     <string name="theme_skin_section_title">אמנות מפתח</string>
-    <string name="theme_skin_unreadable">לקובץ זה אין אמנות מקשים ש-WM Keyboard יכול לקרוא.</string>
+    <string name="theme_skin_unreadable">לקובץ זה אין אמנות מקשים ש-Syntax יכול לקרוא.</string>
     <string name="theme_sound_title">צליל מקש</string>
     <string name="theme_strip_sheet_title">סרגל הצעות</string>
     <string name="theme_suggestion_bar_body">הצבע שמאחורי הסרגלים מעל ומתחת למקשים. זהו סרגל ההצעות, שורת כלי העבודה, שורת האימוג\'י, שורת הסמלים, סרגל המילון, סרגל הטקסט המעוצב ומאקרו הבחירה. במצב אוטומטי, הסרגלים מציגים את צבע המקלדת, או את תמונת המקלדת או מעבר צבע. המילים בסרגל שומרות על הצבע שלהן מהמקלדת. אם אתה הופך צבע זה לשונה מאוד מהמקלדת, הגדר גם את טקסט ההצעות בקבוצת הפאנלים וההצעות.</string>
@@ -13754,7 +13754,7 @@
     <string name="tool_screen_not_current">כלי זה פועל בתוך מקלדת WM. הגדר את מקלדת WM כמקלדת שלך כדי לפתוח אותו כאן.</string>
     <string name="tool_screen_starting">מפעיל את מקלדת WM...</string>
     <string name="tool_shortcut_field_hint">הטקסט שהכלי מקליד מופיע כאן</string>
-    <string name="tool_shortcut_not_current">הכלי נפתח ב-WM Keyboard, שאינו המקלדת בשימוש</string>
+    <string name="tool_shortcut_not_current">הכלי נפתח ב-Syntax, שאינו המקלדת בשימוש</string>
     <string name="tool_shortcut_switch_action">החלף מקלדת</string>
     <string name="toolai_ai_action_append_info">התוצאה מתווספת אחרי הטקסט שלך. הטקסט שלך נשאר כמו שהוא. כאשר זה כבוי, התוצאה תופסת את מקומו של הטקסט שלך.</string>
     <string name="toolai_ai_action_append_subtitle">החלפה מוסיפה את התוצאה אחרי הטקסט שלך במקום במקומו</string>
@@ -14060,7 +14060,7 @@
     <string name="toolai_api_key_yours_hint">האפליקציה משתמשת במפתח שלך</string>
     <string name="toolai_assistant_info">מציג את מקלדת WM ברשימת אפליקציות העוזר הדיגיטלי של Android. כאשר נבחרת שם, לחיצה ארוכה על כפתור הבית או ההפעלה, או החקה כלפי מעלה מהפינה התחתונה, פותחת תפריט קצר מעל האפליקציה שבה אתה נמצא: שאל על המסך, הסבר אותו, תרגם אותו, שאל בקול, או התחל צ\'אט. כל אחד מהם פותח את צ\'אט ה-AI עם המודלים והכלים של כלי ה-AI, ושום דבר לא נשלח עד שתשלח זאת. טקסט המסך מגיע רק כאשר האפשרות \"השתמש בטקסט מהמסך\" מופעלת בהגדרות העוזר של Android. בזמן שמקלדת WM היא העוזרת, היא גם מזהה הדיבור של הטלפון, באמצעות המנועים במסך הקלדה קולית. הפעלה זו אינה משנה את העוזרת: בחר את מקלדת WM בשורה שלהלן.</string>
     <string name="toolai_assistant_pick_hint">הקש על אפליקציית העוזר הדיגיטלי בעמוד זה وبחר במקלדת WM</string>
-    <string name="toolai_assistant_pick_subtitle">פותח את הגדרות Android, שבהן ניתן לבחור את WM Keyboard</string>
+    <string name="toolai_assistant_pick_subtitle">פותח את הגדרות Android, שבהן ניתן לבחור את Syntax</string>
     <string name="toolai_assistant_pick_title">בחר את העוזר של הטלפון</string>
     <string name="toolai_assistant_subtitle">מחווה העוזר פותחת תפריט של פעולות צ\'אט בינה מלאכותית</string>
     <string name="toolai_assistant_title">השתמש כעוזר של הטלפון</string>
@@ -14214,7 +14214,7 @@
     <string name="toolai_strip_suggest_chars_info">כמה תווים שלפני הסמן נשלחים למודל בכל בקשה. טקסט רב יותר מעניק למודל יותר חומר לעבוד איתו ומספק הצעות טובות יותר. טקסט מועט מהיר יותר, ופחות ממה שאתה כותב נשלח.</string>
     <string name="toolai_strip_suggest_chars_subtitle">כמה תווים לפני הסמן כל בקשה שולחת</string>
     <string name="toolai_strip_suggest_chars_title">טקסט לשליחה</string>
-    <string name="toolai_strip_suggest_chat_subtitle">שולח גם את ההודעות האחרונות שעל המסך, כך שההצעות יתאימו לשיחה ותיבת הודעות ריקה תקבל תחילת תשובה. דורש את שירות קריאת המסך WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">שולח גם את ההודעות האחרונות שעל המסך, כך שההצעות יתאימו לשיחה ותיבת הודעות ריקה תקבל תחילת תשובה. דורש את שירות קריאת המסך Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">השתמש בצ\'אט שעל המסך</string>
     <string name="toolai_strip_suggest_composing_delay_title">המתן לפני שאילתה באמצע מילה</string>
     <string name="toolai_strip_suggest_composing_info">המקלדת שואלת גם את המודל בזמן שאתה באמצע מילה, וכן לצורך המרה של קריאה בסינית או יפנית. פעולה זו שולחת בקשות רבות יותר, מה שעולה יותר אצל ספק בתשלום. מודל שמסיק מסקנות לפני שהוא עונה איטי מדי לכך ולכן הוא דולג על כך.</string>
@@ -14497,7 +14497,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">שמור את התמונה המלאה ביחס 4:3 במקום את החלק שבעינית</string>
     <string name="tooldetail_camera_fullframe_title">שלח את התמונה המלאה</string>
     <string name="tooldetail_camera_gallery_info">הגדרה זו כבויה כברירת מחדל, מכיוון שתמונות שאתה מצלם כאן הן בדרך כלל לשליחה חד-פעמית ולא תמונות לשמירה. מופעל: המקלדת מעתיקה כל תמונה לגלריה וגם שולחת אותה.</string>
-    <string name="tooldetail_camera_gallery_subtitle">שמור תמונות גם ב-Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">שמור תמונות גם ב-Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">שמור בגלריה</string>
     <string name="tooldetail_camera_haptics_title">רטט</string>
     <string name="tooldetail_camera_info">המקלדת חותכת תמונות למה שמוצג בעינית, שומרת אותן באחסון הפרטי של האפליקציה ושולחת אותן לצ\'אט. שום דבר לא מגיע לגלריה שלך, והמצלמה פועלת רק בזמן שהכלי פתוח. הפעל את \"שלח את התמונה כולה\" אם ברצונך בתמונה המלאה ביחס 4:3 ולא רק בחלק שבעינית.</string>
@@ -14678,8 +14678,8 @@
     <string name="tooldetail_doc_scan_builtin_info">זה פותח את סורק המסמכים של המקלדת עצמה. הוא מוצא את הדף בתמונת המצלמה או בתמונה, מאפשר לך להזיז את הפינות שלו, משטח אותו, ויכול לנקות אותו לנייר לבן בצבע, אפור או שחור-לבן. דפים סרוקים חוזרים כתמונות. המקלדת שמה אותם בצ\'אט כמו תמונת מצלמה כשהיא נפתחת שוב. הכל רץ על המכשיר שלך, ללא שירותי Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">סרוק בעזרת הסורק המובנה של המקלדת במקום הסורק של גוגל</string>
     <string name="tooldetail_doc_scan_builtin_title">השתמש בסורק המובנה</string>
-    <string name="tooldetail_doc_scan_gallery_info">שומר גם כל עמוד סרוק ל-Pictures/WM Keyboard, כך שתשמור עותק לאחר שליחתו. הגדרה זו כבויה כברירת מחדל.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">שמור גם דפים סרוקים ב-Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">שומר גם כל עמוד סרוק ל-Pictures/Syntax, כך שתשמור עותק לאחר שליחתו. הגדרה זו כבויה כברירת מחדל.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">שמור גם דפים סרוקים ב-Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">שמור בגלריה</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">הסורק המובנה נפתח במקום המקשים, כמו סורק הטקסט, והאפליקציה נשארת גלוי מעליו. כשהדבר כבוי, הסורק נפתח במסך מלא. הגדרה זו מופעלת כברירת מחדל.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">הסורק המובנה נפתח במקום המקשים, כמו סורק הטקסט. כבוי: מסך מלא</string>
@@ -14766,7 +14766,7 @@
     <string name="tooldetail_grammar_giella_installed">גרסה %1$s, %2$s. הבדיקה מתבצעת תחילה כאשר המקלדת בשפה זו.</string>
     <string name="tooldetail_grammar_giella_module_info">בדיקת הדקדוק של GiellaLT היא חלק נוסף במקלדת. היא מורדת עם בודק הדקדוק הראשון שאתה מוריד.</string>
     <string name="tooldetail_grammar_giella_size">הורדה של %1$s, %2$s</string>
-    <string name="tooldetail_grammar_info">בדיקת דקדוק פועלת על המכשיר שלך באמצעות מנוע Harper, אותו מנוע שמאחורי harper-ls. היא עובדת במצב לא מקוון ולא מעלה דבר ממה שאתה מקליד. פתח את הכלי בזמן הכתיבה כדי לראות את הבעיות עם תיקונים בלחיצה אחת. שבב הניב בלוח משנה גם את הניב.\n\n      Harper יכול לשמש גם כבודק האויית של המערכת באנדרואיד. הקווים התחתיים ותפריטי התיקון באפליקציות אחרות מגיעים גם הם ממנו. הכפתור למעלה פותח את מסך בודק האויית של המערכת. בחר שם ב-WM Keyboard. הוא עוקב אחר הניב שתבחר למעלה. אם המכשיר שלך מסתיר את המסך הזה, הכפתור יפתח במקום זאת את הגדרות שיטת הקלט.</string>
+    <string name="tooldetail_grammar_info">בדיקת דקדוק פועלת על המכשיר שלך באמצעות מנוע Harper, אותו מנוע שמאחורי harper-ls. היא עובדת במצב לא מקוון ולא מעלה דבר ממה שאתה מקליד. פתח את הכלי בזמן הכתיבה כדי לראות את הבעיות עם תיקונים בלחיצה אחת. שבב הניב בלוח משנה גם את הניב.\n\n      Harper יכול לשמש גם כבודק האויית של המערכת באנדרואיד. הקווים התחתיים ותפריטי התיקון באפליקציות אחרות מגיעים גם הם ממנו. הכפתור למעלה פותח את מסך בודק האויית של המערכת. בחר שם ב-Syntax. הוא עוקב אחר הניב שתבחר למעלה. אם המכשיר שלך מסתיר את המסך הזה, הכפתור יפתח במקום זאת את הגדרות שיטת הקלט.</string>
     <string name="tooldetail_grammar_no_suggestions_info">שגיאות כתיב מסומנות בקו תחתון, ולחיצה עליהן אינה מציגה חלונית קופצת עם תיקונים. השתמש באפשרות זו אם ברצונך לראות את השגיאות בלבד ולתקן אותן בעצמך. הגדרה זו כבויה כברירת מחדל.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">סמן שגיאות כתיב אך אל תציע תיקונים</string>
     <string name="tooldetail_grammar_no_suggestions_title">קו תחתון בלבד, ללא חלונית תיקון</string>
@@ -14977,7 +14977,7 @@
     <string name="tooldetail_launcher_route_vivo">חלון קטן של vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">חלון קטן של Xiaomi</string>
     <string name="tooldetail_launcher_shizuku_allow">פועל. הקש כדי לאפשר למקלדת WM</string>
-    <string name="tooldetail_launcher_shizuku_denied">ניתנה הוראה לשيزוקו (Shizuku) לא לשאול שוב. אפשר את WM Keyboard ברשימת האפליקציות של Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_denied">ניתנה הוראה לשيزוקו (Shizuku) לא לשאול שוב. אפשר את Syntax ברשימת האפליקציות של Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">מאפשר לאפליקציות להיפתח כחלון צף או מסך מפוצל בטלפונים שחוסמים זאת. הקש כדי להשיג את Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">מוותר. חלונות צפים ומסך מפוצל יכולים להשתמש בזה במקום שבו שום דבר אחר לא עובד</string>
     <string name="tooldetail_launcher_shizuku_start">מותקן, לא פועל. הקש כדי לפתוח ולהפעיל אותו</string>
@@ -15076,7 +15076,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">אילו אפליקציות נחשבות למוזיקה. %1$d נבחרו</string>
     <string name="tooldetail_mediactl_apps_title">נגני מוזיקה</string>
     <string name="tooldetail_mediactl_group">בקרת מדיה</string>
-    <string name="tooldetail_mediactl_info">אנדרואיד מאפשרת לאפליקציה לקרוא את ההשמעה של אפליקציות אחרות רק דרך מאזין התראות. המאזין של WM Keyboard לא קורא התראות כלל. הוא קיים כדי שכלי המדיה יוכל למצוא את הסשן שהוא מנהל.</string>
+    <string name="tooldetail_mediactl_info">אנדרואיד מאפשרת לאפליקציה לקרוא את ההשמעה של אפליקציות אחרות רק דרך מאזין התראות. המאזין של Syntax לא קורא התראות כלל. הוא קיים כדי שכלי המדיה יוכל למצוא את הסשן שהוא מנהל.</string>
     <string name="tooldetail_mediactl_pin_info">הסיכה זמנית. היא מופיעה בסוף סרגל הכלים, היא לעולם לא מזיזה את הכלים שנעצת בעצמך, והיא נעלמת כשהנגן נעלם. אם כבר נעצת את כלי המדיה, שום דבר לא ישתנה.</string>
     <string name="tooldetail_mediactl_pin_subtitle">הצג את כלי המדיה בסרגל הכלים לבדו בזמן שאפליקציית מוזיקה פועלת</string>
     <string name="tooldetail_mediactl_pin_title">הצמדה בזמן השמעת מוזיקה</string>
@@ -15394,8 +15394,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">מתקן כ-7% מקוד פגום. מכיל את כמות הטקסט הגדולה ביותר</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">מתקן כ-15%. טוב לקוד על מסך</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">מתקן כ-25%. טוב לקוד שאתה מדפיס</string>
-    <string name="tooldetail_qr_gen_gallery_info">שומר גם כל קוד שאתה יוצר אל Pictures/WM Keyboard. הגדרה זו כבויה כברירת מחדל.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">שמור גם קודים שנוצרו ב-Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">שומר גם כל קוד שאתה יוצר אל Pictures/Syntax. הגדרה זו כבויה כברירת מחדל.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">שמור גם קודים שנוצרו ב-Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">שמור בגלריה</string>
     <string name="tooldetail_qr_gen_send_image_desc">תמיד תמונה פשוטה, שכל אפליקציה מקבלת</string>
     <string name="tooldetail_qr_gen_send_info">חלק מאפליקציות הצ\'אט מציגות תמונה נכנסת פשוטה ללא בועה. זה עשוי להיראות כמו מדבקה, למרות שהיא נשלחה כתמונה. מצב מדבקה מציע במקום זאת את סוג המדבקה של WhatsApp, היכן שהאפליקציה תומכת בכך.</string>
@@ -15473,7 +15473,7 @@
     <string name="tooldetail_remote_pair_code_field">קוד בטלוויזיה</string>
     <string name="tooldetail_remote_pair_connecting">מתחבר…</string>
     <string name="tooldetail_remote_pair_done">מותאם. השלט נמצא בחלונית השלטים של המקלדת.</string>
-    <string name="tooldetail_remote_pair_lg">הסתכל בטלוויזיה: היא שואלת האם לקבל את WM Keyboard. בחר \'קבל\' באמצעות השלט הרחוק של הטלוויזיה עצמה.</string>
+    <string name="tooldetail_remote_pair_lg">הסתכל בטלוויזיה: היא שואלת האם לקבל את Syntax. בחר \'קבל\' באמצעות השלט הרחוק של הטלוויזיה עצמה.</string>
     <string name="tooldetail_remote_pair_refused">הטלוויזיה סירבה. נסה שוב ואשר בטלוויזיה.</string>
     <string name="tooldetail_remote_pair_roku_blocked">המכשיר מסרב לשלטים. ב-Roku, פתח את הגדרות, מערכת, הגדרות מערכת מתקדמות, שליטה על ידי אפליקציות ניידות, ואפשר גישה לרשת.</string>
     <string name="tooldetail_remote_pair_samsung">הסתכל בטלוויזיה: היא שואלת האם לאפשר את מקלדת WM. בחר אפשר באמצעות השלט הרגיל של הטלוויזיה.</string>
@@ -15618,8 +15618,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">לא ניתן היה לאחזר את הרשימה. במקום זאת, הקלד את כתובת השרת תחת הגדרות.</string>
     <string name="tooldetail_speed_run_group">הריצה</string>
     <string name="tooldetail_speed_run_info">הרצה מבצעת פינג לשרת עשר פעמים, לאחר מכן מורידה למשך הזמן שנקבע כאן, ואז מעלה לאותו משך זמן. המספרים הראשיים משמיטים את החמישית הראשונה של כל העברה, שבה החיבורים עדיין נפתחים.</string>
-    <string name="tooldetail_speed_save_gallery_info">עותק של כל כרטיס שאתה שולח נשמר ב-Pictures/WM Keyboard. לחצן השמירה בלוח שומר כרטיס בין אם הגדרה זו פועלת ובין אם לאו. הגדרה זו כבוי כברירת מחדל.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">עותק של כל כרטיס שתשלח יישמר ב-Pictures/WM Keyboard. לחצן השמירה בלוח שומר עותק אחד ללא קשר אם אפשרות זו מופעלת או לא.</string>
+    <string name="tooldetail_speed_save_gallery_info">עותק של כל כרטיס שאתה שולח נשמר ב-Pictures/Syntax. לחצן השמירה בלוח שומר כרטיס בין אם הגדרה זו פועלת ובין אם לאו. הגדרה זו כבוי כברירת מחדל.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">עותק של כל כרטיס שתשלח יישמר ב-Pictures/Syntax. לחצן השמירה בלוח שומר עותק אחד ללא קשר אם אפשרות זו מופעלת או לא.</string>
     <string name="tooldetail_speed_save_gallery_title">שמור כרטיסים שנשלחו לגלריה</string>
     <string name="tooldetail_speed_send_mode_image">תמונה</string>
     <string name="tooldetail_speed_send_mode_info">כיצד נשלח כרטיס בגודל מדבקה. מדבקה מוצגת בגדול עם רקע שקוף, באפליקציות התומכות במדבקות. תמונה פועלת בכל אפליקציה. כרטיסים בגדלים האחרים נשלחים תמיד כתמונות.</string>
@@ -17689,7 +17689,7 @@
     <string name="update_action_later">לא עכשיו</string>
     <string name="update_action_notes">מה חדש</string>
     <string name="update_action_update">עדכן כעת</string>
-    <string name="update_card_available_body">גרסה חדשה יותר של WM Keyboard זמינה ב-%1$s. באפשרותך לבחור מתי להוריד ומתי להתקין אותה.</string>
+    <string name="update_card_available_body">גרסה חדשה יותר של Syntax זמינה ב-%1$s. באפשרותך לבחור מתי להוריד ומתי להתקין אותה.</string>
     <string name="update_card_available_body_versioned">מקלדת WM %1$s נמצאת בגרסה %2$s. אתה בוחר מתי להוריד ומתי להתקין אותה.</string>
     <string name="update_card_available_title">עדכון זמין</string>
     <string name="update_card_downloading_title">מוריד את העדכון</string>

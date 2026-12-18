@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Systemstandard (%1$s)</string>
     <string name="about_app_language_title">App-språk</string>
     <string name="about_app_title">App</string>
-    <string name="about_bug_report_email_subject">Feilrapport for WM Keyboard</string>
+    <string name="about_bug_report_email_subject">Feilrapport for Syntax</string>
     <string name="about_bundled_addis_scribe_used">Offline Sherpas modeller for amharisk, tigrinja, afaan oromo og swahili, lastet ned på forespørsel</string>
     <string name="about_bundled_aiowebostv_used">Registreringen av en LG-TV som vises når TV-fjernkontrollen kobles til den</string>
     <string name="about_bundled_androidx_used">Brukergrensesnittverktøysettet, navigasjon, DataStore, CameraX og autofyll</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Leser QR-koder og strekkoder på enheten uten Google-tjenester (innfødt bibliotek)</string>
     <string name="about_community_body">Telegram-gruppen er det raskeste stedet å stille spørsmål, se hva andre har laget og høre om en utgivelse først. Feilmeldinger sendes fortsatt til GitHub, hvor de kan spores til en løsning. Trykk og hold på en konto for å kopiere lenken.</string>
     <string name="about_community_title">Fellesskap</string>
-    <string name="about_data_packs_body">Appen laster ned datapakker fra WM Keyboard-datarepositoriet når du trenger dem. Hver pakke beholder lisensen til kilden sin, uavhengig av om du installerer den eller ikke.</string>
+    <string name="about_data_packs_body">Appen laster ned datapakker fra Syntax-datarepositoriet når du trenger dem. Hver pakke beholder lisensen til kilden sin, uavhengig av om du installerer den eller ikke.</string>
     <string name="about_data_title">Data og diagnostikk</string>
     <string name="about_debug_info_subtitle">Hva feltet foran spurte tastaturet om, for å lime inn i en feilrapport</string>
     <string name="about_debug_info_title">Feilsøkingsinformasjon</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Et problem er det beste førstevalget. En annen person kan ha det samme problemet. E-post er også bra hvis rapporten din er privat. I begge tilfeller, send diagnostikkteksten ovenfor med rapporten din. Den sier hvilken versjon og hvilken enhet dette er, og den inneholder aldri teksten du skrev.</string>
     <string name="about_feedback_title">Tilbakemelding</string>
     <string name="about_follow_subtitle">Tips, nye funksjoner og korte videoer</string>
-    <string name="about_follow_title">Følg WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard er fri programvare. Du kan bruke den, endre den og gi den til andre. Du må beholde opphavsrettsmerknaden og lisensteksten sammen med den.</string>
+    <string name="about_follow_title">Følg Syntax</string>
+    <string name="about_free_software_body">Syntax er fri programvare. Du kan bruke den, endre den og gi den til andre. Du må beholde opphavsrettsmerknaden og lisensteksten sammen med den.</string>
     <string name="about_launcher_name_info">Dette endrer bare navnet under ikonet, i appskuffen og på startskjermen. Overalt ellers, som i Android-appinnstillinger, tastaturlisten og appbutikker, beholder appen sitt fulle navn. Hvis du åpnet appen fra ikonet, åpnes denne skjermen igjen når du endrer navnet. Det kan ta noen sekunder før startprogrammet viser det nye navnet. Hvis ikonet forsvinner fra startskjermen, legg det til igjen fra appskuffen.</string>
-    <string name="about_launcher_name_subtitle">Vis \"WMK\" under appikonet, ikke \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Vis \"WMK\" under appikonet, ikke \"Syntax\"</string>
     <string name="about_launcher_name_title">Kort appnavn</string>
     <string name="about_launcher_shown_info">Slå av dette for å fjerne ikonet. Tastaturet fortsetter å fungere, og disse innstillingene er fortsatt bare et trykk unna: innstillingsknappen på tastaturet, tastaturets oppføring i Androids tastaturinnstillinger, eller en innstillingslenke. Snarveiene ved langt trykk på ikonet forsvinner også. På Android 10 og nyere kan Android sette tilbake et ikon som åpner app-informasjonssiden i stedet, fordi det gjør det for alle installerte apper uten eget ikon. Bare apper som fulgte med telefonen slipper unna dette. For å stoppe det for alle apper, kjør adb shell settings put global show_hidden_icon_apps_enabled 0 fra en datamaskin.</string>
     <string name="about_launcher_shown_subtitle">Appikonet i appoversikten og på hjemskjermen din</string>
@@ -259,8 +259,8 @@
     <string name="about_setting_links_subtitle">Kopier en nettlenke som åpner én innstilling</string>
     <string name="about_setting_links_title">Innstillingslenker</string>
     <string name="about_settings_app_title">Innstillingsapp</string>
-    <string name="about_share_blurb">Prøv WM Keyboard, en veldig god tastaturapp!</string>
-    <string name="about_share_chooser_title">Del WM Keyboard</string>
+    <string name="about_share_blurb">Prøv Syntax, en veldig god tastaturapp!</string>
+    <string name="about_share_chooser_title">Del Syntax</string>
     <string name="about_share_fdroid_link">Del F-Droid-lenken</string>
     <string name="about_share_github_link">Del GitHub-lenken</string>
     <string name="about_share_play_link">Del Play Store-lenken</string>
@@ -388,7 +388,7 @@
         <item quantity="one">Språk</item>
         <item quantity="other">Språk</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Dette tillegget krever en nyere versjon av WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Dette tillegget krever en nyere versjon av Syntax.</string>
     <string name="addon_detail_not_found">Appen finner ikke det tillegget. Arkivet kan ha blitt endret.</string>
     <string name="addon_detail_offline_body">Denne skjermen viser dataene som appen lagret ved installasjon. Appen kan ikke lese depotet nå, så den kan ikke se etter oppdateringer.</string>
     <string name="addon_detail_plugins_off_body">Tillegg er slått av. Slå på «Tillat tillegg» under Verktøy › Tillegg. Installer deretter dette tillegget.\n      Tillegg-verktøyet på verktøylinjen er en annen innstilling. Den styrer bare hvor panelet åpnes.</string>
@@ -607,7 +607,7 @@
     <string name="animations_wobble_label">Vingle</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom-sprett</string>
-    <string name="app_name">WM-tastatur</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Velg et verktøy, og bekreft hvor oppstartsprogrammet plasserer det</string>
     <string name="app_shortcuts_home_add_title">Legg til et verktøy på startskjermen</string>
     <string name="app_shortcuts_home_group">Hjem-skjerm</string>
@@ -1036,7 +1036,7 @@
     <string name="backup_android_shortcut_subtitle">Snarvei %1$s · trykk for å redigere den i Android</string>
     <string name="backup_android_shortcuts_off">Tastaturet tilbyr ikke disse mens Utvid snarveier i Android-ordlisten er av</string>
     <string name="backup_android_shortcuts_title">I Androids personlige ordbok</string>
-    <string name="backup_android_unavailable_body">Android deler bare sin personlige ordbok med tastaturet som er i bruk. Gjør WM Keyboard til ditt gjeldende tastatur, og prøv igjen.</string>
+    <string name="backup_android_unavailable_body">Android deler bare sin personlige ordbok med tastaturet som er i bruk. Gjør Syntax til ditt gjeldende tastatur, og prøv igjen.</string>
     <string name="backup_android_unavailable_title">Androids ordbok er ikke tilgjengelig</string>
     <string name="backup_auto_charging_info">Dette er hva appen alltid har gjort. Slå den av hvis du sjelden lader enheten lenge nok, fordi en sikkerhetskopi som aldri finner en lader aldri kjøres, og ingenting forteller deg at den ikke gjorde det. Selve arbeidet er noen sekunder med kopiering, så det koster lite batteri.</string>
     <string name="backup_auto_charging_subtitle">Vent til enheten er koblet til strøm</string>
@@ -1064,7 +1064,7 @@
     <string name="backup_auto_dest_onedrive_desc">Din Microsoft-konto, i app-mappen</string>
     <string name="backup_auto_dest_pcloud_desc">En mappe i pCloud. Logg på med e-post og passord</string>
     <string name="backup_auto_dest_profile">Annen profil</string>
-    <string name="backup_auto_dest_profile_desc">WM Keyboard i ditt private område eller arbeidsprofil, på denne telefonen. Bare for synkronisering</string>
+    <string name="backup_auto_dest_profile_desc">Syntax i ditt private område eller arbeidsprofil, på denne telefonen. Bare for synkronisering</string>
     <string name="backup_auto_dest_proton_desc">En mappe i din Proton Drive, kryptert på denne telefonen. Logg på med din Proton-konto</string>
     <string name="backup_auto_dest_qnap_desc">En delt mappe på din QNAP NAS. Krever adressen til denne og QTS-kontoen din</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1577,8 +1577,8 @@
     <string name="backup_nas_own_cert_info">De fleste NAS-enheter på et hjemmenettverk lager sitt eget sikkerhetssertifikat som ingen autoritet har signert. Når dette er på, godtar appen det sertifikatet, husker det fra den første tilkoblingen og avviser et annet senere. La denne stå av for en server som har et signert sertifikat.</string>
     <string name="backup_nas_own_cert_subtitle">De fleste NAS-bokser på et hjemmenettverk bruker et sertifikat de har laget selv. Appen husker sertifikatet fra den første tilkoblingen og nekter et annet senere.</string>
     <string name="backup_nas_own_cert_title">Godta sertifikatet til NAS-en</string>
-    <string name="backup_nas_path_hint_qnap">Fra roten av NAS-en, med start fra en delt mappe, for eksempel /Public/WM Keyboard. Appen oppretter mappene under delt mappe.</string>
-    <string name="backup_nas_path_hint_synology">Fra roten av NAS-en. /home/Drive er din Synology Drive, så /home/Drive/WM Keyboard legger sikkerhetskopier der. Appen oppretter de siste mappene hvis de ikke finnes fra før.</string>
+    <string name="backup_nas_path_hint_qnap">Fra roten av NAS-en, med start fra en delt mappe, for eksempel /Public/Syntax. Appen oppretter mappene under delt mappe.</string>
+    <string name="backup_nas_path_hint_synology">Fra roten av NAS-en. /home/Drive er din Synology Drive, så /home/Drive/Syntax legger sikkerhetskopier der. Appen oppretter de siste mappene hvis de ikke finnes fra før.</string>
     <string name="backup_nas_server_hint_qnap">For eksempel nas.local eller 192.168.1.20. Appen bruker HTTPS på port 443 hvis du ikke oppgir noen port. myQNAPcloud-lenker fungerer ikke.</string>
     <string name="backup_nas_server_hint_synology">For eksempel nas.local eller 192.168.1.20:5001. Appen bruker HTTPS på port 5001 hvis du ikke skriver en port. QuickConnect-adresser fungerer ikke.</string>
     <string name="backup_nas_server_label">Adresse</string>
@@ -1595,8 +1595,8 @@
     <string name="backup_nfs_port_label">NFS-port</string>
     <string name="backup_nfs_ports_hint">0 spør serveren. Endre bare dette hvis serveren ikke har noen portmapper.</string>
     <string name="backup_nfs_uid_label">Bruker-ID</string>
-    <string name="backup_not_a_backup">Denne filen er ikke en WM Keyboard-sikkerhetskopi.</string>
-    <string name="backup_not_a_settings_backup">Denne filen er ikke en sikkerhetskopi av WM Keyboard-innstillinger.</string>
+    <string name="backup_not_a_backup">Denne filen er ikke en Syntax-sikkerhetskopi.</string>
+    <string name="backup_not_a_settings_backup">Denne filen er ikke en sikkerhetskopi av Syntax-innstillinger.</string>
     <string name="backup_pause_day">1 dag</string>
     <string name="backup_pause_dialog_title">Pause hvor lenge?</string>
     <string name="backup_pause_hour">1 time</string>
@@ -1621,20 +1621,20 @@
     </plurals>
     <string name="backup_pick_words_title">Slett ord</string>
     <string name="backup_pick_words_unlisted">Bare ord ingen liste har</string>
-    <string name="backup_profile_clips_subtitle">Hver tekst du kopierer hit, går rett inn i utklippstavlen til WM Keyboard i den andre profilen med en gang, så lenge de to er koblet sammen. Passord og andre skjulte klipp blir aldri med. Uten dette blir klipp med ved neste synkronisering, når Utklippstavle er krysset av under Hva som synkroniseres.</string>
+    <string name="backup_profile_clips_subtitle">Hver tekst du kopierer hit, går rett inn i utklippstavlen til Syntax i den andre profilen med en gang, så lenge de to er koblet sammen. Passord og andre skjulte klipp blir aldri med. Uten dette blir klipp med ved neste synkronisering, når Utklippstavle er krysset av under Hva som synkroniseres.</string>
     <string name="backup_profile_clips_title">Send hver kopi med en gang</string>
     <string name="backup_profile_code_hint">Bruk den samme koden i begge profilene. Kopier denne til den andre profilen, eller lim inn koden derfra.</string>
     <string name="backup_profile_code_invalid">En kode har 20 bokstaver og siffer. Kopier den fra den andre profilen og lim den inn her.</string>
     <string name="backup_profile_code_label">Paringiskode</string>
     <string name="backup_profile_copy">Kopier koden</string>
     <string name="backup_profile_copy_command">Kopier kommandoen</string>
-    <string name="backup_profile_intro">Legg til Annen profil i WM Keyboard i ditt private område eller arbeidsprofil også, og gi begge samme kode. Mens begge kjører, gir de hverandre synkroniseringsfilene sine på denne telefonen. Ingenting forlater telefonen.</string>
+    <string name="backup_profile_intro">Legg til Annen profil i Syntax i ditt private område eller arbeidsprofil også, og gi begge samme kode. Mens begge kjører, gir de hverandre synkroniseringsfilene sine på denne telefonen. Ingenting forlater telefonen.</string>
     <string name="backup_profile_linked">Koblet til den andre profilen nå.</string>
-    <string name="backup_profile_not_linked">Ikke koblet nå. Den andre profilen er låst, eller WM Keyboard der synkroniserer ikke gjennom Annen profil.</string>
+    <string name="backup_profile_not_linked">Ikke koblet nå. Den andre profilen er låst, eller Syntax der synkroniserer ikke gjennom Annen profil.</string>
     <string name="backup_profile_paste">Lim inn en kode</string>
     <string name="backup_profile_paste_failed">Utklippstavlen har ikke en paringskode.</string>
     <string name="backup_profile_separated">Android 17 og nyere holder apper i forskjellige profiler atskilt. For å la de to kopiene nå hverandre, kjør denne kommandoen én gang fra en datamaskin med adb. Den andre profilen viser sin egen kommando: kjør den også. Start deretter telefonen på nytt.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Den andre profilen svarte ikke. Lås den opp, åpne WM Keyboard der, og sørg for at den synkroniserer gjennom Annen profil med den samme koden.</string>
+    <string name="backup_profile_test_failed">Den andre profilen svarte ikke. Lås den opp, åpne Syntax der, og sørg for at den synkroniserer gjennom Annen profil med den samme koden.</string>
     <string name="backup_profile_test_ok">Det fungerer. Den andre profilen svarte.</string>
     <string name="backup_proton_captcha">Proton vil bekrefte at du er et menneske. Logg inn en gang på proton.me i en nettleser på dette nettverket, og prøv igjen her.</string>
     <string name="backup_proton_info">Proton Drive krypterer hver fil på denne telefonen, slik Proton-appene gjør. Proton har ikke noe offentlig grensesnitt for apper som denne ennå, så Proton kan endre det, og sikkerhetskopier kan da stoppe til appen oppdateres. Appen beholder påloggingsøkten og nøkkelpassordet ditt i en beskyttet form, ikke passordet ditt.</string>
@@ -1827,7 +1827,7 @@
     <string name="backup_sync_enabled_subtitle">Del endringer med dine andre enheter</string>
     <string name="backup_sync_enabled_title">Synkroniser denne enheten</string>
     <string name="backup_sync_error_memory">Denne enheten gikk tom for minne under synkronisering. Fjern avmerkingen for klistremerker eller temaer i synkroniseringen, og synkroniser på nytt.</string>
-    <string name="backup_sync_error_newer">En annen enhet kjører en nyere versjon av WM Keyboard, og endringene er lagret på en måte denne versjonen ikke kan åpne. Oppdater appen på denne enheten.</string>
+    <string name="backup_sync_error_newer">En annen enhet kjører en nyere versjon av Syntax, og endringene er lagret på en måte denne versjonen ikke kan åpne. Oppdater appen på denne enheten.</string>
     <string name="backup_sync_error_passphrase">En annen enhet bruker et annet passord. Bruk det samme passordet på alle enheter.</string>
     <string name="backup_sync_error_too_big">For stor til å synkronisere for denne enheten: %1$s. Alt annet ble synkronisert.</string>
     <string name="backup_sync_error_too_big_remote">En fil fra en annen enhet er for stor til at denne enheten kan lese den, så endringene ble utelatt. Fjern avmerkingen for klistremerker eller temaer på den enheten.</string>
@@ -1869,7 +1869,7 @@
     <string name="backup_sync_nav_subtitle">Hold tastaturet likt på alle enhetene dine</string>
     <string name="backup_sync_needs_target">Velg en plassering i Synkroniser gjennom.</string>
     <string name="backup_sync_paired_info">En paret datamaskin blir en plassering her, Nærliggende enhet, og er merket av. Synkronisering av denne enheten er slått på med den. De to sender synkroniseringsfiler til hverandre mens begge er på samme nettverk og tastaturet er åpent.</string>
-    <string name="backup_sync_paired_subtitle">En datamaskin med WM Keyboard som du parer via KDE Connect synkroniseres med denne telefonen</string>
+    <string name="backup_sync_paired_subtitle">En datamaskin med Syntax som du parer via KDE Connect synkroniseres med denne telefonen</string>
     <string name="backup_sync_paired_title">Synkroniser med sammenkoblede enheter</string>
     <string name="backup_sync_screen_subtitle">Hold enhetene dine synkroniserte</string>
     <string name="backup_sync_secrets_info">Synkroniserer også dine API-nøkler og passord for tjenester, slik at du slipper å skrive dem inn på nytt på hver enhet. De krypteres med en passordsetning før de forlater telefonen. Denne innstillingen er av som standard.</string>
@@ -1925,7 +1925,7 @@
     <string name="backup_word_weight_label">Vekt</string>
     <string name="bergamot_module_title">Firefox Translations-motor</string>
     <string name="chewing_module_title">Chewing Zhuyin-motor</string>
-    <string name="clink_community_file_body">Clink sender sine fellesskapsobjekter kun til Clink-appen, så WM Keyboard kan ikke laste ned dette. Eksporter det fra Clink (eller be den som delte det om filen), og importer deretter filen hit.</string>
+    <string name="clink_community_file_body">Clink sender sine fellesskapsobjekter kun til Clink-appen, så Syntax kan ikke laste ned dette. Eksporter det fra Clink (eller be den som delte det om filen), og importer deretter filen hit.</string>
     <string name="clink_community_file_group">Tar det inn</string>
     <string name="clink_community_import_subtitle">En .clinktheme- eller .clinklayout-fil, eller Clinks JSON</string>
     <string name="clink_community_import_title">Importer en Clink-fil</string>
@@ -1938,7 +1938,7 @@
     <string name="clink_community_kind_theme">Tema</string>
     <string name="clink_community_loading">Slår opp elementet på Clinks fellesskapsside...</string>
     <string name="clink_community_not_found">Dette elementet er ikke på Clinks fellesskapsside lenger, eller det er for langt ned på listen til å bli funnet.</string>
-    <string name="clink_community_not_importable">WM Keyboard importerer Clink-temaer og -oppsett. Denne type element har ingen motpart her, så filen vil ikke bli importert.</string>
+    <string name="clink_community_not_importable">Syntax importerer Clink-temaer og -oppsett. Denne type element har ingen motpart her, så filen vil ikke bli importert.</string>
     <string name="clink_community_open_page">Åpne Clinks fellesskapsside</string>
     <string name="clink_community_title">Fra Clink</string>
     <string name="clink_community_unknown_author">noen</string>
@@ -2261,7 +2261,7 @@
     <string name="clipboard_track_source_info">Tastaturet leser appen i forgrunnen i det øyeblikket du kopierer, via brukstilgang. Noen kopier har ingen kilde-app, for eksempel en kopi fra en bakgrunnssynkronisering. Ingenting om appbruken din forlater enheten.</string>
     <string name="clipboard_track_source_subtitle">Registrer hvilken app et utklipp kommer fra. Trykk og hold på et utklipp for å se det. Dette krever tilgangstillatelse for bruk</string>
     <string name="clipboard_track_source_title">Vis kilde-appen</string>
-    <string name="clipboard_trim_copies_info">Utklippstavlehistorikken utelater mellomrom og linjeskift rundt tekst du kopierer, men systemets utklippstavle beholder dem, slik at en innliming fra en apps egen meny kan bringe dem tilbake. Med denne innstillingen på, fjernes de også fra ren tekst på systemets utklippstavle, uavhengig av hva Endre systemets utklippstavle også sier. Tekst med mer enn én linje mister bare de tomme linjene før den, og beholder mellomrommene før sin første linje slik at kopiert kode fremdeles stemmer overens. Kode kopiert som en enkelt linje mister innrykket. Ingenting inne i teksten endres, og en kopiering av bare mellomrom forblir som den er. Det samme gjelder formatert tekst, som ville miste formateringen, bilder, filer, linker som en app ikke kopierer som ren tekst, kopier som er merket eller ser ut som et passord, kopier laget i et passordfelt, og kopier som tastaturet holder privat. Dette fungerer bare mens WM Keyboard er tastaturet ditt og utklippstavlehistorikken er på, ikke mens inkognito setter det på pause eller telefonen er låst. På Android 13 og nyere kan telefonens kopiforhåndsvisning oppdateres eller vises igjen med den trimmede teksten. Fra Android 12 teller den trimmede teksten som kopiert fra WM Keyboard, så å lime den tilbake i appen den kom fra kan vise Androyds melding om at appen limte inn fra utklippstavlen din. Denne innstillingen er slått av som standard.</string>
+    <string name="clipboard_trim_copies_info">Utklippstavlehistorikken utelater mellomrom og linjeskift rundt tekst du kopierer, men systemets utklippstavle beholder dem, slik at en innliming fra en apps egen meny kan bringe dem tilbake. Med denne innstillingen på, fjernes de også fra ren tekst på systemets utklippstavle, uavhengig av hva Endre systemets utklippstavle også sier. Tekst med mer enn én linje mister bare de tomme linjene før den, og beholder mellomrommene før sin første linje slik at kopiert kode fremdeles stemmer overens. Kode kopiert som en enkelt linje mister innrykket. Ingenting inne i teksten endres, og en kopiering av bare mellomrom forblir som den er. Det samme gjelder formatert tekst, som ville miste formateringen, bilder, filer, linker som en app ikke kopierer som ren tekst, kopier som er merket eller ser ut som et passord, kopier laget i et passordfelt, og kopier som tastaturet holder privat. Dette fungerer bare mens Syntax er tastaturet ditt og utklippstavlehistorikken er på, ikke mens inkognito setter det på pause eller telefonen er låst. På Android 13 og nyere kan telefonens kopiforhåndsvisning oppdateres eller vises igjen med den trimmede teksten. Fra Android 12 teller den trimmede teksten som kopiert fra Syntax, så å lime den tilbake i appen den kom fra kan vise Androyds melding om at appen limte inn fra utklippstavlen din. Denne innstillingen er slått av som standard.</string>
     <string name="clipboard_trim_copies_subtitle">Mellomrom og linjeskift rundt ren tekst fjernes også fra systemets utklippstavle</string>
     <string name="clipboard_trim_copies_title">Beskjær kopiert tekst</string>
     <string name="clipboard_tuck_after_expired">Når tiden utløper</string>
@@ -3169,7 +3169,7 @@
     <string name="emojimix_send_title">Send som</string>
     <string name="emojimix_sources_address_info">Med «Legg til en kilde» limer du inn en adresse. Det kan være en liste over mikser, som gir de to emojiene og bildeadressen til hver enkelt. Det kan være adressen til ett miksbilde: tastaturet finner ut de andre adressene fra det, og trenger en liste i tillegg for å vite hvilke mikser som finnes. Det kan også være en mikser, som svarer på hvilke som helst to emoji med miksen deres: lim inn ett eksempel, eller skriv {left} og {right} der emojiene skal være. «Importer en fil» godtar også en liste som du lagret på denne telefonen. Tastaturet kobler seg bare til adressene i kildene du legger til.</string>
     <string name="emojimix_sources_empty">Legg til en kilde for å bruke denne.</string>
-    <string name="emojimix_sources_info">WM Keyboard kommer uten mikser. En kilde er der den henter dem fra, og du legger til dine egne. Du kan importere bilder av mikser som en zip-fil eller en mappe. Navngi hvert bilde etter de to emojiene, som 1f603_1f601.png eller 😃_😁.png. Importerte bilder kopieres til denne telefonen og fungerer uten tilkobling.</string>
+    <string name="emojimix_sources_info">Syntax kommer uten mikser. En kilde er der den henter dem fra, og du legger til dine egne. Du kan importere bilder av mikser som en zip-fil eller en mappe. Navngi hvert bilde etter de to emojiene, som 1f603_1f601.png eller 😃_😁.png. Importerte bilder kopieres til denne telefonen og fungerer uten tilkobling.</string>
     <string name="emojimix_sources_title">Kilder</string>
     <string name="emojimix_style_chip_label">Én brikke</string>
     <string name="emojimix_style_info">Hvordan forslagslinjen tilbyr emojimikser. Miniatyrbilder viser små bilder av miksene på selve linjen. Én brikke viser en enkelt knapp som åpner miksene. En rad over legger til en egen rad med mikser over linjen. Standard er Miniatyrbilder.</string>
@@ -3313,7 +3313,7 @@
     <string name="expander_source_espanso_body">En .yml-samsvarsfil eller en pakke .zip fra Espanso Hub.</string>
     <string name="expander_source_gboard">Gboards ordbok</string>
     <string name="expander_source_gboard_body">PersonalDictionary.zip-filen som Gboard eksporterer. Snarveiene blir til tekstsnutter.</string>
-    <string name="expander_source_native">En WM Keyboard-fil</string>
+    <string name="expander_source_native">En Syntax-fil</string>
     <string name="expander_source_native_body">En .wmsnippets.json-fil eksportert fra denne appen.</string>
     <string name="expander_source_text">En tekstfil</string>
     <string name="expander_source_text_body">En .txt-fil med 222 utløserblokker 222, slik Rediger som tekst skriver den.</string>
@@ -3354,7 +3354,7 @@
     <string name="expander_text_export">Eksporter som .txt</string>
     <string name="expander_text_exported">Eksportert</string>
     <string name="expander_text_go_to_first">Gå til den første</string>
-    <string name="expander_text_header_1">WM Keyboard-tekstsnutte. Hver enkelt starter med en linje som === omw ===, deretter eventuelle @settings, og deretter teksten dens.</string>
+    <string name="expander_text_header_1">Syntax-tekstsnutte. Hver enkelt starter med en linje som === omw ===, deretter eventuelle @settings, og deretter teksten dens.</string>
     <string name="expander_text_header_2">En linje med --- starter en ny utvidelse av den samme tekstdelen. Linjer som starter med # her oppe hoppes over.</string>
     <string name="expander_text_import">Åpne en .txt-fil</string>
     <plurals name="expander_text_import_title">
@@ -3517,7 +3517,7 @@
     <string name="feedback_screenshot_info">Når du tar et skjermbilde av denne appen, åpnes tilbakemeldingsskjemaet med det skjermbildet vedlagt, klart til å sendes. Ingenting sendes før du trykker på send. Denne innstillingen er av som standard.</string>
     <string name="feedback_screenshot_needs_14">Krever Android 14 eller nyere, som forteller en app når den er i et skjermbilde</string>
     <string name="feedback_screenshot_not_saved">Skjermbildet kunne ikke lagres på denne Android-versjonen. Ta et skjermbilde for å legge det ved selv.</string>
-    <string name="feedback_screenshot_saved">Skjermbildet er lagret i galleriet ditt, under Bilder › WM Keyboard. Legg det til feilen derfra.</string>
+    <string name="feedback_screenshot_saved">Skjermbildet er lagret i galleriet ditt, under Bilder › Syntax. Legg det til feilen derfra.</string>
     <string name="feedback_screenshot_subtitle">Ta et skjermbilde av denne appen for å åpne tilbakemeldingsskjemaet med det skjermbildet</string>
     <string name="feedback_screenshot_title">Skjermbilde for å sende tilbakemelding</string>
     <string name="feedback_send_email">E-post</string>
@@ -3538,7 +3538,7 @@
     <string name="feedback_text_label">Hva vil du fortelle oss?</string>
     <string name="feedback_title">Send tilbakemelding</string>
     <string name="feedback_topic_copied">Rapporten din er kopiert. Lim den inn i emnet som åpnes.</string>
-    <string name="feedback_topic_copied_with_picture">Rapporten din er kopiert, og skjermbildet ligger i Bilder › WM Keyboard. Lim inn teksten i emnet som åpnes, og legg ved bildet.</string>
+    <string name="feedback_topic_copied_with_picture">Rapporten din er kopiert, og skjermbildet ligger i Bilder › Syntax. Lim inn teksten i emnet som åpnes, og legg ved bildet.</string>
     <string name="field_name_clipboard_entities">Kopierte fragmenter</string>
     <string name="field_name_clipboard_list">Utklippstavlehistorikk</string>
     <string name="field_name_clipboard_search">Utklippstavlesøk</string>
@@ -3573,7 +3573,7 @@
     <string name="files_servers_backups_too">Automatiske sikkerhetskopier havner her også</string>
     <string name="files_servers_files_only">Bare filer, ingen automatiske sikkerhetskopier</string>
     <string name="files_servers_group">Servere og skyer</string>
-    <string name="files_servers_info">Filer-verktøyet lister disse under Steder, hvor du kan åpne, legge til, gi nytt navn til og flytte filer på dem. De deler én liste med plasseringene på Sikkerhetskopi: en plassering du setter opp for sikkerhetskopier vises her, og en du legger til her får automatiske sikkerhetskopier bare hvis du krysser av for det på Automatisk sikkerhetskopiering. Ingenting går til en WM Keyboard-server.</string>
+    <string name="files_servers_info">Filer-verktøyet lister disse under Steder, hvor du kan åpne, legge til, gi nytt navn til og flytte filer på dem. De deler én liste med plasseringene på Sikkerhetskopi: en plassering du setter opp for sikkerhetskopier vises her, og en du legger til her får automatiske sikkerhetskopier bare hvis du krysser av for det på Automatisk sikkerhetskopiering. Ingenting går til en Syntax-server.</string>
     <string name="files_servers_remove_body">Appen glemmer hvordan den skal logge på den og slutter å bruke den, for filer og sikkerhetskopier. Ingenting på serveren slettes.</string>
     <string name="files_servers_subtitle">Dine egne servere og skykontoer, under Steder i Filer-verktøyet</string>
     <string name="files_servers_title">Servere og skyer</string>
@@ -4167,7 +4167,7 @@
     <string name="gallery_tap_title">Trykk på et bilde</string>
     <string name="gh_change_button">Endre hjem</string>
     <string name="gh_choose_button">Velg et hjem</string>
-    <string name="gh_revoke_note">For å trekke tilbake tilgangen fra Googles side, fjern WM Keyboard under tredjepartsapper på Google-kontoen din, eller i de tilknyttede appene i Google Home-appen.</string>
+    <string name="gh_revoke_note">For å trekke tilbake tilgangen fra Googles side, fjern Syntax under tredjepartsapper på Google-kontoen din, eller i de tilknyttede appene i Google Home-appen.</string>
     <string name="gh_unavailable">Google Home-API-ene er ikke i denne versjonen, eller Play-tjenester mangler på denne telefonen.</string>
     <string name="grammar_module_title">Grammatikkontroll</string>
     <string name="ha_ai_tools_subtitle">Chattens verktøy inkluderer hjemmene dine; hvert av dem spør før det utfører en handling</string>
@@ -4485,8 +4485,8 @@
     <string name="home_screen_theme_edit_title">Rediger tema</string>
     <string name="home_screen_themes_title">Tastaturtemaer</string>
     <string name="home_search_desc">Søkeinnstillinger</string>
-    <string name="home_setup_active_body">WM Keyboard er ditt aktive tastatur.</string>
-    <string name="home_setup_disabled_body">Aktiver WM Keyboard i systeminnstillingene. Velg det deretter som tastaturet ditt.</string>
+    <string name="home_setup_active_body">Syntax er ditt aktive tastatur.</string>
+    <string name="home_setup_disabled_body">Aktiver Syntax i systeminnstillingene. Velg det deretter som tastaturet ditt.</string>
     <string name="home_setup_enable_action">Slå på tastatur</string>
     <string name="home_setup_enabled_body">WM-tastatur er slått på. Trykk på knappen nedenfor for å bytte til det.</string>
     <string name="home_setup_switch_action">Bytt tastatur</string>
@@ -4498,7 +4498,7 @@
     <string name="home_shortcut_no_answer">Ingen ikon ble lagt til. Sjekk denne appens snarveitillatelse for startskjermen</string>
     <string name="home_shortcut_notes_label">Notater</string>
     <string name="home_shortcut_picker_pages">Innstillingssider</string>
-    <string name="home_shortcut_picker_title">WM Keyboard-verktøy</string>
+    <string name="home_shortcut_picker_title">Syntax-verktøy</string>
     <string name="home_shortcut_todo_label">Gjøremålsliste</string>
     <string name="home_shortcut_tool_screen_subtitle">Plasser %1$s på startskjermen. Den åpner seg i full skjerm, uten en tekstboks å skrive i først</string>
     <string name="home_shortcut_tool_subtitle">Plasser %1$s på startskjermen. Den åpner tastaturet med verktøyet på, over sin egen tekstboks</string>
@@ -4578,7 +4578,7 @@
     <string name="import_encrypted_body">Et passord beskytter denne sikkerhetskopien. Appen kan ikke vise deg hva som er inni før du åpner den. Etter at den er åpnet, spør appen deg igjen før den endrer noe.</string>
     <string name="import_encrypted_failed">Appen kunne ikke åpne sikkerhetskopien. Passordet er feil, eller filen er skadet. Ingenting på enheten din ble endret.</string>
     <string name="import_encrypted_label">Passordfrase</string>
-    <string name="import_encrypted_newer">Denne sikkerhetskopien ble laget av en nyere versjon av WM Keyboard, som forsegler den på en måte denne versjonen ikke kan åpne. Oppdater appen og importer den på nytt. Ingenting på enheten din har blitt endret.</string>
+    <string name="import_encrypted_newer">Denne sikkerhetskopien ble laget av en nyere versjon av Syntax, som forsegler den på en måte denne versjonen ikke kan åpne. Oppdater appen og importer den på nytt. Ingenting på enheten din har blitt endret.</string>
     <string name="import_encrypted_title">Åpne sikkerhetskopi?</string>
     <string name="import_espanso_body">Dette er en Espanso-fil. Appen legger til sine tekstsnutter i dine, i en mappe kalt %1$s, slik at du kan slå av alle samtidig.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4742,23 +4742,23 @@
     <string name="import_language_model_done">Kontekstmodell for %1$s importert</string>
     <string name="import_language_model_error">Tastaturet kan ikke lese denne modellen. Den kan være fra en nyere versjon av tastaturet eller skadet.</string>
     <string name="import_layout_body">Appen legger til tastaturoppsettet i dine oppsett. Oppsettet forblir avslått. For å bruke det, må du aktivere det under Språk.</string>
-    <string name="import_link_archive_body">Denne lenken er et arkiv med mer enn én fil som WM Keyboard kan importere.</string>
+    <string name="import_link_archive_body">Denne lenken er et arkiv med mer enn én fil som Syntax kan importere.</string>
     <string name="import_link_archive_title">Velg en fil fra arkivet</string>
     <string name="import_link_confirm_artifact">Denne lenken er et bygg-artefakt.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub lar ikke en app laste ned en artefakt uten en konto, så dette går gjennom %1$s, en tjeneste WM Keyboard ikke driver. For å bruke GitHub direkte, legg til et token på utvidelsesskjermen.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard vil bruke GitHub-tokenet ditt for å hente den.</string>
-    <string name="import_link_confirm_file">WM Keyboard vil laste ned %1$s fra %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard vil spørre %1$s hva denne lenken inneholder. Ingenting importeres før du bekrefter det.</string>
-    <string name="import_link_confirm_signal">Denne lenken er en Signal-klistremerkepakke. WM Keyboard vil hente pakken fra %1$s og vise den til deg. Ingenting legges til før du bekrefter det.</string>
-    <string name="import_link_confirm_telegram">Denne lenken er et Telegram-klistremerkesett. WM Keyboard vil hente settet fra %1$s med bot-tokenet ditt og vise det til deg. Ingenting legges til før du bekrefter det.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub lar ikke en app laste ned en artefakt uten en konto, så dette går gjennom %1$s, en tjeneste Syntax ikke driver. For å bruke GitHub direkte, legg til et token på utvidelsesskjermen.</string>
+    <string name="import_link_confirm_artifact_token">Syntax vil bruke GitHub-tokenet ditt for å hente den.</string>
+    <string name="import_link_confirm_file">Syntax vil laste ned %1$s fra %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax vil spørre %1$s hva denne lenken inneholder. Ingenting importeres før du bekrefter det.</string>
+    <string name="import_link_confirm_signal">Denne lenken er en Signal-klistremerkepakke. Syntax vil hente pakken fra %1$s og vise den til deg. Ingenting legges til før du bekrefter det.</string>
+    <string name="import_link_confirm_telegram">Denne lenken er et Telegram-klistremerkesett. Syntax vil hente settet fra %1$s med bot-tokenet ditt og vise det til deg. Ingenting legges til før du bekrefter det.</string>
     <string name="import_link_error_download">Nedlastingen ble ikke fullført.</string>
-    <string name="import_link_error_insecure">WM Keyboard importerer kun fra https-adresser.</string>
-    <string name="import_link_error_network">WM Keyboard kan ikke nå denne lenken.</string>
+    <string name="import_link_error_insecure">Syntax importerer kun fra https-adresser.</string>
+    <string name="import_link_error_network">Syntax kan ikke nå denne lenken.</string>
     <string name="import_link_error_not_a_link">Det er ingen nettadresse i det du delte.</string>
-    <string name="import_link_error_nothing">Denne lenken inneholder ingenting WM Keyboard kan importere.</string>
+    <string name="import_link_error_nothing">Denne lenken inneholder ingenting Syntax kan importere.</string>
     <string name="import_link_field_label">Lenke</string>
     <string name="import_link_label">Importer fra en lenke</string>
-    <string name="import_link_pick_other_body">Ingen av disse er et av WM Keyboards egne formater. Du kan fortsatt velge en, og WM Keyboard vil lese den for å se hva det er.</string>
+    <string name="import_link_pick_other_body">Ingen av disse er et av Syntaxs egne formater. Du kan fortsatt velge en, og Syntax vil lese den for å se hva det er.</string>
     <string name="import_link_pick_title">Velg en fil</string>
     <string name="import_link_progress_bytes">%1$s av %2$s</string>
     <string name="import_link_progress_title">Henter filen</string>
@@ -4768,7 +4768,7 @@
     <string name="import_link_row_subtitle">Lim inn adressen til et tema, et oppsett, en pakke eller et arkiv</string>
     <string name="import_link_row_title">Importer fra en lenke</string>
     <string name="import_link_title">Importer fra en lenke?</string>
-    <string name="import_link_token_body">Et token er valgfritt. WM Keyboard trenger bare ett for bygg-artifakter og for filer i et privat depot. Det sendes kun til GitHub, det legges aldri i en sikkerhetskopi, og du kan fjerne det her når som helst.</string>
+    <string name="import_link_token_body">Et token er valgfritt. Syntax trenger bare ett for bygg-artifakter og for filer i et privat depot. Det sendes kun til GitHub, det legges aldri i en sikkerhetskopi, og du kan fjerne det her når som helst.</string>
     <string name="import_link_token_label">Token</string>
     <string name="import_link_token_set">Sett</string>
     <string name="import_link_token_title">GitHub-token</string>
@@ -4793,10 +4793,10 @@
     <string name="import_multiling_title">Fra Multiling O Keyboard</string>
     <string name="import_name_label">Navn</string>
     <string name="import_name_title">Importer %1$s?</string>
-    <string name="import_not_a_backup">Den filen er ikke en WM Keyboard-sikkerhetskopi.</string>
-    <string name="import_not_a_plugin">Denne filen er ikke et WM Keyboard-tillegg.</string>
-    <string name="import_not_a_settings_backup">Den filen er ikke en sikkerhetskopi av WM Keyboard-innstillinger.</string>
-    <string name="import_not_a_sticker_pack">Den filen er ikke en WM Keyboard-klistremerkepakke.</string>
+    <string name="import_not_a_backup">Den filen er ikke en Syntax-sikkerhetskopi.</string>
+    <string name="import_not_a_plugin">Denne filen er ikke et Syntax-tillegg.</string>
+    <string name="import_not_a_settings_backup">Den filen er ikke en sikkerhetskopi av Syntax-innstillinger.</string>
+    <string name="import_not_a_sticker_pack">Den filen er ikke en Syntax-klistremerkepakke.</string>
     <string name="import_offline_app_language_body">%1$s inneholder appens tekst på et annet språk. Import installerer det, slik at appen kan vise det språket.</string>
     <string name="import_offline_app_language_title">Installer et grensesnittspråk?</string>
     <string name="import_offline_body">%1$s inneholder filer tastaturet vanligvis laster ned, som ordlister, ordpar eller emojinavn. Import installerer dem.</string>
@@ -4872,7 +4872,7 @@
     <string name="import_signal_downloading">Laster ned %1$d av %2$d</string>
     <string name="import_signal_error_bad_key">Nøkkelen i denne lenken åpner ikke pakken. Be om lenken på nytt.</string>
     <string name="import_signal_error_not_found">Signal har ingen pakke med denne lenken. Pakken ble fjernet, eller lenken er ikke fullstendig.</string>
-    <string name="import_signal_gallery_subtitle">Åpner fellesskapsgalleriet i nettleseren din. Trykk på \"Add to Signal\" på en pakke der, og velg deretter WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Åpner fellesskapsgalleriet i nettleseren din. Trykk på \"Add to Signal\" på en pakke der, og velg deretter Syntax.</string>
     <string name="import_signal_gallery_title">Finn pakker på signalstickers.org</string>
     <string name="import_signal_link_body">Lim inn lenken til pakken. En pakkelenke starter med signal.art/addstickers. Appen viser pakken før den legger den til.</string>
     <string name="import_signal_link_error">Dette er ikke lenken til en Signal-klistremerkepakke.</string>
@@ -5143,7 +5143,7 @@
     <string name="import_telegram_bot_section_title">Din bot</string>
     <string name="import_telegram_botfather_subtitle">Åpner @BotFather i Telegram eller i nettleseren din</string>
     <string name="import_telegram_botfather_title">Lag en bot med @BotFather</string>
-    <string name="import_telegram_caption">Telegram gir klistremerkesettene sine til andre apper kun via en bot. En bot er en gratis Telegram-konto for programmer, og du lager en på et minutt. WM Keyboard bruker boten din til å hente et sett. Den bruker ikke din egen Telegram-konto, og den gjør ingenting annet med boten. Animerte og videoklistremerker blir til animerte klistremerker som du kan sende i alle apper. Et sett du legger til blir en av dine egne pakker. Klistremerkene forblir arbeidet til personen som laget dem, så legg kun til sett du har lov til å bruke.</string>
+    <string name="import_telegram_caption">Telegram gir klistremerkesettene sine til andre apper kun via en bot. En bot er en gratis Telegram-konto for programmer, og du lager en på et minutt. Syntax bruker boten din til å hente et sett. Den bruker ikke din egen Telegram-konto, og den gjør ingenting annet med boten. Animerte og videoklistremerker blir til animerte klistremerker som du kan sende i alle apper. Et sett du legger til blir en av dine egne pakker. Klistremerkene forblir arbeidet til personen som laget dem, så legg kun til sett du har lov til å bruke.</string>
     <string name="import_telegram_chooser_label">Legg til klistremerker i WM-tastaturet</string>
     <string name="import_telegram_downloading">Laster ned %1$d av %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram godtar ikke bot-tokenet ditt. Kopier det på nytt fra @BotFather.</string>
@@ -5321,7 +5321,7 @@
     <string name="kdeconnect_devices_nearby">I nærheten</string>
     <string name="kdeconnect_devices_nearby_empty">Leter… Åpne KDE Connect på datamaskinen</string>
     <string name="kdeconnect_devices_off">Slå på KDE Connect for å se etter datamaskiner</string>
-    <string name="kdeconnect_devices_pair_code_info">En datamaskin med WMK Desktop viser en paringskode under Sikkerhetskopiering og gjenoppretting › Synkroniser enheter › Par en telefon. Pek denne telefonens kamera mot den og åpne lenken: WM Keyboard åpnes her og pares, uten at du trenger å sammenligne koder.</string>
+    <string name="kdeconnect_devices_pair_code_info">En datamaskin med WMK Desktop viser en paringskode under Sikkerhetskopiering og gjenoppretting › Synkroniser enheter › Par en telefon. Pek denne telefonens kamera mot den og åpne lenken: Syntax åpnes her og pares, uten at du trenger å sammenligne koder.</string>
     <string name="kdeconnect_devices_paired">Paret</string>
     <string name="kdeconnect_devices_screen_subtitle">Parede datamaskiner og de som er i nærheten</string>
     <string name="kdeconnect_devices_subtitle">%1$d paret</string>
@@ -5392,7 +5392,7 @@
     <string name="kdeconnect_pipeline_info">Av: det datamaskinen sender skrives nøyaktig. På: et latinsk tastatur på skrivebordet skriver bengali via Avro, og forslag og autokorrektur brukes.</string>
     <string name="kdeconnect_pipeline_subtitle">Kjør tastene gjennom dette tastaturoppsettet, som et maskinvaretastatur</string>
     <string name="kdeconnect_pipeline_title">Bruk tastaturspråket</string>
-    <string name="kdeconnect_receive_files_info">Filer som en parret datamaskin sender, lagres i Nedlastinger, i WM Keyboard-mappen, og legges til i utklippstavlehistorikken. Denne innstillingen er på som standard.</string>
+    <string name="kdeconnect_receive_files_info">Filer som en parret datamaskin sender, lagres i Nedlastinger, i Syntax-mappen, og legges til i utklippstavlehistorikken. Denne innstillingen er på som standard.</string>
     <string name="kdeconnect_receive_files_subtitle">Lagret i Nedlastinger, i WM-tastatur, og lagt til i utklippstavlehistorikken</string>
     <string name="kdeconnect_receive_files_title">Motta filer</string>
     <string name="kdeconnect_refresh">Oppdater</string>
@@ -5750,7 +5750,7 @@
     <string name="langemoji_emoji_added_import_none">Det er ingenting å legge til. Tastaturet har allerede alle emojier i denne filen.</string>
     <string name="langemoji_emoji_added_import_subtitle">Legg til hver emoji som tastaturet ikke har ennå, fra listen på unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Importer emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Hver Unicode-utgivelse legger til nye emoji-er. Inntil en oppdatering av WM Keyboard inkluderer dem, kan du legge dem til her. En tillagt emoji vises på slutten av fanen sin i emoji-panelet. Du kan søke etter den ved hjelp av navn og nøkkelord, legge den til i favoritter, og den vises under Nylige. Når en oppdatering inkluderer emojien, står det i raden her, og du kan slette den. Tillagte emoji-er lagres i sikkerhetskopiene dine og synkroniseres med innstillingene dine.</string>
+    <string name="langemoji_emoji_added_info">Hver Unicode-utgivelse legger til nye emoji-er. Inntil en oppdatering av Syntax inkluderer dem, kan du legge dem til her. En tillagt emoji vises på slutten av fanen sin i emoji-panelet. Du kan søke etter den ved hjelp av navn og nøkkelord, legge den til i favoritter, og den vises under Nylige. Når en oppdatering inkluderer emojien, står det i raden her, og du kan slette den. Tillagte emoji-er lagres i sikkerhetskopiene dine og synkroniseres med innstillingene dine.</string>
     <string name="langemoji_emoji_added_keywords_hint">Separer dem med komma. Søk finner emojien ved navn og ved disse ordene.</string>
     <string name="langemoji_emoji_added_keywords_label">Nøkkelord</string>
     <string name="langemoji_emoji_added_list_title">Dine tillagte emojier</string>
@@ -5862,7 +5862,7 @@
     <string name="langemoji_emoji_grid_size_info">Emoji-panelet får plass til så mange kolonner som bredden tillater, og hver celle er minst så bred. En mindre størrelse pakker flere emojier på én skjerm. En større størrelse sprer dem ut, og hver enkelt er lettere å treffe. Når emoji-størrelsen nedenfor trenger mer plass enn dette, vokser cellene for å passe.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Hvor bred hver celle i emoji-rutenettet er, som et minimum. En mindre størrelse gir plass til flere kolonner</string>
     <string name="langemoji_emoji_grid_size_title">Rutenettstørrelse</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Eldre enheter, og enkelte merker, har en emojiskrift som er eldre enn de nyeste emojiene. Disse emojiene vises da som en tom \"tofu\"-boks. Denne innstillingen skjuler alle emojier som enhetens emojiskrift ikke kan tegne. For å se dem alle, sett emojiskriften ovenfor til \"Google\" (Noto Color Emoji). Du kan også installere en komplett emojiskrift fra tillegg, som Twemoji eller OpenMoji. WM Keyboard har ingen egen emojiskrift. Den bruker skriften du velger her.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Eldre enheter, og enkelte merker, har en emojiskrift som er eldre enn de nyeste emojiene. Disse emojiene vises da som en tom \"tofu\"-boks. Denne innstillingen skjuler alle emojier som enhetens emojiskrift ikke kan tegne. For å se dem alle, sett emojiskriften ovenfor til \"Google\" (Noto Color Emoji). Du kan også installere en komplett emojiskrift fra tillegg, som Twemoji eller OpenMoji. Syntax har ingen egen emojiskrift. Den bruker skriften du velger her.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Skriften du valgte ovenfor dekker bare emojier den ble bygget med. Vanligvis har bare den nyeste utgivelsen de nyeste emojiene. Tastaturet skjuler ikke disse emojiene. Det tegner hver enkelt i enhetens emojiskrift, så du ser den fortsatt, men i en annen stil.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Hopp over emoji som vises som en tom boks i panelet, søket og forslagene</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Skjul emojier som enheten din ikke kan vise</string>
@@ -6055,7 +6055,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Legg til språk</string>
     <string name="langemoji_lang_app_name_first_info">Dette plasserer appnavnet foran språket i etiketten til velgeren. Android bestemmer hvordan etiketten og appnavnet skal styles, for eksempel hvilken som skal være fet eller grå. Denne innstillingen endrer bare etiketteksten, ikke stilen.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Etiketten leser \"WM Keyboard · &lt;språk&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Etiketten leser \"Syntax · &lt;språk&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Vis appnavn først</string>
     <string name="langemoji_lang_app_rule_add">Angi språket for en app</string>
     <string name="langemoji_lang_app_rule_info">Velg en app og språket den skal åpne på, eller Husk forrige. En regel har forrang over Husk språk per app for den appen. Du kan fortsatt endre språk mens du skriver der, og regelen gjelder igjen neste gang du kommer tilbake fra en annen app.</string>
@@ -6084,7 +6084,7 @@
     <string name="langemoji_lang_keymaps_title">Tastaturoppsett</string>
     <string name="langemoji_lang_metered_subtitle">Angitt i Databruk, sammen med de andre nedlastingene</string>
     <string name="langemoji_lang_metered_title">Nedlastinger via mobildata</string>
-    <string name="langemoji_lang_os_switcher_info">Tastaturet registrerer hvert oppsett du slår på som en Android-inndatametode-undertype. Systemets \"Velg inndatametode\"-ark viser dem deretter, og du kan bytte mellom dem der. Slå dette av for å beholde språkskifting kun inne i tastaturet, med 🌐-tasten, et sveip på mellomromstasten eller velgeren. Tastaturet gir da ingen undertyper til systemet, og arket viser det som \"WM Keyboard\" i stedet for som ett språknavn. Å registrere et språk og gjøre det mulig å bytte er to forskjellige ting. Android viser kun språkene som noe slår på. Inntil da velger Android dem selv fra enhetens språk, og den velger vanligvis ett. På Android 14 og nyere slår tastaturet dem alle på for deg. På eldre versjoner, velg dem manuelt i systeminnstillingene med raden nedenfor.</string>
+    <string name="langemoji_lang_os_switcher_info">Tastaturet registrerer hvert oppsett du slår på som en Android-inndatametode-undertype. Systemets \"Velg inndatametode\"-ark viser dem deretter, og du kan bytte mellom dem der. Slå dette av for å beholde språkskifting kun inne i tastaturet, med 🌐-tasten, et sveip på mellomromstasten eller velgeren. Tastaturet gir da ingen undertyper til systemet, og arket viser det som \"Syntax\" i stedet for som ett språknavn. Å registrere et språk og gjøre det mulig å bytte er to forskjellige ting. Android viser kun språkene som noe slår på. Inntil da velger Android dem selv fra enhetens språk, og den velger vanligvis ett. På Android 14 og nyere slår tastaturet dem alle på for deg. På eldre versjoner, velg dem manuelt i systeminnstillingene med raden nedenfor.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Legg til hvert språk i systemets inndatametodevelger</string>
     <string name="langemoji_lang_os_switcher_title">List opp språk i Android-velgeren</string>
     <string name="langemoji_lang_per_app_title">Språk per app</string>
@@ -6547,7 +6547,7 @@
     <string name="languages_phonetic_english_switch_title">Slå på forslagslinjen</string>
     <string name="languages_phonetic_english_title">Skriv engelske ord som engelsk</string>
     <string name="languages_phonetic_guide_action">Åpne veiledning</string>
-    <string name="languages_phonetic_guide_subtitle">Hver regel med eksempler, på WM Keyboard-nettstedet</string>
+    <string name="languages_phonetic_guide_subtitle">Hver regel med eksempler, på Syntax-nettstedet</string>
     <string name="languages_phonetic_guide_title">Fullstendig guide</string>
     <string name="languages_phonetic_siblings_info">Romanisert skriving er upresis, så når du trykker på mellomromstasten, kan tastaturet erstatte det du skrev med et ordbokord som høres likt ut. asi blir til আছি, ordet folk vanligvis mener. Dette skjer selv om automatisk korrigering er slått av, fordi det er en del av hvordan %1$s skrives. Slå det av for alltid å få nøyaktig det skriverevelne tilsier. Ordbokordene vises fortsatt i forslagsstripen, slik at du kan trykke på dem. Kjente stavemåter har sin egen innstilling ovenfor.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Skriv asi for å få আছি i stedet for আসি</string>
@@ -6761,7 +6761,7 @@
     <string name="languages_zawgyi_allowed_subtitle">En Zawgyi-knapp på burmesiske oppsett skriver tekst for Zawgyi-skrifttyper</string>
     <string name="languages_zawgyi_allowed_title">Tillat Zawgyi-utdata</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">En telefon satt opp for Zawgyi har en Zawgyi-skrifttype i stedet for sin Myanmar-skrifttype, og den skrifttypen viser Unicode-bokstaver i feil rekkefølge. Tastaturets taster og forslag er Unicode, så på en slik telefon kan de se ødelagte ut. Med dette på tegner tastaturet burmesisk i sin egen kopi av Noto Sans Myanmar, en Unicode-skrifttype, uansett hvilken skrifttype telefonen bruker. Skrifttypen lastes ned én gang fra WM Keyboards datalager (195 KB) første gang tastene trenger den. En Myanmar-skrifttype du valgte under Utseende kommer fortsatt først.</string>
+    <string name="languages_zawgyi_key_font_info">En telefon satt opp for Zawgyi har en Zawgyi-skrifttype i stedet for sin Myanmar-skrifttype, og den skrifttypen viser Unicode-bokstaver i feil rekkefølge. Tastaturets taster og forslag er Unicode, så på en slik telefon kan de se ødelagte ut. Med dette på tegner tastaturet burmesisk i sin egen kopi av Noto Sans Myanmar, en Unicode-skrifttype, uansett hvilken skrifttype telefonen bruker. Skrifttypen lastes ned én gang fra Syntaxs datalager (195 KB) første gang tastene trenger den. En Myanmar-skrifttype du valgte under Utseende kommer fortsatt først.</string>
     <string name="languages_zawgyi_key_font_subtitle">Tegn burmesiske taster i Noto Sans Myanmar, for en telefon hvis egen skrifttype er Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Unicode-tastskrifttype</string>
     <string name="launcherappicons_caption">Trykk på en app for å velge et annet ikon for den fra en installert pakke. Ikonene som selve pakken gir appen kommer først.</string>
@@ -7862,8 +7862,8 @@
     <string name="link_update_available_versioned">Versjon %1$s er på %2$s. Oppdater, og åpne deretter lenken på nytt.</string>
     <string name="link_update_check_failed">Sjekken etter en nyere versjon mislyktes.</string>
     <string name="link_update_checking">Ser etter en nyere versjon…</string>
-    <string name="link_update_lead_row">Denne lenken åpner en innstilling som WM Keyboard %1$s ikke har.</string>
-    <string name="link_update_lead_screen">Denne lenken åpner en skjerm som WM Keyboard %1$s ikke har.</string>
+    <string name="link_update_lead_row">Denne lenken åpner en innstilling som Syntax %1$s ikke har.</string>
+    <string name="link_update_lead_screen">Denne lenken åpner en skjerm som Syntax %1$s ikke har.</string>
     <string name="link_update_missing_body">Lenken sier at versjon %1$s har det, så en oppdatering hjelper ikke. Lenken kan inneholde en feil, eller innstillingen er flyttet eller fjernet.</string>
     <string name="link_update_no_updater">Denne kopien av appen kan ikke se etter oppdateringer. Se etter en nyere versjon der du hentet appen, eller i utgivelsene på GitHub.</string>
     <string name="link_update_no_updater_versioned">Denne kopien av appen kan ikke se etter oppdateringer. Hent versjon %1$s eller nyere der du fikk appen, eller fra utgivelser på GitHub.</string>
@@ -7914,7 +7914,7 @@
     <string name="location_lookup_address_info">Tastaturet sender punktet, med presisjonen du valgte, til adressetjeneren én gang for hver deling. Standardtjeneren er Nominatim fra OpenStreetMap. Av, ingenting om posisjonen din forlater telefonen før du sender teksten selv.</string>
     <string name="location_lookup_address_subtitle">Vis en gate og en by, ikke bare tall</string>
     <string name="location_lookup_address_title">Slå opp adressen</string>
-    <string name="location_map_link_card">En WM Keyboard-side med en knapp for hvert kart</string>
+    <string name="location_map_link_card">En Syntax-side med en knapp for hvert kart</string>
     <string name="location_map_link_geo">geo: lenke, åpner leserens egen kart-app</string>
     <string name="location_map_link_info">Karttjenesten som en delt stedslenke åpner. Standard er Google Maps.</string>
     <string name="location_map_link_subtitle">Kartet som en delt lenke åpner</string>
@@ -7969,15 +7969,15 @@
     <string name="lookup_screen_off">Slå på skjermlesing for å slå opp ord på skjermen</string>
     <string name="lookup_selection">Slå opp \"%1$s\"</string>
     <string name="lookup_settings_anki_auto">Automatisk</string>
-    <string name="lookup_settings_anki_auto_desc">Rett til kortstokken når AnkiDroid lar WM Keyboard legge til i den, ellers AnkiDroids redigeringsprogram, ferdig utfylt</string>
+    <string name="lookup_settings_anki_auto_desc">Rett til kortstokken når AnkiDroid lar Syntax legge til i den, ellers AnkiDroids redigeringsprogram, ferdig utfylt</string>
     <string name="lookup_settings_anki_direct">Rett til kortstokken</string>
-    <string name="lookup_settings_anki_direct_desc">Rett til kortstokken. Første gang ber WM Keyboard om tillatelse fra AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Rett til kortstokken. Første gang ber Syntax om tillatelse fra AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">AnkiDroid-redigering</string>
     <string name="lookup_settings_anki_editor_desc">AnkiDroids noteredigering åpnes, ferdig utfylt, og du lagrer notatet der. Trenger ingen tillatelse.</string>
     <string name="lookup_settings_anki_info">Hvordan et ord sendes til AnkiDroid som et flashkort. Rett til kortstokken legger til kortet uten ytterligere trinn, og ber om tillatelse fra AnkiDroid første gang. AnkiDroid-redigeringen åpner notatet utfylt, slik at du kan sjekke og lagre det. Automatisk bruker det første når AnkiDroid tillater det, og redigeringen ellers. Standard er Automatisk.</string>
     <string name="lookup_settings_anki_subtitle">Hvordan et ord sendes til AnkiDroid</string>
     <string name="lookup_settings_anki_title">Legg til i Anki</string>
-    <string name="lookup_settings_deck_hint">Opprettes ved første gangs bruk. En notattype kalt WM Keyboard Look-up opprettes også.</string>
+    <string name="lookup_settings_deck_hint">Opprettes ved første gangs bruk. En notattype kalt Syntax Look-up opprettes også.</string>
     <string name="lookup_settings_deck_title">AnkiDroid-kortstokk</string>
     <string name="lookup_settings_forvo_hint">Valgfritt. Skaff en nøkkel på api.forvo.com for å legge til Forvos stemmer. Den blir aldri lagret i en sikkerhetskopi.</string>
     <string name="lookup_settings_forvo_title">Forvo API-nøkkel</string>
@@ -8376,7 +8376,7 @@
     <string name="musicapps_off_body">Disse avkryssingene gjør ingenting før medieverktøyet er slått på og satt til å feste seg mens musikk spiller.</string>
     <string name="musicapps_other_group">Andre apper</string>
     <string name="musicapps_players_group">Spillere</string>
-    <string name="musicapps_reset_subtitle">Tilbakestiller WM Keyboard-tikkene for spillere ved en ny installasjon</string>
+    <string name="musicapps_reset_subtitle">Tilbakestiller Syntax-tikkene for spillere ved en ny installasjon</string>
     <string name="musicapps_reset_title">Tilbakestill til den opprinnelige listen</string>
     <string name="musicapps_search_empty">Ingen installert app samsvarer med det.</string>
     <string name="musicapps_search_hint">Søk i installerte apper</string>
@@ -8947,7 +8947,7 @@
         <item quantity="other">%1$d adresser, som en liste</item>
     </plurals>
     <string name="offline_import_avro_done">Desktop Avro sin ordbok, for Bangla-kandidatlisten</string>
-    <string name="offline_import_bergamot_browser_note">Disse koblingene går til WM Keyboards kopi av Mozillas filer på GitHub, som åpnes i en hvilken som helst nettleser.</string>
+    <string name="offline_import_bergamot_browser_note">Disse koblingene går til Syntaxs kopi av Mozillas filer på GitHub, som åpnes i en hvilken som helst nettleser.</string>
     <string name="offline_import_bergamot_subtitle">Tre eller fire filer for en retning hentet på en annen enhet, alt på en gang</string>
     <string name="offline_import_bergamot_waiting">Beholdt for %1$s. Den mangler fremdeles de andre filene sine, eller Firefox Translations-biblioteket</string>
     <string name="offline_import_busy">En nedlasting av det samme pågår. Prøv igjen når den er ferdig.</string>
@@ -9131,7 +9131,7 @@
     <string name="onboarding_persona_title">Gjør det til ditt eget</string>
     <string name="onboarding_recommended_badge">Anbefalt</string>
     <string name="onboarding_restore_action">Gjenopprett en sikkerhetskopi</string>
-    <string name="onboarding_restore_info">Bytter du fra en annen telefon eller et annet tastatur? En sikkerhetskopi fra WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys eller AnySoftKeyboard setter opp alt, og appen hopper over spørsmålene.</string>
+    <string name="onboarding_restore_info">Bytter du fra en annen telefon eller et annet tastatur? En sikkerhetskopi fra Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys eller AnySoftKeyboard setter opp alt, og appen hopper over spørsmålene.</string>
     <string name="onboarding_restored_info">Sikkerhetskopien din er gjenopprettet. Slå på tastaturet ovenfor, og trykk deretter på Fullfør.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Et raskt sveip flytter markøren. Trykk og hold, sveip deretter for å endre språk</string>
     <string name="onboarding_spacebar_cursor_language_title">Markør og språk</string>
@@ -9169,7 +9169,7 @@
     <string name="onboarding_welcome_offline_info">Skriving fungerer uten nett. Du trenger ikke å laste ned eller sette opp noe først. KI-verktøy, stemmemodeller og API-nøkler er valgfri, og du kan legge dem til senere.</string>
     <string name="onboarding_welcome_required">Trykk på Hopp over øverst for å gjøre dette senere.</string>
     <string name="onboarding_welcome_subtitle">To trinn, så er du klar til å skrive.</string>
-    <string name="onboarding_welcome_title">Velkommen til WM Keyboard</string>
+    <string name="onboarding_welcome_title">Velkommen til Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Komprimering av stemmeopplasting</string>
     <string name="panel_layout_editor_caption">Trykk på en celle for å endre den. Komponentceller inneholder de aktive delene av panelet. Rader med en komponent deler høyden som tasteradene etterlater.</string>
@@ -9253,7 +9253,7 @@
     <string name="phone_sync_background_info">Uten dette møtes telefonene bare mens tastaturet er åpent på begge, eller mens KDE Connect holder seg oppe i bakgrunnen på en av dem. Med dette henter denne telefonen opp KDE Connect-koblingen i ca. 45 sekunder hvert 15. minutt mens den er på Wi-Fi. Alt som venter på den andre telefonen, eller fra den, krysser over hvis den telefonen lytter da også, så slå den på på begge. Android avgjør når sjekken faktisk kjører og strekker avstanden mens telefonen er inaktiv, så det gjør et møte mer sannsynlig snarere enn sikkert. Det koster litt batteri. Av som standard.</string>
     <string name="phone_sync_background_subtitle">Omtrent 45 sekunder hvert 15. minutt på Wi-Fi, slik at telefonene kan møtes med tastaturet lukket</string>
     <string name="phone_sync_background_title">Se etter dem i bakgrunnen</string>
-    <string name="phone_sync_info">Huk av for en telefon eller et nettbrett du har parkoblet via KDE Connect, så sender de synkroniseringsfilene sine direkte over Wi-Fi, uten en server imellom. Endringer flettes med de samme reglene som alle andre steder. En endring venter på hver telefon til den andre er innen rekkevidde, og går deretter. Begge telefonene må lytte samtidig: med tastaturet åpent på begge, eller med Se etter dem i bakgrunnen på. Ingenting imellom holder filene mens en av dem er av eller borte, slik at den får alt neste gang de to møtes. Hvis du trenger at endringer når en telefon som aldri er på samme Wi-Fi, legger du til et sted begge kan nå, for eksempel en WebDAV-mappe, eller en datamaskin med WM Keyboard parkoblet med begge.</string>
+    <string name="phone_sync_info">Huk av for en telefon eller et nettbrett du har parkoblet via KDE Connect, så sender de synkroniseringsfilene sine direkte over Wi-Fi, uten en server imellom. Endringer flettes med de samme reglene som alle andre steder. En endring venter på hver telefon til den andre er innen rekkevidde, og går deretter. Begge telefonene må lytte samtidig: med tastaturet åpent på begge, eller med Se etter dem i bakgrunnen på. Ingenting imellom holder filene mens en av dem er av eller borte, slik at den får alt neste gang de to møtes. Hvis du trenger at endringer når en telefon som aldri er på samme Wi-Fi, legger du til et sted begge kan nå, for eksempel en WebDAV-mappe, eller en datamaskin med Syntax parkoblet med begge.</string>
     <string name="phone_sync_kde_off">KDE Connect er av. Slå på verktøyet for å synkronisere med en telefon</string>
     <string name="phone_sync_pair_title">Koble til en telefon</string>
     <string name="phone_sync_status_done">Ajour, sist synkronisert %1$s</string>
@@ -9262,7 +9262,7 @@
     <string name="phone_sync_status_reachable">Tilgjengelig nå, oppdatert</string>
     <string name="phone_sync_status_sent">Sendt %1$s, venter på bekreftelse</string>
     <string name="phone_sync_status_waiting">Endringer fra %1$s venter på den</string>
-    <string name="phone_sync_subtitle">Synkroniser direkte med en annen telefon som kjører WM Keyboard, uten noen server imellom</string>
+    <string name="phone_sync_subtitle">Synkroniser direkte med en annen telefon som kjører Syntax, uten noen server imellom</string>
     <string name="phone_sync_title">Telefoner via KDE Connect</string>
     <string name="phoneformats_add_action">Legg til et format</string>
     <string name="phoneformats_add_body">Skriv inn et telefonnummer du kopierer ofte. Tastaturet lager et format fra det. Du kan også skrive et format selv: X er et hvilket som helst siffer, og et siffer du skriver må samsvare.</string>
@@ -9744,7 +9744,7 @@
         <item quantity="one">Appen importerte %1$s med %2$d ikon.</item>
         <item quantity="other">Appen importerte %1$s med %2$d ikoner.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Denne filen er ikke en WM Keyboard-ikonpakke.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Denne filen er ikke en Syntax-ikonpakke.</string>
     <string name="plugins_icons_import_read_error">Appen kunne ikke lese den filen.</string>
     <string name="plugins_icons_import_repairs_intro">Appen endret dette under importen:</string>
     <string name="plugins_icons_import_subtitle">Åpner en .wmicons-fil som noen har delt</string>
@@ -9788,7 +9788,7 @@
     <string name="plugins_icons_pack_active_desc">Aktiv</string>
     <string name="plugins_icons_pack_author_suffix">, av %1$s</string>
     <string name="plugins_icons_pack_builtin_name">Innebygde ikoner</string>
-    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (omriss), settet som følger med WM Keyboard</string>
+    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (omriss), settet som følger med Syntax</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">Appen sletter sitt %1$d ikon fra enheten din.</item>
         <item quantity="other">Appen sletter sine %1$d ikoner fra enheten din.</item>
@@ -9851,7 +9851,7 @@
     <string name="plugins_log_title">Logg</string>
     <string name="plugins_module_title">Utvidelser</string>
     <string name="plugins_new_since_update">Den siste oppdateringen la til: %1$s. De er av til du slår dem på.</string>
-    <string name="plugins_not_a_plugin_error">Den filen er ikke et WM Keyboard-tillegg.</string>
+    <string name="plugins_not_a_plugin_error">Den filen er ikke et Syntax-tillegg.</string>
     <string name="plugins_parked_delete">Slett dataene som %1$s beholder</string>
     <string name="plugins_parked_delete_confirm_body">Dette kan ikke angres. Å installere utvidelsen på nytt vil starte den tom.</string>
     <string name="plugins_parked_delete_confirm_title">Slette dataene som %1$s lagret?</string>
@@ -10068,7 +10068,7 @@
     <string name="privacy_lock_use_pin">Bruk PIN-kode</string>
     <string name="privacy_native_downloads_confirm_action">Slå på</string>
     <string name="privacy_native_downloads_confirm_title">Laste ned filer som F-Droid ikke har sjekket?</string>
-    <string name="privacy_native_downloads_info">Denne F-Droid-versjonen utelater de native bibliotekene bak enkelte funksjoner, som offline stemmeskriving og grammatikksjekk. Med denne innstillingen på, laster tastaturet ned et bibliotek første gang funksjonen trenger det, fra WM Keyboard-datarepositoriet på GitHub. Ved å slå på dette, velger du å omgå F-Droids kontroller: F-Droid har ikke bygget eller gjennomgått disse filene. Før tastaturet bruker en fil, sammenligner det filen med en kontrollsum som er innebygd i denne appen. Du kan også importere filene selv fra Innstillinger › Om › Lagring.</string>
+    <string name="privacy_native_downloads_info">Denne F-Droid-versjonen utelater de native bibliotekene bak enkelte funksjoner, som offline stemmeskriving og grammatikksjekk. Med denne innstillingen på, laster tastaturet ned et bibliotek første gang funksjonen trenger det, fra Syntax-datarepositoriet på GitHub. Ved å slå på dette, velger du å omgå F-Droids kontroller: F-Droid har ikke bygget eller gjennomgått disse filene. Før tastaturet bruker en fil, sammenligner det filen med en kontrollsum som er innebygd i denne appen. Du kan også importere filene selv fra Innstillinger › Om › Lagring.</string>
     <string name="privacy_native_downloads_title">Last ned funksjonsbiblioteker</string>
     <string name="privacy_on_device_info">Skriving fungerer fullt ut på denne enheten. Ordlistene, prediksjon, autokorrektur, translitterasjon og emojisøk er en del av appen, og ingen av dem trenger en nettverkstilkobling. Appen samler ikke inn noe om deg og har ingen egen analyse. Håndskrift, tekstskanning og QR-skanning er bygget på Googles ML Kit, som rapporterer sin egen diagnostikk til Google mens du bruker dem. Kun et verktøy bruker nettverket, og kun i det øyeblikket du trykker på det: oversettelse, vær, nettsøk, bildesøk, GIF-er, klistremerker, ordbokoppslag og AI-verktøyene. Du kan slå av hvert av dem på Verktøy-skjermen.</string>
     <string name="privacy_other_apps_group_title">Andre apper</string>
@@ -10113,10 +10113,10 @@
     <string name="privacy_permissions_network_state_title">Nettverksstatus</string>
     <string name="privacy_permissions_notifications_subtitle">Mediekontroller på tastaturet, og engangskoder fra varslene dine</string>
     <string name="privacy_permissions_notifications_title">Tilgang til varsler</string>
-    <string name="privacy_permissions_one_entry_info">Tastaturet har fem tilgjengelighetstjenester: skjermleserbevegelser, AI-skjermlesing, delt skjerm, systemknapper og berøringsmus. Hver og en er separat slik at du bare kan gi den den kraften den trenger. Med dette på, lister Android opp én WM Keyboard-tjeneste i stedet, og å slå den på gir tastaturet alle fem kreftene på en gang. Hver del fungerer fortsatt bare når du bruker funksjonen dens.\n\n      Bytting skjuler de gamle oppføringene, så slå på den nye i Androids tilgjengelighetsinnstillinger etterpå. Med skrivsikre innstillinger gitt gjennom Shizuku eller root, gjør tastaturet det for deg.</string>
+    <string name="privacy_permissions_one_entry_info">Tastaturet har fem tilgjengelighetstjenester: skjermleserbevegelser, AI-skjermlesing, delt skjerm, systemknapper og berøringsmus. Hver og en er separat slik at du bare kan gi den den kraften den trenger. Med dette på, lister Android opp én Syntax-tjeneste i stedet, og å slå den på gir tastaturet alle fem kreftene på en gang. Hver del fungerer fortsatt bare når du bruker funksjonen dens.\n\n      Bytting skjuler de gamle oppføringene, så slå på den nye i Androids tilgjengelighetsinnstillinger etterpå. Med skrivsikre innstillinger gitt gjennom Shizuku eller root, gjør tastaturet det for deg.</string>
     <string name="privacy_permissions_one_entry_subtitle">List opp WM-tastatur én gang i Androids tilgjengelighetsinnstillinger, i stedet for én gang per funksjon</string>
     <string name="privacy_permissions_one_entry_title">Én tilgjengelighetsoppføring</string>
-    <string name="privacy_permissions_one_entry_turn_on">Slå på WM Keyboard-oppføringen i Androids tilgjengelighetsinnstillinger</string>
+    <string name="privacy_permissions_one_entry_turn_on">Slå på Syntax-oppføringen i Androids tilgjengelighetsinnstillinger</string>
     <string name="privacy_permissions_overlay_subtitle">Den flytende knappen som åpner tastaturet uten et tekstfelt</string>
     <string name="privacy_permissions_overlay_title">Vis over andre apper</string>
     <string name="privacy_permissions_runtime_group_title">Tillatelser</string>
@@ -10140,7 +10140,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptisk tilbakemelding når du trykker på en tast</string>
     <string name="privacy_permissions_vibrate_title">Vibrasjon</string>
     <string name="privacy_qualcomm_licence_accept">Godta og last ned</string>
-    <string name="privacy_qualcomm_licence_dialog_body">For å kjøre KI på NPU-en trenger tastaturet Qualcomms QNN-kjøretidsmiljø for telefonens brikke (ca. %1$s). Tastaturet laster det ned fra Qualcomms egen pakke på Maven Central, så Qualcomm leverer disse filene under sin AI Stack-lisens, ikke WM Keyboard. Lisensen sier at du må være 18 år eller eldre og at du godtar vilkårene.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">For å kjøre KI på NPU-en trenger tastaturet Qualcomms QNN-kjøretidsmiljø for telefonens brikke (ca. %1$s). Tastaturet laster det ned fra Qualcomms egen pakke på Maven Central, så Qualcomm leverer disse filene under sin AI Stack-lisens, ikke Syntax. Lisensen sier at du må være 18 år eller eldre og at du godtar vilkårene.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcomms lisens</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU-runtime</string>
     <string name="privacy_qualcomm_licence_view">Vis lisens</string>
@@ -10432,7 +10432,7 @@
     <string name="py_diag_unknown_ui_argument">ui.%2$s har ingen argument “%1$s”.</string>
     <string name="py_diag_unknown_value">“%1$s” er ikke en av: %2$s.</string>
     <string name="py_diag_unreachable">Denne koden kjører aldri: den kommer etter en return, raise, break eller continue.</string>
-    <string name="py_diag_unsupported">WM Keyboard-tillegg kan ikke bruke %1$s.</string>
+    <string name="py_diag_unsupported">Syntax-tillegg kan ikke bruke %1$s.</string>
     <string name="py_diag_unused_local">“%1$s” er tildelt, men leses aldri.</string>
     <string name="py_diag_unused_parameter">Parameteren «%1$s» blir aldri lest.</string>
     <string name="py_diag_use_instead">«%1$s» finnes ikke her. Bruk «%2$s».</string>
@@ -11566,7 +11566,7 @@
     <string name="send_share_sent">Sendt til %1$s</string>
     <string name="send_share_share">Del</string>
     <string name="send_share_sheet_info">Legger til Send med WM-tastatur i delingsarket til andre apper, ved siden av appene du deler til. Denne innstillingen er på som standard.</string>
-    <string name="send_share_sheet_subtitle">Send med WM Keyboard, ved siden av appene du deler til.</string>
+    <string name="send_share_sheet_subtitle">Send med Syntax, ved siden av appene du deler til.</string>
     <string name="send_share_sheet_title">Vis i andre appers delemenyer</string>
     <string name="send_share_title">Send med WM-tastatur</string>
     <string name="send_share_to">Til %1$s</string>
@@ -11795,7 +11795,7 @@
     <string name="shell_debug_log_level_info_label">Info</string>
     <string name="shell_debug_log_level_warn_label">Advarsel</string>
     <string name="shell_debug_log_line_copied_info">Appen kopierte den linjen.</string>
-    <string name="shell_debug_log_report_subject">WM Keyboard-diagnostikk</string>
+    <string name="shell_debug_log_report_subject">Syntax-diagnostikk</string>
     <string name="shell_debug_log_report_title">Rapport</string>
     <string name="shell_debug_log_share_subtitle">Send rapporten til en e-post, et feilsporingssystem eller en notatapp</string>
     <string name="shell_debug_log_share_title">Del diagnostikk</string>
@@ -12544,7 +12544,7 @@
     </plurals>
     <string name="supporters_hero_none">Vær den første til å bidra</string>
     <string name="supporters_hero_tagline">Gratis, uten reklame og uten betalingsnivå, takket være folk som disse.</string>
-    <string name="supporters_intro">WM Keyboard er gratis, uten annonser og uten betalingsnivå. Disse menneskene støttet det uansett. Bare navnet hver enkelt ga vises her. Listen på nettsiden viser også hva hver enkelt ga.</string>
+    <string name="supporters_intro">Syntax er gratis, uten annonser og uten betalingsnivå. Disse menneskene støttet det uansett. Bare navnet hver enkelt ga vises her. Listen på nettsiden viser også hva hver enkelt ga.</string>
     <string name="supporters_just_now">Akkurat nå</string>
     <string name="supporters_kind_member">Medlem</string>
     <string name="supporters_kind_tip">Tips</string>
@@ -12697,7 +12697,7 @@
     <string name="theme_assets_readme_on_screen">På skjerm: %1$d × %2$d px</string>
     <string name="theme_assets_readme_screen">Skjerm: %1$s, tetthet %2$.2f</string>
     <string name="theme_assets_readme_template">Tegn ved: %1$d × %2$d px</string>
-    <string name="theme_assets_readme_title">WM Keyboard-temamaler</string>
+    <string name="theme_assets_readme_title">Syntax-temamaler</string>
     <string name="theme_assets_save_board">Lagre brettbilde</string>
     <string name="theme_assets_save_failed">Kunne ikke lagre malene</string>
     <string name="theme_assets_save_pack">Lagre alle maler</string>
@@ -13160,9 +13160,9 @@
         <item quantity="other">Importerer temaer: %d lest så langt</item>
     </plurals>
     <string name="theme_import_clink_subtitle">En .clinktheme-fil</string>
-    <string name="theme_import_damaged_error">Det er et WM Keyboard-tema, men filen er skadet eller ufullstendig. Eksporter den på ny, og send deretter selve filen i stedet for teksten dens.</string>
+    <string name="theme_import_damaged_error">Det er et Syntax-tema, men filen er skadet eller ufullstendig. Eksporter den på ny, og send deretter selve filen i stedet for teksten dens.</string>
     <string name="theme_import_done_message">Appen importerte %1$s.</string>
-    <string name="theme_import_file_subtitle">Et WM Keyboard-tema, eller en ZIP-fil med flere</string>
+    <string name="theme_import_file_subtitle">Et Syntax-tema, eller en ZIP-fil med flere</string>
     <string name="theme_import_file_title">Temafil</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">En .flex-temafil</string>
@@ -13623,7 +13623,7 @@
     <string name="theme_skin_remove_action">Fjern tastaturgrafikk</string>
     <string name="theme_skin_section_body">Håndtegnede taster fra en fil: hver type tast tegnet som lag med vektorer, fargelagt med temaets egne farger. Filens utforming samsvarer med skindokumentene til Kyng-tastaturet. Tastemotivet erstatter tastefargene, materialet og kanten.</string>
     <string name="theme_skin_section_title">Tastkunst</string>
-    <string name="theme_skin_unreadable">Denne filen har ingen tastaturgrafikk som WM Keyboard kan lese.</string>
+    <string name="theme_skin_unreadable">Denne filen har ingen tastaturgrafikk som Syntax kan lese.</string>
     <string name="theme_sound_title">Tastelyd</string>
     <string name="theme_strip_sheet_title">Forslagslinje</string>
     <string name="theme_suggestion_bar_body">Fargen bak stolpene over og under tastene. Dette er forslagslinjen, verktøylinjen, emojilinjen, symbollinjen, ordboklinjen, den dekorative tekstlinjen og utvalgsmakroene. På Auto viser stolpene tastaturfargen, eller tastaturbildet eller gradienten. Ordene på linjen beholder fargen fra tastaturet. Hvis du gjør denne fargen veldig forskjellig fra tastaturet, må du også angi forslagstekst i gruppen Paneler og forslag.</string>
@@ -13795,10 +13795,10 @@
     <string name="tool_open_page_subtitle">Åpner sin egen skjerm i denne appen</string>
     <string name="tool_open_screen_subtitle">Fullskjerm, slik startskjermikonet åpner det</string>
     <string name="tool_open_title">Opne utanfor tastaturet</string>
-    <string name="tool_screen_not_current">Dette verktøyet kjører inne i WM Keyboard. Gjør WM Keyboard til tastaturet ditt for å åpne det her.</string>
+    <string name="tool_screen_not_current">Dette verktøyet kjører inne i Syntax. Gjør Syntax til tastaturet ditt for å åpne det her.</string>
     <string name="tool_screen_starting">Starter WM-tastatur…</string>
     <string name="tool_shortcut_field_hint">Teksten verktøytypene skriver, havner her</string>
-    <string name="tool_shortcut_not_current">Verktøyet åpnes i WM Keyboard, som ikke er tastaturet som brukes</string>
+    <string name="tool_shortcut_not_current">Verktøyet åpnes i Syntax, som ikke er tastaturet som brukes</string>
     <string name="tool_shortcut_switch_action">Bytt tastatur</string>
     <string name="toolai_ai_action_append_info">Resultatet legges til etter teksten din. Teksten din forblir som den er. Når denne er av, erstatter resultatet teksten din.</string>
     <string name="toolai_ai_action_append_subtitle">Erstatt legger til resultatet etter teksten din i stedet for å erstatte den</string>
@@ -13843,7 +13843,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Importer fra WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Henter inn WM Translates handlinger. Import på ny oppdaterer dem.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate har ingen handlinger å dele.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate svarte ikke. Oppdater det, eller slå på WM Keyboard-tilkoblingen.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate svarte ikke. Oppdater det, eller slå på Syntax-tilkoblingen.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Importerte %1$d handling fra WM Translate.</item>
         <item quantity="other">Importerte %1$d handlinger fra WM Translate.</item>
@@ -14102,7 +14102,7 @@
     <string name="toolai_ai_translate_to_hint">For eksempel engelsk, bengali, japansk</string>
     <string name="toolai_ai_translate_to_label">Målspråk for oversettelseshandlingen</string>
     <string name="toolai_api_key_yours_hint">Appen bruker din nøkkel</string>
-    <string name="toolai_assistant_info">Listes opp WM Keyboard blant Androids digitale assistentapper. Valgt der, åpner et langt trykk på Hjem- eller Av/På-knappen, eller et sveip opp fra et nedre hjørne, en kort meny over appen du er i: spør om skjermen, forklar den, oversett den, spør med stemmen, eller start en chat. Hver enkelt åpner AI-chatten med AI-verktøyets modeller og verktøy, og ingenting sendes før du sender det. Skjermens tekst blir bare med når Bruk tekst fra skjerm er på i Androids assistentinnstillinger. Mens WM Keyboard er assistenten, er den også telefonens talegjenkjenner, ved å bruke motorene på Stemmeskriving-skjermen. Å slå dette på endrer ikke assistenten: velg WM Keyboard under raden nedenfor.</string>
+    <string name="toolai_assistant_info">Listes opp Syntax blant Androids digitale assistentapper. Valgt der, åpner et langt trykk på Hjem- eller Av/På-knappen, eller et sveip opp fra et nedre hjørne, en kort meny over appen du er i: spør om skjermen, forklar den, oversett den, spør med stemmen, eller start en chat. Hver enkelt åpner AI-chatten med AI-verktøyets modeller og verktøy, og ingenting sendes før du sender det. Skjermens tekst blir bare med når Bruk tekst fra skjerm er på i Androids assistentinnstillinger. Mens Syntax er assistenten, er den også telefonens talegjenkjenner, ved å bruke motorene på Stemmeskriving-skjermen. Å slå dette på endrer ikke assistenten: velg Syntax under raden nedenfor.</string>
     <string name="toolai_assistant_pick_hint">Trykk på Digital assistent-app på denne siden og velg WM-tastatur</string>
     <string name="toolai_assistant_pick_subtitle">Åpner Androids innstillinger, hvor WM-tastatur kan velges</string>
     <string name="toolai_assistant_pick_title">Velg telefonens assistent</string>
@@ -14258,7 +14258,7 @@
     <string name="toolai_strip_suggest_chars_info">Hvor mange tegn før markøren som går til modellen med hver forespørsel. Mer tekst gir modellen mer å arbeide ut fra og gir bedre forslag. Mindre tekst er raskere, og mindre av det du skriver blir sendt.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Hvor mange tegn før markøren hver forespørsel sender</string>
     <string name="toolai_strip_suggest_chars_title">Tekst som skal sendes</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Sender også de siste meldingene på skjermen, slik at forslagene passer til samtalen og en tom meldingsboks får en start på et svar. Krever WM Keyboard AI-skjermlesingstjeneste.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Sender også de siste meldingene på skjermen, slik at forslagene passer til samtalen og en tom meldingsboks får en start på et svar. Krever Syntax AI-skjermlesingstjeneste.</string>
     <string name="toolai_strip_suggest_chat_title">Bruk chatten på skjermen</string>
     <string name="toolai_strip_suggest_composing_delay_title">Vent før du spør midt i et ord</string>
     <string name="toolai_strip_suggest_composing_info">Tastaturet spør også modellen mens du er midt i et ord, og for konvertering av en kinesisk eller japansk avlesning. Dette sender mange flere forespørsler, noe som koster mer hos en betalt leverandør. En modell som tenker seg om før den svarer, er for treig til dette og hoppes over.</string>
@@ -14541,7 +14541,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Behold hele 4:3-bildet i stedet for delen i søkeren</string>
     <string name="tooldetail_camera_fullframe_title">Send hele bildet</string>
     <string name="tooldetail_camera_gallery_info">Denne innstillingen er av som standard, fordi bilder du tar her vanligvis er engangssendinger og ikke bilder du skal beholde. På: tastaturet kopierer hvert bilde til galleriet og sender det også.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Behold også bilder i Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Behold også bilder i Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Lagre i galleriet</string>
     <string name="tooldetail_camera_haptics_title">Haptisk tilbakemelding</string>
     <string name="tooldetail_camera_info">Tastaturet beskjærer bilder til det søkeren viser, lagrer dem i appens private lagringsområde og sender dem inn i chatten. Ingenting havner i galleriet ditt, og kameraet kjører kun mens verktøyet er åpent. Slå på «Send hele bildet» hvis du vil ha det fulle 4:3-bildet og ikke bare delen i søkeren.</string>
@@ -14723,7 +14723,7 @@
     <string name="tooldetail_doc_scan_builtin_info">Dette åpner tastaturets egen dokumentskanner. Den finner siden i kamerabildet eller et bilde, lar deg flytte hjørnene, flater den ut, og kan rense den opp til hvitt papir i farger, gråtoner eller svart-hvitt. Skannede sider kommer tilbake som bilder. Tastaturet legger dem inn i chatten som et kamerabilde når det åpnes igjen. Alt kjører på enheten din, uten Google Play-tjenester.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Skann med tastaturets egen skanner i stedet for Googles</string>
     <string name="tooldetail_doc_scan_builtin_title">Bruk den innebygde skanneren</string>
-    <string name="tooldetail_doc_scan_gallery_info">Lagrer også hver skannede side i Bilder/WM Keyboard, slik at du beholder en kopi etter at den er sendt. Denne innstillingen er slått av som standard.</string>
+    <string name="tooldetail_doc_scan_gallery_info">Lagrer også hver skannede side i Bilder/Syntax, slik at du beholder en kopi etter at den er sendt. Denne innstillingen er slått av som standard.</string>
     <string name="tooldetail_doc_scan_gallery_subtitle">Behold også skannede sider i Bilder/WM-tastatur</string>
     <string name="tooldetail_doc_scan_gallery_title">Lagre i galleriet</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Den innebygde skanneren åpner seg der tastene er, i likhet med tekstskanneren, og appen forblir synlig over den. Med denne av åpner skanneren seg i fullskjerm. Denne innstillingen er på som standard.</string>
@@ -14811,7 +14811,7 @@
     <string name="tooldetail_grammar_giella_installed">Versjon %1$s, %2$s. Kontrollerer først når tastaturet er på dette språket.</string>
     <string name="tooldetail_grammar_giella_module_info">GiellaLT-grammatikkontroll er en ekstra del av tastaturet. Den hentes med den første grammatikkontrollen du laster ned.</string>
     <string name="tooldetail_grammar_giella_size">%1$s nedlasting, %2$s</string>
-    <string name="tooldetail_grammar_info">Grammatikkontroll kjøres på enheten din med Harper-motoren, den samme som ligger bak harper-ls. Den fungerer frakoblet og laster ikke opp noe av det du skriver. Åpne verktøyet mens du skriver for å se problemene med ett-trykks rettelser. Dialektbrikken på panelet endrer også dialekten.\n\n      Harper kan også fungere som Androids system-stavekontroll. Understrekningene og rettingsmenyene i andre apper kommer da også fra den. Knappen ovenfor åpner systemets skjerm for stavekontroll. Velg WM Keyboard der. Den følger dialekten du velger ovenfor. Hvis enheten din skjuler den skjermen, åpner knappen innstillinger for inndatametode i stedet.</string>
+    <string name="tooldetail_grammar_info">Grammatikkontroll kjøres på enheten din med Harper-motoren, den samme som ligger bak harper-ls. Den fungerer frakoblet og laster ikke opp noe av det du skriver. Åpne verktøyet mens du skriver for å se problemene med ett-trykks rettelser. Dialektbrikken på panelet endrer også dialekten.\n\n      Harper kan også fungere som Androids system-stavekontroll. Understrekningene og rettingsmenyene i andre apper kommer da også fra den. Knappen ovenfor åpner systemets skjerm for stavekontroll. Velg Syntax der. Den følger dialekten du velger ovenfor. Hvis enheten din skjuler den skjermen, åpner knappen innstillinger for inndatametode i stedet.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Skrivefeil understrekes, og et trykk på en viser ingen popup med rettelser. Bruk denne hvis du bare vil se feilene og rette dem selv. Denne innstillingen er av som standard.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Marker stavefeil, men ikke tilby rettelser</string>
     <string name="tooldetail_grammar_no_suggestions_title">Bare understreking, ingen rettings-popup</string>
@@ -15121,7 +15121,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Hvilke apper som teller som musikk. %1$d valgt</string>
     <string name="tooldetail_mediactl_apps_title">Musikkspillere</string>
     <string name="tooldetail_mediactl_group">Mediekontroll</string>
-    <string name="tooldetail_mediactl_info">Android lar kun en app lese andre appers avspilling via en varslingslytter. Lytteren WM Keyboard registrerer leser ingen varsler i det hele tatt. Den eksisterer slik at medieverktøyet kan finne økten det styrer.</string>
+    <string name="tooldetail_mediactl_info">Android lar kun en app lese andre appers avspilling via en varslingslytter. Lytteren Syntax registrerer leser ingen varsler i det hele tatt. Den eksisterer slik at medieverktøyet kan finne økten det styrer.</string>
     <string name="tooldetail_mediactl_pin_info">Nålen er midlertidig. Den plasseres på slutten av verktøylinjen, flytter aldri verktøy du har festet selv, og forsvinner når spilleren gjør det. Hvis du allerede har festet medie-verktøyet, endres ingenting.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Plasser medieverktøyet på verktøylinjen alene mens en musikkapp spiller</string>
     <string name="tooldetail_mediactl_pin_title">Fest mens musikk spiller</string>
@@ -15441,8 +15441,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Reparerer ca. 7 % av en skadet kode. Inneholder mest tekst</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Reparerer ca. 15 %. Bra for en kode på en skjerm</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Reparerer ca. 25 %. Bra for en kode du skriver ut</string>
-    <string name="tooldetail_qr_gen_gallery_info">Lagrer også hver kode du lager i Pictures/WM Keyboard. Denne innstillingen er slått av som standard.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Behold også genererte koder i Bilder/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Lagrer også hver kode du lager i Pictures/Syntax. Denne innstillingen er slått av som standard.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Behold også genererte koder i Bilder/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Lagre i galleriet</string>
     <string name="tooldetail_qr_gen_send_image_desc">Alltid et vanlig bilde, som alle apper godtar</string>
     <string name="tooldetail_qr_gen_send_info">Noen chat-apper tegner et vanlig innkommende bilde uten boble. Det kan se ut som et klistremerke, selv om det ble sendt som et bilde. Klistremerkemodus tilbyr WhatsApp-klistremerketypen i stedet, der appen støtter det.</string>
@@ -15520,10 +15520,10 @@
     <string name="tooldetail_remote_pair_code_field">Kode på TV-en</string>
     <string name="tooldetail_remote_pair_connecting">Kobler til…</string>
     <string name="tooldetail_remote_pair_done">Parret. Fjernkontrollen er i tastaturets fjernkontrollpanel.</string>
-    <string name="tooldetail_remote_pair_lg">Se på TV-en: den spør om du vil godta WM Keyboard. Velg Godta med TV-ens egen fjernkontroll.</string>
+    <string name="tooldetail_remote_pair_lg">Se på TV-en: den spør om du vil godta Syntax. Velg Godta med TV-ens egen fjernkontroll.</string>
     <string name="tooldetail_remote_pair_refused">TV-en sa nei. Prøv igjen og godta på TV-en.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Roku-enheten avviser fjernkontroller. På Roku åpner du Innstillinger, System, Avanserte systeminnstillinger, Kontroll med mobilapper, og tillater nettverkstilgang.</string>
-    <string name="tooldetail_remote_pair_samsung">Se på TV-en: den spør om du vil tillate WM Keyboard. Velg Tillat med TV-ens egen fjernkontroll.</string>
+    <string name="tooldetail_remote_pair_samsung">Se på TV-en: den spør om du vil tillate Syntax. Velg Tillat med TV-ens egen fjernkontroll.</string>
     <string name="tooldetail_remote_pair_timed_out">Ingen svarte på TV-en i tide. Prøv igjen og godta forespørselen.</string>
     <string name="tooldetail_remote_pair_title">Paret %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Ingen svarte på den adressen. Sjekk at TV-en er påslått og koblet til det samme Wi-Fi-nettverket som denne telefonen.</string>
@@ -15665,8 +15665,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Listen kunne ikke hentes. Skriv inn serverens adresse under Oppsett i stedet.</string>
     <string name="tooldetail_speed_run_group">Kjøringen</string>
     <string name="tooldetail_speed_run_info">En kjøring pinger serveren ti ganger, laster deretter ned i tiden satt her, og laster så opp i samme tidsrom. Overskriftstallene utelater den første femtedelen av hver overføring, der tilkoblingene fremdeles åpnes.</string>
-    <string name="tooldetail_speed_save_gallery_info">En kopi av hvert kort du sender, lagres i Pictures/WM Keyboard. Lagre-knappen på panelet lagrer et kort uavhengig av om dette er på eller av. Denne innstillingen er av som standard.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">En kopi av hvert kort du sender havner i Bilder/WM Keyboard. Panelets lagre-knapp lagrer ett uavhengig av om dette er på eller av.</string>
+    <string name="tooldetail_speed_save_gallery_info">En kopi av hvert kort du sender, lagres i Pictures/Syntax. Lagre-knappen på panelet lagrer et kort uavhengig av om dette er på eller av. Denne innstillingen er av som standard.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">En kopi av hvert kort du sender havner i Bilder/Syntax. Panelets lagre-knapp lagrer ett uavhengig av om dette er på eller av.</string>
     <string name="tooldetail_speed_save_gallery_title">Lagre sendte kort i galleriet</string>
     <string name="tooldetail_speed_send_mode_image">Bilde</string>
     <string name="tooldetail_speed_send_mode_info">Hvordan et klistremerke i klistremerkestørrelse sendes. Et klistremerke vises stort med gjennomsiktig bakgrunn i apper som godtar klistremerker. Et bilde fungerer i alle apper. Kort i de andre størrelsene sendes alltid som bilder.</string>
@@ -15819,7 +15819,7 @@
     <string name="tooldetail_todo_sync_done">Synkronisert. %1$d inn, %2$d ut, %3$d fjernet.</string>
     <string name="tooldetail_todo_sync_failed">Synkroniseringen feilet: %1$s</string>
     <string name="tooldetail_todo_sync_group">Synkronisering av oppgaveapp</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard leser og skriver listen gjennom oppgaveappen på denne telefonen. Den kobler seg aldri til serveren din selv; DAVx5 gjør det, etter sin egen tidsplan. Oppgaver du legger til her vises i oppgaveappen, og oppgaver du legger til der vises her. Avkrysninger, redigeringer og slettinger går begge veier. Trinn forblir trinn. Gjøremålslisten har ingen påminnelser, så en påminnelse satt i oppgaveappen forblir der. jtx Board støttes ikke. Leverandøren svarer kun på synkroniseringsadaptere, og en endring skrevet på den måten når aldri serveren.</string>
+    <string name="tooldetail_todo_sync_info">Syntax leser og skriver listen gjennom oppgaveappen på denne telefonen. Den kobler seg aldri til serveren din selv; DAVx5 gjør det, etter sin egen tidsplan. Oppgaver du legger til her vises i oppgaveappen, og oppgaver du legger til der vises her. Avkrysninger, redigeringer og slettinger går begge veier. Trinn forblir trinn. Gjøremålslisten har ingen påminnelser, så en påminnelse satt i oppgaveappen forblir der. jtx Board støttes ikke. Leverandøren svarer kun på synkroniseringsadaptere, og en endring skrevet på den måten når aldri serveren.</string>
     <string name="tooldetail_todo_sync_last">Sist synkronisert %1$s</string>
     <string name="tooldetail_todo_sync_never">Ikke synkronisert ennå</string>
     <string name="tooldetail_todo_sync_no_list">Oppgavelisten er borte. Velg en annen.</string>
@@ -17739,8 +17739,8 @@
     <string name="update_action_later">Ikke nå</string>
     <string name="update_action_notes">Hva er nytt</string>
     <string name="update_action_update">Oppdater nå</string>
-    <string name="update_card_available_body">En nyere versjon av WM Keyboard er tilgjengelig på %1$s. Du velger selv når du vil laste den ned og installere den.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s er på %2$s. Du velger når du vil laste den ned og når du vil installere den.</string>
+    <string name="update_card_available_body">En nyere versjon av Syntax er tilgjengelig på %1$s. Du velger selv når du vil laste den ned og installere den.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s er på %2$s. Du velger når du vil laste den ned og når du vil installere den.</string>
     <string name="update_card_available_title">Oppdatering tilgjengelig</string>
     <string name="update_card_downloading_title">Laster ned oppdateringen</string>
     <string name="update_card_installing_body">Appen starter på nytt om et øyeblikk.</string>
@@ -17837,7 +17837,7 @@
     <string name="video_gif_used_whole">Hele videoen vil bli brukt.</string>
     <string name="video_gif_working">Hvis du skjuler dette, blir GIF-en likevel laget. For å se hvordan det går eller avbryte, kan du åpne skjermen for offline GIF-pakker.</string>
     <string name="video_gif_working_more">Neste video kommer etter denne.</string>
-    <string name="video_gif_working_shared">Dette vinduet forblir åpent til GIF-en er ferdig, fordi WM Keyboard kanskje bare bruker den delte videoen mens den er åpen. Du kan bytte til en annen app. Hvis Android lukker dette vinduet først, legges ingenting til.</string>
+    <string name="video_gif_working_shared">Dette vinduet forblir åpent til GIF-en er ferdig, fordi Syntax kanskje bare bruker den delte videoen mens den er åpen. Du kan bytte til en annen app. Hvis Android lukker dette vinduet først, legges ingenting til.</string>
     <string name="vocab_add_antonyms_label">Antonymer, kommaseparert</string>
     <string name="vocab_add_definition_label">Definisjon</string>
     <string name="vocab_add_example_label">Eksempelsetning</string>
@@ -17944,7 +17944,7 @@
     <string name="vocab_pack_translations_collapse_desc">Skjul oversettelsesspråkene</string>
     <string name="vocab_pack_translations_expand_desc">Vis oversettelsesspråkene</string>
     <string name="vocab_pack_translations_summary">Oversettelser · %1$d av %2$d språk</string>
-    <string name="vocab_packs_available_info">Ordliste fra WM Keyboard-datarepositoriet, med definisjoner, uttale og eksempler fra Wiktionary og WordNet.</string>
+    <string name="vocab_packs_available_info">Ordliste fra Syntax-datarepositoriet, med definisjoner, uttale og eksempler fra Wiktionary og WordNet.</string>
     <string name="vocab_packs_available_title">Tilgjengelig for nedlasting</string>
     <string name="vocab_packs_import_subtitle">En .wmvocab.json-fil, slik appen eksporterer en liste</string>
     <string name="vocab_packs_import_title">Importer en pakkefil</string>
@@ -18151,7 +18151,7 @@
     <string name="voice_input_error_no_engine">Ingen talemotor er klar for dette språket. Last ned en modell eller sett opp en server under Stemmeskriving.</string>
     <string name="voice_input_error_no_speech">Hørte ingenting</string>
     <string name="voice_input_error_other">Klarte ikke å tyde ordene</string>
-    <string name="voice_input_error_permission">WM Keyboard trenger mikrofontillatelse</string>
+    <string name="voice_input_error_permission">Syntax trenger mikrofontillatelse</string>
     <string name="voice_input_label">WM-tastatur stemmeinndata</string>
     <string name="voice_input_listening">Lytter…</string>
     <string name="voice_input_mic">Mikrofon. Trykk for å fullføre</string>
@@ -18329,9 +18329,9 @@
     <string name="voice_suppress_symbols_subtitle">Utelat symboler som gjenkjenneren skriver, som @ $ og %</string>
     <string name="voice_suppress_symbols_title">Undertrykk symboler</string>
     <string name="voice_system_info">Gjenkjenning bruker enhetens talegjenkjenner. På Android 12 og nyere kjører den på enheten din når språkmodellen er installert. Hvis den ikke er det, sendes lyden til gjenkjenningstjenesten mens du snakker. Trykk og hold mikrofonen for å snakke som på en walkie-talkie. Den stopper når du slipper.</string>
-    <string name="voice_system_input_info">Viser WM Keyboard blant Androids taleinndata-apper, slik at mikrofonen i nettleserens søkefelt, en notatapp eller en startskjerm kan bruke motorene som er satt opp på denne skjermen uten at tastaturet er åpent. Hvert språk bruker sin egen motor, slik det gjør her. Å slå på dette endrer ikke telefonens taleinndata: velg WM Keyboard under raden nedenfor. Med telefonens gjenkjenner som motor, går forespørslene dit. Slå dette av og WM Keyboard fjernes fra listen.</string>
+    <string name="voice_system_input_info">Viser Syntax blant Androids taleinndata-apper, slik at mikrofonen i nettleserens søkefelt, en notatapp eller en startskjerm kan bruke motorene som er satt opp på denne skjermen uten at tastaturet er åpent. Hvert språk bruker sin egen motor, slik det gjør her. Å slå på dette endrer ikke telefonens taleinndata: velg Syntax under raden nedenfor. Med telefonens gjenkjenner som motor, går forespørslene dit. Slå dette av og Syntax fjernes fra listen.</string>
     <string name="voice_system_input_pick_hint">Trykk på Taleinndata på denne siden og velg WM-tastatur</string>
-    <string name="voice_system_input_pick_subtitle">Åpner Androids innstillinger, der WM Keyboard kan velges</string>
+    <string name="voice_system_input_pick_subtitle">Åpner Androids innstillinger, der Syntax kan velges</string>
     <string name="voice_system_input_pick_title">Velg telefonens stemmeinput</string>
     <string name="voice_system_input_subtitle">Tilby tastaturets talemotorer som telefonens taleinndata</string>
     <string name="voice_system_input_title">Stemmeinndata for andre apper</string>

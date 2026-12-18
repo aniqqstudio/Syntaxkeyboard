@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Loeb seadmes QR-koode ja vöötkoode ilma Google\'i teenusteta (natiivne teek)</string>
     <string name="about_community_body">Telegrami grupp on kiireim koht küsimuste esitamiseks, teiste tehtud tööde nägemiseks ja väljalasetest esimesena teada saamiseks. Veateated tuleks endiselt saata GitHubi, kus saab nende parandamist jälgida. Puudutage ja hoidke kontot, et selle link kopeerida.</string>
     <string name="about_community_title">Kogukond</string>
-    <string name="about_data_packs_body">Rakendus laadib andmepaketid WM Keyboardi andmehoidlast alla, kui neid vajate. Iga pakett säilitab oma allika litsentsi, olenemata sellest, kas installite selle või mitte.</string>
+    <string name="about_data_packs_body">Rakendus laadib andmepaketid Syntaxi andmehoidlast alla, kui neid vajate. Iga pakett säilitab oma allika litsentsi, olenemata sellest, kas installite selle või mitte.</string>
     <string name="about_data_title">Andmed ja diagnostika</string>
     <string name="about_debug_info_subtitle">Mida eespool olev väli klaviatuurilt küsis vigadest teatamiseks kleepimiseks</string>
     <string name="about_debug_info_title">Silumisteave</string>
@@ -157,9 +157,9 @@
     <string name="about_feedback_title">Tagasiside</string>
     <string name="about_follow_subtitle">Nõuanded, uued funktsioonid ja lühivideod</string>
     <string name="about_follow_title">Jälgi WM klaviatuuri</string>
-    <string name="about_free_software_body">WM Keyboard on vaba tarkvara. Võite seda kasutada, muuta ja teistele jagada. Peate säilitama autoriõiguse teatise ja litsentsi teksti.</string>
+    <string name="about_free_software_body">Syntax on vaba tarkvara. Võite seda kasutada, muuta ja teistele jagada. Peate säilitama autoriõiguse teatise ja litsentsi teksti.</string>
     <string name="about_launcher_name_info">See muudab ainult ikooni all olevat nime rakenduste menüüs ja avaekraanil. Kõikjal mujal, näiteks Androidi rakenduste seadetes, klaviatuuride loendis ja rakenduste poodides, säilitab rakendus oma täisnime. Kui avasite rakenduse selle ikooni kaudu, avaneb see kuva nime muutmisel uuesti. Käivitusprogrammil võib uue nime kuvamiseks kuluda mõni sekund. Kui ikoon avaekraanilt kaob, lisage see rakenduste menüüst uuesti.</string>
-    <string name="about_launcher_name_subtitle">Kuva rakenduse ikooni all \"WMK\", mitte \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Kuva rakenduse ikooni all \"WMK\", mitte \"Syntax\"</string>
     <string name="about_launcher_name_title">Rakenduse lühinimi</string>
     <string name="about_launcher_shown_info">Lülitage see välja, et ikoon eemaldada. Klaviatuur töötab edasi ja need seaded on endiselt ühe puudutuse kaugusel: klaviatuuri seadete klahv, klaviatuuri kirje Androidi klaviatuuriseadetes või seadete link. Ikooni pikalt vajutamise otseteed kaovad koos sellega. Android 10 ja uuemates versioonides võib Android ikooni tagasi panna, mis avab rakenduse teabe lehe, kuna ta teeb seda iga installitud rakendusega, millel pole oma ikooni. Ainult telefoniga kaasas olnud rakendused pääsevad sellest. Selle peatamiseks kõigi rakenduste puhul käivitage arvutist adb shell settings put global show_hidden_icon_apps_enabled 0.</string>
     <string name="about_launcher_shown_subtitle">Rakenduse ikoon teie rakenduste sahtlis ja avakuval</string>
@@ -264,7 +264,7 @@
     <string name="about_share_fdroid_link">Jaga F-Droidi linki</string>
     <string name="about_share_github_link">Jaga GitHubi linki</string>
     <string name="about_share_play_link">Jaga Play poe linki</string>
-    <string name="about_social_cd">WM Keyboard platvormil %1$s, %2$s</string>
+    <string name="about_social_cd">Syntax platvormil %1$s, %2$s</string>
     <string name="about_source_title">Lähtekood</string>
     <string name="about_storage_subtitle">Vaata, mida rakendus sinu seadmes hoiab, ja kustuta see</string>
     <string name="about_storage_title">Salvestusruum</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Keel</item>
         <item quantity="other">Keeled</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">See lisandmoodul vajab WM Keyboardi uuemat versiooni.</string>
+    <string name="addon_detail_needs_newer_app">See lisandmoodul vajab Syntaxi uuemat versiooni.</string>
     <string name="addon_detail_not_found">Rakendus ei leia seda lisandmoodulit. Hoidla on võib-olla muutunud.</string>
     <string name="addon_detail_offline_body">See ekraan näitab andmeid, mille rakendus installimise ajal salvestas. Rakendus ei saa praegu hoidlat lugeda, seega ei saa see värskendusi kontrollida.</string>
     <string name="addon_detail_plugins_off_body">Pluginad on välja lülitatud. Lülita sisse \"Luba pluginad\" jaotises Tööriistad › Pluginad. Seejärel installi see lisandmoodul.\n      Tööriistaribal olev pluginate tööriist on erinev seade. See kontrollib ainult seda, kus paneel avaneb.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Vankumine</string>
     <string name="animations_zoom_label">Suumi</string>
     <string name="animations_zoom_pop_label">Suumi ja hüppa</string>
-    <string name="app_name">WM-klaviatuur</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Vali tööriist ja kinnita, kuhu kanderakett selle paigutab</string>
     <string name="app_shortcuts_home_add_title">Lisa tööriist avakuvale</string>
     <string name="app_shortcuts_home_group">Avakuva</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Otsetee %1$s · puudutage Androidis redigeerimiseks</string>
     <string name="backup_android_shortcuts_off">Klaviatuur ei paku neid, kui Androidi sõnastiku otseteede laiendamine on välja lülitatud</string>
     <string name="backup_android_shortcuts_title">Androidi isiklikus sõnastikus</string>
-    <string name="backup_android_unavailable_body">Android jagab oma isiklikku sõnastikku ainult kasutatava klaviatuuriga. Määra WM Keyboard oma praeguseks klaviatuuriks ja proovi uuesti.</string>
+    <string name="backup_android_unavailable_body">Android jagab oma isiklikku sõnastikku ainult kasutatava klaviatuuriga. Määra Syntax oma praeguseks klaviatuuriks ja proovi uuesti.</string>
     <string name="backup_android_unavailable_title">Androidi sõnastik pole saadaval</string>
     <string name="backup_auto_charging_info">Seda on rakendus alati teinud. Lülita see välja, kui laed oma seadet harva piisavalt kaua, sest varukoopia, mis kunagi laadijat ei leia, ei käivitu kunagi ja miski ei anna sulle teada, et see ebaõnnestus. Töö ise on mõnesekundiline kopeerimine, seega kulutab see vähe akut.</string>
     <string name="backup_auto_charging_subtitle">Oota, kuni seade on vooluvõrku ühendatud</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">Kaust teie e-posti kontol. See vajab IMAP-serverit ja parooli.</string>
     <string name="backup_auto_dest_mega_desc">Kaust teie MEGA-s, mis on selles telefonis krüptitud. Logige sisse oma e-posti ja parooliga</string>
     <string name="backup_auto_dest_nearby">Läheduses asuv seade</string>
-    <string name="backup_auto_dest_nearby_desc">WM Keyboardiga arvuti, mis on samas võrgus KDE Connecti kaudu. Luuakse sidumisel</string>
+    <string name="backup_auto_dest_nearby_desc">Syntaxiga arvuti, mis on samas võrgus KDE Connecti kaudu. Luuakse sidumisel</string>
     <string name="backup_auto_dest_nfs_desc">Kaust teie võrgu NFS-ekspordis. Vajab serverit ja eksporditeed</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Teie Microsofti konto rakenduse kaustas</string>
@@ -1550,7 +1550,7 @@
     <string name="backup_location_testing">Testimine...</string>
     <string name="backup_location_type_subtitle">Kuhu varukoopiad tuleks salvestada?</string>
     <string name="backup_location_type_title">Lisa asukoht</string>
-    <string name="backup_locations_info">Iga automaatne varukoopia läheb asukohtadesse, mille olete automaatvarunduses märkinud. Sünkroonimine kasutab asukohti, mille olete sünkroonimisseadmetes märkinud. Midagi ei saadeta WM Keyboardi serverisse.</string>
+    <string name="backup_locations_info">Iga automaatne varukoopia läheb asukohtadesse, mille olete automaatvarunduses märkinud. Sünkroonimine kasutab asukohti, mille olete sünkroonimisseadmetes märkinud. Midagi ei saadeta Syntaxi serverisse.</string>
     <string name="backup_locations_title">Asukohad</string>
     <string name="backup_mega_info">MEGA krüpteerib iga selle telefoni faili enne selle üleslaadimist, nagu MEGA rakendus teebki. Rakendus hoiab sisselogimisseanssi, mitte teie parooli. Selle lõpetamiseks sulgege seanss MEGA turvaseadetes.</string>
     <string name="backup_move_word_desc">Teisalda %1$s keelde</string>
@@ -1574,8 +1574,8 @@
     <string name="backup_nas_own_cert_info">Enamik koduvõrgu NAS-seadmeid loob oma turvasertifikaadi, mida ükski ametiasutus pole allkirjastanud. Selle lubamisel aktsepteerib rakendus seda sertifikaati, jätab esimese ühenduse oma meelde ja keeldub hiljem teisest. Jätke see välja serveri puhul, millel on allkirjastatud sertifikaat.</string>
     <string name="backup_nas_own_cert_subtitle">Enamik koduvõrgu NAS-seadmeid kasutab enda tehtud sertifikaati. Rakendus jätab esimese ühenduse sertifikaadi meelde ja keeldub hiljem mõnest teisest.</string>
     <string name="backup_nas_own_cert_title">Nõustu NAS-i sertifikaadiga</string>
-    <string name="backup_nas_path_hint_qnap">NAS-i ülaosast alates jagatud kaustast, näiteks /Public/WM Keyboard. Rakendus loob kaustad jagatud kausta alla.</string>
-    <string name="backup_nas_path_hint_synology">NAS-i ülaosast. /home/Drive on sinu Synology Drive, seega /home/Drive/WM Keyboard paigutab varukoopiad sinna. Rakendus loob viimased kaustad, kui neid seal pole.</string>
+    <string name="backup_nas_path_hint_qnap">NAS-i ülaosast alates jagatud kaustast, näiteks /Public/Syntax. Rakendus loob kaustad jagatud kausta alla.</string>
+    <string name="backup_nas_path_hint_synology">NAS-i ülaosast. /home/Drive on sinu Synology Drive, seega /home/Drive/Syntax paigutab varukoopiad sinna. Rakendus loob viimased kaustad, kui neid seal pole.</string>
     <string name="backup_nas_server_hint_qnap">Näiteks nas.local või 192.168.1.20. Rakendus kasutab porti 443 ja HTTPS-i, kui porti ei täpsustata. myQNAPcloudi lingid ei tööta.</string>
     <string name="backup_nas_server_hint_synology">Näiteks nas.local või 192.168.1.20:5001. Rakendus kasutab porti sisestamata jättes HTTPS-i pordis 5001. QuickConnecti aadressid ei tööta.</string>
     <string name="backup_nas_server_label">Aadress</string>
@@ -1625,13 +1625,13 @@
     <string name="backup_profile_code_label">Sidumiskood</string>
     <string name="backup_profile_copy">Kopeeri kood</string>
     <string name="backup_profile_copy_command">Kopeeri käsk</string>
-    <string name="backup_profile_intro">Lisage WM Keyboardi muu profiil ka oma privaatruumi või töökontole ja määrake mõlemale sama kood. Kui mõlemad töötavad, jagavad nad sellel telefonil omavahel oma sünkroonimisfaile. Telefonist ei välju midagi.</string>
+    <string name="backup_profile_intro">Lisage Syntaxi muu profiil ka oma privaatruumi või töökontole ja määrake mõlemale sama kood. Kui mõlemad töötavad, jagavad nad sellel telefonil omavahel oma sünkroonimisfaile. Telefonist ei välju midagi.</string>
     <string name="backup_profile_linked">Nüüd teise profiiliga seotud.</string>
-    <string name="backup_profile_not_linked">Praegu pole lingitud. Teine profiil on lukustatud või sealne WM Keyboard ei sünkrooni teise profiili kaudu.</string>
+    <string name="backup_profile_not_linked">Praegu pole lingitud. Teine profiil on lukustatud või sealne Syntax ei sünkrooni teise profiili kaudu.</string>
     <string name="backup_profile_paste">Kleebi kood</string>
     <string name="backup_profile_paste_failed">Lõikelaual ei ole sidumiskoodi.</string>
     <string name="backup_profile_separated">Android 17 ja uuemad hoiavad rakendusi eri profiilides lahus. Et võimaldada kahel koopial üksteiseni jõuda, käivita see käsk korra arvutist adb kaudu. Teine profiil näitab oma käsku: käivita ka see. Seejärel taaskäivita telefon.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Teine profiil ei vastanud. Avage see, avage seal WM Keyboard ja veenduge, et see sünkroonib teise profiili kaudu sama koodiga.</string>
+    <string name="backup_profile_test_failed">Teine profiil ei vastanud. Avage see, avage seal Syntax ja veenduge, et see sünkroonib teise profiili kaudu sama koodiga.</string>
     <string name="backup_profile_test_ok">See toimib. Teine profiil vastas.</string>
     <string name="backup_proton_captcha">Proton soovib kontrollida, kas olete inimene. Logige selle võrgu brauseris üks kord sisse lehel proton.me ja proovige seejärel siin uuesti.</string>
     <string name="backup_proton_info">Proton Drive krüpteerib iga faili selles telefonis, nagu ka teised Protoni rakendused. Protonil pole veel avalikku liidest selliste rakenduste jaoks, seega võib Proton seda muuta ja varukoopiad võivad rakenduse uuendamiseni peatuda. Rakendus hoiab sisselogimisseanssi ja teie võtmeparooli kaitstud kujul, mitte teie parooli ennast.</string>
@@ -1824,7 +1824,7 @@
     <string name="backup_sync_enabled_subtitle">Jagage muudatusi oma teiste seadmetega</string>
     <string name="backup_sync_enabled_title">Sünkrooni see seade</string>
     <string name="backup_sync_error_memory">Sellel seadmel sai sünkroonimise ajal mälu otsa. Eemaldage sünkroonitavatest üksustest kleebised või teemad ja proovige uuesti sünkroonida.</string>
-    <string name="backup_sync_error_newer">Teises seadmes töötab WM Keyboardi uuem versioon ja selle muudatused on salvestatud viisil, mida see versioon ei saa avada. Värskendage rakendust selles seadmes.</string>
+    <string name="backup_sync_error_newer">Teises seadmes töötab Syntaxi uuem versioon ja selle muudatused on salvestatud viisil, mida see versioon ei saa avada. Värskendage rakendust selles seadmes.</string>
     <string name="backup_sync_error_passphrase">Teine seade kasutab teist paroolifraasi. Kasutage kõigis seadmetes sama paroolifraasi.</string>
     <string name="backup_sync_error_too_big">Selle seadme jaoks liiga suur sünkroonimiseks: %1$s. Kõik muu sünkrooniti.</string>
     <string name="backup_sync_error_too_big_remote">Fail teisest seadmest on selle seadme jaoks lugemiseks liiga suur, nii et selle muudatused jäeti välja. Eemaldage sellel seadmel kleepsude või teemade märge.</string>
@@ -1866,7 +1866,7 @@
     <string name="backup_sync_nav_subtitle">Hoidke oma klaviatuur kõigis seadmetes samasugusena</string>
     <string name="backup_sync_needs_target">Märkige asukoht sünkroonimises.</string>
     <string name="backup_sync_paired_info">Seotud arvutist saab siin asukoht, Läheduses asuv seade, ja see on märgitud. Sünkroonimine selle seadmega on sisse lülitatud. Mõlemad saadavad üksteisele oma sünkroonimisfailid, kui mõlemad on samas võrgus ja klaviatuur on avatud.</string>
-    <string name="backup_sync_paired_subtitle">Arvuti, millel on WM Keyboard ja mille olete KDE Connecti kaudu sidunud, sünkroonib selle telefoniga</string>
+    <string name="backup_sync_paired_subtitle">Arvuti, millel on Syntax ja mille olete KDE Connecti kaudu sidunud, sünkroonib selle telefoniga</string>
     <string name="backup_sync_paired_title">Sünkrooni seotud seadmetega</string>
     <string name="backup_sync_screen_subtitle">Hoidke oma seadmed sünkroonis</string>
     <string name="backup_sync_secrets_info">Sünkroonib ka teie teenuste API-võtmed ja paroolid, nii et te ei pea neid igas seadmes uuesti sisestama. Need krüpteeritakse parooliga enne telefonist lahkumist. See säte on vaikimisi väljas.</string>
@@ -1922,7 +1922,7 @@
     <string name="backup_word_weight_label">Kaal</string>
     <string name="bergamot_module_title">Firefoxi tõlkealgoritm</string>
     <string name="chewing_module_title">Chewing Zhuyin mootor</string>
-    <string name="clink_community_file_body">Clink jagab oma kogukonna elemente ainult Clinki rakendusega, seega WM Keyboard ei saa seda alla laadida. Ekspordi see Clinkist (või küsi faili selle jagajalt) ja impordi fail siia.</string>
+    <string name="clink_community_file_body">Clink jagab oma kogukonna elemente ainult Clinki rakendusega, seega Syntax ei saa seda alla laadida. Ekspordi see Clinkist (või küsi faili selle jagajalt) ja impordi fail siia.</string>
     <string name="clink_community_file_group">Sissetoomine</string>
     <string name="clink_community_import_subtitle">.clinktheme või .clinklayout fail või Clinki JSON</string>
     <string name="clink_community_import_title">Impordi Clinki fail</string>
@@ -1935,7 +1935,7 @@
     <string name="clink_community_kind_theme">Teema</string>
     <string name="clink_community_loading">Üksuse otsimine Clinki kogukonna lehelt...</string>
     <string name="clink_community_not_found">Seda üksust pole enam Clinki kogukonnalehel või on see nimekirjas liiga kaugel all, et seda leida.</string>
-    <string name="clink_community_not_importable">WM Keyboard impordib Clinki teemasid ja paigutusi. Sellisel elemendil pole siin vastet, seega selle faili importimine ebaõnnestub.</string>
+    <string name="clink_community_not_importable">Syntax impordib Clinki teemasid ja paigutusi. Sellisel elemendil pole siin vastet, seega selle faili importimine ebaõnnestub.</string>
     <string name="clink_community_open_page">Ava Clinki kogukonnaleht</string>
     <string name="clink_community_title">Clinkilt</string>
     <string name="clink_community_unknown_author">keegi</string>
@@ -2258,7 +2258,7 @@
     <string name="clipboard_track_source_info">Klaviatuur loeb esiplaanil olevat rakendust kopeerimise hetkel, kasutades kasutusjuurdepääsu. Mõnel kopeeritud sisul puudub lähterakendus, näiteks taustal toimuva sünkroonimise korral. Teie rakenduse kasutamise kohta ei välju seadmest mingit teavet.</string>
     <string name="clipboard_track_source_subtitle">Salvesta, millisest rakendusest lõik pärineb. Selle nägemiseks vajutage lõiku pikalt. See nõuab kasutusjuurdepääsu luba</string>
     <string name="clipboard_track_source_title">Näita lähterakendust</string>
-    <string name="clipboard_trim_copies_info">Lõikelaua ajalugu jätab vahele kopeeritud teksti ümbritsevad tühikud ja reavahetused, kuid süsteemi lõikelaud säilitab need, nii et rakenduse enda menüüst kopeerimine võib need tagasi tuua. Selle sätte korral eemaldatakse need ka süsteemi lõikelaua lihttekstist, olenemata sellest, mida ütleb „Muuda ka süsteemi lõikelauda“. Rohkem kui ühte rida sisaldav tekst kaotab ainult sellele eelnevad tühjad read ja säilitab esimese rea ees olevad tühikud, et kopeeritud kood püsiks joondatud. Ühe reana kopeeritud kood kaotab taande. Teksti sees ei muutu midagi ja ainult tühikuid sisaldav koopia jääb samaks. Samuti vormindatud tekst, mis kaotaks vormingu, pildid, failid, lingid, mida rakendus lihttekstina ei kopeeri, koopiad, mis on märgitud parooliks või näevad välja nagu parool, parooliväljal tehtud koopiad ja koopiad, mida klaviatuur hoiab privaatsena. See toimib ainult siis, kui WM Keyboard on teie klaviatuur ja lõikelaua ajalugu on sisse lülitatud, mitte siis, kui inkognito režiim selle peatab või telefon on lukus. Android 13 ja uhemate versioonide puhul võib telefoni kopeerimise eelvaade värskendada või uuesti ilmuda kärbitud tekstiga. Alates Android 12-st loetakse kärbitud tekst WM Keyboardist kopeerituks, nii et selle tagadikleepimine algsesse rakendusse võib kuvada Androidi teate, et rakendus kleepis teie lõikelaualt. See seade on vaikimisi välja lülitatud.</string>
+    <string name="clipboard_trim_copies_info">Lõikelaua ajalugu jätab vahele kopeeritud teksti ümbritsevad tühikud ja reavahetused, kuid süsteemi lõikelaud säilitab need, nii et rakenduse enda menüüst kopeerimine võib need tagasi tuua. Selle sätte korral eemaldatakse need ka süsteemi lõikelaua lihttekstist, olenemata sellest, mida ütleb „Muuda ka süsteemi lõikelauda“. Rohkem kui ühte rida sisaldav tekst kaotab ainult sellele eelnevad tühjad read ja säilitab esimese rea ees olevad tühikud, et kopeeritud kood püsiks joondatud. Ühe reana kopeeritud kood kaotab taande. Teksti sees ei muutu midagi ja ainult tühikuid sisaldav koopia jääb samaks. Samuti vormindatud tekst, mis kaotaks vormingu, pildid, failid, lingid, mida rakendus lihttekstina ei kopeeri, koopiad, mis on märgitud parooliks või näevad välja nagu parool, parooliväljal tehtud koopiad ja koopiad, mida klaviatuur hoiab privaatsena. See toimib ainult siis, kui Syntax on teie klaviatuur ja lõikelaua ajalugu on sisse lülitatud, mitte siis, kui inkognito režiim selle peatab või telefon on lukus. Android 13 ja uhemate versioonide puhul võib telefoni kopeerimise eelvaade värskendada või uuesti ilmuda kärbitud tekstiga. Alates Android 12-st loetakse kärbitud tekst Syntaxist kopeerituks, nii et selle tagadikleepimine algsesse rakendusse võib kuvada Androidi teate, et rakendus kleepis teie lõikelaualt. See seade on vaikimisi välja lülitatud.</string>
     <string name="clipboard_trim_copies_subtitle">Tavateksti ümbritsevad tühikud ja reavahetused eemaldatakse samuti süsteemi lõikelaualt</string>
     <string name="clipboard_trim_copies_title">Kärbi kopeeritud teksti</string>
     <string name="clipboard_tuck_after_expired">Kui selle aeg saab täis</string>
@@ -3515,7 +3515,7 @@
     <string name="feedback_screenshot_info">Kui teete sellest rakendusest ekraanipildi, avaneb tagasisidevorm koos lisatud ekraanipildiga, mis on saatmiseks valmis. Midagi ei saadeta enne, kui vajutate nuppu Saada. See seade on vaikimisi välja lülitatud.</string>
     <string name="feedback_screenshot_needs_14">Nõuab Android 14 või uuemat, mis annab rakendusele teada, kui see on ekraanipildil</string>
     <string name="feedback_screenshot_not_saved">Ekraanipilti ei saanud selle Androidi versiooniga salvestada. Selle lisamiseks tehke ise ekraanipilt.</string>
-    <string name="feedback_screenshot_saved">Ekraanipilt on salvestatud teie galeriisse kausta Pildid › WM Keyboard. Lisage see sealt veateatele.</string>
+    <string name="feedback_screenshot_saved">Ekraanipilt on salvestatud teie galeriisse kausta Pildid › Syntax. Lisage see sealt veateatele.</string>
     <string name="feedback_screenshot_subtitle">Selle rakenduse ekraanipildi tegemine avab tagasiside vormi koos selle ekraaniga</string>
     <string name="feedback_screenshot_title">Ekraanipilt tagasiside saatmiseks</string>
     <string name="feedback_send_email">E-post</string>
@@ -3536,7 +3536,7 @@
     <string name="feedback_text_label">Mida soovite meile öelda?</string>
     <string name="feedback_title">Saada tagasisidet</string>
     <string name="feedback_topic_copied">Sinu aruanne on kopeeritud. Kleebi see teemasse, mis avaneb.</string>
-    <string name="feedback_topic_copied_with_picture">Teie aruanne on kopeeritud ja ekraanipilt on kaustas Pildid › WM Keyboard. Kleepige tekst avanevasse teemasse ja lisage pilt.</string>
+    <string name="feedback_topic_copied_with_picture">Teie aruanne on kopeeritud ja ekraanipilt on kaustas Pildid › Syntax. Kleepige tekst avanevasse teemasse ja lisage pilt.</string>
     <string name="field_name_clipboard_entities">Kopeeritud fragmendid</string>
     <string name="field_name_clipboard_list">Lõikelaua ajalugu</string>
     <string name="field_name_clipboard_search">Lõikepuhvri otsing</string>
@@ -3571,7 +3571,7 @@
     <string name="files_servers_backups_too">Automaatsed varukoopiad lähevad samuti siia</string>
     <string name="files_servers_files_only">Ainult failid, automaatseid varukoopiaid pole</string>
     <string name="files_servers_group">Serverid ja pilved</string>
-    <string name="files_servers_info">Failitööriist loetleb need jaotises „Kohad“, kus saate neis faile avada, lisada, ümber nimetada ja teisaldada. Need jagavad ühte loendit varunduse asukohtadega: varundamiseks määratud asukoht kuvatakse siin ja siia lisatud asukohas tehakse automaatseid varundusi ainult siis, kui märgite ruudu „Automaatne varundus“. Midagi ei saadeta WM Keyboardi serverisse.</string>
+    <string name="files_servers_info">Failitööriist loetleb need jaotises „Kohad“, kus saate neis faile avada, lisada, ümber nimetada ja teisaldada. Need jagavad ühte loendit varunduse asukohtadega: varundamiseks määratud asukoht kuvatakse siin ja siia lisatud asukohas tehakse automaatseid varundusi ainult siis, kui märgite ruudu „Automaatne varundus“. Midagi ei saadeta Syntaxi serverisse.</string>
     <string name="files_servers_remove_body">Rakendus unustab, kuidas sinna sisse logida, ja lõpetab selle kasutamise nii failide kui ka varukoopiate jaoks. Serverist ei kustutata midagi.</string>
     <string name="files_servers_subtitle">Teie oma serverid ja pilvekontod, Failide tööriista jaotises Kohad</string>
     <string name="files_servers_title">Serverid ja pilved</string>
@@ -4166,7 +4166,7 @@
     <string name="gallery_tap_title">Puudutage fotot</string>
     <string name="gh_change_button">Muuda kodu</string>
     <string name="gh_choose_button">Vali kodu</string>
-    <string name="gh_revoke_note">Juurdepääsu tagasivõtmiseks Google\'i poolel eemaldage WM Keyboard oma Google\'i konto kolmandate osapoolte rakenduste alt või Google Home\'i rakenduse lingitud rakendustest.</string>
+    <string name="gh_revoke_note">Juurdepääsu tagasivõtmiseks Google\'i poolel eemaldage Syntax oma Google\'i konto kolmandate osapoolte rakenduste alt või Google Home\'i rakenduse lingitud rakendustest.</string>
     <string name="gh_unavailable">Google Home\'i API-d pole selles versioonis või Play teenused puuduvad selles telefonis.</string>
     <string name="grammar_module_title">Grammatika kontrollija</string>
     <string name="ha_ai_tools_subtitle">Vestluse tööriistad hõlmavad sinu kodusid; igaüks küsib enne tegutsemist luba</string>
@@ -4484,7 +4484,7 @@
     <string name="home_screen_theme_edit_title">Muuda teemat</string>
     <string name="home_screen_themes_title">Klaviatuuri teemad</string>
     <string name="home_search_desc">Otsingusätted</string>
-    <string name="home_setup_active_body">WM Keyboard on sinu aktiivne klaviatuur.</string>
+    <string name="home_setup_active_body">Syntax on sinu aktiivne klaviatuur.</string>
     <string name="home_setup_disabled_body">Lülita süsteemiseadetes sisse WM-klaviatuur. Seejärel vali see oma klaviatuuriks.</string>
     <string name="home_setup_enable_action">Lülita klaviatuur sisse</string>
     <string name="home_setup_enabled_body">WM-klaviatuur on sisse lülitatud. Sellele lülitumiseks vajutage allolevat nuppu.</string>
@@ -4536,7 +4536,7 @@
     <string name="hue_pair_subtitle">Vajutage sillal olevat ümmargust nuppu ja puudutage seejärel kolmekümne sekundi jooksul valikut „Paarista“. Sild annab klaviatuurile oma võtme.</string>
     <string name="hue_paired">Paaritatud. Silla sertifikaat on kinnitatud: teistsugusest sillast sellel aadressil keeldutakse.</string>
     <string name="imagegen_module_title">Kleebiste generaator</string>
-    <string name="ime_name">WM Keyboard</string>
+    <string name="ime_name">Syntax</string>
     <string name="import_anki_body">See on Anki pakk. Rakendus muudab selle sõnavarapakiks.</string>
     <string name="import_anki_title">Importida mälukaardid?</string>
     <string name="import_api_keys_note">Fail sisaldab API-võtmeid. Need asendavad siin määratud võtmed.</string>
@@ -4550,7 +4550,7 @@
     <string name="import_choose_another">Vali teine fail</string>
     <string name="import_clink_done">Rakendus salvestas %1$s. Avage Teemad, et seda vaadata.</string>
     <string name="import_clink_file_body">See on Clinki teema. Rakendus salvestab selle sinu teemana ja ei lülitu sellele ümber.</string>
-    <string name="import_clink_protected_body">See on pakendatud Clink-eksport. Clink krüpteerib need nii, et ainult Clink saab neid avada, ja WM Keyboard ei riku seda. Clinki teemahoidlate teemad GitHubis on tavalised failid ja imporditakse sellistena, nagu nad on: lisage üks lisandmooduli hoidlana või laadige alla selle .clinktheme-fail.</string>
+    <string name="import_clink_protected_body">See on pakendatud Clink-eksport. Clink krüpteerib need nii, et ainult Clink saab neid avada, ja Syntax ei riku seda. Clinki teemahoidlate teemad GitHubis on tavalised failid ja imporditakse sellistena, nagu nad on: lisage üks lisandmooduli hoidlana või laadige alla selle .clinktheme-fail.</string>
     <string name="import_clink_unreadable_body">Rakendus ei saa seda Clinki teemana lugeda. Ava Clinkis teemamenüü ja vali Ekspordi, seejärel vali salvestatud .clinktheme fail.</string>
     <string name="import_csv_body">See on väljavõtete tabel. Rakendus lisab need teie omadele kausta nimega %1$s, et saaksite need kõik korraga välja lülitada.</string>
     <string name="import_csv_folder_fallback">Imporditud</string>
@@ -4577,7 +4577,7 @@
     <string name="import_encrypted_body">Seda varukoopiat kaitseb parool. Rakendus ei saa näidata, mis selle sees on, enne kui sa selle avad. Pärast avamist küsib rakendus sinult uuesti kinnitust, enne kui midagi muudab.</string>
     <string name="import_encrypted_failed">Rakendus ei saanud varukoopiat avada. Parool on vale või fail on kahjustatud. Sinu seadmes ei muutunud midagi.</string>
     <string name="import_encrypted_label">Parool</string>
-    <string name="import_encrypted_newer">Selle varukoopia lõi WM Keyboardi uuem versioon, mis pitseerib selle viisil, mida see versioon ei saa avada. Värskendage rakendust ja importige see uuesti. Teie seadmes ei muutunud midagi.</string>
+    <string name="import_encrypted_newer">Selle varukoopia lõi Syntaxi uuem versioon, mis pitseerib selle viisil, mida see versioon ei saa avada. Värskendage rakendust ja importige see uuesti. Teie seadmes ei muutunud midagi.</string>
     <string name="import_encrypted_title">Kas avada varukoopia?</string>
     <string name="import_espanso_body">See on Espanso fail. Rakendus lisab selle tekstilõigud teie omadele kausta nimega %1$s, et saaksite need kõik korraga välja lülitada.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4741,23 +4741,23 @@
     <string name="import_language_model_done">Kontekstimudel %1$s imporditud</string>
     <string name="import_language_model_error">Klaviatuur ei saa seda mudelit lugeda. See võib pärineda klaviatuuri uuemast versioonist või olla kahjustatud.</string>
     <string name="import_layout_body">Rakendus lisab paigutuse teie paigutuste hulka. Paigutus jääb väljalülitatuks. Sellega tippimiseks lülitage see keelte all sisse.</string>
-    <string name="import_link_archive_body">See link on arhiiv, mis sisaldab rohkem kui ühte faili, mida WM Keyboard saab importida.</string>
+    <string name="import_link_archive_body">See link on arhiiv, mis sisaldab rohkem kui ühte faili, mida Syntax saab importida.</string>
     <string name="import_link_archive_title">Vali fail arhiivist</string>
     <string name="import_link_confirm_artifact">See link on ehitusartefakt.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub ei luba rakendusel artefakti ilma kontota alla laadida, seega käib see läbi %1$s, teenuse, mida WM Keyboard ei halda. GitHubi otse kasutamiseks lisa token lisandmoodulite ekraanil.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard kasutab selle hankimiseks teie GitHubi märki.</string>
-    <string name="import_link_confirm_file">WM Keyboard laadib alla %1$s asukohast %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard küsib %1$s käest, mida see link sisaldab. Midagi ei impordita enne, kui olete seda kinnitanud.</string>
-    <string name="import_link_confirm_signal">See link on Signali kleebisepakk. WM Keyboard hangib paki allikast %1$s ja näitab seda teile. Midagi ei lisata enne, kui olete selle kinnitanud.</string>
-    <string name="import_link_confirm_telegram">See link on Telegrami kleebistekomplekt. WM Keyboard hangib komplekti %1$s-st teie boti loa abil ja näitab seda teile. Midagi ei lisata enne, kui olete selle kinnitanud.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub ei luba rakendusel artefakti ilma kontota alla laadida, seega käib see läbi %1$s, teenuse, mida Syntax ei halda. GitHubi otse kasutamiseks lisa token lisandmoodulite ekraanil.</string>
+    <string name="import_link_confirm_artifact_token">Syntax kasutab selle hankimiseks teie GitHubi märki.</string>
+    <string name="import_link_confirm_file">Syntax laadib alla %1$s asukohast %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax küsib %1$s käest, mida see link sisaldab. Midagi ei impordita enne, kui olete seda kinnitanud.</string>
+    <string name="import_link_confirm_signal">See link on Signali kleebisepakk. Syntax hangib paki allikast %1$s ja näitab seda teile. Midagi ei lisata enne, kui olete selle kinnitanud.</string>
+    <string name="import_link_confirm_telegram">See link on Telegrami kleebistekomplekt. Syntax hangib komplekti %1$s-st teie boti loa abil ja näitab seda teile. Midagi ei lisata enne, kui olete selle kinnitanud.</string>
     <string name="import_link_error_download">Allalaadimine ei lõppenud.</string>
-    <string name="import_link_error_insecure">WM Keyboard impordib ainult https-aadressidelt.</string>
-    <string name="import_link_error_network">WM Keyboard ei pääse sellele lingile ligi.</string>
+    <string name="import_link_error_insecure">Syntax impordib ainult https-aadressidelt.</string>
+    <string name="import_link_error_network">Syntax ei pääse sellele lingile ligi.</string>
     <string name="import_link_error_not_a_link">Teie jagatud sisus pole veebiaadressi.</string>
-    <string name="import_link_error_nothing">See link ei sisalda midagi, mida WM Keyboard saaks importida.</string>
+    <string name="import_link_error_nothing">See link ei sisalda midagi, mida Syntax saaks importida.</string>
     <string name="import_link_field_label">Link</string>
     <string name="import_link_label">Impordi lingilt</string>
-    <string name="import_link_pick_other_body">Ükski neist ei ole WM Keyboardi enda vorming. Saad siiski ühe valida ja WM Keyboard loeb seda, et näha, mis see on.</string>
+    <string name="import_link_pick_other_body">Ükski neist ei ole Syntaxi enda vorming. Saad siiski ühe valida ja Syntax loeb seda, et näha, mis see on.</string>
     <string name="import_link_pick_title">Valige fail</string>
     <string name="import_link_progress_bytes">%1$s / %2$s</string>
     <string name="import_link_progress_title">Faili hankimine</string>
@@ -4767,7 +4767,7 @@
     <string name="import_link_row_subtitle">Kleepige teema, paigutuse, paki või hoidla aadress</string>
     <string name="import_link_row_title">Impordi lingilt</string>
     <string name="import_link_title">Kas importida lingilt?</string>
-    <string name="import_link_token_body">Token on valikuline. WM Keyboard vajab seda ainult ehitusartefaktide ja privaatses hoidlas olevate failide jaoks. See saadetakse ainult GitHubile, seda ei panda kunagi varukoopiasse ja saad selle siin igal ajal eemaldada.</string>
+    <string name="import_link_token_body">Token on valikuline. Syntax vajab seda ainult ehitusartefaktide ja privaatses hoidlas olevate failide jaoks. See saadetakse ainult GitHubile, seda ei panda kunagi varukoopiasse ja saad selle siin igal ajal eemaldada.</string>
     <string name="import_link_token_label">Luba</string>
     <string name="import_link_token_set">Määratud</string>
     <string name="import_link_token_title">GitHubi luba</string>
@@ -4794,8 +4794,8 @@
     <string name="import_name_title">Importida %1$s?</string>
     <string name="import_not_a_backup">See fail ei ole WM-klaviatuuri varukoopia.</string>
     <string name="import_not_a_plugin">See fail ei ole WM-klaviatuuri lisandmoodul.</string>
-    <string name="import_not_a_settings_backup">See fail ei ole WM Keyboardi seadete varukoopia.</string>
-    <string name="import_not_a_sticker_pack">See fail pole WM Keyboardi kleebisepakk.</string>
+    <string name="import_not_a_settings_backup">See fail ei ole Syntaxi seadete varukoopia.</string>
+    <string name="import_not_a_sticker_pack">See fail pole Syntaxi kleebisepakk.</string>
     <string name="import_offline_app_language_body">%1$s hoiab rakenduse teksti teises keeles. Import installib selle, et rakendus saaks seda keelt kuvada.</string>
     <string name="import_offline_app_language_title">Kas installida liidese keel?</string>
     <string name="import_offline_body">%1$s sisaldab faile, mida klaviatuur tavaliselt alla laadib, näiteks sõnaloendeid, sõnapaare või emotikonide nimesid. Importimine installib need.</string>
@@ -4871,7 +4871,7 @@
     <string name="import_signal_downloading">Laaditakse alla %1$d faili %2$d-st</string>
     <string name="import_signal_error_bad_key">Selle lingi võti ei ava paketti. Küsi linki uuesti.</string>
     <string name="import_signal_error_not_found">Signalil pole selle lingiga paketti. Pakett eemaldati või link pole täielik.</string>
-    <string name="import_signal_gallery_subtitle">Avab kogukonna galerii teie brauseris. Vajutage seal pakil \"Lisa Signali\", seejärel valige WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Avab kogukonna galerii teie brauseris. Vajutage seal pakil \"Lisa Signali\", seejärel valige Syntax.</string>
     <string name="import_signal_gallery_title">Leia pakke saidilt signalstickers.org</string>
     <string name="import_signal_link_body">Kleebi paki link. Paki link algab signal.art/addstickers. Rakendus kuvab paki enne selle lisamist.</string>
     <string name="import_signal_link_error">See ei ole Signali kleebisepaki link.</string>
@@ -5143,7 +5143,7 @@
     <string name="import_telegram_bot_section_title">Sinu bot</string>
     <string name="import_telegram_botfather_subtitle">Avab @BotFatheri Telegramis või brauseris</string>
     <string name="import_telegram_botfather_title">Loo bot @BotFather abil</string>
-    <string name="import_telegram_caption">Telegram jagab oma kleebisekomplekte teiste rakendustega ainult boti kaudu. Bott on tasuta Telegrami konto programmide jaoks ja saate selle luua minutiga. WM Keyboard kasutab teie botti komplekti hankimiseks. See ei kasuta teie isiklikku Telegrami kontot ega tee botiga midagi muud. Animeeritud ja videokleebistest saavad animeeritud kleebised, mida saate saata igas rakenduses. Lisatud komplektist saab üks teie enda pakkidest. Kleebised jäävad nende looja omandiks, seega lisage ainult komplekte, mida tohib kasutada.</string>
+    <string name="import_telegram_caption">Telegram jagab oma kleebisekomplekte teiste rakendustega ainult boti kaudu. Bott on tasuta Telegrami konto programmide jaoks ja saate selle luua minutiga. Syntax kasutab teie botti komplekti hankimiseks. See ei kasuta teie isiklikku Telegrami kontot ega tee botiga midagi muud. Animeeritud ja videokleebistest saavad animeeritud kleebised, mida saate saata igas rakenduses. Lisatud komplektist saab üks teie enda pakkidest. Kleebised jäävad nende looja omandiks, seega lisage ainult komplekte, mida tohib kasutada.</string>
     <string name="import_telegram_chooser_label">Lisa kleebised WM-klaviatuurile</string>
     <string name="import_telegram_downloading">Laaditakse alla %1$d / %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram ei aktsepteeri teie boti märki. Kopeerige see uuesti @BotFatherist.</string>
@@ -5177,7 +5177,7 @@
     <string name="import_unreadable_body">Fail pole saadaval. Keegi liigutas või kustutas selle, või rakendus, mis seda jagas, peatas sellele juurdepääsu.</string>
     <string name="import_unreadable_title">Rakendus ei saa seda faili avada</string>
     <string name="import_unrecognized_body">Klaviatuur ei saa seda faili lugeda. See ei ole teema, paigutus, väljavõtete pakk, kleebiste pakk, ikoonide pakk, plugin ega varukoopia.</string>
-    <string name="import_unrecognized_title">Ei ole WM Keyboardi fail</string>
+    <string name="import_unrecognized_title">Ei ole Syntaxi fail</string>
     <string name="import_vocab_body">„%1$s“ on lisatud teie sõnavarapakkidesse. Selle sõnad saavad kaardid, meeldetuletused ja mälukaardid.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">Imporditi %d sõna.</item>
@@ -5305,7 +5305,7 @@
     <string name="kdeconnect_clipboard_send_info">Paroole ja koode iseenesest ei saadeta. Parooliväljalt ei saadeta midagi ning inkognito režiimi ajal on lõikelaua sünkroonimine peatatud. Saatmise vahekaardilt saab lõikelauda endiselt saata, kui sa seda soovid.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Siia kopeeritud tekst on valmis seal kleepimiseks</string>
     <string name="kdeconnect_clipboard_send_title">Saada selle telefoni lõikelaua sisu</string>
-    <string name="kdeconnect_codes_info">Kui kood saabub teavitusena, saadab telefon ainult koodi seotud arvutisse, mitte kunagi sõnumit, milles see tuli. Arvutis olev WM Keyboard pakub seda kursori kohal ja KDE Connecti töölauarakendus kuvab seda teavitusena. Kõik jääb teie kohalikku võrku. See nõuab, et jaotises Tippimine oleks sisse lülitatud \"Koodid teavitustest\", sest see loeb teavitusi.</string>
+    <string name="kdeconnect_codes_info">Kui kood saabub teavitusena, saadab telefon ainult koodi seotud arvutisse, mitte kunagi sõnumit, milles see tuli. Arvutis olev Syntax pakub seda kursori kohal ja KDE Connecti töölauarakendus kuvab seda teavitusena. Kõik jääb teie kohalikku võrku. See nõuab, et jaotises Tippimine oleks sisse lülitatud \"Koodid teavitustest\", sest see loeb teavitusi.</string>
     <string name="kdeconnect_codes_subtitle">Siia saabuv kinnituskood kuvatakse ka arvutis</string>
     <string name="kdeconnect_codes_title">Saada ühekordsed koodid</string>
     <string name="kdeconnect_device_battery">Aku aruanne</string>
@@ -5321,7 +5321,7 @@
     <string name="kdeconnect_devices_nearby">Läheduses</string>
     <string name="kdeconnect_devices_nearby_empty">Otsin... Ava arvutis KDE Connect</string>
     <string name="kdeconnect_devices_off">Lülita KDE Connect sisse, et otsida arvuteid</string>
-    <string name="kdeconnect_devices_pair_code_info">WMK Desktopiga arvuti näitab sidumiskoodi jaotises Varundamine ja taastamine › Sünkrooni seadmed › Seo telefon. Suunake selle telefoni kaamera koodile ja avage link: WM Keyboard avaneb siin ja seob seadmed ilma koodi võrdlemiseta.</string>
+    <string name="kdeconnect_devices_pair_code_info">WMK Desktopiga arvuti näitab sidumiskoodi jaotises Varundamine ja taastamine › Sünkrooni seadmed › Seo telefon. Suunake selle telefoni kaamera koodile ja avage link: Syntax avaneb siin ja seob seadmed ilma koodi võrdlemiseta.</string>
     <string name="kdeconnect_devices_paired">Paaritatud</string>
     <string name="kdeconnect_devices_screen_subtitle">Seotud arvutid ja läheduses olevad seadmed</string>
     <string name="kdeconnect_devices_subtitle">%1$d seotud</string>
@@ -5392,7 +5392,7 @@
     <string name="kdeconnect_pipeline_info">Väljas: arvuti saadab täpselt seda, mida kirjutate. Sees: laual olev ladina tähestiku klaviatuur kirjutab Avro kaudu bengali keeles ning rakenduvad soovitused ja automaatkorrektuur.</string>
     <string name="kdeconnect_pipeline_subtitle">Kasutage selle klaviatuuri paigutust nagu riistvaralist klaviatuuri</string>
     <string name="kdeconnect_pipeline_title">Kasuta klaviatuuri keelt</string>
-    <string name="kdeconnect_receive_files_info">Failid, mida seotud arvuti saadab, salvestatakse kausta Allalaadimised, WM Keyboard kausta ja lisatakse lõikelaua ajalukku. See säte on vaikimisi sisse lülitatud.</string>
+    <string name="kdeconnect_receive_files_info">Failid, mida seotud arvuti saadab, salvestatakse kausta Allalaadimised, Syntax kausta ja lisatakse lõikelaua ajalukku. See säte on vaikimisi sisse lülitatud.</string>
     <string name="kdeconnect_receive_files_subtitle">Salvestatud kausta Allalaadimised, WM-klaviatuurile ja lisatud lõikelaua ajalukku</string>
     <string name="kdeconnect_receive_files_title">Võta faile vastu</string>
     <string name="kdeconnect_refresh">Värskenda</string>
@@ -5750,7 +5750,7 @@
     <string name="langemoji_emoji_added_import_none">Midagi pole lisada. Klaviatuuril on juba kõik selles failis olevad emotikonid.</string>
     <string name="langemoji_emoji_added_import_subtitle">Lisa iga emotikon, mida klaviatuuril veel pole, loendist unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Impordi emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Iga Unicode\'i väljalase lisab uusi emotikone. Kuni WM Keyboardi värskendus need sisaldab, saad need siia lisada. Lisatud emotikon kuvatakse emotikonide paneelil oma vahekaardi lõpus. Saad seda otsida nime ja märksõnade järgi, lisada lemmikutesse ja see kuvatakse jaotises Hiljutised. Kui värskendus sisaldab emotikoni, on sellel siin vastav märge ja saad selle kustutada. Lisatud emotikonid lähevad sinu varukoopiatesse ja sünkroonitakse sinu seadetega.</string>
+    <string name="langemoji_emoji_added_info">Iga Unicode\'i väljalase lisab uusi emotikone. Kuni Syntaxi värskendus need sisaldab, saad need siia lisada. Lisatud emotikon kuvatakse emotikonide paneelil oma vahekaardi lõpus. Saad seda otsida nime ja märksõnade järgi, lisada lemmikutesse ja see kuvatakse jaotises Hiljutised. Kui värskendus sisaldab emotikoni, on sellel siin vastav märge ja saad selle kustutada. Lisatud emotikonid lähevad sinu varukoopiatesse ja sünkroonitakse sinu seadetega.</string>
     <string name="langemoji_emoji_added_keywords_hint">Eralda need komadega. Otsing leiab emotikoni selle nime ja nende sõnade järgi.</string>
     <string name="langemoji_emoji_added_keywords_label">Märksõnad</string>
     <string name="langemoji_emoji_added_list_title">Teie lisatud emotikonid</string>
@@ -6055,7 +6055,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Lisa keel</string>
     <string name="langemoji_lang_app_name_first_info">See paneb rakenduse nime keele ette vahetaja sildil. Android otsustab, kuidas silti ja rakenduse nime kujundada, näiteks kumb on paksus kirjas või hall. See säte muudab ainult sildi teksti, mitte kujundust.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Silt loeb \"WM Keyboard · &lt;keel&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Silt loeb \"Syntax · &lt;keel&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Kuva rakenduse nimi esimesena</string>
     <string name="langemoji_lang_app_rule_add">Määra rakendusele keel</string>
     <string name="langemoji_lang_app_rule_info">Valige rakendus ja keel, milles see peaks avanema, või jäta meelde viimane. Reegel on rakenduse puhul ülimuslik rakendusepõhise keelemälu ees. Keelt saate tippimise ajal endiselt muuta ja reegel rakendub uuesti järgmisel korral, kui naasete mõnest teisest rakendusest.</string>
@@ -6084,7 +6084,7 @@
     <string name="langemoji_lang_keymaps_title">Klaviatuuripaigutused</string>
     <string name="langemoji_lang_metered_subtitle">Määrake andmesäästjas koos teiste allalaadimistega</string>
     <string name="langemoji_lang_metered_title">Allalaadimised mobiilse andmeside kaudu</string>
-    <string name="langemoji_lang_os_switcher_info">Klaviatuur registreerib iga sisselülitatud paigutuse Androidi sisestusmeetodi alamtüübina. Süsteemi leht „Vali sisestusmeetod“ loetleb need seejärel ja saate nende vahel vahetada. Lülitage see välja, et hoida keelevahetust ainult klaviatuuri sees, kasutades 🌐-klahvi, tühikuklahvi libistamist või valijat. Klaviatuur ei anna siis süsteemile alamtüüpe ja leht loetleb selle keelenime asemel kui „WM Keyboard“.\n\n      Keele registreerimine ja selle vahetatavaks muutmine on kaks erinevat asja. Android loetleb ainult need keeled, mille keegi sisse lülitab. Kuni selle ajani valib Android need ise teie seadme keelte hulgast ja tavaliselt valib ühe. Android 14 ja uuemates versioonides lülitab klaviatuur need kõik teie eest sisse. Vanematel versioonidel valige need käsitsi süsteemiseadetes alloleva rea abil.</string>
+    <string name="langemoji_lang_os_switcher_info">Klaviatuur registreerib iga sisselülitatud paigutuse Androidi sisestusmeetodi alamtüübina. Süsteemi leht „Vali sisestusmeetod“ loetleb need seejärel ja saate nende vahel vahetada. Lülitage see välja, et hoida keelevahetust ainult klaviatuuri sees, kasutades 🌐-klahvi, tühikuklahvi libistamist või valijat. Klaviatuur ei anna siis süsteemile alamtüüpe ja leht loetleb selle keelenime asemel kui „Syntax“.\n\n      Keele registreerimine ja selle vahetatavaks muutmine on kaks erinevat asja. Android loetleb ainult need keeled, mille keegi sisse lülitab. Kuni selle ajani valib Android need ise teie seadme keelte hulgast ja tavaliselt valib ühe. Android 14 ja uuemates versioonides lülitab klaviatuur need kõik teie eest sisse. Vanematel versioonidel valige need käsitsi süsteemiseadetes alloleva rea abil.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Lisa iga keel süsteemi sisestusmeetodi vahetajasse</string>
     <string name="langemoji_lang_os_switcher_title">Loetle keeled Androidi vahetajas</string>
     <string name="langemoji_lang_per_app_title">Rakendusepõhine keel</string>
@@ -6547,7 +6547,7 @@
     <string name="languages_phonetic_english_switch_title">Lülita sisse soovituste ribal</string>
     <string name="languages_phonetic_english_title">Kirjuta ingliskeelseid sõnu inglise keeles</string>
     <string name="languages_phonetic_guide_action">Ava juhend</string>
-    <string name="languages_phonetic_guide_subtitle">Kõik reeglid koos näidetega WM Keyboardi veebisaidil</string>
+    <string name="languages_phonetic_guide_subtitle">Kõik reeglid koos näidetega Syntaxi veebisaidil</string>
     <string name="languages_phonetic_guide_title">Täielik juhend</string>
     <string name="languages_phonetic_siblings_info">Foneetiline sisestus on vabavormiline, mistõttu võib tühiku vajutamisel klaviatuur asendada sisestatu samakõlalise sõnaga sõnastikust. asi muutub sõnaks আছি, mida inimesed tavaliselt silmas peavad. See juhtub isegi automaatkorrektuuri väljalülitamisel, kuna see on osa sellest, kuidas %1$s-t sisestatakse. Lülitage see välja, et saada alati täpselt see, mida tippimisreeglid nõuavad. Sõnastiku sõnad kuvatakse endiselt soovitusteribal, seega saate ühel neist koputada. Tuntud õigekirjadel on oma seadistus ülalpool.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Sisestage \"asi\", et saada \"আছি\" selle asemel, mis oleks \"আসি\"</string>
@@ -6761,7 +6761,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Zawgyi nupp birma klaviatuuripaigutustes kirjutab teksti Zawgyi fontide jaoks</string>
     <string name="languages_zawgyi_allowed_title">Luba Zawgyi väljund</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Zawgyi jaoks seadistatud telefonil on Zawgyi-font oma birma fondi asemel ja see font kuvab Unicode\'i tähti vales järjekorras. Klaviatuuri klahvid ja soovitused on Unicode\'is, seega võivad need sellises telefonis katkised välja näha. Kui see on sisse lülitatud, joonistab klaviatuur birma keelt oma Noto Sans Myanmar fondi koopiaga, mis on Unicode\'i font, olenemata sellest, millist fonti telefon kasutab. Font laaditakse WM Keyboardi andmehoidlast (195 KB) alla üks kord, kui klahvid seda esimest korda vajavad. Välimuse all valitud birma font on endiselt esikohal.</string>
+    <string name="languages_zawgyi_key_font_info">Zawgyi jaoks seadistatud telefonil on Zawgyi-font oma birma fondi asemel ja see font kuvab Unicode\'i tähti vales järjekorras. Klaviatuuri klahvid ja soovitused on Unicode\'is, seega võivad need sellises telefonis katkised välja näha. Kui see on sisse lülitatud, joonistab klaviatuur birma keelt oma Noto Sans Myanmar fondi koopiaga, mis on Unicode\'i font, olenemata sellest, millist fonti telefon kasutab. Font laaditakse Syntaxi andmehoidlast (195 KB) alla üks kord, kui klahvid seda esimest korda vajavad. Välimuse all valitud birma font on endiselt esikohal.</string>
     <string name="languages_zawgyi_key_font_subtitle">Joonista birma klahvid Noto Sans Myanmaris telefoni jaoks, mille enda font on Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Unicode\'i klahvifont</string>
     <string name="launcherappicons_caption">Puudutage rakendust, et valida sellele mõnest installitud pakist teine ikoon. Pakendi enda antud ikoonid on esikohal.</string>
@@ -7862,7 +7862,7 @@
     <string name="link_update_available_versioned">Versioon %1$s on saadaval saidil %2$s. Uuendage ja avage link uuesti.</string>
     <string name="link_update_check_failed">Uuema versiooni kontrollimine ebaõnnestus.</string>
     <string name="link_update_checking">Otsin uuemat versiooni…</string>
-    <string name="link_update_lead_row">See link avab seade, mida WM Keyboard %1$s ei oma.</string>
+    <string name="link_update_lead_row">See link avab seade, mida Syntax %1$s ei oma.</string>
     <string name="link_update_lead_screen">See link avab kuva, mida WM-klaviatuuril %1$s pole.</string>
     <string name="link_update_missing_body">Link ütleb, et versioon %1$s sisaldab seda, seega värskendamine ei aita. Lingis võib olla viga või on seade teisaldatud või eemaldatud.</string>
     <string name="link_update_no_updater">See rakenduse koopia ei saa värskendusi kontrollida. Otsige uuemat versiooni kohast, kust rakenduse hankisite, või GitHubi väljalasete hulgast.</string>
@@ -7969,15 +7969,15 @@
     <string name="lookup_screen_off">Lülita ekraanilugemine sisse, et ekraanilt sõnu otsida</string>
     <string name="lookup_selection">Otsi „%1$s“</string>
     <string name="lookup_settings_anki_auto">Automaatne</string>
-    <string name="lookup_settings_anki_auto_desc">Otse pakki, kui AnkiDroid lubab WM Keyboardil sinna lisada, muidu AnkiDroidi redaktorisse, eeltäidetuna</string>
+    <string name="lookup_settings_anki_auto_desc">Otse pakki, kui AnkiDroid lubab Syntaxil sinna lisada, muidu AnkiDroidi redaktorisse, eeltäidetuna</string>
     <string name="lookup_settings_anki_direct">Otse pakki</string>
-    <string name="lookup_settings_anki_direct_desc">Otse pakki. Esmakordsel kasutamisel küsib WM Keyboard luba AnkiDroidi kasutamiseks.</string>
+    <string name="lookup_settings_anki_direct_desc">Otse pakki. Esmakordsel kasutamisel küsib Syntax luba AnkiDroidi kasutamiseks.</string>
     <string name="lookup_settings_anki_editor">AnkiDroidi redaktor</string>
     <string name="lookup_settings_anki_editor_desc">AnkiDroidi märkmete redaktor avaneb täidetuna ja te salvestate märkme seal. Ei vaja luba.</string>
     <string name="lookup_settings_anki_info">Kuidas sõna läheb AnkiDroidi mälukaardina. Otse pakki lisab kaardi ilma täiendavate sammudeta ja küsib AnkiDroidi luba esimesel korral. AnkiDroidi redaktor avaneb täidetud märkusega, mida saate kontrollida ja salvestada. Automaatne kasutab esimest, kui AnkiDroid seda lubab, ja muul juhul redaktorit. Vaikeväärtus on Automaatne.</string>
     <string name="lookup_settings_anki_subtitle">Kuidas sõna jõuab AnkiDroidi</string>
     <string name="lookup_settings_anki_title">Lisa Anki-sse</string>
-    <string name="lookup_settings_deck_hint">Luua esmakordsel kasutamisel. Luuakse ka märkmetüüp nimega WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">Luua esmakordsel kasutamisel. Luuakse ka märkmetüüp nimega Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">AnkiDroidi pakk</string>
     <string name="lookup_settings_forvo_hint">Valikuline. Hangi võti aadressilt api.forvo.com, et lisada Forvo hääled. Seda ei panda kunagi varukoopiasse.</string>
     <string name="lookup_settings_forvo_title">Forvo API-võti</string>
@@ -8947,7 +8947,7 @@
         <item quantity="other">%1$d aadressi loendina</item>
     </plurals>
     <string name="offline_import_avro_done">Lauaarvuti Avro sõnastik, bangla kandidaatide loendi jaoks</string>
-    <string name="offline_import_bergamot_browser_note">Need lingid viivad WM Keyboardi koopia juurde Mozilla failidest GitHubis, mis avaneb igas veebibrauseris.</string>
+    <string name="offline_import_bergamot_browser_note">Need lingid viivad Syntaxi koopia juurde Mozilla failidest GitHubis, mis avaneb igas veebibrauseris.</string>
     <string name="offline_import_bergamot_subtitle">Suuna kolm või neli faili, mis on toodud teise seadmesse, kõik korraga</string>
     <string name="offline_import_bergamot_waiting">Hoitud %1$s jaoks. See vajab endiselt oma muid faile või Firefox Translations teeki</string>
     <string name="offline_import_busy">Sama üksuse allalaadimine on juba käimas. Proovige uuesti, kui see on lõpetatud.</string>
@@ -9131,7 +9131,7 @@
     <string name="onboarding_persona_title">Tee see enda omaks</string>
     <string name="onboarding_recommended_badge">Soovitatav</string>
     <string name="onboarding_restore_action">Taasta varukoopia</string>
-    <string name="onboarding_restore_info">Kolid teisest telefonist või klaviatuurilt? Varukoopia rakendustest WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys või AnySoftKeyboard seadistab kõik vajaliku ja rakendus jätab küsimused vahele.</string>
+    <string name="onboarding_restore_info">Kolid teisest telefonist või klaviatuurilt? Varukoopia rakendustest Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys või AnySoftKeyboard seadistab kõik vajaliku ja rakendus jätab küsimused vahele.</string>
     <string name="onboarding_restored_info">Teie varukoopia on taastatud. Lülitage ülalolev klaviatuur sisse ja vajutage seejärel „Valmis“.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Kiire pühkimine liigutab kursorit. Vajutage ja hoidke all, seejärel pühkige keele muutmiseks</string>
     <string name="onboarding_spacebar_cursor_language_title">Kursor ja keel</string>
@@ -9253,7 +9253,7 @@
     <string name="phone_sync_background_info">Ilma selleta kohtuvad telefonid ainult siis, clade klaviatuur on mõlemas avatud või kui KDE Connect töötab taustal ühel neist. Sellega toob see telefon oma KDE Connecti lingi üles umbes 45 sekundiks iga 15 minuti järel, kui see on Wi-Fi-võrgus. Kõik, mis ootab teist telefoni või teisest telefonist, ületab piiri, kui see telefon kuulab samuti sel ajal, nii et lülitage see sisse mõlemas. Android otsustab, millal kontroll tegelikult toimub, ja venitab vahet, kui telefon on jõudeolekus, nii et see muudab kohtumise tõenäolisemaks, mitte kindlaks. See maksab natuke akut. Vaikimisi väljas.</string>
     <string name="phone_sync_background_subtitle">Umbes 45 sekundit iga 15 minuti järel Wi-Fi ühenduse kaudu, et telefonid saaksid suhelda, kui klaviatuur on suletud</string>
     <string name="phone_sync_background_title">Otsi neid taustal</string>
-    <string name="phone_sync_info">Märkige KDE Connecti kaudu seotud telefon või tahvelarvuti ja need saadavad teineteisele sünkroonimisfailid otse üle Wi-Fi, ilma vahepealse serverita. Muudatused liidetakse samade reeglite järgi nagu mis tahes muus asukohas. Muudatus ootab kummaski telefonis, kuni teine on levis, ja läheb siis teele. Mõlemad telefonid peavad kuulama samal hetkel: klaviatuur peab mõlemal avatud olema või peab taustal olema sisse lülitatud valik „Otsi neid taustalt“. Miski vahepealne ei hoia faile kinni, kui üks neist on väljas või eemal, nii et see saab kõik kätte järgmisel korral, kui nad kohtuvad. Kui teil on vaja muudatusi toimetada telefoni, mis ei ole kunagi samas Wi-Fi-võrgus, lisage asukoht, milleni mõlemad ulatuvad, näiteks WebDAV-kaust või arvuti, mis on mõlemaga seotud WM Keyboardi kaudu.</string>
+    <string name="phone_sync_info">Märkige KDE Connecti kaudu seotud telefon või tahvelarvuti ja need saadavad teineteisele sünkroonimisfailid otse üle Wi-Fi, ilma vahepealse serverita. Muudatused liidetakse samade reeglite järgi nagu mis tahes muus asukohas. Muudatus ootab kummaski telefonis, kuni teine on levis, ja läheb siis teele. Mõlemad telefonid peavad kuulama samal hetkel: klaviatuur peab mõlemal avatud olema või peab taustal olema sisse lülitatud valik „Otsi neid taustalt“. Miski vahepealne ei hoia faile kinni, kui üks neist on väljas või eemal, nii et see saab kõik kätte järgmisel korral, kui nad kohtuvad. Kui teil on vaja muudatusi toimetada telefoni, mis ei ole kunagi samas Wi-Fi-võrgus, lisage asukoht, milleni mõlemad ulatuvad, näiteks WebDAV-kaust või arvuti, mis on mõlemaga seotud Syntaxi kaudu.</string>
     <string name="phone_sync_kde_off">KDE Connect on väljas. Telefoni sünkroonimiseks lülitage tööriist sisse</string>
     <string name="phone_sync_pair_title">Seo telefon</string>
     <string name="phone_sync_status_done">Ajakohane, viimati sünkroonitud %1$s</string>
@@ -9262,7 +9262,7 @@
     <string name="phone_sync_status_reachable">Nüüd kättesaadav, ajakohane</string>
     <string name="phone_sync_status_sent">Saadetud %1$s, oodatakse kinnitust</string>
     <string name="phone_sync_status_waiting">Muudatused seadmest %1$s ootavad seda</string>
-    <string name="phone_sync_subtitle">Sünkrooni otse teise telefoniga, milles töötab WM Keyboard, ilma vahepealse serverita</string>
+    <string name="phone_sync_subtitle">Sünkrooni otse teise telefoniga, milles töötab Syntax, ilma vahepealse serverita</string>
     <string name="phone_sync_title">Telefonid KDE Connecti kaudu</string>
     <string name="phoneformats_add_action">Lisa vorming</string>
     <string name="phoneformats_add_body">Sisesta telefoninumber, mida sageli kopeerid. Klaviatuur loob sellest vormingu. Saad ka ise vormingu kirjutada: X on mis tahes number ja sisestatud number peab sellega ühtima.</string>
@@ -10072,7 +10072,7 @@
     <string name="privacy_lock_use_pin">Kasuta PIN-koodi</string>
     <string name="privacy_native_downloads_confirm_action">Lülita sisse</string>
     <string name="privacy_native_downloads_confirm_title">Kas laadida alla faile, mida F-Droid pole kontrollinud?</string>
-    <string name="privacy_native_downloads_info">See F-Droidi versioon jätab välja mõnede funktsioonide, nagu võrguühenduseta häälsisestus ja grammatika kontroll, taga olevad natiivsed teegid. Kui see seade on sisse lülitatud, laadib klaviatuur teegi esimesel korral, kui selle funktsioon seda vajab, GitHubi WM Keyboardi andmehoidlast. Selle sisselülitamisega otsustate F-Droidi kontrollid vahele jätta: F-Droid ei koostanud ega kontrollinud neid faile. Enne kui klaviatuur faili kasutab, võrdleb see faili kontrollsummaga, mis on sellesse rakendusse sisse ehitatud. Faile saate ka ise importida seadete › Teave › Salvestusruum kaudu.</string>
+    <string name="privacy_native_downloads_info">See F-Droidi versioon jätab välja mõnede funktsioonide, nagu võrguühenduseta häälsisestus ja grammatika kontroll, taga olevad natiivsed teegid. Kui see seade on sisse lülitatud, laadib klaviatuur teegi esimesel korral, kui selle funktsioon seda vajab, GitHubi Syntaxi andmehoidlast. Selle sisselülitamisega otsustate F-Droidi kontrollid vahele jätta: F-Droid ei koostanud ega kontrollinud neid faile. Enne kui klaviatuur faili kasutab, võrdleb see faili kontrollsummaga, mis on sellesse rakendusse sisse ehitatud. Faile saate ka ise importida seadete › Teave › Salvestusruum kaudu.</string>
     <string name="privacy_native_downloads_title">Laadi alla funktsiooniteegid</string>
     <string name="privacy_on_device_info">Kirjutamine toimub täielikult selles seadmes. Sõnaloendid, ennustamine, automaatkorrektuur, transliteratsioon ja emotikonide otsing on rakenduse osa ning ükski neist ei vaja võrguühendust. Rakendus ei kogu teie kohta midagi ega oma oma analüütikat. Käekirjatuvastus, tekstiskannimine ja QR-skannimine põhinevad Google\'i ML Kitil, mis saadab teie kasutamise ajal Google\'ile oma diagnostikaandmeid. Ainult tööriistad kasutavad võrku ja sedagi vaid hetkel, kui te neid vajutate: tõlkimine, ilm, veebiotsing, pildiotsing, GIF-id, kleebised, sõnastikuotsing ja tehisintellekti tööriistad. Saate igaühe neist Tööriistade ekraanil välja lülitada.</string>
     <string name="privacy_other_apps_group_title">Muud rakendused</string>
@@ -10120,7 +10120,7 @@
     <string name="privacy_permissions_one_entry_info">Klaviatuuril on viis juurdepääsetavusteenust: ekraanilugeja žestid, AI ekraanilugemine, poolitatud ekraan, süsteeminupud ja puutehiir. Igaüks neist on eraldi, nii et saate anda sellele ainult vajalikud õigused. Kui see on lubatud, kuvab Android selle asemel ühte WM-klaviatuuri teenust ning selle sisselülitamine annab klaviatuurile korraga kõik viis õigust. Iga osa toimib endiselt ainult siis, kui kasutate selle funktsiooni.\n\n      Vahetamine peidab vanad kirjed, nii et lülitage uus pärast seda sisse Androidi juurdepääsetavuse seadetes. Shizuku või root kaudu antud turvaliste seadete muutmise õigusega teeb klaviatuur seda teie eest.</string>
     <string name="privacy_permissions_one_entry_subtitle">Loenda WM-klaviatuuri Androidi hõlbustusseadetes üks kord, mitte iga funktsiooni kohta eraldi</string>
     <string name="privacy_permissions_one_entry_title">Üks hõlbustusfunktsiooni kirje</string>
-    <string name="privacy_permissions_one_entry_turn_on">Lülitage sisse WM Keyboard kirje Androidi hõlbustusfunktsioonide seadetes</string>
+    <string name="privacy_permissions_one_entry_turn_on">Lülitage sisse Syntax kirje Androidi hõlbustusfunktsioonide seadetes</string>
     <string name="privacy_permissions_overlay_subtitle">Ujuv nupp, mis avab klaviatuuri ilma tekstiväljata</string>
     <string name="privacy_permissions_overlay_title">Kuva teiste rakenduste peal</string>
     <string name="privacy_permissions_runtime_group_title">Load</string>
@@ -10144,7 +10144,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptiline tagasiside klahvi vajutamisel</string>
     <string name="privacy_permissions_vibrate_title">Vibratsioon</string>
     <string name="privacy_qualcomm_licence_accept">Nõustu ja laadi alla</string>
-    <string name="privacy_qualcomm_licence_dialog_body">AI käitamiseks NPU-l vajab klaviatuur Qualcommi QNN-i käitusaega sinu telefoni kiibi jaoks (umbes %1$s). Klaviatuur laadib selle alla Qualcommi enda paketist Maven Centralis, seega annab Qualcomm sulle need failid oma AI Stacki litsentsi alusel, mitte WM Keyboard. Litsents ütleb, et pead olema vähemalt 18-aastane ja nõustuma selle tingimustega.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">AI käitamiseks NPU-l vajab klaviatuur Qualcommi QNN-i käitusaega sinu telefoni kiibi jaoks (umbes %1$s). Klaviatuur laadib selle alla Qualcommi enda paketist Maven Centralis, seega annab Qualcomm sulle need failid oma AI Stacki litsentsi alusel, mitte Syntax. Litsents ütleb, et pead olema vähemalt 18-aastane ja nõustuma selle tingimustega.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcommi litsents</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU tööaeg</string>
     <string name="privacy_qualcomm_licence_view">Kuva litsents</string>
@@ -10436,7 +10436,7 @@
     <string name="py_diag_unknown_ui_argument">objektil ui.%2$s puudub argument „%1$s“.</string>
     <string name="py_diag_unknown_value">„%1$s“ ei ole üks järgmistest: %2$s.</string>
     <string name="py_diag_unreachable">See kood ei käivitu kunagi: see järgneb käsule return, raise, break või continue.</string>
-    <string name="py_diag_unsupported">WM Keyboardi pluginad ei saa kasutada %1$s.</string>
+    <string name="py_diag_unsupported">Syntaxi pluginad ei saa kasutada %1$s.</string>
     <string name="py_diag_unused_local">Muutujale „%1$s“ on väärtus omistatud, kuid seda ei loeta kunagi.</string>
     <string name="py_diag_unused_parameter">Parameetrit „%1$s“ ei loeta kunagi.</string>
     <string name="py_diag_use_instead">“%1$s” ei ole siin saadaval. Kasutage “%2$s”.</string>
@@ -11569,7 +11569,7 @@
     <string name="send_share_sending">Saadan asukohta %1$s</string>
     <string name="send_share_sent">Saadetud kasutajale %1$s</string>
     <string name="send_share_share">Jaga</string>
-    <string name="send_share_sheet_info">Lisab teiste rakenduste jagamismenüüsse valiku „Saada WM Keyboardiga“ jagatavate rakenduste kõrvale. See seade on vaikimisi sisse lülitatud.</string>
+    <string name="send_share_sheet_info">Lisab teiste rakenduste jagamismenüüsse valiku „Saada Syntaxiga“ jagatavate rakenduste kõrvale. See seade on vaikimisi sisse lülitatud.</string>
     <string name="send_share_sheet_subtitle">Saada WM-klaviatuuriga, lisaks rakendustele, millega jagad.</string>
     <string name="send_share_sheet_title">Kuva teiste rakenduste jagamislehtedel</string>
     <string name="send_share_title">Saada WM-klaviatuuriga</string>
@@ -12548,7 +12548,7 @@
     </plurals>
     <string name="supporters_hero_none">Ole esimene, kes panustab</string>
     <string name="supporters_hero_tagline">Tasuta, ilma reklaamide ja tasuliste tasemeteta, tänu sellistele inimestele nagu nemad.</string>
-    <string name="supporters_intro">WM Keyboard on tasuta, ilma reklaamide ja tasuliste tasemeteta. Need inimesed toetasid seda sellegipoolest. Siin on näidatud ainult igaühe antud nimi. Veebisaidil olev nimekiri näitab ka seda, mida igaüks andis.</string>
+    <string name="supporters_intro">Syntax on tasuta, ilma reklaamide ja tasuliste tasemeteta. Need inimesed toetasid seda sellegipoolest. Siin on näidatud ainult igaühe antud nimi. Veebisaidil olev nimekiri näitab ka seda, mida igaüks andis.</string>
     <string name="supporters_just_now">Just nüüd</string>
     <string name="supporters_kind_member">Liige</string>
     <string name="supporters_kind_tip">Jootraha</string>
@@ -12587,7 +12587,7 @@
     <string name="text_actions_settings_show_ask_ai">Küsi AI-lt lehel</string>
     <string name="text_actions_settings_show_look_up">Otsi lehelt</string>
     <string name="text_actions_settings_show_note">Salvesta lehele märkmena</string>
-    <string name="text_actions_settings_show_subtitle">Kuva see nupp lehel, mille WM Keyboard avab valikumenüüst</string>
+    <string name="text_actions_settings_show_subtitle">Kuva see nupp lehel, mille Syntax avab valikumenüüst</string>
     <string name="text_actions_settings_show_translate">Tõlgi lehel</string>
     <string name="text_actions_settings_translate_info">Lisab WM Tõlke menüüsse, mida teised rakendused kuvavad valitud teksti jaoks. Puudutus avab valiku tõlke otse. Tõlke tööriist peab olema sisse lülitatud. See seade on vaikimisi väljas.</string>
     <string name="text_actions_settings_translate_subtitle">Kirje, mis avaneb otse tõlke vaates. Vajab tõlketööriista</string>
@@ -13163,7 +13163,7 @@
         <item quantity="other">Teemade importimine: seni loetud %d</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Fail .clinktheme</string>
-    <string name="theme_import_damaged_error">See on WM Keyboardi teema, kuid fail on kahjustatud või puudulik. Eksportige see uuesti ja saatke fail ise, mitte selle tekst.</string>
+    <string name="theme_import_damaged_error">See on Syntaxi teema, kuid fail on kahjustatud või puudulik. Eksportige see uuesti ja saatke fail ise, mitte selle tekst.</string>
     <string name="theme_import_done_message">Rakendus importis %1$s.</string>
     <string name="theme_import_file_subtitle">WM-klaviatuuri teema või mitme teemaga ZIP-fail</string>
     <string name="theme_import_file_title">Teemafail</string>
@@ -13626,7 +13626,7 @@
     <string name="theme_skin_remove_action">Eemalda klahvi kujundus</string>
     <string name="theme_skin_section_body">Failist pärit käsitsi joonistatud klahvid: iga klahvitüüp on joonistatud vektorikujundite kihtidena, mis on värvitud teema enda värvidega. Faili paigutus vastab Kyngi klaviatuuri välimuse dokumentidele. Klahvi kujundus asendab klahvi värve, materjali ja äärt.</string>
     <string name="theme_skin_section_title">Põhikujundus</string>
-    <string name="theme_skin_unreadable">Sellel failil pole klahvigraafikat, mida WM Keyboard saaks lugeda.</string>
+    <string name="theme_skin_unreadable">Sellel failil pole klahvigraafikat, mida Syntax saaks lugeda.</string>
     <string name="theme_sound_title">Klahviheli</string>
     <string name="theme_strip_sheet_title">Soovituste riba</string>
     <string name="theme_suggestion_bar_body">Värv klahvide kohal ja all olevate ribade taga. See on soovituste riba, tööriistariba rida, emotikonide rida, sümbolite rida, sõnastiku riba, uhke teksti riba ja valiku makrod. Automaatse seadistuse korral kuvavad ribad klaviatuuri värvi, pilti või gradienti. Ribal olevad sõnad säilitavad oma värvi klaviatuurilt. Kui muudate selle värvi klaviatuurist väga erinevaks, määrake ka soovituste tekst paneelide ja soovituste grupis.</string>
@@ -13798,7 +13798,7 @@
     <string name="tool_open_page_subtitle">Avab selles rakenduses oma ekraani</string>
     <string name="tool_open_screen_subtitle">Täisekraan, nii nagu selle avakuva ikoon selle avab</string>
     <string name="tool_open_title">Ava klaviatuurist väljaspool</string>
-    <string name="tool_screen_not_current">See tööriist töötab WM Keyboardi sees. Selle siin avamiseks tehke WM Keyboard oma klaviatuuriks.</string>
+    <string name="tool_screen_not_current">See tööriist töötab Syntaxi sees. Selle siin avamiseks tehke Syntax oma klaviatuuriks.</string>
     <string name="tool_screen_starting">WM-klaviatuuri käivitamine...</string>
     <string name="tool_shortcut_field_hint">Tekst, mille tööriist sisestab, maandub siia</string>
     <string name="tool_shortcut_not_current">Tööriist avaneb WM-klaviatuuril, mis ei ole kasutusel olev klaviatuur</string>
@@ -14105,8 +14105,8 @@
     <string name="toolai_ai_translate_to_hint">Näiteks inglise, bengali, jaapani keel</string>
     <string name="toolai_ai_translate_to_label">Tõlkimise toimingu sihtkeel</string>
     <string name="toolai_api_key_yours_hint">Rakendus kasutab teie võtit</string>
-    <string name="toolai_assistant_info">Loetleb WM Keyboardi Androidi digitaalsete assistendirakenduste hulgas. Kui see on seal valitud, avab kodu- või toitenuppe pikk vajutamine või alt nurgast üles pühkimine parajasti avatud rakenduse peale lühikese menüü: küsi ekraani kohta, selgita seda, tõlgi see, küsi häälega või alusta vestlust. Igaüks neist avab AI-vestluse tehisintellekti tööriista mudelite ja tööriistadega ning midagi ei saadeta enne, kui te selle saadate. Ekraani tekst kaasatakse ainult siis, kui Androidi assistendi setetes on sisse lülitatud \"Kasuta ekraanil olevat teksti\". Kuigi WM Keyboard on assistent, on see ka telefoni kõnetuvastaja, mis kasutab Häälsisestuse ekraanil olevaid mootoreid. Selle sisselülitamine assistenti ei muuda: valige alloleva rea alt WM Keyboard.</string>
-    <string name="toolai_assistant_pick_hint">Puudutage sellel lehel digitaalse assistendi rakendust ja valige WM Keyboard</string>
+    <string name="toolai_assistant_info">Loetleb Syntaxi Androidi digitaalsete assistendirakenduste hulgas. Kui see on seal valitud, avab kodu- või toitenuppe pikk vajutamine või alt nurgast üles pühkimine parajasti avatud rakenduse peale lühikese menüü: küsi ekraani kohta, selgita seda, tõlgi see, küsi häälega või alusta vestlust. Igaüks neist avab AI-vestluse tehisintellekti tööriista mudelite ja tööriistadega ning midagi ei saadeta enne, kui te selle saadate. Ekraani tekst kaasatakse ainult siis, kui Androidi assistendi setetes on sisse lülitatud \"Kasuta ekraanil olevat teksti\". Kuigi Syntax on assistent, on see ka telefoni kõnetuvastaja, mis kasutab Häälsisestuse ekraanil olevaid mootoreid. Selle sisselülitamine assistenti ei muuda: valige alloleva rea alt Syntax.</string>
+    <string name="toolai_assistant_pick_hint">Puudutage sellel lehel digitaalse assistendi rakendust ja valige Syntax</string>
     <string name="toolai_assistant_pick_subtitle">Ava Androidi seaded, kus saab WM-klaviatuuri valida</string>
     <string name="toolai_assistant_pick_title">Vali telefoni assistent</string>
     <string name="toolai_assistant_subtitle">Assistendi žest avab AI vestlustoimingute menüü</string>
@@ -14261,7 +14261,7 @@
     <string name="toolai_strip_suggest_chars_info">Mitu kursori ees olevat tähemärki läheb iga päringuga mudelile. Rohkem teksti annab mudelile rohkem materjali ja paremaid soovitusi. Vähem teksti on kiirem ja vähem teie kirjutatust saadetakse.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Mitu märki enne kursorit iga päring saadab</string>
     <string name="toolai_strip_suggest_chars_title">Saadetav tekst</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Saadab ka ekraanil olevad viimased sõnumid, nii et soovitused sobivad vestlusega ja tühi sõnumikast saab vastuse alguse. Vajab WM Keyboard AI ekraanilugemisteenust.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Saadab ka ekraanil olevad viimased sõnumid, nii et soovitused sobivad vestlusega ja tühi sõnumikast saab vastuse alguse. Vajab Syntax AI ekraanilugemisteenust.</string>
     <string name="toolai_strip_suggest_chat_title">Kasuta ekraanil olevat vestlust</string>
     <string name="toolai_strip_suggest_composing_delay_title">Oota enne sõna keskel küsimist</string>
     <string name="toolai_strip_suggest_composing_info">Klaviatuur küsib mudelilt ka sõna keskel olles ning hiina või jaapani lugemi teisendamiseks. See saadab palju rohkem päringuid, mis maksab tasulise teenusepakkujaga rohkem. Mudel, mis enne vastamist mõtleb, on selleks liiga aeglane ja jäetakse vahele.</string>
@@ -14544,7 +14544,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Säilitage täielik 4:3 pilt, mitte ainult pildiotsijas olev osa</string>
     <string name="tooldetail_camera_fullframe_title">Saada terve foto</string>
     <string name="tooldetail_camera_gallery_info">See säte on vaikimisi välja lülitatud, kuna siin tehtud fotod on tavaliselt ühekordseks saatmiseks, mitte säilitamiseks. Sees: klaviatuur kopeerib iga foto galeriisse ja saadab selle ka.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Hoia fotosid ka kaustas Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Hoia fotosid ka kaustas Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Salvesta galeriisse</string>
     <string name="tooldetail_camera_haptics_title">Haptika</string>
     <string name="tooldetail_camera_info">Klaviatuur kärbib fotod pildiotsijas nähtavale osale, salvestab need rakenduse privaatsesse mällu ja saadab vestlusesse. Midagi ei salvestata galeriisse ja kaamera töötab ainult tööriista avatud oleku ajal.\n\n      Lülita sisse „Saada terve foto“, kui soovid täismõõdus 4:3 pilti, mitte ainult pildiotsijas nähtavat osa.</string>
@@ -14726,8 +14726,8 @@
     <string name="tooldetail_doc_scan_builtin_info">See avab klaviatuuri enda dokumendiskanneri. See leiab lehe kaamerapildilt või fotolt, võimaldab teil selle nurki liigutada, sirgendada ja puhastada valgeks paberiks värviliselt, halltoonides või mustvalgelt. Skannitud lehed tulevad tagasi piltidena. Klaviatuur paneb need vestlusesse nagu kaamerafoto, kui see uuesti avaneb. Kõik töötab teie seadmes, ilma Google Play teenusteta.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Skanni klaviatuuri enda skanneriga, mitte Google\'i omaga</string>
     <string name="tooldetail_doc_scan_builtin_title">Kasuta sisseehitatud skannerit</string>
-    <string name="tooldetail_doc_scan_gallery_info">Salvestab ka iga skannitud lehe kataloogi Pictures/WM Keyboard, et koopia säiliks ka pärast saatmist. See seade on vaikimisi väljas.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Hoia skannitud lehti ka kaustas Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Salvestab ka iga skannitud lehe kataloogi Pictures/Syntax, et koopia säiliks ka pärast saatmist. See seade on vaikimisi väljas.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Hoia skannitud lehti ka kaustas Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Salvesta galeriisse</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Sisseehitatud skanner avaneb klahvide asemel nagu tekstiskanner ning rakendus jääb selle kohal nähtavaks. Kui see on välja lülitatud, avaneb skanner täisekraanil. See seade on vaikimisi sisse lülitatud.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Sisseehitatud skanner avaneb klahvide asemel, nagu tekstiskanner. Väljas: täisekraan</string>
@@ -14813,7 +14813,7 @@
     <string name="tooldetail_grammar_giella_installed">Versioon %1$s, %2$s. Kontrollib esmalt, kui klaviatuur on selles keeles.</string>
     <string name="tooldetail_grammar_giella_module_info">GiellaLT grammatika kontroll on klaviatuuri lisafunktsioon. See laaditakse alla esimese allalaaditava grammatikakontrollijaga.</string>
     <string name="tooldetail_grammar_giella_size">%1$s allalaadimine, %2$s</string>
-    <string name="tooldetail_grammar_info">Grammatika kontrollimine toimub teie seadmes Harperi mootoriga, mis on sama, mis harper-ls-i taga. See töötab võrguühenduseta ega laadi üles midagi, mida sisestate. Avage tööriist kirjutamise ajal, et näha probleeme ja ühe vajutusega parandusi. Paneelil olev murdevalik muudab samuti murret.\n\n      Harper saab toimida ka Androidi süsteemse õigekirjakontrollijana. Allajoonimised ja parandusmenüüd teistes rakendustes pärinevad siis samuti sellest. Ülalolev nupp avab süsteemi õigekirjakontrolli ekraani. Valige seal WM Keyboard. See järgib ülal valitud murret. Kui teie seade peidab selle ekraani, avab nupp selle asemel sisestusmeetodi seaded.</string>
+    <string name="tooldetail_grammar_info">Grammatika kontrollimine toimub teie seadmes Harperi mootoriga, mis on sama, mis harper-ls-i taga. See töötab võrguühenduseta ega laadi üles midagi, mida sisestate. Avage tööriist kirjutamise ajal, et näha probleeme ja ühe vajutusega parandusi. Paneelil olev murdevalik muudab samuti murret.\n\n      Harper saab toimida ka Androidi süsteemse õigekirjakontrollijana. Allajoonimised ja parandusmenüüd teistes rakendustes pärinevad siis samuti sellest. Ülalolev nupp avab süsteemi õigekirjakontrolli ekraani. Valige seal Syntax. See järgib ülal valitud murret. Kui teie seade peidab selle ekraani, avab nupp selle asemel sisestusmeetodi seaded.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Kirjavead on allajoonitud ja neile koputamisel ei kuvata parandustega hüpikakent. Kasutage seda juhul, kui soovite näha ainult vigu ja need ise parandada. See seade on vaikimisi välja lülitatud.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Märgi õigekirjavead, kuid ära paku parandusi</string>
     <string name="tooldetail_grammar_no_suggestions_title">Ainult allajoonimine, ilma paranduste hüpikaknata</string>
@@ -15123,7 +15123,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Milliseid rakendusi loetakse muusikaks. Valitud %1$d</string>
     <string name="tooldetail_mediactl_apps_title">Muusikapleierid</string>
     <string name="tooldetail_mediactl_group">Meediumijuhtimine</string>
-    <string name="tooldetail_mediactl_info">Android lubab rakendusel teiste rakenduste taasesitust lugeda ainult teavituste kuulaja kaudu. WM Keyboardi registreeritud kuulaja ei loe üldse teavitusi. See on olemas selleks, et meediumitööriist leiaks seansi, mida see juhib.</string>
+    <string name="tooldetail_mediactl_info">Android lubab rakendusel teiste rakenduste taasesitust lugeda ainult teavituste kuulaja kaudu. Syntaxi registreeritud kuulaja ei loe üldse teavitusi. See on olemas selleks, et meediumitööriist leiaks seansi, mida see juhib.</string>
     <string name="tooldetail_mediactl_pin_info">Nõel on ajutine. See läheb tööriistariba lõppu, ei liiguta kunagi teie enda kinnitatud tööriistu ja kaob, kui pleier kaob. Kui olete meediumitööriista juba kinnitanud, ei muutu midagi.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Pane meediumitööriist tööriistaribale eraldi, kui muusikarakendus mängib</string>
     <string name="tooldetail_mediactl_pin_title">Kinnita muusika esitamise ajal</string>
@@ -15443,8 +15443,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Parandab umbes 7% kahjustatud koodist. Mahutab kõige rohkem teksti</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Parandab umbes 15%. Hea ekraanil oleva koodi jaoks</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Parandab umbes 25%. Hea prinditava koodi jaoks</string>
-    <string name="tooldetail_qr_gen_gallery_info">Salvestab ka iga tehtud koodi kausta Pictures/WM Keyboard. See seade on vaikimisi väljas.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Hoia loodud koodid ka kaustas Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Salvestab ka iga tehtud koodi kausta Pictures/Syntax. See seade on vaikimisi väljas.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Hoia loodud koodid ka kaustas Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Salvesta galeriisse</string>
     <string name="tooldetail_qr_gen_send_image_desc">Alati lihtne pilt, mida iga rakendus aktsepteerib</string>
     <string name="tooldetail_qr_gen_send_info">Mõned vestlusrakendused kuvavad sissetulevat pilti tavalise pildina ilma mullita. See võib välja näha nagu kleebis, kuigi see saadeti pildina. Kleebise režiim pakub selle asemel WhatsAppi kleebise tüüpi, kui rakendus seda toetab.</string>
@@ -15525,7 +15525,7 @@
     <string name="tooldetail_remote_pair_lg">Vaadake telerit: see küsib, kas aktsepteerida WM-klaviatuuri. Valige teleri enda puldiga Nõustu.</string>
     <string name="tooldetail_remote_pair_refused">Televiisor keeldus. Proovige uuesti ja kinnitage teleris.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Roku ei luba kaugjuhtimispulte. Avage Roku seadetes Settings, System, Advanced system settings, Control by mobile apps ja lubage võrgujuurdepääs.</string>
-    <string name="tooldetail_remote_pair_samsung">Vaadake telerit: see küsib, kas lubada WM Keyboard. Valige teleri oma puldiga Luba.</string>
+    <string name="tooldetail_remote_pair_samsung">Vaadake telerit: see küsib, kas lubada Syntax. Valige teleri oma puldiga Luba.</string>
     <string name="tooldetail_remote_pair_timed_out">Keegi ei vastanud teleris õigeaegselt. Proovige uuesti ja nõustuge kuvatud teatega.</string>
     <string name="tooldetail_remote_pair_title">Siduge %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Sellel aadressil ei vastatud midagi. Kontrollige, kas teler on sisse lülitatud ja samas Wi-Fi-võrgus selle telefoniga.</string>
@@ -15667,8 +15667,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Loendit ei õnnestunud hankida. Sisesta serveri aadress seadistuste all.</string>
     <string name="tooldetail_speed_run_group">Jooks</string>
     <string name="tooldetail_speed_run_info">Test pingib serverit kümme korda, seejärel laadib siin määratud aja jooksul alla ja seejärel sama aja jooksul üles. Pealkirja numbrid jätavad välja iga ülekande esimese viiendiku, kus ühendused alles avanevad.</string>
-    <string name="tooldetail_speed_save_gallery_info">Iga saadetud kaardi koopia salvestatakse kausta Pictures/WM Keyboard. Paneelil olev salvestusnupp salvestab kaardi sõltumata sellest, kas see seade on sisse lülitatud või mitte. See säte on vaikimisi väljas.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Iga saadetud kaardi koopia salvestatakse kausta Pictures/WM Keyboard. Paneeli nupp Salvesta salvestab ühe koopia sõltumata sellest, kas see on sisse lülitatud või mitte.</string>
+    <string name="tooldetail_speed_save_gallery_info">Iga saadetud kaardi koopia salvestatakse kausta Pictures/Syntax. Paneelil olev salvestusnupp salvestab kaardi sõltumata sellest, kas see seade on sisse lülitatud või mitte. See säte on vaikimisi väljas.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Iga saadetud kaardi koopia salvestatakse kausta Pictures/Syntax. Paneeli nupp Salvesta salvestab ühe koopia sõltumata sellest, kas see on sisse lülitatud või mitte.</string>
     <string name="tooldetail_speed_save_gallery_title">Salvesta saadetud kaardid galeriisse</string>
     <string name="tooldetail_speed_send_mode_image">Pilt</string>
     <string name="tooldetail_speed_send_mode_info">Kuidas kleebise suurusega kaarti saadetakse. Kleebis kuvatakse suurte ja selge taustaga rakendustes, mis kleebiseid vastu võtavad. Pilt töötab igas rakenduses. Teiste suurustega kaarte saadetakse alati piltidena.</string>
@@ -15821,7 +15821,7 @@
     <string name="tooldetail_todo_sync_done">Sünkroonitud. %1$d sisse, %2$d välja, %3$d eemaldatud.</string>
     <string name="tooldetail_todo_sync_failed">Sünkroonimine nurjus: %1$s</string>
     <string name="tooldetail_todo_sync_group">Ülesannete rakenduse sünkroonimine</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard loeb ja kirjutab nimekirja selle telefoni ülesanderakenduse kaudu. See ei loo kunagi ise ühendust teie serveriga; seda teeb DAVx5 oma ajakava järgi.\n\n      Siia lisatud ülesanded ilmuvad ülesanderakendusse ja sinna lisatud ülesanded ilmuvad siia. Märgistused, muudatused ja kustutamised kehtivad mõlemas suunas. Sammud jäävad sammudeks. Ülesannete nimekirjal pole meeldetuletusi, seega ülesanderakenduses seatud meeldetuletus jääb sinna.\n\n      jtx Boardi ei toetata. Selle pakkuja vastab ainult sünkroonimisadapteritele ja sel viisil kirjutatud muudatus ei jõua kunagi serverisse.</string>
+    <string name="tooldetail_todo_sync_info">Syntax loeb ja kirjutab nimekirja selle telefoni ülesanderakenduse kaudu. See ei loo kunagi ise ühendust teie serveriga; seda teeb DAVx5 oma ajakava järgi.\n\n      Siia lisatud ülesanded ilmuvad ülesanderakendusse ja sinna lisatud ülesanded ilmuvad siia. Märgistused, muudatused ja kustutamised kehtivad mõlemas suunas. Sammud jäävad sammudeks. Ülesannete nimekirjal pole meeldetuletusi, seega ülesanderakenduses seatud meeldetuletus jääb sinna.\n\n      jtx Boardi ei toetata. Selle pakkuja vastab ainult sünkroonimisadapteritele ja sel viisil kirjutatud muudatus ei jõua kunagi serverisse.</string>
     <string name="tooldetail_todo_sync_last">Viimati sünkroonitud %1$s</string>
     <string name="tooldetail_todo_sync_never">Pole veel sünkroonitud</string>
     <string name="tooldetail_todo_sync_no_list">Ülesannete loend on kadunud. Valige mõni muu.</string>
@@ -17742,8 +17742,8 @@
     <string name="update_action_later">Mitte praegu</string>
     <string name="update_action_notes">Mis on uut</string>
     <string name="update_action_update">Uuenda kohe</string>
-    <string name="update_card_available_body">WM Keyboardi uuem versioon on saadaval %1$s. Sina valid, millal seda alla laadida ja millal installida.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s on versioonil %2$s. Teie valite, millal see alla laadida ja millal installida.</string>
+    <string name="update_card_available_body">Syntaxi uuem versioon on saadaval %1$s. Sina valid, millal seda alla laadida ja millal installida.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s on versioonil %2$s. Teie valite, millal see alla laadida ja millal installida.</string>
     <string name="update_card_available_title">Värskendus on saadaval</string>
     <string name="update_card_downloading_title">Värskenduse allalaadimine</string>
     <string name="update_card_installing_body">Rakendus taaskäivitub hetke pärast.</string>
@@ -17840,7 +17840,7 @@
     <string name="video_gif_used_whole">Kasutatakse kogu videot.</string>
     <string name="video_gif_working">Kui peidate selle, tehakse GIF sellegipoolest. Edenemise nägemiseks või tühistamiseks avage võrguühenduseta GIF-pakettide kuva.</string>
     <string name="video_gif_working_more">Järgmine video tuleb pärast seda.</string>
-    <string name="video_gif_working_shared">See aken püsib avatud, kuni GIF on valmis, sest WM Keyboard võib jagatud videot kasutada ainult siis, kui see on avatud. Saate lülituda teisele rakendusele. Kui Android sulgeb selle akna esimesena, ei lisata midagi.</string>
+    <string name="video_gif_working_shared">See aken püsib avatud, kuni GIF on valmis, sest Syntax võib jagatud videot kasutada ainult siis, kui see on avatud. Saate lülituda teisele rakendusele. Kui Android sulgeb selle akna esimesena, ei lisata midagi.</string>
     <string name="vocab_add_antonyms_label">Antonüümid, komadega eraldatud</string>
     <string name="vocab_add_definition_label">Definitsioon</string>
     <string name="vocab_add_example_label">Näitelaus</string>
@@ -18333,7 +18333,7 @@
     <string name="voice_suppress_symbols_title">Suru sümbolid maha</string>
     <string name="voice_system_info">Tuvastamine kasutab teie seadme kõnetuvastust. Android 12 ja uuemates versioonides töötab see teie seadmes, kui keelemudel on installitud. Kui seda pole, saadetakse heli rääkimise ajal tuvastusteenusesse. Vajutage ja hoidke mikrofoni all, et rääkida raadiosaatja stiilis. See peatub, kui vabastate nupu.</string>
     <string name="voice_system_input_info">Loetleb WM-klaviatuuri Androidi häälsisestusrakenduste seas, nii et brauseri otsingukasti, märkmerakenduse või käivitusprogrammi mikrofon saab kasutada sellel ekraanil seadistatud mootoreid ilma klaviatuuri avamata. Iga keel kasutab oma mootorit, nagu siingi. Selle sisselülitamine ei muuda telefoni häälsisestust: valige allolevast reast WM-klaviatuur. Kui mootorina kasutatakse telefoni tuvastajat, lähevad päringud sellele. Lülitage see välja ja WM-klaviatuur lahkub loendist.</string>
-    <string name="voice_system_input_pick_hint">Puuduta sellel lehel Häälsisendit ja vali WM Keyboard</string>
+    <string name="voice_system_input_pick_hint">Puuduta sellel lehel Häälsisendit ja vali Syntax</string>
     <string name="voice_system_input_pick_subtitle">Avab Androidi seaded, kus saab valida WM-klaviatuuri</string>
     <string name="voice_system_input_pick_title">Vali telefoni häälsisend</string>
     <string name="voice_system_input_subtitle">Paku klaviatuuri häälemootoreid telefoni häälsisendina</string>

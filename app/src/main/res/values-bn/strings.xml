@@ -159,7 +159,7 @@
     <string name="about_follow_title">WM কীবোর্ড অনুসরণ করুন</string>
     <string name="about_free_software_body">WM কীবোর্ড একটি ফ্রি সফটওয়্যার। আপনি এটি ব্যবহার করতে পারেন, পরিবর্তন করতে পারেন এবং অন্যদের দিতে পারেন। আপনাকে অবশ্যই এর সাথে কপিরাইট নোটিশ এবং লাইসেন্স টেক্সট রাখতে হবে।</string>
     <string name="about_launcher_name_info">এটি শুধুমাত্র আপনার অ্যাপ ড্রয়ার এবং হোম স্ক্রিনে আইকনের নিচের নাম পরিবর্তন করে। অন্য সব জায়গায়, যেমন অ্যান্ড্রয়েড অ্যাপ সেটিংস, কিবোর্ড তালিকা এবং অ্যাপ স্টোরগুলোতে, অ্যাপটি তার পুরো নামই বজায় রাখে। আপনি যদি আইকন থেকে অ্যাপটি খোলেন, তবে নাম পরিবর্তন করলে এই স্ক্রিনটি আবার খুলবে। নতুন নাম দেখাতে আপনার লঞ্চারের কয়েক সেকেন্ড সময় লাগতে পারে। যদি হোম স্ক্রিন থেকে আইকনটি চলে যায়, তবে অ্যাপ ড্রয়ার থেকে এটি আবার যোগ করুন।</string>
-    <string name="about_launcher_name_subtitle">\"WM Keyboard\" নয়, অ্যাপ আইকনের নিচে \"WMK\" দেখান</string>
+    <string name="about_launcher_name_subtitle">\"Syntax\" নয়, অ্যাপ আইকনের নিচে \"WMK\" দেখান</string>
     <string name="about_launcher_name_title">সংক্ষিপ্ত অ্যাপের নাম</string>
     <string name="about_launcher_shown_info">আইকনটি সরাতে এটি বন্ধ করুন। কিবোর্ড কাজ করতে থাকবে এবং এই সেটিংসগুলো এখনও এক ট্যাপ দূরেই থাকবে: কিবোর্ডের সেটিংস কি, অ্যান্ড্রয়েডের কিবোর্ড সেটিংসে কিবোর্ডের এন্ট্রি, অথবা একটি সেটিংস লিঙ্ক। আইকনের লং-প্রেস শর্টকাটগুলোও এর সাথে চলে যাবে। অ্যান্ড্রয়েড ১০ এবং তার পরবর্তী ভার্সনে, অ্যান্ড্রয়েড হয়তো এর পরিবর্তে অ্যাপ ইনফো পেজ খোলার একটি আইকন ফিরিয়ে আনতে পারে, কারণ এটি নিজস্ব আইকন ছাড়া প্রতিটি ইনস্টল করা অ্যাপের জন্য এমনটিই করে। শুধুমাত্র ফোনের সাথে আসা অ্যাপগুলোই এর থেকে রেহাই পায়। প্রতিটি অ্যাপের জন্য এটি বন্ধ করতে, কম্পিউটার থেকে adb shell settings put global show_hidden_icon_apps_enabled 0 রান করুন।</string>
     <string name="about_launcher_shown_subtitle">আপনার অ্যাপ ড্রয়ার এবং হোম স্ক্রিনে থাকা অ্যাপ আইকন</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">দুলুনি</string>
     <string name="animations_zoom_label">জুম</string>
     <string name="animations_zoom_pop_label">Zoom pop</string>
-    <string name="app_name">WM কীবোর্ড</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">একটি টুল বেছে নিন, তারপর আপনার লঞ্চার এটি কোথায় রাখে তা নিশ্চিত করুন</string>
     <string name="app_shortcuts_home_add_title">হোম স্ক্রিনে একটি টুল যোগ করুন</string>
     <string name="app_shortcuts_home_group">হোম স্ক্রিন</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">হোম নেটওয়ার্কের বেশিরভাগ এনএএস বক্স তাদের নিজস্ব সুরক্ষা শংসাপত্র তৈরি করে, যা কোনো কর্তৃপক্ষ স্বাক্ষর করেনি। এটি চালু থাকলে, অ্যাপটি সেই শংসাপত্রটি গ্রহণ করে, প্রথম সংযোগ থেকে শংসাপত্রটি মনে রাখে এবং পরবর্তীতে একটি ভিন্ন শংসাপত্র প্রত্যাখ্যান করে। স্বাক্ষরিত শংসাপত্র রয়েছে এমন সার্ভারের জন্য এটি বন্ধ রাখুন।</string>
     <string name="backup_nas_own_cert_subtitle">হোম নেটওয়ার্কের বেশিরভাগ এনএএস (NAS) বক্স তাদের নিজেদের তৈরি করা সার্টিফিকেট ব্যবহার করে। অ্যাপটি প্রথম সংযোগের সার্টিফিকেট মনে রাখে এবং পরবর্তীতে অন্য কোনো সার্টিফিকেট প্রত্যাখ্যান করে।</string>
     <string name="backup_nas_own_cert_title">NAS-এর শংসাপত্র গ্রহণ করুন</string>
-    <string name="backup_nas_path_hint_qnap">NAS-এর উপর থেকে, একটি শেয়ার করা ফোল্ডার দিয়ে শুরু করে, যেমন /Public/WM Keyboard। অ্যাপটি শেয়ারের নিচে ফোল্ডার তৈরি করে।</string>
-    <string name="backup_nas_path_hint_synology">এনএএস (NAS) এর শুরু থেকে। /home/Drive হলো আপনার সিনোলজি ড্রাইভ, তাই /home/Drive/WM Keyboard সেখানে ব্যাকআপ রাখে। শেষ ফোল্ডারগুলি না থাকলে অ্যাপটি তা তৈরি করে।</string>
+    <string name="backup_nas_path_hint_qnap">NAS-এর উপর থেকে, একটি শেয়ার করা ফোল্ডার দিয়ে শুরু করে, যেমন /Public/Syntax। অ্যাপটি শেয়ারের নিচে ফোল্ডার তৈরি করে।</string>
+    <string name="backup_nas_path_hint_synology">এনএএস (NAS) এর শুরু থেকে। /home/Drive হলো আপনার সিনোলজি ড্রাইভ, তাই /home/Drive/Syntax সেখানে ব্যাকআপ রাখে। শেষ ফোল্ডারগুলি না থাকলে অ্যাপটি তা তৈরি করে।</string>
     <string name="backup_nas_server_hint_qnap">উদাহরণস্বরূপ, nas.local বা 192.168.1.20। আপনি কোনো পোর্ট টাইপ না করলে অ্যাপটি পোর্ট 443-এ HTTPS ব্যবহার করে। myQNAPcloud লিঙ্ক কাজ করে না।</string>
     <string name="backup_nas_server_hint_synology">উদাহরণস্বরূপ, nas.local বা 192.168.1.20:5001। আপনি কোনো পোর্ট টাইপ না করলে অ্যাপটি পোর্ট 5001-এ HTTPS ব্যবহার করে। QuickConnect ঠিকানা কাজ করে না।</string>
     <string name="backup_nas_server_label">ঠিকানা</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">থিম</string>
     <string name="clink_community_loading">Clink-এর কমিউনিটি পেজে আইটেমটি খোঁজা হচ্ছে…</string>
     <string name="clink_community_not_found">এই আইটেমটি আর Clink-এর কমিউনিটি পেজে নেই, অথবা এটি তালিকা থেকে খুঁজে পাওয়ার জন্য অনেক নিচে রয়েছে।</string>
-    <string name="clink_community_not_importable">WM Keyboard Clink থিম এবং লেআউট ইম্পোর্ট করে। এই ধরনের আইটেমের এখানে কোনো প্রতিরূপ নেই, তাই এর ফাইলটি ইম্পোর্ট হবে না।</string>
+    <string name="clink_community_not_importable">Syntax Clink থিম এবং লেআউট ইম্পোর্ট করে। এই ধরনের আইটেমের এখানে কোনো প্রতিরূপ নেই, তাই এর ফাইলটি ইম্পোর্ট হবে না।</string>
     <string name="clink_community_open_page">Clink-এর কমিউনিটি পেজ খুলুন</string>
     <string name="clink_community_title">Clink থেকে</string>
     <string name="clink_community_unknown_author">কেউ একজন</string>
@@ -3517,7 +3517,7 @@
     <string name="feedback_screenshot_info">আপনি যখন এই অ্যাপের একটি স্ক্রিনশট নেন, তখন পাঠানোর জন্য প্রস্তুত সেই স্ক্রিনশট সংযুক্ত করে ফিডব্যাক ফর্মটি খোলে। আপনি পাঠানো প্রেস না করা পর্যন্ত কিছুই পাঠানো হয় না। এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে।</string>
     <string name="feedback_screenshot_needs_14">অ্যান্ড্রয়েড ১৪ বা তার পরবর্তী সংস্করণ প্রয়োজন, যা কোনো অ্যাপকে স্ক্রিনশটের মধ্যে থাকলে তা জানিয়ে দেয়</string>
     <string name="feedback_screenshot_not_saved">এই অ্যান্ড্রয়েড সংস্করণে স্ক্রিনশট সংরক্ষণ করা যায়নি। নিজে সংযুক্ত করতে একটি স্ক্রিনশট নিন।</string>
-    <string name="feedback_screenshot_saved">স্ক্রিনশটটি আপনার গ্যালারিতে Pictures › WM Keyboard ফোল্ডারে সংরক্ষিত হয়েছে। সেখান থেকে এটি সমস্যায় যুক্ত করুন।</string>
+    <string name="feedback_screenshot_saved">স্ক্রিনশটটি আপনার গ্যালারিতে Pictures › Syntax ফোল্ডারে সংরক্ষিত হয়েছে। সেখান থেকে এটি সমস্যায় যুক্ত করুন।</string>
     <string name="feedback_screenshot_subtitle">এই অ্যাপটির একটি স্ক্রিনশট নিলে সেই স্ক্রিন সহ ফিডব্যাক ফর্মটি ওপেন হবে</string>
     <string name="feedback_screenshot_title">মতামত পাঠাতে স্ক্রিনশট</string>
     <string name="feedback_send_email">ইমেল</string>
@@ -3538,7 +3538,7 @@
     <string name="feedback_text_label">আপনি আমাদের কী বলতে চান?</string>
     <string name="feedback_title">মতামত পাঠান</string>
     <string name="feedback_topic_copied">আপনার রিপোর্টটি কপি করা হয়েছে। যে টপিকটি খুলবে তাতে এটি পেস্ট করুন।</string>
-    <string name="feedback_topic_copied_with_picture">আপনার প্রতিবেদনটি অনুলিপি করা হয়েছে এবং স্ক্রিনটি Pictures › WM Keyboard-এ রয়েছে। খোলা টপিকে লেখাটি পেস্ট করুন এবং ছবি যুক্ত করুন।</string>
+    <string name="feedback_topic_copied_with_picture">আপনার প্রতিবেদনটি অনুলিপি করা হয়েছে এবং স্ক্রিনটি Pictures › Syntax-এ রয়েছে। খোলা টপিকে লেখাটি পেস্ট করুন এবং ছবি যুক্ত করুন।</string>
     <string name="field_name_clipboard_entities">কপি করা অংশগুলো</string>
     <string name="field_name_clipboard_list">ক্লিপবোর্ড হিস্ট্রি</string>
     <string name="field_name_clipboard_search">ক্লিপবোর্ড অনুসন্ধান</string>
@@ -3573,7 +3573,7 @@
     <string name="files_servers_backups_too">স্বয়ংক্রিয় ব্যাকআপগুলোও এখানে যায়</string>
     <string name="files_servers_files_only">শুধুমাত্র ফাইল, কোনো স্বয়ংক্রিয় ব্যাকআপ নেই</string>
     <string name="files_servers_group">সার্ভার এবং ক্লাউড</string>
-    <string name="files_servers_info">ফাইলস টুলটি এগুলি \'Places\' এর অধীনে তালিকাভুক্ত করে, যেখান থেকে আপনি ফাইল খুলতে, যোগ করতে, নাম পরিবর্তন করতে এবং সরাতে পারবেন। এগুলি ব্যাকআপের লোকেশনগুলির সাথে একটি সাধারণ তালিকা শেয়ার করে: ব্যাকআপের জন্য আপনি যে লোকেশন সেট আপ করেন তা এখানে দেখায়, এবং আপনি এখানে যা যোগ করেন তা শুধুমাত্র \'Automatic backup\' এ টিক দিলে স্বয়ংক্রিয় ব্যাকআপ পাবে। কোনো ডেটাই WM Keyboard সার্ভারে যায় না।</string>
+    <string name="files_servers_info">ফাইলস টুলটি এগুলি \'Places\' এর অধীনে তালিকাভুক্ত করে, যেখান থেকে আপনি ফাইল খুলতে, যোগ করতে, নাম পরিবর্তন করতে এবং সরাতে পারবেন। এগুলি ব্যাকআপের লোকেশনগুলির সাথে একটি সাধারণ তালিকা শেয়ার করে: ব্যাকআপের জন্য আপনি যে লোকেশন সেট আপ করেন তা এখানে দেখায়, এবং আপনি এখানে যা যোগ করেন তা শুধুমাত্র \'Automatic backup\' এ টিক দিলে স্বয়ংক্রিয় ব্যাকআপ পাবে। কোনো ডেটাই Syntax সার্ভারে যায় না।</string>
     <string name="files_servers_remove_body">অ্যাপটি এতে সাইন ইন করার উপায় ভুলে যায় এবং ফাইল ও ব্যাকআপের জন্য এটি ব্যবহার করা বন্ধ করে দেয়। সার্ভারে থাকা কোনো কিছুই মুছে ফেলা হয় না।</string>
     <string name="files_servers_subtitle">ফাইল টুলের স্থানের অধীনে আপনার নিজস্ব সার্ভার এবং ক্লাউড অ্যাকাউন্ট</string>
     <string name="files_servers_title">সার্ভার এবং ক্লাউড</string>
@@ -5139,7 +5139,7 @@
     <string name="import_telegram_bot_section_title">আপনার বট</string>
     <string name="import_telegram_botfather_subtitle">টেলিগ্রাম বা আপনার ব্রাউজারে @BotFather খোলে</string>
     <string name="import_telegram_botfather_title">\@BotFather দিয়ে একটি বট তৈরি করুন</string>
-    <string name="import_telegram_caption">টেলিগ্রাম শুধুমাত্র একটি বটের মাধ্যমে অন্য অ্যাপে তাদের স্টিকার সেট দেয়। বট হলো প্রোগ্রামের জন্য একটি ফ্রি টেলিগ্রাম অ্যাকাউন্ট, যা আপনি এক মিনিটে তৈরি করতে পারেন। ডব্লিউএম কিবোর্ড (WM Keyboard) একটি সেট পেতে আপনার বট ব্যবহার করে। এটি আপনার নিজস্ব টেলিগ্রাম অ্যাকাউন্ট ব্যবহার করে না এবং বটের সাথে অন্য কিছু করে না। অ্যানিমেটেড এবং ভিডিও স্টিকারগুলো অ্যানিমেটেড স্টিকারে পরিণত হয় যা আপনি যেকোনো অ্যাপে পাঠাতে পারেন। আপনি যে সেটটি যোগ করেন তা আপনার নিজস্ব প্যাকের একটি হয়ে যায়। স্টিকারগুলো যিনি তৈরি করেছেন তার কাজের অংশ হিসেবেই থাকে, তাই শুধুমাত্র সেই সেটগুলোই যোগ করুন যা আপনি ব্যবহার করতে পারেন।</string>
+    <string name="import_telegram_caption">টেলিগ্রাম শুধুমাত্র একটি বটের মাধ্যমে অন্য অ্যাপে তাদের স্টিকার সেট দেয়। বট হলো প্রোগ্রামের জন্য একটি ফ্রি টেলিগ্রাম অ্যাকাউন্ট, যা আপনি এক মিনিটে তৈরি করতে পারেন। ডব্লিউএম কিবোর্ড (Syntax) একটি সেট পেতে আপনার বট ব্যবহার করে। এটি আপনার নিজস্ব টেলিগ্রাম অ্যাকাউন্ট ব্যবহার করে না এবং বটের সাথে অন্য কিছু করে না। অ্যানিমেটেড এবং ভিডিও স্টিকারগুলো অ্যানিমেটেড স্টিকারে পরিণত হয় যা আপনি যেকোনো অ্যাপে পাঠাতে পারেন। আপনি যে সেটটি যোগ করেন তা আপনার নিজস্ব প্যাকের একটি হয়ে যায়। স্টিকারগুলো যিনি তৈরি করেছেন তার কাজের অংশ হিসেবেই থাকে, তাই শুধুমাত্র সেই সেটগুলোই যোগ করুন যা আপনি ব্যবহার করতে পারেন।</string>
     <string name="import_telegram_chooser_label">ডব্লিউএম (WM) কীবোর্ডে স্টিকার যোগ করুন</string>
     <string name="import_telegram_downloading">%2$d এর মধ্যে %1$d ডাউনলোড হচ্ছে</string>
     <string name="import_telegram_error_bad_token">টেলিগ্রাম আপনার বট টোকেন গ্রহণ করছে না। @BotFather থেকে এটি আবার কপি করুন।</string>
@@ -5388,7 +5388,7 @@
     <string name="kdeconnect_pipeline_info">বন্ধ: কম্পিউটার যা পাঠায় তা হুবহু টাইপ করা হয়। চালু: ডেস্কের একটি ল্যাটিন কীবোর্ড অভ্রর মাধ্যমে বাংলা লেখে এবং পরামর্শ ও স্বয়ংক্রিয় সংশোধন প্রয়োগ করা হয়।</string>
     <string name="kdeconnect_pipeline_subtitle">একটি হার্ডওয়্যার কীবোর্ডের মতো এই কীবোর্ডের লেআউটের মাধ্যমে এর কীগুলো চালান</string>
     <string name="kdeconnect_pipeline_title">কীবোর্ড ভাষা ব্যবহার করুন</string>
-    <string name="kdeconnect_receive_files_info">কোনো পেয়ার করা কম্পিউটার যে ফাইলগুলি পাঠায় তা WM Keyboard ফোল্ডারে ডাউনলোড-এ সেভ করা হয় এবং ক্লিপবোর্ড ইতিহাসে যোগ করা হয়। এই সেটিংটি ডিফল্টভাবে চালু থাকে।</string>
+    <string name="kdeconnect_receive_files_info">কোনো পেয়ার করা কম্পিউটার যে ফাইলগুলি পাঠায় তা Syntax ফোল্ডারে ডাউনলোড-এ সেভ করা হয় এবং ক্লিপবোর্ড ইতিহাসে যোগ করা হয়। এই সেটিংটি ডিফল্টভাবে চালু থাকে।</string>
     <string name="kdeconnect_receive_files_subtitle">ডাউনলোডস-এ সংরক্ষিত, ডাব্লিউএম কিবোর্ডে, এবং ক্লিপবোর্ড ইতিহাসে যোগ করা হয়েছে</string>
     <string name="kdeconnect_receive_files_title">ফাইল গ্রহণ করুন</string>
     <string name="kdeconnect_refresh">রিফ্রেশ করুন</string>
@@ -6050,7 +6050,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">ভাষা যোগ করুন</string>
     <string name="langemoji_lang_app_name_first_info">এটি সুইচারের লেবেলে ভাষার সামনে অ্যাপের নাম রাখে। অ্যান্ড্রয়েড সিদ্ধান্ত নেয় যে এটি লেবেল এবং অ্যাপের নামকে কীভাবে স্টাইল করবে, যেমন কোনটি বোল্ড বা ধূসর হবে। এই সেটিংটি শুধুমাত্র লেবেলের টেক্সট পরিবর্তন করে, সেই স্টাইলিং নয়।</string>
-    <string name="langemoji_lang_app_name_first_subtitle">লেবেলটিতে লেখা আছে \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">লেবেলটিতে লেখা আছে \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">প্রথমে অ্যাপের নাম দেখান</string>
     <string name="langemoji_lang_app_rule_add">একটি অ্যাপের জন্য ভাষা নির্ধারণ করুন</string>
     <string name="langemoji_lang_app_rule_info">একটি অ্যাপ বেছে নিন এবং এটি খোলার জন্য ভাষা নির্ধারণ করুন অথবা শেষ ভাষা মনে রাখুন। নির্দিষ্ট অ্যাপের ভাষার চেয়ে এই নিয়মটি বেশি প্রাধান্য পাবে। আপনি সেখানে টাইপ করার সময় ভাষা পরিবর্তন করতে পারেন এবং অন্য অ্যাপ থেকে ফিরে আসার পর নিয়মটি আবার প্রয়োগ হবে।</string>
@@ -6079,7 +6079,7 @@
     <string name="langemoji_lang_keymaps_title">কী লেআউট</string>
     <string name="langemoji_lang_metered_subtitle">ওয়াই-ফাই না থাকলে ভাষা ডাউনলোডের বিষয়টি নিশ্চিত করুন</string>
     <string name="langemoji_lang_metered_title">মোবাইল ডেটাতে ডাউনলোড করার আগে জিজ্ঞাসা করুন</string>
-    <string name="langemoji_lang_os_switcher_info">কীবোর্ড আপনার চালু করা প্রতিটি লেআউটকে একটি অ্যান্ড্রয়েড ইনপুট মেথড সাবটাইপ হিসেবে রেজিস্টার করে। সিস্টেমের \"Choose input method\" শিট সেগুলোকে তালিকাভুক্ত করে এবং আপনি সেখান থেকে সেগুলোর মধ্যে পরিবর্তন করতে পারেন। কীবোর্ডের ভেতরেই ভাষা পরিবর্তন সীমাবদ্ধ রাখতে এটি বন্ধ করুন, সেক্ষেত্রে 🌐 কী, স্পেসবার সোয়াইপ বা পিকার ব্যবহার করুন। তখন কীবোর্ড সিস্টেমকে কোনো সাবটাইপ দেয় না এবং শিটটি এটিকে ভাষার নামের পরিবর্তে \"WM Keyboard\" হিসেবে তালিকাভুক্ত করে।\n\n      একটি ভাষা রেজিস্টার করা এবং সেটিকে পরিবর্তনযোগ্য করা দুটি ভিন্ন বিষয়। অ্যান্ড্রয়েড শুধুমাত্র সেই ভাষাগুলোই তালিকাভুক্ত করে যা কোনো কিছু চালু করে। তার আগ পর্যন্ত, অ্যান্ড্রয়েড আপনার ডিভাইসের ভাষা থেকে নিজেই সেগুলো নির্বাচন করে এবং সাধারণত একটিই নির্বাচন করে। অ্যান্ড্রয়েড ১৪ এবং তার পরবর্তী ভার্সনে, কীবোর্ড আপনার জন্য সেগুলো চালু করে দেয়। পুরনো ভার্সনে, নিচের সারি থেকে সিস্টেম সেটিংসে গিয়ে সেগুলো হাতে নির্বাচন করুন।</string>
+    <string name="langemoji_lang_os_switcher_info">কীবোর্ড আপনার চালু করা প্রতিটি লেআউটকে একটি অ্যান্ড্রয়েড ইনপুট মেথড সাবটাইপ হিসেবে রেজিস্টার করে। সিস্টেমের \"Choose input method\" শিট সেগুলোকে তালিকাভুক্ত করে এবং আপনি সেখান থেকে সেগুলোর মধ্যে পরিবর্তন করতে পারেন। কীবোর্ডের ভেতরেই ভাষা পরিবর্তন সীমাবদ্ধ রাখতে এটি বন্ধ করুন, সেক্ষেত্রে 🌐 কী, স্পেসবার সোয়াইপ বা পিকার ব্যবহার করুন। তখন কীবোর্ড সিস্টেমকে কোনো সাবটাইপ দেয় না এবং শিটটি এটিকে ভাষার নামের পরিবর্তে \"Syntax\" হিসেবে তালিকাভুক্ত করে।\n\n      একটি ভাষা রেজিস্টার করা এবং সেটিকে পরিবর্তনযোগ্য করা দুটি ভিন্ন বিষয়। অ্যান্ড্রয়েড শুধুমাত্র সেই ভাষাগুলোই তালিকাভুক্ত করে যা কোনো কিছু চালু করে। তার আগ পর্যন্ত, অ্যান্ড্রয়েড আপনার ডিভাইসের ভাষা থেকে নিজেই সেগুলো নির্বাচন করে এবং সাধারণত একটিই নির্বাচন করে। অ্যান্ড্রয়েড ১৪ এবং তার পরবর্তী ভার্সনে, কীবোর্ড আপনার জন্য সেগুলো চালু করে দেয়। পুরনো ভার্সনে, নিচের সারি থেকে সিস্টেম সেটিংসে গিয়ে সেগুলো হাতে নির্বাচন করুন।</string>
     <string name="langemoji_lang_os_switcher_subtitle">সিস্টেমের ইনপুট মেথড সুইচারে প্রতিটি ভাষা যোগ করুন</string>
     <string name="langemoji_lang_os_switcher_title">অ্যান্ড্রয়েড সুইচারে ভাষা তালিকাভুক্ত করুন</string>
     <string name="langemoji_lang_per_app_title">প্রতি-অ্যাপ ভাষা</string>
@@ -7855,7 +7855,7 @@
     <string name="link_update_check_failed">নতুন সংস্করণের জন্য চেক ব্যর্থ হয়েছে।</string>
     <string name="link_update_checking">নতুন সংস্করণের খোঁজ করা হচ্ছে…</string>
     <string name="link_update_lead_row">এই লিঙ্কটি এমন একটি সেটিংস খোলে যা WM কিবোর্ড %1$s-এ নেই।</string>
-    <string name="link_update_lead_screen">এই লিঙ্কটি এমন একটি স্ক্রিন খোলে যা WM Keyboard %1$s-এর নেই।</string>
+    <string name="link_update_lead_screen">এই লিঙ্কটি এমন একটি স্ক্রিন খোলে যা Syntax %1$s-এর নেই।</string>
     <string name="link_update_missing_body">লিঙ্কটি বলছে যে সংস্করণ %1$s-এ এটি আছে, তাই আপডেট কোনো কাজে আসবে না। লিঙ্কে ভুল থাকতে পারে, অথবা সেটিংটি সরানো হয়েছে বা মুছে ফেলা হয়েছে।</string>
     <string name="link_update_no_updater">অ্যাপের এই সংস্করণটি আপডেটের জন্য পরীক্ষা করতে পারে না। আপনি যেখানে থেকে অ্যাপটি পেয়েছেন, সেখানে বা GitHub-এর রিলিজে নতুন কোনো সংস্করণ আছে কি না দেখুন।</string>
     <string name="link_update_no_updater_versioned">অ্যাপের এই কপিটি আপডেটের জন্য চেক করতে পারে না। আপনি যেখান থেকে অ্যাপটি পেয়েছেন সেখান থেকে অথবা গিটহাব (GitHub) রিলিজ থেকে %1$s বা তার নতুন সংস্করণটি নিন।</string>
@@ -9122,7 +9122,7 @@
     <string name="onboarding_persona_title">আপনার মতো করে সাজান</string>
     <string name="onboarding_recommended_badge">প্রস্তাবিত</string>
     <string name="onboarding_restore_action">একটি ব্যাকআপ রিস্টোর করুন</string>
-    <string name="onboarding_restore_info">অন্য ফোন বা কিবোর্ড থেকে আসছেন? WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys বা AnySoftKeyboard থেকে নেওয়া ব্যাকআপ সবকিছু সেট আপ করে দেয় এবং অ্যাপটি প্রশ্নগুলো এড়িয়ে যায়।</string>
+    <string name="onboarding_restore_info">অন্য ফোন বা কিবোর্ড থেকে আসছেন? Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys বা AnySoftKeyboard থেকে নেওয়া ব্যাকআপ সবকিছু সেট আপ করে দেয় এবং অ্যাপটি প্রশ্নগুলো এড়িয়ে যায়।</string>
     <string name="onboarding_restored_info">আপনার ব্যাকআপ পুনরুদ্ধার করা হয়েছে। উপরের কীবোর্ডটি চালু করুন, তারপর শেষ করুন চাপুন।</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">দ্রুত সোয়াইপ করলে কার্সার নড়াচড়া করে। ভাষা পরিবর্তন করতে টিপে ধরে রাখুন, তারপর সোয়াইপ করুন</string>
     <string name="onboarding_spacebar_cursor_language_title">কার্সার এবং ভাষা</string>
@@ -10133,7 +10133,7 @@
     <string name="privacy_permissions_vibrate_subtitle">কী চাপলে হ্যাপটিক ফিডব্যাক পাওয়া যাবে</string>
     <string name="privacy_permissions_vibrate_title">ভাইব্রেশন</string>
     <string name="privacy_qualcomm_licence_accept">গ্রহণ করুন এবং ডাউনলোড করুন</string>
-    <string name="privacy_qualcomm_licence_dialog_body">NPU-তে AI চালানোর জন্য, কীবোর্ডের আপনার ফোনের চিপের জন্য Qualcomm-এর QNN রানটাইম প্রয়োজন (প্রায় %1$s)। কীবোর্ড এটি Maven Central-এ Qualcomm-এর নিজস্ব প্যাকেজ থেকে ডাউনলোড করে, তাই Qualcomm আপনাকে এই ফাইলগুলো WM Keyboard-এর অধীনে নয়, বরং তাদের AI স্ট্যাক লাইসেন্সের অধীনে দেয়। লাইসেন্স অনুযায়ী আপনার বয়স অবশ্যই ১৮ বা তার বেশি হতে হবে এবং আপনাকে এর শর্তাবলী মেনে নিতে হবে।</string>
+    <string name="privacy_qualcomm_licence_dialog_body">NPU-তে AI চালানোর জন্য, কীবোর্ডের আপনার ফোনের চিপের জন্য Qualcomm-এর QNN রানটাইম প্রয়োজন (প্রায় %1$s)। কীবোর্ড এটি Maven Central-এ Qualcomm-এর নিজস্ব প্যাকেজ থেকে ডাউনলোড করে, তাই Qualcomm আপনাকে এই ফাইলগুলো Syntax-এর অধীনে নয়, বরং তাদের AI স্ট্যাক লাইসেন্সের অধীনে দেয়। লাইসেন্স অনুযায়ী আপনার বয়স অবশ্যই ১৮ বা তার বেশি হতে হবে এবং আপনাকে এর শর্তাবলী মেনে নিতে হবে।</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcomm-এর লাইসেন্স</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU রানটাইম</string>
     <string name="privacy_qualcomm_licence_view">লাইসেন্স দেখুন</string>
@@ -13833,7 +13833,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">WM Translate থেকে আমদানি করুন</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">WM Translate-এর অ্যাকশনগুলো নিয়ে আসে। আবার ইমপোর্ট করলে সেগুলোকে আপডেট করা হয়।</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate-এর শেয়ার করার মতো কোনো কাজ নেই।</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate কোনো উত্তর দেয়নি। এটি আপডেট করুন অথবা এর WM Keyboard কানেকশন অন করুন।</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate কোনো উত্তর দেয়নি। এটি আপডেট করুন অথবা এর Syntax কানেকশন অন করুন।</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">WM Translate থেকে %1$dটি অ্যাকশন আমদানি করা হয়েছে।</item>
         <item quantity="other">WM Translate থেকে %1$dটি অ্যাকশন আমদানি করা হয়েছে।</item>
@@ -14091,9 +14091,9 @@
     <string name="toolai_ai_translate_to_hint">উদাহরণস্বরূপ ইংরেজি, বাংলা, জাপানি</string>
     <string name="toolai_ai_translate_to_label">অনুবাদ অ্যাকশনের জন্য লক্ষ্য ভাষা</string>
     <string name="toolai_api_key_yours_hint">অ্যাপটি আপনার কী (key) ব্যবহার করে</string>
-    <string name="toolai_assistant_info">অ্যান্ড্রয়েডের ডিজিটাল অ্যাসিস্ট্যান্ট অ্যাপগুলোর মধ্যে WM Keyboard তালিকাভুক্ত করে। সেখানে বেছে নিলে, হোম বা পাওয়ার বোতামে দীর্ঘক্ষণ চাপ দিলে, বা নিচের কোণ থেকে উপরে সোয়াইপ করলে, আপনি যে অ্যাপটিতে আছেন তার উপরে একটি ছোট মেনু খোলে: স্ক্রিন সম্পর্কে জিজ্ঞাসা করুন, এটি ব্যাখ্যা করুন, অনুবাদ করুন, ভয়েস দ্বারা জিজ্ঞাসা করুন, বা একটি চ্যাট শুরু করুন। প্রতিটি AI টুলের মডেল এবং টুলস দিয়ে AI চ্যাট খোলে, এবং আপনি পাঠানোর আগ পর্যন্ত কিছুই পাঠানো হয় না। অ্যান্ড্রয়েডের অ্যাসিস্ট্যান্ট সেটিংসে \'স্ক্রিন থেকে টেক্সট ব্যবহার করুন\' চালু থাকলেই কেবল স্ক্রিনের টেক্সট আসে। WM Keyboard অ্যাসিস্ট্যান্ট থাকাকালীন, এটি ভয়েস টাইপিং স্ক্রিনের ইঞ্জিন ব্যবহার করে ফোনের স্পীচ রিকগনিজারও বটে। এটি চালু করলে অ্যাসিস্ট্যান্ট পরিবর্তিত হয় না: নিচের সারি থেকে WM Keyboard বেছে নিন।</string>
+    <string name="toolai_assistant_info">অ্যান্ড্রয়েডের ডিজিটাল অ্যাসিস্ট্যান্ট অ্যাপগুলোর মধ্যে Syntax তালিকাভুক্ত করে। সেখানে বেছে নিলে, হোম বা পাওয়ার বোতামে দীর্ঘক্ষণ চাপ দিলে, বা নিচের কোণ থেকে উপরে সোয়াইপ করলে, আপনি যে অ্যাপটিতে আছেন তার উপরে একটি ছোট মেনু খোলে: স্ক্রিন সম্পর্কে জিজ্ঞাসা করুন, এটি ব্যাখ্যা করুন, অনুবাদ করুন, ভয়েস দ্বারা জিজ্ঞাসা করুন, বা একটি চ্যাট শুরু করুন। প্রতিটি AI টুলের মডেল এবং টুলস দিয়ে AI চ্যাট খোলে, এবং আপনি পাঠানোর আগ পর্যন্ত কিছুই পাঠানো হয় না। অ্যান্ড্রয়েডের অ্যাসিস্ট্যান্ট সেটিংসে \'স্ক্রিন থেকে টেক্সট ব্যবহার করুন\' চালু থাকলেই কেবল স্ক্রিনের টেক্সট আসে। Syntax অ্যাসিস্ট্যান্ট থাকাকালীন, এটি ভয়েস টাইপিং স্ক্রিনের ইঞ্জিন ব্যবহার করে ফোনের স্পীচ রিকগনিজারও বটে। এটি চালু করলে অ্যাসিস্ট্যান্ট পরিবর্তিত হয় না: নিচের সারি থেকে Syntax বেছে নিন।</string>
     <string name="toolai_assistant_pick_hint">এই পৃষ্ঠার ডিজিটাল অ্যাসিস্ট্যান্ট অ্যাপে ট্যাপ করুন এবং WM কিবোর্ড বেছে নিন</string>
-    <string name="toolai_assistant_pick_subtitle">অ্যান্ডরয়েডের সেটিংস খোলে, যেখানে WM Keyboard চোয় করা যাবে</string>
+    <string name="toolai_assistant_pick_subtitle">অ্যান্ডরয়েডের সেটিংস খোলে, যেখানে Syntax চোয় করা যাবে</string>
     <string name="toolai_assistant_pick_title">ফোনের অ্যাসিস্ট্যান্ট বেছে নিন</string>
     <string name="toolai_assistant_subtitle">সহকারী অঙ্গভঙ্গি এআই চ্যাট অ্যাকশনগুলির একটি মেনু খোলে</string>
     <string name="toolai_assistant_title">ফোনের সহকারী হিসাবে ব্যবহার করুন</string>
@@ -14247,7 +14247,7 @@
     <string name="toolai_strip_suggest_chars_info">প্রতিটি অনুরোধের সাথে কার্সারের আগের কতগুলি অক্ষর মডেলে যায়। আরও পাঠ্য মডেলকে কাজ করার জন্য আরও বেশি দেয় এবং আরও ভাল পরামর্শ দেয়। কম পাঠ্য দ্রুত, এবং আপনি যা লেখেন তার কম পাঠানো হয়।</string>
     <string name="toolai_strip_suggest_chars_subtitle">প্রতিটি অনুরোধ কার্সারের আগে কতগুলো অক্ষর পাঠায়</string>
     <string name="toolai_strip_suggest_chars_title">পাঠানোর জন্য টেক্সট</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Also sends the last messages on screen, so suggestions fit the conversation and an empty message box gets a start of a reply. Needs the WM Keyboard AI screen reading service.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Also sends the last messages on screen, so suggestions fit the conversation and an empty message box gets a start of a reply. Needs the Syntax AI screen reading service.</string>
     <string name="toolai_strip_suggest_chat_title">স্ক্রিনে থাকা চ্যাটটি ব্যবহার করুন</string>
     <string name="toolai_strip_suggest_composing_delay_title">শব্দ লেখার মাঝখানে জিজ্ঞাসা করার আগে অপেক্ষা করুন</string>
     <string name="toolai_strip_suggest_composing_info">আপনি শব্দের মাঝখানে থাকাকালীন এবং একটি চীনা বা জাপানি পাঠের রূপান্তরের জন্য কীবোর্ড মডেলটিকেও জিজ্ঞাসা করে। এটি আরও অনেক অনুরোধ পাঠায়, যার ফলে পেইড প্রোভাইডারের ক্ষেত্রে খরচ বাড়ে। উত্তর দেওয়ার আগে যুক্তি দেয় এমন একটি মডেল এর জন্য খুব ধীরগতির এবং এটি বাদ দেওয়া হয়।</string>
@@ -14530,7 +14530,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">ভিউফাইন্ডারের অংশের পরিবর্তে সম্পূর্ণ ৪:৩ ছবি রাখুন</string>
     <string name="tooldetail_camera_fullframe_title">পুরো ছবি পাঠান</string>
     <string name="tooldetail_camera_gallery_info">এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে, কারণ আপনি এখানে যে ছবিগুলো তোলেন তা সাধারণত একবার পাঠানোর জন্য হয় এবং রাখার জন্য নয়। চালু থাকলে: কিবোর্ড প্রতিটি ছবি গ্যালারিতে কপি করে এবং পাঠায়।</string>
-    <string name="tooldetail_camera_gallery_subtitle">ছবিগুলো Pictures/WM Keyboard-এও রাখুন</string>
+    <string name="tooldetail_camera_gallery_subtitle">ছবিগুলো Pictures/Syntax-এও রাখুন</string>
     <string name="tooldetail_camera_gallery_title">গ্যালারিতে সেভ করুন</string>
     <string name="tooldetail_camera_haptics_title">হ্যাপটিক্স</string>
     <string name="tooldetail_camera_info">কি-বোর্ডটি ভিউফাইন্ডারে যা দেখা যায় সেই অনুযায়ী ছবি কেটে নেয়, অ্যাপের ব্যক্তিগত স্টোরেজে সেভ করে এবং চ্যাটে পাঠিয়ে দেয়। আপনার গ্যালারিতে কিছুই যায় না এবং টুলটি খোলা থাকলেই কেবল ক্যামেরা চালু থাকে। আপনি যদি ভিউফাইন্ডারের অংশের পরিবর্তে পুরো ৪:৩ ছবি চান, তবে “পুরো ছবি পাঠান” অপশনটি চালু করুন।</string>
@@ -14712,8 +14712,8 @@
     <string name="tooldetail_doc_scan_builtin_info">এটি কীবোর্ডের নিজস্ব ডকুমেন্ট স্ক্যানার খোলে। এটি ক্যামেরার ছবি বা গ্যালারির ছবি থেকে পৃষ্ঠা খুঁজে বের করে, আপনাকে এর কোণাগুলো ঠিক করার সুযোগ দেয়, সোজা করে এবং রঙিন, ধূসর বা সাদা-কালো কাগজে পরিষ্কার করতে পারে। স্ক্যান করা পৃষ্ঠাগুলো ছবি হিসেবে ফিরে আসে। কীবোর্ডটি আবার খোলার সময় ক্যামেরার ছবির মতো চ্যাটে সেগুলো যুক্ত করে। সবকিছু আপনার ডিভাইসেই চলে, গুগল প্লে সার্ভিস ছাড়াই।</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">গুগলের স্ক্যানারের পরিবর্তে কিবোর্ডের নিজস্ব স্ক্যানার দিয়ে স্ক্যান করুন</string>
     <string name="tooldetail_doc_scan_builtin_title">বিল্ট-ইন স্ক্যানার ব্যবহার করুন</string>
-    <string name="tooldetail_doc_scan_gallery_info">এটি প্রতিটি স্ক্যান করা পেজ Pictures/WM Keyboard-এও সেভ করে, যাতে পাঠানোর পরেও আপনার কাছে একটি কপি থাকে। এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে।</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">স্ক্যান করা পৃষ্ঠাগুলো Pictures/WM Keyboard-এও রাখুন</string>
+    <string name="tooldetail_doc_scan_gallery_info">এটি প্রতিটি স্ক্যান করা পেজ Pictures/Syntax-এও সেভ করে, যাতে পাঠানোর পরেও আপনার কাছে একটি কপি থাকে। এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে।</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">স্ক্যান করা পৃষ্ঠাগুলো Pictures/Syntax-এও রাখুন</string>
     <string name="tooldetail_doc_scan_gallery_title">গ্যালারিতে সেভ করুন</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">বিল্ট-ইন স্ক্যানারটি টেক্সট স্ক্যানারের মতো কি-গুলির জায়গায় খোলে এবং অ্যাপটি এর উপরে দৃশ্যমান থাকে। এটি বন্ধ থাকলে, স্ক্যানারটি ফুল স্ক্রিনে খোলে। এই সেটিংটি ডিফল্টভাবে চালু থাকে।</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">টেক্সট স্ক্যানারের মতো অন্তর্নির্মিত স্ক্যানারটি কীগুলির পরিবর্তে খোলে। বন্ধ: সম্পূর্ণ স্ক্রিন</string>
@@ -15428,8 +15428,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">একটি ক্ষতিগ্রস্ত কোডের প্রায় ৭% মেরামত করতে পারে। সবচেয়ে বেশি টেক্সট ধারণ করে</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">প্রায় ১৫% মেরামত করে। স্ক্রিনের কোডের জন্য ভালো</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">প্রায় ২৫% মেরামত করে। প্রিন্ট করা কোডের জন্য ভালো</string>
-    <string name="tooldetail_qr_gen_gallery_info">এছাড়াও আপনার তৈরি করা প্রতিটি কোড Pictures/WM Keyboard-এ সংরক্ষণ করে। এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে।</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">এছাড়াও তৈরি করা কোডগুলো Pictures/WM Keyboard-এ রাখুন</string>
+    <string name="tooldetail_qr_gen_gallery_info">এছাড়াও আপনার তৈরি করা প্রতিটি কোড Pictures/Syntax-এ সংরক্ষণ করে। এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে।</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">এছাড়াও তৈরি করা কোডগুলো Pictures/Syntax-এ রাখুন</string>
     <string name="tooldetail_qr_gen_gallery_title">গ্যালারিতে সংরক্ষণ করুন</string>
     <string name="tooldetail_qr_gen_send_image_desc">সর্বদা একটি সাধারণ ছবি, যা প্রতিটি অ্যাপ গ্রহণ করে</string>
     <string name="tooldetail_qr_gen_send_info">কিছু চ্যাট অ্যাপ কোনো বাবল ছাড়াই সাধারণ ইনকামিং ছবি দেখায়। এটি স্টিকারের মতো মনে হতে পারে, যদিও এটি ছবি হিসেবে পাঠানো হয়েছিল। অ্যাপ সমর্থন করলে স্টিকার মোড পরিবর্তে হোয়াটসঅ্যাপ স্টিকার টাইপ অফার করে।</string>
@@ -15510,7 +15510,7 @@
     <string name="tooldetail_remote_pair_lg">টিভির দিকে তাকান: এটি জিজ্ঞাসা করে যে ডব্লিউএম কীবোর্ড গ্রহণ করা উচিত কিনা। টিভির নিজস্ব রিমোট দিয়ে গ্রহণ করুন (Accept) বেছে নিন।</string>
     <string name="tooldetail_remote_pair_refused">টিভি থেকে অনুমতি দেওয়া হয়নি। আবার চেষ্টা করুন এবং টিভিতে গ্রহণ করুন।</string>
     <string name="tooldetail_remote_pair_roku_blocked">রুকু রিমোট অস্বীকার করছে। রুকুতে, সেটিংস, সিস্টেম, অ্যাডভান্সড সিস্টেম সেটিংস, মোবাইল অ্যাপ দ্বারা নিয়ন্ত্রণ খুলুন এবং নেটওয়ার্ক অ্যাক্সেসের অনুমতি দিন।</string>
-    <string name="tooldetail_remote_pair_samsung">টিভির দিকে তাকান: এটি জিজ্ঞাসা করছে যে WM Keyboard অনুমতি দেওয়া হবে কি না। টিভির নিজস্ব রিমোট দিয়ে Allow বাছুন।</string>
+    <string name="tooldetail_remote_pair_samsung">টিভির দিকে তাকান: এটি জিজ্ঞাসা করছে যে Syntax অনুমতি দেওয়া হবে কি না। টিভির নিজস্ব রিমোট দিয়ে Allow বাছুন।</string>
     <string name="tooldetail_remote_pair_timed_out">সময়ের মধ্যে টিভিতে কেউ উত্তর দেয়নি। আবার চেষ্টা করুন এবং প্রম্পট গ্রহণ করুন।</string>
     <string name="tooldetail_remote_pair_title">%1$s পেয়ার করুন</string>
     <string name="tooldetail_remote_pair_unreachable">ওই ঠিকানায় কোনো সাড়া পাওয়া যায়নি। টিভি চালু আছে কিনা এবং এই ফোনের সাথে একই Wi-Fi-এ সংযুক্ত আছে কিনা তা পরীক্ষা করুন।</string>
@@ -15652,8 +15652,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">তালিকাটি সংগ্রহ করা সম্ভব হয়নি। অনুগ্রহ করে সেপআপ-এর অধীনে সার্ভারের ঠিকানা টাইপ করুন।</string>
     <string name="tooldetail_speed_run_group">রান</string>
     <string name="tooldetail_speed_run_info">একটি রান সার্ভারকে দশবার পিং করে, তারপর এখানে সেট করা সময়ের জন্য ডাউনলোড করে এবং একই সময়ের জন্য আপলোড করে। শিরোনামের সংখ্যাগুলো প্রতিটি ট্রান্সফারের প্রথম এক-পঞ্চমাংশ বাদ দেয়, যখন সংযোগগুলো তখনও খোলা থাকে।</string>
-    <string name="tooldetail_speed_save_gallery_info">আপনার পাঠানো প্রতিটি কার্ডের একটি অনুলিপি Pictures/WM Keyboard এ সংরক্ষিত হয়। এটি চালু থাকুক বা না থাকুক, প্যানেলের সেভ বোতামটি একটি কার্ড সংরক্ষণ করে। এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে।</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">আপনার পাঠানো প্রতিটি কার্ডের একটি কপি Pictures/WM Keyboard-এ জমা হয়। এটি চালু থাকুক বা না থাকুক, প্যানেলের সেভ বাটনটি একটি কপি সেভ করে।</string>
+    <string name="tooldetail_speed_save_gallery_info">আপনার পাঠানো প্রতিটি কার্ডের একটি অনুলিপি Pictures/Syntax এ সংরক্ষিত হয়। এটি চালু থাকুক বা না থাকুক, প্যানেলের সেভ বোতামটি একটি কার্ড সংরক্ষণ করে। এই সেটিংটি ডিফল্টভাবে বন্ধ থাকে।</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">আপনার পাঠানো প্রতিটি কার্ডের একটি কপি Pictures/Syntax-এ জমা হয়। এটি চালু থাকুক বা না থাকুক, প্যানেলের সেভ বাটনটি একটি কপি সেভ করে।</string>
     <string name="tooldetail_speed_save_gallery_title">পাঠানো কার্ডগুলো গ্যালারিতে সেভ করুন</string>
     <string name="tooldetail_speed_send_mode_image">ছবি</string>
     <string name="tooldetail_speed_send_mode_info">স্টিকার আকারের কার্ড কীভাবে পাঠানো হয়। স্টিকার স্টিকার সমর্থনকারী অ্যাপগুলিতে একটি পরিষ্কার ব্যাকগ্রাউন্ড সহ বড় দেখায়। একটি ছবি প্রতিটি অ্যাপে কাজ করে। অন্য আকারের কার্ড সবসময় ছবি হিসেবে পাঠানো হয়।</string>
@@ -17261,7 +17261,7 @@
     <string name="typing_smart_chips_info">যখন কোনো টুল আপনার টাইপ করা টেক্সটের উত্তর দিতে পারে, তখন সাজেশন স্ট্রিপটি শব্দের বিকল্পের পরিবর্তে উত্তরটি অফার করে। ফলাফল টাইপ করতে উত্তরটি টিপুন। একই সংখ্যাসহ সম্পূর্ণ টুলটি খুলতে এর ডানদিকের বোতামটি টিপুন। কীবোর্ড আপনার ডিভাইসের সবকিছু চিনতে পারে। এটি শুধুমাত্র মুদ্রার হার ডাউনলোড করে, এবং তাও শুধুমাত্র আপনি কোনো মুদ্রায় পরিমাণ টাইপ করার পরে।</string>
     <string name="typing_smart_chips_subtitle">সাজেশন স্ট্রিপে যোগফল, রূপান্তর এবং টুলের কিওয়ার্ডের উত্তর দিন</string>
     <string name="typing_smart_chips_title">স্মার্ট চিপস</string>
-    <string name="typing_smart_colours_info"># যুক্ত হেক্স কোড বা rgb() অথবা oklch()-এর মতো কোনো CSS রঙ যা আপনার লেখার শেষে টাইপ করা হয়, তা WM Chroma-তে পাঠানো হয়, যা এর নামকরণ করে এবং সেখানে আপনার বেছে নেওয়া ফরম্যাটে লিখে দেয়। কোডের জায়গায় প্রথমটি টাইপ করতে একটি ট্যাপ করুন এবং পরবর্তীটি দেখতে টিপে ধরে রাখুন। শুধুমাত্র #bad বা #cafe-এর মতো অক্ষর দিয়ে তৈরি হেক্সকে হ্যাশট্যাগ হিসেবে পড়া হয়। WM Chroma ইনস্টল করা না থাকলে এবং এর \'Work with WM Keyboard\' সুইচ চালু না থাকলে কিছুই হবে না।</string>
+    <string name="typing_smart_colours_info"># যুক্ত হেক্স কোড বা rgb() অথবা oklch()-এর মতো কোনো CSS রঙ যা আপনার লেখার শেষে টাইপ করা হয়, তা WM Chroma-তে পাঠানো হয়, যা এর নামকরণ করে এবং সেখানে আপনার বেছে নেওয়া ফরম্যাটে লিখে দেয়। কোডের জায়গায় প্রথমটি টাইপ করতে একটি ট্যাপ করুন এবং পরবর্তীটি দেখতে টিপে ধরে রাখুন। শুধুমাত্র #bad বা #cafe-এর মতো অক্ষর দিয়ে তৈরি হেক্সকে হ্যাশট্যাগ হিসেবে পড়া হয়। WM Chroma ইনস্টল করা না থাকলে এবং এর \'Work with Syntax\' সুইচ চালু না থাকলে কিছুই হবে না।</string>
     <string name="typing_smart_colours_subtitle">#3b82f6 টাইপ করুন এবং স্ট্রিপটি এটিকে অন্য একটি ফরম্যাটে, নামসহ অফার করে। ডব্লিউএম ক্রোমা (WM Chroma) প্রয়োজন</string>
     <string name="typing_smart_colours_title">রঙের কোড রূপান্তর করুন</string>
     <string name="typing_smart_contact_message_ask">প্রতিবার জিজ্ঞাসা করুন</string>
@@ -18312,7 +18312,7 @@
     <string name="voice_suppress_symbols_subtitle">রেকগনাইজার যে সংকেতগুলি লিখে, যেমন @ $ এবং %, গুলি বাদ দিন</string>
     <string name="voice_suppress_symbols_title">চিহ্ন বাদ দিন</string>
     <string name="voice_system_info">রিকগনিশন আপনার ডিভাইসের স্পিচ রিকগনাইজার ব্যবহার করে। অ্যান্ড্রয়েড ১২ এবং পরবর্তী সংস্করণে, ল্যাঙ্গুয়েজ মডেল ইনস্টল করা থাকলে এটি আপনার ডিভাইসেই চলে। যদি তা না থাকে, তবে আপনি কথা বলার সময় অডিও রিকগনাইজার সার্ভারে চলে যায়। ওয়াকি-টকি স্টাইলে কথা বলার জন্য মাইক্রোফোনটি চেপে ধরে রাখুন। আপনি ছেড়ে দিলে এটি বন্ধ হয়ে যাবে।</string>
-    <string name="voice_system_input_info">অ্যান্ড্রয়েডের ভয়েস ইনপুট অ্যাপগুলোর মধ্যে WM Keyboard তালিকাভুক্ত করে, যাতে ব্রাউজারের সার্চ বক্সের মাইক্রোফোন, কোনো নোট অ্যাপ বা লঞ্চার কিবোর্ড খোলা না রেখেই এই স্ক্রিনে সেট করা ইঞ্জিনগুলো ব্যবহার করতে পারে। এখানে যেমন হয়, প্রতিটি ভাষা তার নিজস্ব ইঞ্জিন ব্যবহার করে। এটি চালু করলে ফোনের ভয়েস ইনপুট পরিবর্তিত হয় না: নিচের সারি থেকে WM Keyboard বেছে নিন। ফোনের রিকগনিজার ইঞ্জিন হিসেবে থাকলে, অনুরোধগুলো সেখানে চলে যায়। এটি বন্ধ করুন এবং WM Keyboard তালিকা থেকে সরে যাবে।</string>
+    <string name="voice_system_input_info">অ্যান্ড্রয়েডের ভয়েস ইনপুট অ্যাপগুলোর মধ্যে Syntax তালিকাভুক্ত করে, যাতে ব্রাউজারের সার্চ বক্সের মাইক্রোফোন, কোনো নোট অ্যাপ বা লঞ্চার কিবোর্ড খোলা না রেখেই এই স্ক্রিনে সেট করা ইঞ্জিনগুলো ব্যবহার করতে পারে। এখানে যেমন হয়, প্রতিটি ভাষা তার নিজস্ব ইঞ্জিন ব্যবহার করে। এটি চালু করলে ফোনের ভয়েস ইনপুট পরিবর্তিত হয় না: নিচের সারি থেকে Syntax বেছে নিন। ফোনের রিকগনিজার ইঞ্জিন হিসেবে থাকলে, অনুরোধগুলো সেখানে চলে যায়। এটি বন্ধ করুন এবং Syntax তালিকা থেকে সরে যাবে।</string>
     <string name="voice_system_input_pick_hint">এই পৃষ্ঠায় ভয়েস ইনপুট ট্যাপ করুন এবং WM কিবোর্ড বেছে নিন</string>
     <string name="voice_system_input_pick_subtitle">অ্যান্ড্রয়েডের সেটিংস খোলে, যেখান থেকে ডব্লিউএম কিবোর্ড নির্বাচন করা যেতে পারে</string>
     <string name="voice_system_input_pick_title">ফোনের ভয়েস ইনপুট বেছে নিন</string>

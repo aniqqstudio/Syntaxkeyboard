@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Ifunda amakhodi e-QR namabhakhodi kudivayisi ngaphandle kwezinsizakalo ze-Google (ilabhulali yomdabu)</string>
     <string name="about_community_body">Iqembu le-Telegram yindawo esheshayo yokubuza umbuzo, ukubona lokho abanye abantu abakwenzile nokuzwa ngokukhishwa kokuqala. Iziphazamisi zisaya ku-GitHub, lapho zingalandelelwa khona ukuze zilungiswe. Thinta ubambe i-akhawunti ukuze ukopishe isixhumanisi sayo.</string>
     <string name="about_community_title">Umphakathi</string>
-    <string name="about_data_packs_body">Uhlelo lokusebenza lulanda amaphakethe edatha kusuka endaweni yokugcina idatha ye-WM Keyboard uma uwadinga. Iphakethe ngalinye ligcina ilayisensi yomthombo walo, noma ngabe uyifaka noma cha.</string>
+    <string name="about_data_packs_body">Uhlelo lokusebenza lulanda amaphakethe edatha kusuka endaweni yokugcina idatha ye-Syntax uma uwadinga. Iphakethe ngalinye ligcina ilayisensi yomthombo walo, noma ngabe uyifaka noma cha.</string>
     <string name="about_data_title">Idatha nokuxilongwa</string>
     <string name="about_debug_info_subtitle">Lokho okucelwe insimu ephambi kwayo ikhibhodi, ukuze unamathisele embikweni weziphazamisi</string>
     <string name="about_debug_info_title">Ulwazi lokuxazulula izinkinga</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Inkinga iyisinqumo sokuqala esingcono. Omunye umuntu angaba nenkinga efanayo. I-imeyili nayo ilungile uma umbiko wakho uyimfihlo. Kuzo zombili izimo, thumela umbhalo we-Diagnostics ongenhla nombiko wakho. Usho ukuthi yiluphi uhlobo nokuthi iyiphi idivayisi lena, futhi awuqukethe umbhalo owuthayiphile.</string>
     <string name="about_feedback_title">Impendulo</string>
     <string name="about_follow_subtitle">Amathiphu, izici ezintsha namavidiyo amafushane</string>
-    <string name="about_follow_title">Landela i-WM Keyboard</string>
-    <string name="about_free_software_body">I-WM Keyboard iyisoftware yamahhala. Ungayisebenzisa, uyishintshe futhi uyinikeze abanye abantu. Kufanele ugcine isaziso se-copyright nombhalo welayisensi nayo.</string>
+    <string name="about_follow_title">Landela i-Syntax</string>
+    <string name="about_free_software_body">I-Syntax iyisoftware yamahhala. Ungayisebenzisa, uyishintshe futhi uyinikeze abanye abantu. Kufanele ugcine isaziso se-copyright nombhalo welayisensi nayo.</string>
     <string name="about_launcher_name_info">Lokhu kushintsha kuphela igama elingaphansi kwesithonjana, kudrowa yakho yezinhlelo zokusebenza nasesikrinini sasekhaya. Kuyo yonke indawo, njengezilungiselelo zohlelo lokusebenza lwe-Android, uhlu lwekhibhodi nezitolo zezinhlelo zokusebenza, uhlelo lokusebenza lugcina igama lalo eligcwele. Uma uvule uhlelo lokusebenza kusuka kusithonjana salo, lesi sikrini sivuleka futhi uma ushintsha igama. Isiqalisi sakho singathatha imizuzwana embalwa ukukhombisa igama elisha. Uma isithonjana siphuma esikrinini sasekhaya, sengeze futhi kusuka kudrowa yezinhlelo zokusebenza.</string>
-    <string name="about_launcher_name_subtitle">Bonisa \"WMK\" ngaphansi kwesithonjana sohlelo lokusebenza, hhayi \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Bonisa \"WMK\" ngaphansi kwesithonjana sohlelo lokusebenza, hhayi \"Syntax\"</string>
     <string name="about_launcher_name_title">Igama elifushane lohlelo lokusebenza</string>
     <string name="about_launcher_shown_info">Vala lokhu ukuze ususe isithonjana. Ikhibhodi iyaqhubeka nokusebenza, futhi lezi zilungiselelo zisatholakala ngokuthepha: ukhiye wezilungiselelo kukhibhodi, ukungena kwekhibhodi kuzilungiselelo zekhibhodi ze-Android, noma isixhumanisi sezilungiselelo. Izinqamuleli zokucindezela isikhathi eside esithonjaneni ziyahamba nakho. Ku-Android 10 nangaphezulu, i-Android ingase ibeke isithonjana esivula ikhasi lolwazi lohlelo lokusebenza esikhundleni salokho, ngoba yenza lokho kuzo zonke izinhlelo zokusebenza ezifakiwe ezingenaso isithonjana sazo. Izinhlelo zokusebenza ezize nefoni kuphela ezisindayo. Ukuze uyimise kuzo zonke izinhlelo zokusebenza, sebenzisa i-adb shell settings put global show_hidden_icon_apps_enabled 0 kusuka kukhompyutha.</string>
     <string name="about_launcher_shown_subtitle">Isithonjana sohlelo lokusebenza kudrowa yakho yezinhlelo zokusebenza nasesikrinini sakho sasekhaya</string>
@@ -259,8 +259,8 @@
     <string name="about_setting_links_subtitle">Kopisha isixhumanisi sewebhu esivula isilungiselelo esisodwa</string>
     <string name="about_setting_links_title">Izixhumanisi zezilungiselelo</string>
     <string name="about_settings_app_title">Uhlelo lokusebenza lwezilungiselelo</string>
-    <string name="about_share_blurb">Zama i-WM Keyboard, uhlelo lokusebenza lwekhibhodi oluhle kakhulu!</string>
-    <string name="about_share_chooser_title">Yabelana nge-WM Keyboard</string>
+    <string name="about_share_blurb">Zama i-Syntax, uhlelo lokusebenza lwekhibhodi oluhle kakhulu!</string>
+    <string name="about_share_chooser_title">Yabelana nge-Syntax</string>
     <string name="about_share_fdroid_link">Yabelana ngesixhumanisi se-F-Droid</string>
     <string name="about_share_github_link">Yabelana ngesixhumanisi se-GitHub</string>
     <string name="about_share_play_link">Yabelana ngesixhumanisi se-Play Store</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Ulimi</item>
         <item quantity="other">Izilimi</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Le-add-on idinga inguqulo entsha ye-WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Le-add-on idinga inguqulo entsha ye-Syntax.</string>
     <string name="addon_detail_not_found">Uhlelo lokusebenza alukwazi ukuthola lelo add-on. Indawo yokugcina kungenzeka ishintshile.</string>
     <string name="addon_detail_offline_body">Lesi sikrini sibonisa idatha uhlelo lokusebenza oluyilondoloze ngesikhathi sokufaka. Uhlelo lokusebenza alukwazi ukufunda indawo yokugcina manje, ngakho alukwazi ukuhlola izibuyekezo.</string>
     <string name="addon_detail_plugins_off_body">Ama-plugin avaliwe. Vula okuthi “Vumela ama-plugin” ngaphansi kwe-Tools › Plugins. Bese ufaka le-add-on. Ithuluzi lama-Plugin kubha yamathuluzi liyisilungiselelo esihlukile. Lilawula kuphela lapho iphaneli ivuleka khona.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Nyikina</string>
     <string name="animations_zoom_label">Sondeza/Sondezela</string>
     <string name="animations_zoom_pop_label">Ukwandisa nokuvela</string>
-    <string name="app_name">Ikhibhodi ye-WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Khetha ithuluzi, bese uqinisekisa lapho isiqalisi sakho sibeka khona</string>
     <string name="app_shortcuts_home_add_title">Engeza ithuluzi esikrinini sasekhaya</string>
     <string name="app_shortcuts_home_group">Isikrini sasekhaya</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Isinqamuleli %1$s · thinta ukuze usihlele ku-Android</string>
     <string name="backup_android_shortcuts_off">Ikhibhodi ayizinikezi lezi ngenkathi izinqamuleli zesichazamazwi se-Android zivaliwe</string>
     <string name="backup_android_shortcuts_title">Isichazamazwi somuntu sika-Android</string>
-    <string name="backup_android_unavailable_body">I-Android yabelana kuphela ngesichazamazwi sayo somuntu siqu nekhibhodi esetshenziswayo. Yenza i-WM Keyboard ibe ikhibhodi yakho yamanje, bese uzama futhi.</string>
+    <string name="backup_android_unavailable_body">I-Android yabelana kuphela ngesichazamazwi sayo somuntu siqu nekhibhodi esetshenziswayo. Yenza i-Syntax ibe ikhibhodi yakho yamanje, bese uzama futhi.</string>
     <string name="backup_android_unavailable_title">Isichazamazwi se-Android asitholakali</string>
     <string name="backup_auto_charging_info">Lokhu yikho okuhlale kwenziwa uhlelo lokusebenza. Kucime uma ungavamile ukushaja idivayisi yakho isikhathi eside ngokwanele, ngoba isipele esingalutholi ishaja asikaze sisebenze, futhi akukho okukutshela ukuthi asisebenzanga. Umsebenzi ngokwawo uthatha imizuzwana embalwa ukukopisha, ngakho udla ibhethri elincane.</string>
     <string name="backup_auto_charging_subtitle">Linda kuze kube yilapho idivayisi yakho ixhunyiwe</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">Ifolda ku-akhawunti yakho ye-imeyili. Idinga iseva ye-IMAP nephasiwedi</string>
     <string name="backup_auto_dest_mega_desc">Ifolda ku-MEGA yakho, ebhalwe ikhodi kule foni. Ngena nge-imeyili nephasiwedi yakho</string>
     <string name="backup_auto_dest_nearby">Idivayisi eseduze</string>
-    <string name="backup_auto_dest_nearby_desc">Ikhompyutha ene-WM Keyboard, nge-KDE Connect kunethiwekhi efanayo. Yenziwe uma uyibhangqa</string>
+    <string name="backup_auto_dest_nearby_desc">Ikhompyutha ene-Syntax, nge-KDE Connect kunethiwekhi efanayo. Yenziwe uma uyibhangqa</string>
     <string name="backup_auto_dest_nfs_desc">Ifolda ekuthumeleni kwe-NFS kunethiwekhi yakho. Idinga iseva kanye nendlela yokuthumela</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">I-akhawunti yakho yakwa-Microsoft, kufolda yohlelo lokusebenza</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Iyahlola…</string>
     <string name="backup_location_type_subtitle">Izinqolobane (backups) kufanele ziye kuphi?</string>
     <string name="backup_location_type_title">Engeza indawo</string>
-    <string name="backup_locations_info">Isipele ngasinye esizenzakalelayo siya ezindaweni ozikhethayo kusipele esizenzakalelayo. Ukuvumelanisa kusebenzisa izindawo ozikhethayo kumadivayisi wokuvumelanisa. Akukho okuthunyelwa kuseva ye-WM Keyboard.</string>
+    <string name="backup_locations_info">Isipele ngasinye esizenzakalelayo siya ezindaweni ozikhethayo kusipele esizenzakalelayo. Ukuvumelanisa kusebenzisa izindawo ozikhethayo kumadivayisi wokuvumelanisa. Akukho okuthunyelwa kuseva ye-Syntax.</string>
     <string name="backup_locations_title">Izindawo</string>
     <string name="backup_mega_info">I-MEGA ibethela wonke amafayela kule foni ngaphambi kokuthi alayishwe phezulu, njengoba uhlelo lokusebenza lwe-MEGA lwenenza. Uhlelo lokusebenza lugcina iseshini yokungena, hhayi iphasiwedi yakho. Ukuze uyiqede, vala iseshini kuzilungiselelo zokuphepha ze-MEGA.</string>
     <string name="backup_move_word_desc">Thuthela u-%1$s olimini</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Amabhokisi amaningi we-NAS kunethiwekhi yasekhaya enza isitifiketi sawo sokuphepha, okungekho igunya elisayinisile. Nalokhu kuvuliwe, uhlelo lokusebenza lwamukela leso sitifiketi, lukhumbula leso esivela ekuxhumekeni kokuqala, futhi lwala esihlukile ngokuhamba kwesikhathi. Shiya lokhu kuvaliwe kumaseva anesitifiketi esayinwe.</string>
     <string name="backup_nas_own_cert_subtitle">Amabhokisi amaningi e-NAS kunethiwekhi yasekhaya asebenzisa isitifiketi abazenzele sona. Uhlelo lokusebenza lukhumbula isitifiketi sokuxhuma kokuqala futhi lunqaba esihlukile emva kwalokho.</string>
     <string name="backup_nas_own_cert_title">Yamukela isitifiketi se-NAS</string>
-    <string name="backup_nas_path_hint_qnap">Kusuka phezulu kwe-NAS, kuqala ngefolda eyabiwe, isibonelo /Public/WM Keyboard. Uhlelo lokusebenza lwakha amafolda ngaphansi kwesabelo.</string>
-    <string name="backup_nas_path_hint_synology">Kusuka phezulu kwe-NAS. /home/Drive yi-Synology Drive yakho, ngakho i-/home/Drive/WM Keyboard ibeka izipele lapho. Uhlelo lokusebenza lwakha amafolda okugcina uma engekho.</string>
+    <string name="backup_nas_path_hint_qnap">Kusuka phezulu kwe-NAS, kuqala ngefolda eyabiwe, isibonelo /Public/Syntax. Uhlelo lokusebenza lwakha amafolda ngaphansi kwesabelo.</string>
+    <string name="backup_nas_path_hint_synology">Kusuka phezulu kwe-NAS. /home/Drive yi-Synology Drive yakho, ngakho i-/home/Drive/Syntax ibeka izipele lapho. Uhlelo lokusebenza lwakha amafolda okugcina uma engekho.</string>
     <string name="backup_nas_server_hint_qnap">Isibonelo, nas.local noma 192.168.1.20. Uhlelo lokusebenza lusebenzisa i-HTTPS kutheku 443 uma ungathayiphi itheku. Izixhumanisi ze-myQNAPcloud azisebenzi.</string>
     <string name="backup_nas_server_hint_synology">Isibonelo, i-nas.local noma i-192.168.1.20:5001. Uhlelo lokusebenza lusebenzisa i-HTTPS embokodweni 5001 uma ungabhali imboko. Amakheli e-QuickConnect awasebenzi.</string>
     <string name="backup_nas_server_label">Ikheli</string>
@@ -1597,7 +1597,7 @@
     <string name="backup_nfs_ports_hint">0 ucela iseva. Shintsha lokhu kuphela uma iseva ingenayo i-portmapper.</string>
     <string name="backup_nfs_uid_label">I-ID yomsebenzisi</string>
     <string name="backup_not_a_backup">Lelo fayela akulona isipele sekhibhodi ye-WM.</string>
-    <string name="backup_not_a_settings_backup">Lelo fayela akulona isipele sezilungiselelo ze-WM Keyboard.</string>
+    <string name="backup_not_a_settings_backup">Lelo fayela akulona isipele sezilungiselelo ze-Syntax.</string>
     <string name="backup_pause_day">Usuku olu-1</string>
     <string name="backup_pause_dialog_title">Misa isikhashana isikhathi esingakanani?</string>
     <string name="backup_pause_hour">Ihora elingu-1</string>
@@ -1622,20 +1622,20 @@
     </plurals>
     <string name="backup_pick_words_title">Sula amagama</string>
     <string name="backup_pick_words_unlisted">Amagama kuphela angenaluhlu</string>
-    <string name="backup_profile_clips_subtitle">Yonke imibhalo oyikopishayo lapha iya ngqo ebhodini lokunamathisela le-WM Keyboard kwezinye iphrofayela, ngenkathi lezi zimbili zixhunywe. Amagama ayimfihlo nezinye iziqeshana ezifihliwe azikaze ziye. Ngaphandle kwalokho, iziqeshana zihamba nokuvumelanisa okulandelayo, uma Ibhodi Lokunamathisela likhethiwe ngaphansi kokuthi Kuvunyelaniswa ini.</string>
+    <string name="backup_profile_clips_subtitle">Yonke imibhalo oyikopishayo lapha iya ngqo ebhodini lokunamathisela le-Syntax kwezinye iphrofayela, ngenkathi lezi zimbili zixhunywe. Amagama ayimfihlo nezinye iziqeshana ezifihliwe azikaze ziye. Ngaphandle kwalokho, iziqeshana zihamba nokuvumelanisa okulandelayo, uma Ibhodi Lokunamathisela likhethiwe ngaphansi kokuthi Kuvunyelaniswa ini.</string>
     <string name="backup_profile_clips_title">Thumela ikhophi ngayinye ngesikhathi esisodwa</string>
     <string name="backup_profile_code_hint">Sebenzisa ikhodi efanayo kuwo womabili amaphrofayili. Kopa lokhu kwesinye iphrofayili, noma unamathisele ikhodi evela lapho.</string>
     <string name="backup_profile_code_invalid">Ikhodi inezinhlamvu ezingama-20 namadijithi. Iyikopishe kwesinye isimo bese uyinamathisela lapha.</string>
     <string name="backup_profile_code_label">Ikhodi yokubhangqa</string>
     <string name="backup_profile_copy">Kopisha ikhodi</string>
     <string name="backup_profile_copy_command">Kopisha umyalo</string>
-    <string name="backup_profile_intro">Engeza elinye iphrofayela ku-WM Keyboard endaweni yakho yangasese noma yephrofayela yomsebenzi futhi, bese unikeza zombili ikhodi efanayo. Ngenkathi zombili zisebenza, zinikezana amafayela azo wokuvumelanisa kule foni. Alukho ulutho oluphuma ocingweni.</string>
+    <string name="backup_profile_intro">Engeza elinye iphrofayela ku-Syntax endaweni yakho yangasese noma yephrofayela yomsebenzi futhi, bese unikeza zombili ikhodi efanayo. Ngenkathi zombili zisebenza, zinikezana amafayela azo wokuvumelanisa kule foni. Alukho ulutho oluphuma ocingweni.</string>
     <string name="backup_profile_linked">Ixhumekile kwesinye isimo manje.</string>
-    <string name="backup_profile_not_linked">Ayixhunywanga manje. Okunye okuhlangenwe nakho kukhiyiwe, noma i-WM Keyboard lapho ayivumelanisi ngesikhathi esifanayo.</string>
+    <string name="backup_profile_not_linked">Ayixhunywanga manje. Okunye okuhlangenwe nakho kukhiyiwe, noma i-Syntax lapho ayivumelanisi ngesikhathi esifanayo.</string>
     <string name="backup_profile_paste">Namathisela ikhodi</string>
     <string name="backup_profile_paste_failed">Ikliphibhodi ayinalo ikhodi yokubopha.</string>
     <string name="backup_profile_separated">I-Android 17 nangaphambili igcina izinhlelo zokusebenza kumaphrofayili ahlukene ngokwehlukana. Ukuze uvumele amakhophi amabili afinyelele enye nenye, sebenzisa lo myalo kanye kusuka kukhompyutha enesixhumi se-adb. Elinye iphrofayili libonisa umyalo walo: sebenzisa nalo lowo. Bese uqala kabusha ifoni.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Elinye iphrofayela aliphendulanga. Vula yona, vula i-WM Keyboard lapho, futhi uqinisekise ukuthi ivumelanisa ngephrofayela Enye enegama elifanayo.</string>
+    <string name="backup_profile_test_failed">Elinye iphrofayela aliphendulanga. Vula yona, vula i-Syntax lapho, futhi uqinisekise ukuthi ivumelanisa ngephrofayela Enye enegama elifanayo.</string>
     <string name="backup_profile_test_ok">Kuyasebenza. Olunye iprofayela luphendulile.</string>
     <string name="backup_proton_captcha">I-Proton ifuna ukuhlola ukuthi ungumuntu. Ngena kanye ku-proton.me kusiphequluli kule nethiwekhi, bese uzama futhi lapha.</string>
     <string name="backup_proton_info">I-Proton Drive ibhala ngemfihlo yonke fayela kule foni, njengoba kwenza izinhlelo zokusebenza ze-Proton. I-Proton ayinaso isikhombimsebenzisi somphakathi sezinhlelo zokusebenza ezinje ngalesi okwamanje, ngakho-ke i-Proton ingayishintsha, futhi izipele zingama kuze kube yilapho uhlelo lokusebenza lubuyekezwa. Uhlelo lokusebenza lugcina iseshini yokungena nephasiwedi yakho ekuvikelwe, hhayi iphasiwedi yakho.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Yabelana ngezinguquko namanye amadivayisi akho</string>
     <string name="backup_sync_enabled_title">Vumelanisa le divayisi</string>
     <string name="backup_sync_error_memory">Le divayisi iphelelwe yinkumbulo ngenkathi ivumelanisa. Ungakhethi izitika noma izindikimba kulokho okuvumelaniswayo, bese uvumelanisa futhi.</string>
-    <string name="backup_sync_error_newer">Elinye idivayisi lisebenzisa inguqulo entsha ye-WM Keyboard, futhi izinguquko zalo zivaliwe ngendlela le nguqulo engeke yakwazi ukuyivula. Vuselela uhlelo lokusebenza kule divayisi.</string>
+    <string name="backup_sync_error_newer">Elinye idivayisi lisebenzisa inguqulo entsha ye-Syntax, futhi izinguquko zalo zivaliwe ngendlela le nguqulo engeke yakwazi ukuyivula. Vuselela uhlelo lokusebenza kule divayisi.</string>
     <string name="backup_sync_error_passphrase">Enye idivayisi isebenzisa iphasiwedi ehlukile. Sebenzisa iphasiwedi efanayo kuwo wonke amadivayisi.</string>
     <string name="backup_sync_error_too_big">Inkulu kakhulu ukuthi le divayisi ingayivumelanisa: %1$s. Konke okunye kuvunyelwansiwe.</string>
     <string name="backup_sync_error_too_big_remote">Ifayela evela kwenye idivayisi inkulu kakhulu ukuba le divayisi ingayifunda, ngakho izinguquko zayo ziye zashiwo ngaphandle. Ungakhethi izitika noma izindikimba kuleyo divayisi.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Isisindo</string>
     <string name="bergamot_module_title">Injini yokuhumusha ye-Firefox</string>
     <string name="chewing_module_title">Injini ye-Chewing Zhuyin</string>
-    <string name="clink_community_file_body">I-Clink inikeza izinto zayo zomphakathi kuphela kuhlelo lokusebenza lwe-Clink, ngakho-ke i-WM Keyboard ayikwazi ukulanda lena. Yithumele ngaphandle ku-Clink (noma ubuze noma ubani owabelene ngayo ngefayela), bese ungenisa lelo fayela lapha.</string>
+    <string name="clink_community_file_body">I-Clink inikeza izinto zayo zomphakathi kuphela kuhlelo lokusebenza lwe-Clink, ngakho-ke i-Syntax ayikwazi ukulanda lena. Yithumele ngaphandle ku-Clink (noma ubuze noma ubani owabelene ngayo ngefayela), bese ungenisa lelo fayela lapha.</string>
     <string name="clink_community_file_group">Ukuyiletha ngaphakathi</string>
     <string name="clink_community_import_subtitle">Ifayela le-.clinktheme noma le-.clinklayout, noma i-JSON ye-Clink</string>
     <string name="clink_community_import_title">Ngenisa ifayela le-Clink</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Indikimba</string>
     <string name="clink_community_loading">Ifuna le nto ekhasini lomphakathi le-Clink…</string>
     <string name="clink_community_not_found">Lesi sici asisekho ekhasini lomphakathi le-Clink, noma sikude kakhulu phansi kohlu ukuthi singatholakala.</string>
-    <string name="clink_community_not_importable">I-WM Keyboard ingenisa amatimu nezinhlelo ze-Clink. Lolu hlobo lwentinto alunalo oluhambisana nalo lapha, ngakho ifayela lalo ngeke lingeniswe.</string>
+    <string name="clink_community_not_importable">I-Syntax ingenisa amatimu nezinhlelo ze-Clink. Lolu hlobo lwentinto alunalo oluhambisana nalo lapha, ngakho ifayela lalo ngeke lingeniswe.</string>
     <string name="clink_community_open_page">Vula ikhasi lomphakathi le-Clink</string>
     <string name="clink_community_title">Kusuka ku-Clink</string>
     <string name="clink_community_unknown_author">umuntu</string>
@@ -2228,7 +2228,7 @@
     <string name="clipboard_sensitive_info">I-Android ivumela uhlelo lokusebenza ukuthi lumake lokho elikubeka kubhodi lokunamathisela njengokubucayi. Umphathi wephasiwedi wenza lokhu uma ukopisha ukungena ngemvume. Ayikho enye into kudivayisi yakho esebenza ngaleyo maki, ngakho ikhibhodi isebenza ngayo lapha. Isiqeshana esifihliwe sibonakala njengamachashazi kuphaneli. Ikhibhodi ayikaze inikeze njenge-chip yokunamathisela futhi ayikaze iyibeke kusipele sezilungiselelo. Iyazisusa kusibali-sikhathi esifushane esingezansi hhayi ekupheleni komlando. Uma uphina isiqeshana, akukho kulokho okusebenzayo, ngoba iphini lisho \"gcina lokhu\".</string>
     <string name="clipboard_sensitive_subtitle">Okufanele ukwenze ngephasiwedi ekopishiwe noma ikhodi yesikhathi esisodwa</string>
     <string name="clipboard_sensitive_title">Izinto ezibucayi ezikopishiwe</string>
-    <string name="clipboard_share_target_info">Umbhalo owabiwe ungena emlandweni webhodi lokunamathisela, omakwe ngokuthiabiwe, hhayi ebhodini lokunamathisela lesistimu. Kuyivule ku-WM Keyboard kuphrofayela yakho yomsebenzi noma isikhala esiyimfihlo, futhi isiqeshana sezinye izindawo ezisezingeni eliphansi kuzinhlelo zakho ezihambisanayo ikunikeza kuthebhu yefayela lokwabelana: iziqeshana kuphela ozithumela ngaleyo ndlela eziwela ngaphezulu, futhi zifika ngisho noma ikhibhodi lapho ingasebenzi. Kuvaliwe ngokuzenzakalelayo, ngakho okufakiwe kuhlala ngaphandle kwekheli lokwabelana kwawo wonke umuntu.</string>
+    <string name="clipboard_share_target_info">Umbhalo owabiwe ungena emlandweni webhodi lokunamathisela, omakwe ngokuthiabiwe, hhayi ebhodini lokunamathisela lesistimu. Kuyivule ku-Syntax kuphrofayela yakho yomsebenzi noma isikhala esiyimfihlo, futhi isiqeshana sezinye izindawo ezisezingeni eliphansi kuzinhlelo zakho ezihambisanayo ikunikeza kuthebhu yefayela lokwabelana: iziqeshana kuphela ozithumela ngaleyo ndlela eziwela ngaphezulu, futhi zifika ngisho noma ikhibhodi lapho ingasebenzi. Kuvaliwe ngokuzenzakalelayo, ngakho okufakiwe kuhlala ngaphandle kwekheli lokwabelana kwawo wonke umuntu.</string>
     <string name="clipboard_share_target_subtitle">Kubonisa Engeza kuKhibhodi ye-WM yebhodi lokunamathisela uma wabelana ngombhalo, ukuze umbhalo okhethiwe ungene emlandweni</string>
     <string name="clipboard_share_target_title">Engeza ebhodini lokunamathisela ukusuka ekhasini lokwabelana</string>
     <string name="clipboard_sources_group">Izithombe-skrini nohlelo lokusebenza lomthombo</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">Ikhibhodi ifunda uhlelo lokusebenza olungaphambili ngesikhathi ukopisha, ngokusebenzisa Ukufinyelela Kokusebenzisa. Amanye amakhophi awanawo umthombo wohlelo lokusebenza, isibonelo ikhophi evela ekuvumelaniseni okungemuva. Akukho okumayelana nokusetshenziswa kohlelo lwakho lokusebenza okushiya idivayisi yakho.</string>
     <string name="clipboard_track_source_subtitle">Rekhoda ukuthi yiluphi uhlelo lokusebenza oluvela kulo isiqeshana. Cindezela ubambe isiqeshana ukuze usibone. Lokhu kudinga imvume Yokufinyelela Ukusetshenziswa</string>
     <string name="clipboard_track_source_title">Bonisa uhlelo lokusebenza lomthombo</string>
-    <string name="clipboard_trim_copies_info">Umlando webhodi lezinsiza ushiya izikhala kanye nokwehlukana kwemigqa okuzungeze umbhalo owukopishayo, kodwa ibhodi lezinsiza lesistimu liyazigcina, ngakho ukunamathisela kusuka kwimenyu yohlelo lokusebenza kungabuye kuzibuyise. Ngalolu hlelo oluvuliwe, ziphuma ziyi-plain text nakwibhodi lezinsiza lesistimu, noma yini eshiwo yiShintsha ibhodi lezinsiza lesistimu futhi. Umbhalo onomugqa ongaphezulu kweyodwa ulahlekelwa kuphela imigqa engenalutho ngaphambi kwawo, futhi ugcina izikhala ngaphambi komugqa wawo wokuqala ukuze ikhodi ekopishiwe isasebenza. Ikhodi ekopishwe njengomugqa owodwa ilahlekelwa ukuhlehla kwayo. Akukho okungaphakathi kombhalo okushintshelwayo, futhi ukopisha kwezikhala kuphela kuhlala kunjalo. Njalo nombhalo ofomethiwe, ongalahlekelwa ifomethi yawo, izithombe, amafayela, izixhumanisi uhlelo lokusebenza ezingazikopishi njengombhalo ocacile, amakhophi amakwa noma abukeka njengephasiwedi, amakhophi enziwe endaweni yephasiwedi, namakhophi ikhibhodi ewagcina emfihlo. Lokhu kusebenza kuphela ngenkathi i-WM Keyboard kuyikhibhodi yakho futhi umlando webhodi lezinsiza uvuliwe, hhayi ngenkathi i-incognito iwumisa noma ifoni ikhiyiwe. Ku-Android 13 nangemuva, ukubuka kuqala kokopisha kwefoni kungavuselelwa noma kuvele futhi ngombhalo owenziwe. Kusuka ku-Android 12, umbhalo owenziwe ubalwa njengokopishiwe ku-WM Keyboard, ngakho ukukuphindisela kuhlelo lokusebenza okuvele kulo kungabonisa umlayezo we-Android wokuthi uhlelo lokusebenza lunamathisele kusuka ebhodini lezinsiza lakho. Lesi silungiselelo sivaliwe ngokuzenzakalelayo.</string>
+    <string name="clipboard_trim_copies_info">Umlando webhodi lezinsiza ushiya izikhala kanye nokwehlukana kwemigqa okuzungeze umbhalo owukopishayo, kodwa ibhodi lezinsiza lesistimu liyazigcina, ngakho ukunamathisela kusuka kwimenyu yohlelo lokusebenza kungabuye kuzibuyise. Ngalolu hlelo oluvuliwe, ziphuma ziyi-plain text nakwibhodi lezinsiza lesistimu, noma yini eshiwo yiShintsha ibhodi lezinsiza lesistimu futhi. Umbhalo onomugqa ongaphezulu kweyodwa ulahlekelwa kuphela imigqa engenalutho ngaphambi kwawo, futhi ugcina izikhala ngaphambi komugqa wawo wokuqala ukuze ikhodi ekopishiwe isasebenza. Ikhodi ekopishwe njengomugqa owodwa ilahlekelwa ukuhlehla kwayo. Akukho okungaphakathi kombhalo okushintshelwayo, futhi ukopisha kwezikhala kuphela kuhlala kunjalo. Njalo nombhalo ofomethiwe, ongalahlekelwa ifomethi yawo, izithombe, amafayela, izixhumanisi uhlelo lokusebenza ezingazikopishi njengombhalo ocacile, amakhophi amakwa noma abukeka njengephasiwedi, amakhophi enziwe endaweni yephasiwedi, namakhophi ikhibhodi ewagcina emfihlo. Lokhu kusebenza kuphela ngenkathi i-Syntax kuyikhibhodi yakho futhi umlando webhodi lezinsiza uvuliwe, hhayi ngenkathi i-incognito iwumisa noma ifoni ikhiyiwe. Ku-Android 13 nangemuva, ukubuka kuqala kokopisha kwefoni kungavuselelwa noma kuvele futhi ngombhalo owenziwe. Kusuka ku-Android 12, umbhalo owenziwe ubalwa njengokopishiwe ku-Syntax, ngakho ukukuphindisela kuhlelo lokusebenza okuvele kulo kungabonisa umlayezo we-Android wokuthi uhlelo lokusebenza lunamathisele kusuka ebhodini lezinsiza lakho. Lesi silungiselelo sivaliwe ngokuzenzakalelayo.</string>
     <string name="clipboard_trim_copies_subtitle">Izikhala kanye nekhefu lemigqa elijikeleze umbhalo osicaba kuphuma ebhodini lokunamathisela lesistimu futhi</string>
     <string name="clipboard_trim_copies_title">Nqamula umbhalo ophethwe</string>
     <string name="clipboard_tuck_after_expired">Uma isikhathi sayo siphela</string>
@@ -3515,7 +3515,7 @@
     <string name="feedback_screenshot_info">Uma uthatha isithombe sesikrini sale app, ifomu lempendulo liyavuleka nesithombe sesikrini sinamathiselwe, silungele ukuthunyelwa. Akukho okuthunyelwaaze ucindezele ukuthumela. Lesi silungiselelo sicishiwe ngokuzenzakalelayo.</string>
     <string name="feedback_screenshot_needs_14">Idinga i-Android 14 noma kamuva, etshela uhlelo lokusebenza uma lusesithombeni sesibuko</string>
     <string name="feedback_screenshot_not_saved">Isikrini asikwazanga ukulondolozwa kule nguqulo ye-Android. Thatha isithombe sesikrini ukuze usinamathisele ngokwakho.</string>
-    <string name="feedback_screenshot_saved">Isikrini silondolozwe kugalari yakho, ku-Pictures › WM Keyboard. Sincamise kulolu daba kusuka lapho.</string>
+    <string name="feedback_screenshot_saved">Isikrini silondolozwe kugalari yakho, ku-Pictures › Syntax. Sincamise kulolu daba kusuka lapho.</string>
     <string name="feedback_screenshot_subtitle">Ukuthatha isithombe-skrini sale hlelo lokusebenza kuvula ifomu lempendulo ngaleso sikrini</string>
     <string name="feedback_screenshot_title">Isithombe-skrini sokuthumela impendulo</string>
     <string name="feedback_send_email">I-imeyili</string>
@@ -3536,7 +3536,7 @@
     <string name="feedback_text_label">Yini ofuna ukusitshela yona?</string>
     <string name="feedback_title">Thumela impendulo</string>
     <string name="feedback_topic_copied">Umbiko wakho ukopishiwe. Namathisela esihlokweni esivulkayo.</string>
-    <string name="feedback_topic_copied_with_picture">Umbiko wakho ukopishiwe, futhi isikrini siseZithobeni › WM Keyboard. Namathisela umbhalo esihlokweni esivulayo, bese unamathisela isithombe.</string>
+    <string name="feedback_topic_copied_with_picture">Umbiko wakho ukopishiwe, futhi isikrini siseZithobeni › Syntax. Namathisela umbhalo esihlokweni esivulayo, bese unamathisela isithombe.</string>
     <string name="field_name_clipboard_entities">Izingcezu ezikopishiwe</string>
     <string name="field_name_clipboard_list">Umlando webhodi lokunamathisela</string>
     <string name="field_name_clipboard_search">Ukusesha kwebhodi lokunamathisela</string>
@@ -3571,7 +3571,7 @@
     <string name="files_servers_backups_too">Isipele esizenzakalelayo siya lapha futhi</string>
     <string name="files_servers_files_only">Amafayela kuphela, akukho zipele ezizenzakalelayo</string>
     <string name="files_servers_group">Amaseva namafu</string>
-    <string name="files_servers_info">Ithuluzi le-Files liyazibala lezi ngaphansi kwezindawo, lapho ongavula khona, wengeze, uqambe kabusha futhi uhambise amafayela kuwo. Abelana ngohlu olulodwa nezindawo eziku-Backup: indawo oyisethelile izipele iyabonakala lapho, nendawo oyifaka lapho ithola izipele ezizenzakalelayo kuphela uma uyiphawula ku-Automatic backup. Akukho okuya kuseva ye-WM Keyboard.</string>
+    <string name="files_servers_info">Ithuluzi le-Files liyazibala lezi ngaphansi kwezindawo, lapho ongavula khona, wengeze, uqambe kabusha futhi uhambise amafayela kuwo. Abelana ngohlu olulodwa nezindawo eziku-Backup: indawo oyisethelile izipele iyabonakala lapho, nendawo oyifaka lapho ithola izipele ezizenzakalelayo kuphela uma uyiphawula ku-Automatic backup. Akukho okuya kuseva ye-Syntax.</string>
     <string name="files_servers_remove_body">Uhlelo lokusebenza liyakhohlwa ukuthi ungene kanjani kulo futhi luyeka ukulisebenzisa, ngamafayela nangezipele. Akukho lutho kuseva olususwayo.</string>
     <string name="files_servers_subtitle">Amaseva akho nama-akhawunti asefuwini, ngaphansi kwezindawo kwithuluzi le-Files</string>
     <string name="files_servers_title">Amaseva namafu</string>
@@ -3766,7 +3766,7 @@
     <string name="floating_button_size_info">Usayizi wenkinobho entantayo. Inkinobho enkulu kulula ukuyishaya futhi ikhava ingxenye eningi ye-app ngaphansi kwayo.</string>
     <string name="floating_button_size_subtitle">Ukuthi inkinobho inkulu kangakanani</string>
     <string name="floating_button_size_title">Usayizi</string>
-    <string name="floating_button_stay_away_info">I-Android iyayeka i-WM Keyboard uma ukhetha elinye ikhibhodi, futhi inkinobho ihamba nayo. Uma lokhu kuvuliwe, isevisi yezinkinobho zesistimu idweba inkinobho esikhundleni salokho. Ukuvula ikhibhodi noma ithuluzi kusuka kuyo kushintshela ku-WM Keyboard kuqala, bese kwenza lokho okucindezelile. Izinkinobho zesistimu nokuvula uhlelo lokusebenza kusebenza ngaphandle kokushintsha.</string>
+    <string name="floating_button_stay_away_info">I-Android iyayeka i-Syntax uma ukhetha elinye ikhibhodi, futhi inkinobho ihamba nayo. Uma lokhu kuvuliwe, isevisi yezinkinobho zesistimu idweba inkinobho esikhundleni salokho. Ukuvula ikhibhodi noma ithuluzi kusuka kuyo kushintshela ku-Syntax kuqala, bese kwenza lokho okucindezelile. Izinkinobho zesistimu nokuvula uhlelo lokusebenza kusebenza ngaphandle kokushintsha.</string>
     <string name="floating_button_stay_away_subtitle">Gcina inkinobho esibukweni emva kokushintshela kwenye ikhibhodi</string>
     <string name="floating_button_stay_away_subtitle_service">Idinga isevisi yezinkinobho zesistimu ivuliwe kuzilungiselelo zokufinyeleleka ze-Android</string>
     <string name="floating_button_stay_away_title">Hlala nezinye amakhibhodi</string>
@@ -4166,7 +4166,7 @@
     <string name="gallery_tap_title">Thepha esithombeni</string>
     <string name="gh_change_button">Shintsha ikhaya</string>
     <string name="gh_choose_button">Khetha ikhaya</string>
-    <string name="gh_revoke_note">Ukuze ubuyisele ukufinyelela ohlangothini lwe-Google, susa i-WM Keyboard ngaphansi kwezinhlelo zokusebenza zezinkampani zangaphandle ze-akhawunti yakho ye-Google, noma ezinhlelweni zokusebenza ezixhunyiwe zohlelo lokusebenza lwe-Google Home.</string>
+    <string name="gh_revoke_note">Ukuze ubuyisele ukufinyelela ohlangothini lwe-Google, susa i-Syntax ngaphansi kwezinhlelo zokusebenza zezinkampani zangaphandle ze-akhawunti yakho ye-Google, noma ezinhlelweni zokusebenza ezixhunyiwe zohlelo lokusebenza lwe-Google Home.</string>
     <string name="gh_unavailable">Ama-API we-Google Home awukho kule yakhiwo, noma izinsiza ze-Play azikho kule foni.</string>
     <string name="grammar_module_title">Isihloli solimi</string>
     <string name="ha_ai_tools_subtitle">Amathuluzi engxoxo ahlanganisa amakhaya akho; ngalinye liyabuza ngaphambi kokuba lenze okuthile</string>
@@ -4483,7 +4483,7 @@
     <string name="home_screen_theme_edit_title">Hlela itimu</string>
     <string name="home_screen_themes_title">Izindikimba zekhibhodi</string>
     <string name="home_search_desc">Sesha izilungiselelo</string>
-    <string name="home_setup_active_body">I-WM Keyboard iyikhibhodi yakho esebenzayo.</string>
+    <string name="home_setup_active_body">I-Syntax iyikhibhodi yakho esebenzayo.</string>
     <string name="home_setup_disabled_body">Vula Ikhibhodi ye-WM kuzilungiselelo zesistimu. Bese uyikhetha njengekhibhodi yakho.</string>
     <string name="home_setup_enable_action">Vula ikhibhodi</string>
     <string name="home_setup_enabled_body">Ikhibhodi ye-WM ivuliwe. Cindezela inkinobho engezansi ukuze ushintshele kuyo.</string>
@@ -4549,7 +4549,7 @@
     <string name="import_choose_another">Khetha olunye fayela</string>
     <string name="import_clink_done">Uhlelo lokusebenza lulondoloze i-%1$s. Vula Izihloko ukuze uyibheke.</string>
     <string name="import_clink_file_body">Lesi isihloko esivela ku-Clink. Uhlelo lokusebenza luyasigcina njengesihloko sakho, futhi alushintsheli kuso.</string>
-    <string name="import_clink_protected_body">Lokhu kungukuthunyelwa ngaphandle kwe-Clink okupakishiwe. I-Clink ibhala lokhu kubethelele ukuze kube yi-Clink kuphela evula zona, futhi i-WM Keyboard ayikuphuli lokho. Izindikimba ezivela ezinqolobaneni zezindikimba ze-Clink ku-GitHub zingamafayela alula futhi zingenisa njengoba zinjalo: engeza eyodwa njengenqolobane eyengeziwe, noma landa ifayela layo .clinktheme.</string>
+    <string name="import_clink_protected_body">Lokhu kungukuthunyelwa ngaphandle kwe-Clink okupakishiwe. I-Clink ibhala lokhu kubethelele ukuze kube yi-Clink kuphela evula zona, futhi i-Syntax ayikuphuli lokho. Izindikimba ezivela ezinqolobaneni zezindikimba ze-Clink ku-GitHub zingamafayela alula futhi zingenisa njengoba zinjalo: engeza eyodwa njengenqolobane eyengeziwe, noma landa ifayela layo .clinktheme.</string>
     <string name="import_clink_unreadable_body">Uhlelo lokusebenza alukwazi ukufunda lokho njengesihloko se-Clink. Ku-Clink, vula imenyu yezihloko bese ukhetha Okhiphayo, bese ukhetha ifayela le-.clinktheme eliligcinayo.</string>
     <string name="import_csv_body">Leli yitafula leziqeshana. Uhlelo lokusebenza luzengeza kwezakho, kufolda ebizwa ngokuthi %1$s, ukuze ukwazi ukuzicisha zonke ngesikhathi esisodwa.</string>
     <string name="import_csv_folder_fallback">Kungenisiwe</string>
@@ -4576,13 +4576,13 @@
     <string name="import_encrypted_body">Iphasiwedi ivikela lesi isipele. Uhlelo lokusebenza alukwazi ukukukhombisa okungaphakathi uze usivule. Ngemva kokuba sivulekile, uhlelo lokusebenza luzokubuza futhi ngaphambi kokuba lushintshe noma yini.</string>
     <string name="import_encrypted_failed">Uhlelo lokusebenza alukwazanga ukuvula isipele. Iphasiwedi ayilungile, noma ifayela lonakele. Akukho okushintshile kudivayisi yakho.</string>
     <string name="import_encrypted_label">Iphasiwedi</string>
-    <string name="import_encrypted_newer">Lokhu kwasenjini kwenziwe yinguqulo entsha ye-WM Keyboard, eyivala ngendlela le nguqulo engeke yakwazi ukuyivula. Buyekeza uhlelo lokusebenza, bese uyalungenisa futhi. Alukho lutho olushintshile kudivayisi yakho.</string>
+    <string name="import_encrypted_newer">Lokhu kwasenjini kwenziwe yinguqulo entsha ye-Syntax, eyivala ngendlela le nguqulo engeke yakwazi ukuyivula. Buyekeza uhlelo lokusebenza, bese uyalungenisa futhi. Alukho lutho olushintshile kudivayisi yakho.</string>
     <string name="import_encrypted_title">Uvula isipele?</string>
     <string name="import_espanso_body">Leli ifayela le-Espanso. Uhlelo lokusebenza lungeza iziqeshana zalo kwezakho, kufolda ebizwa ngokuthi %1$s, ukuze ukwazi ukuzivala zonke ngesikhathi esisodwa.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">Leli yifayela le-Espanso, kodwa uhlelo lokusebenza alukwazanga ukufunda iziqeshana kulo.</string>
     <string name="import_espanso_title">Akukho okungangeniswa</string>
-    <string name="import_file_label">Ngenisa ku-WM Keyboard</string>
+    <string name="import_file_label">Ngenisa ku-Syntax</string>
     <string name="import_file_unreadable">Uhlelo lokusebenza alukwazi ukufunda lelo fayela.</string>
     <string name="import_flex_language_body">Leli phakethe lolimi le-FlorisBoard liqukethe lawa mathebula: %1$s. Uhlelo lokusebenza lufaka elokuqala elikwazi ukuthayipha ngalo (Cangjie, Quick noma stroke).</string>
     <string name="import_flex_language_title">Iphakethe lolimi elivela ku-FlorisBoard</string>
@@ -4740,23 +4740,23 @@
     <string name="import_language_model_done">Imodeli yokuqukethwe ye-%1$s ingenisiwe</string>
     <string name="import_language_model_error">Ikhibhodi ayikwazi ukufunda le modeli. Kungenzeka ukuthi ivela enguqulweni entsha yekhibhodi, noma yonakele.</string>
     <string name="import_layout_body">Uhlelo lokusebenza lungeza isakhiwo ezakhiweni zakho. Isakhiwo sihlala sicishiwe. Ukuze uthayiphe ngaso, sivule ezilimini.</string>
-    <string name="import_link_archive_body">Lesi sixhumanisi siyisivivinyo esinamafayela angaphezu kwelilodwa i-WM Keyboard engawangenisa.</string>
+    <string name="import_link_archive_body">Lesi sixhumanisi siyisivivinyo esinamafayela angaphezu kwelilodwa i-Syntax engawangenisa.</string>
     <string name="import_link_archive_title">Khetha ifayela kusuka kungobo yomlando</string>
     <string name="import_link_confirm_artifact">Lesi sixhumanisi siyinto eyakhiwe.</string>
-    <string name="import_link_confirm_artifact_nightly">I-GitHub ayivumeli uhlelo lokusebenza ukuthi lulande i-artifact ngaphandle kwe-akhawunti, ngakho lokhu kudlula ku-%1$s, isevisi i-WM Keyboard engayisebenzisi. Ukuze usebenzise i-GitHub ngokuqondile, engeza ithokheni esikrinini sama-Addon.</string>
+    <string name="import_link_confirm_artifact_nightly">I-GitHub ayivumeli uhlelo lokusebenza ukuthi lulande i-artifact ngaphandle kwe-akhawunti, ngakho lokhu kudlula ku-%1$s, isevisi i-Syntax engayisebenzisi. Ukuze usebenzise i-GitHub ngokuqondile, engeza ithokheni esikrinini sama-Addon.</string>
     <string name="import_link_confirm_artifact_token">Ikhibhodi ye-WM izosebenzisa ithokheni yakho ye-GitHub ukuyithola.</string>
-    <string name="import_link_confirm_file">I-WM Keyboard izolanda i-%1$s kusuka ku-%2$s.</string>
-    <string name="import_link_confirm_lookup">I-WM Keyboard izobuza i-%1$s ukuthi yini le link ephethe. Akukho okungeniswayo kuze kube uyaqinisekisa.</string>
+    <string name="import_link_confirm_file">I-Syntax izolanda i-%1$s kusuka ku-%2$s.</string>
+    <string name="import_link_confirm_lookup">I-Syntax izobuza i-%1$s ukuthi yini le link ephethe. Akukho okungeniswayo kuze kube uyaqinisekisa.</string>
     <string name="import_link_confirm_signal">Lesi sixhumanisi yiphakethe lezitikha ze-Signal. Ikhibhodi ye-WM izothola iphakethe ku-%1$s futhi ikubonise lona. Akukho okungeziwe kuze kube yilapho ukuqinisekisa.</string>
     <string name="import_link_confirm_telegram">Lesi sixhumanisi siyisethi yezitikha ze-Telegram. Ikhibhodi ye-WM izothola isethi ku-%1$s ngethokheni yakho yebhothi bese ikukhombisa yona. Akukho okungeziwe kuze kube yilapho ukuqinisekisa.</string>
     <string name="import_link_error_download">Ukulanda akuphelanga.</string>
-    <string name="import_link_error_insecure">I-WM Keyboard ingenisa kuphela kusuka kumakheli e-https.</string>
-    <string name="import_link_error_network">I-WM Keyboard ayikwazi ukufinyelela kulesi sixhumanisi.</string>
+    <string name="import_link_error_insecure">I-Syntax ingenisa kuphela kusuka kumakheli e-https.</string>
+    <string name="import_link_error_network">I-Syntax ayikwazi ukufinyelela kulesi sixhumanisi.</string>
     <string name="import_link_error_not_a_link">Ayikho ikheli lewebhu kulokho okwabelane ngakho.</string>
-    <string name="import_link_error_nothing">Lesi sixhumanisi asinalutho i-WM Keyboard engalungenisa.</string>
+    <string name="import_link_error_nothing">Lesi sixhumanisi asinalutho i-Syntax engalungenisa.</string>
     <string name="import_link_field_label">Isixhumanisi</string>
     <string name="import_link_label">Ngenisa kusuka kusixhumanisi</string>
-    <string name="import_link_pick_other_body">Ayikho kulezi eyamafomethi e-WM Keyboard uqobo. Usengakhetha eyodwa, futhi i-WM Keyboard izoyifunda ukuze ibone ukuthi iyini.</string>
+    <string name="import_link_pick_other_body">Ayikho kulezi eyamafomethi e-Syntax uqobo. Usengakhetha eyodwa, futhi i-Syntax izoyifunda ukuze ibone ukuthi iyini.</string>
     <string name="import_link_pick_title">Khetha ifayela</string>
     <string name="import_link_progress_bytes">%1$s kwangu-%2$s</string>
     <string name="import_link_progress_title">Ithola ifayela</string>
@@ -4766,7 +4766,7 @@
     <string name="import_link_row_subtitle">Namathisela ikheli lengqikithi, isakhiwo, iphakethe noma indawo yokugcina</string>
     <string name="import_link_row_title">Ngenisa kusuka kusixhumanisi</string>
     <string name="import_link_title">Ngenisa kusuka kusixhumanisi?</string>
-    <string name="import_link_token_body">Ithokheni ingakhethwa. I-WM Keyboard idinga eyodwa kuphela yezinto zokwakha kanye namafayela endaweni yokugcina eyimfihlo. Ithunyelwa ku-GitHub kuphela, ayikaze ifakwe kusipele, futhi ungayisusa lapha nganoma yisiphi isikhathi.</string>
+    <string name="import_link_token_body">Ithokheni ingakhethwa. I-Syntax idinga eyodwa kuphela yezinto zokwakha kanye namafayela endaweni yokugcina eyimfihlo. Ithunyelwa ku-GitHub kuphela, ayikaze ifakwe kusipele, futhi ungayisusa lapha nganoma yisiphi isikhathi.</string>
     <string name="import_link_token_label">Ithokheni</string>
     <string name="import_link_token_set">Setha</string>
     <string name="import_link_token_title">I-GitHub token</string>
@@ -4791,10 +4791,10 @@
     <string name="import_multiling_title">Kusuka ku-Multiling O Keyboard</string>
     <string name="import_name_label">Igama</string>
     <string name="import_name_title">Ngenisa u-%1$s?</string>
-    <string name="import_not_a_backup">Lelo fayela akusilo isipele se-WM Keyboard.</string>
+    <string name="import_not_a_backup">Lelo fayela akusilo isipele se-Syntax.</string>
     <string name="import_not_a_plugin">Lelo fayela akulona i-plugin yekhibhodi ye-WM.</string>
-    <string name="import_not_a_settings_backup">Leyo fayela akuyona isipele sezilungiselelo ze-WM Keyboard.</string>
-    <string name="import_not_a_sticker_pack">Lelo fayela akulona iphakethe lezitikha le-WM Keyboard.</string>
+    <string name="import_not_a_settings_backup">Leyo fayela akuyona isipele sezilungiselelo ze-Syntax.</string>
+    <string name="import_not_a_sticker_pack">Lelo fayela akulona iphakethe lezitikha le-Syntax.</string>
     <string name="import_offline_app_language_body">%1$s iphethe umbhalo wohlelo lokusebenza ngolunye ulimi. Ukungenisa kuyalifaka, ukuze uhlelo lokusebenza lukwazi ukukhombisa lolo limi.</string>
     <string name="import_offline_app_language_title">Faka ulimi lwesixhumi esibonakalayo?</string>
     <string name="import_offline_body">I-%1$s iphethe amafayela ikhibhodi evame ukuwalanda, njengohlu lwamagama, izithandani zamagama noma amagama e-emoji. Ukungenisa kufaka lawo mafayela.</string>
@@ -4870,7 +4870,7 @@
     <string name="import_signal_downloading">Iyalandwa %1$d kwe-%2$d</string>
     <string name="import_signal_error_bad_key">Ukhiye okulesi sixhumanisi awuvuli iphakethe. Cela isixhumanisi futhi.</string>
     <string name="import_signal_error_not_found">I-Signal ayinalo iphakethe elinalesi sixhumanisi. Iphakethe lisusiwe, noma isixhumanisi asiphelele.</string>
-    <string name="import_signal_gallery_subtitle">Ivula igalari yomphakathi kusiphequluli sakho. Cindezela \"Engeza ku-Signal\" ephaketheni lapho, bese ukhetha i-WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Ivula igalari yomphakathi kusiphequluli sakho. Cindezela \"Engeza ku-Signal\" ephaketheni lapho, bese ukhetha i-Syntax.</string>
     <string name="import_signal_gallery_title">Thola amaphakethe ku-signalstickers.org</string>
     <string name="import_signal_link_body">Namathisela isixhumanisi sephakethe. Isixhumanisi sephakethe siqala nge-signal.art/addstickers. Uhlelo lokusebenza lubonisa iphakethe ngaphambi kokuba lulengeze.</string>
     <string name="import_signal_link_error">Lokho akusona isixhumanisi sephakethe lezitikha ze-Signal.</string>
@@ -5138,7 +5138,7 @@
     <string name="import_telegram_bot_section_title">Ibhothi lakho</string>
     <string name="import_telegram_botfather_subtitle">Ivula i-@BotFather ku-Telegram noma kusiphequluli sakho</string>
     <string name="import_telegram_botfather_title">Dala i-bot nge-@BotFather</string>
-    <string name="import_telegram_caption">I-Telegram inikeza amasethi ayo ezitikha kwezinye izinhlelo zokusebenza kuphela nge-bot. I-bot iyi-akhawunti yamahhala ye-Telegram yezinhlelo, futhi uyenza ngomzuzu owodwa. I-WM Keyboard isebenzisa i-bot yakho ukuthola isethi. Ayisebenzisi i-akhawunti yakho ye-Telegram, futhi ayenzi okunye nge-bot. Izitikha eziphilayo nezevidiyo ziba yizitikha eziphilayo ongazithumela kuzo zonke izinhlelo zokusebenza. Isethi oyengezayo iba ngelinye lamaphakethe akho. Izitikha zihlala zingumsebenzi womuntu owazenzayo, ngakho engeza kuphela amasethi ongawasebenzisa.</string>
+    <string name="import_telegram_caption">I-Telegram inikeza amasethi ayo ezitikha kwezinye izinhlelo zokusebenza kuphela nge-bot. I-bot iyi-akhawunti yamahhala ye-Telegram yezinhlelo, futhi uyenza ngomzuzu owodwa. I-Syntax isebenzisa i-bot yakho ukuthola isethi. Ayisebenzisi i-akhawunti yakho ye-Telegram, futhi ayenzi okunye nge-bot. Izitikha eziphilayo nezevidiyo ziba yizitikha eziphilayo ongazithumela kuzo zonke izinhlelo zokusebenza. Isethi oyengezayo iba ngelinye lamaphakethe akho. Izitikha zihlala zingumsebenzi womuntu owazenzayo, ngakho engeza kuphela amasethi ongawasebenzisa.</string>
     <string name="import_telegram_chooser_label">Engeza izitikha kukhibhodi ye-WM</string>
     <string name="import_telegram_downloading">Iyalanda %1$d kwangu-%2$d</string>
     <string name="import_telegram_error_bad_token">I-Telegram ayiwamukeli ithokheni yakho yebhothi. Yikopishe futhi ku-@BotFather.</string>
@@ -5316,7 +5316,7 @@
     <string name="kdeconnect_devices_nearby">Eduze</string>
     <string name="kdeconnect_devices_nearby_empty">Iyasesha… Vula i-KDE Connect kukhompyutha</string>
     <string name="kdeconnect_devices_off">Vula i-KDE Connect ukuze ufune amakhompyutha</string>
-    <string name="kdeconnect_devices_pair_code_info">Ikhompyutha ene-WMK Desktop ikhombisa ikhodi yokubhangqa ngaphansi kuka-Backup &amp; restore › Sync devices › Pair a phone. Khomba ikhamera yale foni kuyo bese uvula isixhumanisi: I-WM Keyboard iyavuleka lapha futhi iyakubhangqa, ngaphandle kwekhodi yokuqhathaniswa.</string>
+    <string name="kdeconnect_devices_pair_code_info">Ikhompyutha ene-WMK Desktop ikhombisa ikhodi yokubhangqa ngaphansi kuka-Backup &amp; restore › Sync devices › Pair a phone. Khomba ikhamera yale foni kuyo bese uvula isixhumanisi: I-Syntax iyavuleka lapha futhi iyakubhangqa, ngaphandle kwekhodi yokuqhathaniswa.</string>
     <string name="kdeconnect_devices_paired">Kubhangqiwe</string>
     <string name="kdeconnect_devices_screen_subtitle">Amakhompyutha abhangqiwe, nalawa aseduze</string>
     <string name="kdeconnect_devices_subtitle">%1$d ibhangqiwe</string>
@@ -5387,8 +5387,8 @@
     <string name="kdeconnect_pipeline_info">Valiwe: lokho ikhompyutha ekuthumelayo kuthayipheka ngqo. Kuvuliwe: ikhibhodi yesiLatini edeskini ibhala isiBengali nge-Avro, futhi iziphakamiso nokulungisa ngokuzenzakalelayo kuyasebenza.</string>
     <string name="kdeconnect_pipeline_subtitle">Sebenzisa okhiye bayo ngesakhiwo sale khibhodi, njengekhibhodi yehadiwe</string>
     <string name="kdeconnect_pipeline_title">Sebenzisa ulimi lwekhibhodi</string>
-    <string name="kdeconnect_receive_files_info">Amayela athunyelwa ikhompyutha ebhanqiwe alondolozwa ku-Downloads, kufolda ye-WM Keyboard, futhi engezwe emlandweni webhodi lokunamathisela. Lesi silungiselelo sivuliwe ngokuzenzakalelayo.</string>
-    <string name="kdeconnect_receive_files_subtitle">Ilondolozwe ku-Downloads, ku-WM Keyboard, futhi yengezwe emlandweni webhodi lokunamathisela</string>
+    <string name="kdeconnect_receive_files_info">Amayela athunyelwa ikhompyutha ebhanqiwe alondolozwa ku-Downloads, kufolda ye-Syntax, futhi engezwe emlandweni webhodi lokunamathisela. Lesi silungiselelo sivuliwe ngokuzenzakalelayo.</string>
+    <string name="kdeconnect_receive_files_subtitle">Ilondolozwe ku-Downloads, ku-Syntax, futhi yengezwe emlandweni webhodi lokunamathisela</string>
     <string name="kdeconnect_receive_files_title">Thola amafayela</string>
     <string name="kdeconnect_refresh">Vuselela</string>
     <string name="kdeconnect_remote_typing_info">Ivumela ikhibhodi yekhompyutha ebhanqiwe ukuthi ithayiphe enkundleni yombhalo kule foni. Isebenza ngenkathi le kibhodi ibonakala, nangemva kokuyifihla, inqobo nje uma inkundla oyivulile ihlala ikhethiwe, ukuze itheminali ikwazi ukusebenzisa sonke isikrini. Ukuvula olunye uhlelo lokusebenza noma inkundla kuyakuqeda kuze kube yilapho ikhibhodi iphinda ibonakala. Ayisebenzi nhlobo ngenkathi ifoni ikhiyiwe.</string>
@@ -5745,7 +5745,7 @@
     <string name="langemoji_emoji_added_import_none">Akukho okungangezwa. Ikhibhodi isivele inayo yonke i-emoji kuleli fayela.</string>
     <string name="langemoji_emoji_added_import_subtitle">Engeza yonke i-emoji ikhibhodi engekho nayo okwamanje, ohlwini oluku-unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Ngenisa i-emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Ukukhishwa ngakunye kwe-Unicode kwengeza ama-emoji amasha. Kuze kube yilapho isibuyekezo se-WM Keyboard sibafaka, ungabengeza lapha. I-emoji engeziwe ibonakala ekupheleni kwethebhu yayo kuphaneli yama-emoji. Ungayisesha ngegama layo namagama angukhiye, uyenze intandokazi, futhi ibonakala kokuthi Okusanda kwenzeka. Uma isibuyekezo sifaka i-emoji, umugqa wayo lapha usho njalo futhi ungayisusa. Ama-emoji angeziwe aya kuzipele zakho futhi avumelanise nezilungiselelo zakho.</string>
+    <string name="langemoji_emoji_added_info">Ukukhishwa ngakunye kwe-Unicode kwengeza ama-emoji amasha. Kuze kube yilapho isibuyekezo se-Syntax sibafaka, ungabengeza lapha. I-emoji engeziwe ibonakala ekupheleni kwethebhu yayo kuphaneli yama-emoji. Ungayisesha ngegama layo namagama angukhiye, uyenze intandokazi, futhi ibonakala kokuthi Okusanda kwenzeka. Uma isibuyekezo sifaka i-emoji, umugqa wayo lapha usho njalo futhi ungayisusa. Ama-emoji angeziwe aya kuzipele zakho futhi avumelanise nezilungiselelo zakho.</string>
     <string name="langemoji_emoji_added_keywords_hint">Zihlukanise ngokusebenzisa okukhomba (commas). Ukusesha kuthola i-emoji ngegama layo nangala magama.</string>
     <string name="langemoji_emoji_added_keywords_label">Amagama angukhiye</string>
     <string name="langemoji_emoji_added_list_title">I-emoji yakho engeziwe</string>
@@ -5857,7 +5857,7 @@
     <string name="langemoji_emoji_grid_size_info">Iphaneli ye-emoji ilingana nezinsika eziningi njengoba ububanzi bayo buvumela, futhi iseli ngalinye libanzi okungenani ngalokhu. Usayizi omncane ufaka ama-emoji amaningi esikrinini esisodwa. Usayizi omkhulu uwahlakaza, futhi ngalinye kulula ukulishaya. Lapho usayizi we-emoji ngezansi udinga indawo engaphezu kwalokhu, amaseli ayakhula ukuze alingane nawo.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Ububanzi beseli ngayinye yegridi ye-emoji, okungenani. Usayizi omncane uvumela amakholomu amaningi</string>
     <string name="langemoji_emoji_grid_size_title">Usayizi wegridi</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Amadivayisi amadala, nemikhiqizo ethile, anefonti ye-emoji endala kune-emoji entsha. Lezo emoji bese zibonakala njengebhokisi elingenalutho \"tofu\". Lesi silungiselelo sifihla yonke i-emoji ifonti ye-emoji yedivayisi yakho engakwazi ukuyidweba. Ukuze uzibone zonke, setha ifonti ye-emoji ngenhla ibe \"Google\" (Noto Color Emoji). Ungaphinda ufake ifonti ye-emoji ephelele kusuka kuma-Addon, njenge-Twemoji noma i-OpenMoji. I-WM Keyboard ayinayo ifonti yayo ye-emoji. Isebenzisa ifonti oyikhetha lapha.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Amadivayisi amadala, nemikhiqizo ethile, anefonti ye-emoji endala kune-emoji entsha. Lezo emoji bese zibonakala njengebhokisi elingenalutho \"tofu\". Lesi silungiselelo sifihla yonke i-emoji ifonti ye-emoji yedivayisi yakho engakwazi ukuyidweba. Ukuze uzibone zonke, setha ifonti ye-emoji ngenhla ibe \"Google\" (Noto Color Emoji). Ungaphinda ufake ifonti ye-emoji ephelele kusuka kuma-Addon, njenge-Twemoji noma i-OpenMoji. I-Syntax ayinayo ifonti yayo ye-emoji. Isebenzisa ifonti oyikhetha lapha.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Ifonti oyikhethile ngenhla ihlanganisa kuphela ama-emoji eyakhelwe kuwo. Ngokuvamile ukukhishwa okusha kuphela okunamathikithi ama-emoji amasha. Ikhibhodi ayiwafihli lawo ma-emoji. Iyadweba ngamunye kufonti ye-emoji yedivayisi yakho, ngakho usawubona, kodwa ngesinye isitayela.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Yeqa ama-emoji abonakala njengebhokisi elingenalutho kuphaneli, ekusesheni naseziphakamisweni</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Fihla ama-emoji idivayisi yakho engakwazi ukuwabonisa</string>
@@ -6050,7 +6050,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Engeza ulimi</string>
     <string name="langemoji_lang_app_name_first_info">Lokhu kubeka igama lohlelo lokusebenza phambi kolimi kulebula yesishintshi. I-Android inquma ukuthi ilibeka kanjani ilebula negama lohlelo lokusebenza, njengokuthi yikuphi okugqamile noma okumpunga. Lesi silungiselelo sishintsha kuphela umbhalo welebula, hhayi lokho kusetha.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Ilebhuli ifundeka ithi \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Ilebhuli ifundeka ithi \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Bonisa igama lohlelo lokusebenza kuqala</string>
     <string name="langemoji_lang_app_rule_add">Setha ulimi lohlelo lokusebenza</string>
     <string name="langemoji_lang_app_rule_info">Khetha uhlelo lokusebenza nolimi okufanele luvulwe ngalo, noma Khumbula okokugcina. Umthetho unqoba phezu kokukhumbula ulimi ngohlelo lokusebenza ngalunye kulolo hlelo lokusebenza. Usengashintsha ulimi ngenkathi uthayipha lapho, futhi umthetho uphinde usebenze ngokuzayo uma ubuya kolunye uhlelo lokusebenza.</string>
@@ -6542,7 +6542,7 @@
     <string name="languages_phonetic_english_switch_title">Shintsha kumugqa weziphakamiso</string>
     <string name="languages_phonetic_english_title">Thayipha amagama esiNgisi njengesiNgisi</string>
     <string name="languages_phonetic_guide_action">Vula umhlahlandlela</string>
-    <string name="languages_phonetic_guide_subtitle">Yonke imithetho enezibonelo, kuwebhusayithi ye-WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">Yonke imithetho enezibonelo, kuwebhusayithi ye-Syntax</string>
     <string name="languages_phonetic_guide_title">Umhlahlandlela ophelele</string>
     <string name="languages_phonetic_siblings_info">Ukuthayipha ngama-Roman kukhululekile, ngakho uma ucindezela isikhala ikhibhodi ingashintsha lokho okuthayiphile ngegama lesichazamazwi elizwakala lifana. i-asi iba i-আছি, igama abantu abalisho ngokuvamile. Lokhu kwenzeka ngisho nalapho ukulungisa okuzenzakalelayo kucishiwe, ngoba kuyingxenye yendlela i-%1$s ethayiphwa ngayo. Yicime ukuze uthole njalo lokho okushiwo yimithetho yokuthayipha. Amagama esichazamazwi asavela emgqeni wokusikisela, ukuze ukwazi ukuthepha elilodwa. Izipelingi ezaziwayo zinezilungiselelo zazo ngenhla.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Thayipha i-asi ukuze uthole i-আছি esikhundleni se-আসি</string>
@@ -6756,7 +6756,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Inkinobho ye-Zawgyi ezakhiweni zesi-Burmese ibhala umbhalo wamafonti e-Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Vumela okukhiphayo kwe-Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Ifoni esethwele i-Zawgyi inefonti ye-Zawgyi esikhundleni sefonti yayo yase-Myanmar, futhi leyo fonti ikhombisa izinhlamvu ze-Unicode ngokulandelana okungalungile. Okhiye bekhibhodi neziphakamiso yi-Unicode, ngakho-ke ocingweni olunjalo zingabukeka ziphukile. Uma lokhu kuvuliwe, ikhibhodi idweba isi-Burmese kukhophi yayo ye-Noto Sans Myanmar, ifonti ye-Unicode, kungakhathaliseki ukuthi iyiphi ifonti efoni eyisebenzisayo. Ifonti ilandwa kanye kusuka endaweni yokugcina idatha ye-WM Keyboard (195 KB) okokuqala lapho okhiye beyidinga. Ifonti yase-Myanmar oyikhethile ngaphansi kokuthi Ukubukeka isaqala kuqala.</string>
+    <string name="languages_zawgyi_key_font_info">Ifoni esethwele i-Zawgyi inefonti ye-Zawgyi esikhundleni sefonti yayo yase-Myanmar, futhi leyo fonti ikhombisa izinhlamvu ze-Unicode ngokulandelana okungalungile. Okhiye bekhibhodi neziphakamiso yi-Unicode, ngakho-ke ocingweni olunjalo zingabukeka ziphukile. Uma lokhu kuvuliwe, ikhibhodi idweba isi-Burmese kukhophi yayo ye-Noto Sans Myanmar, ifonti ye-Unicode, kungakhathaliseki ukuthi iyiphi ifonti efoni eyisebenzisayo. Ifonti ilandwa kanye kusuka endaweni yokugcina idatha ye-Syntax (195 KB) okokuqala lapho okhiye beyidinga. Ifonti yase-Myanmar oyikhethile ngaphansi kokuthi Ukubukeka isaqala kuqala.</string>
     <string name="languages_zawgyi_key_font_subtitle">Dweba okhiye besi-Burmese ku-Noto Sans Myanmar, ocingweni olufonti yalo kungu-Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Ifonti yokhiye we-Unicode</string>
     <string name="launcherappicons_caption">Thepha uhlelo lokusebenza ukuze ukhethe esinye isithonjana salo kunoma yiliphi iphakethe elifakiwe. Izithonjana ezinikezwa iphakethe uqobo lohlelo lokusebenza ziza kuqala.</string>
@@ -7856,8 +7856,8 @@
     <string name="link_update_available_versioned">Inguqulo %1$s iku-%2$s. Buyekeza, bese uvula isixhumanisi futhi.</string>
     <string name="link_update_check_failed">Ukuhlola ukuthi ikhona yini inguqulo entsha kuhlulekile.</string>
     <string name="link_update_checking">Ifuna inguqulo entsha...</string>
-    <string name="link_update_lead_row">Lesi sixhumanisi sivula isethingi engekho ku-WM Keyboard %1$s.</string>
-    <string name="link_update_lead_screen">Lesi sixhumanisi sivula isikrini i-WM Keyboard %1$s esingenaso.</string>
+    <string name="link_update_lead_row">Lesi sixhumanisi sivula isethingi engekho ku-Syntax %1$s.</string>
+    <string name="link_update_lead_screen">Lesi sixhumanisi sivula isikrini i-Syntax %1$s esingenaso.</string>
     <string name="link_update_missing_body">Isixhumanisi sithi inguqulo %1$s inayo, ngakho ukubuyekeza akusizi ngalutho. Isixhumanisi kungenzeka siphambene, noma isilungiselelo sithuthiwe noma sisusiwe.</string>
     <string name="link_update_no_updater">Le khophi yohlelo lokusebenza ayikwazi ukuhlola izibuyekezo. Bheka inguqulo entsha lapho uthole khona uhlelo lokusebenza, noma ekukhishweni ku-GitHub.</string>
     <string name="link_update_no_updater_versioned">Leli khophi lohlelo lokusebenza alikwazi ukuhlola izibuyekezo. Thola inguqulo %1$s noma entsha lapho uthole khona uhlelo lokusebenza, noma kusuka ekukhishweni ku-GitHub.</string>
@@ -7963,15 +7963,15 @@
     <string name="lookup_screen_off">Vula ukufunda kwesikrini ukuze ubheke amagama esikrinini</string>
     <string name="lookup_selection">Bheka “%1$s”</string>
     <string name="lookup_settings_anki_auto">Okuzenzakalelayo</string>
-    <string name="lookup_settings_anki_auto_desc">Ngqo edekini lapho i-AnkiDroid ivumela i-WM Keyboard ukuthi yengeze kuyo, kungenjalo umhleli we-AnkiDroid, ugcwalisiwe</string>
+    <string name="lookup_settings_anki_auto_desc">Ngqo edekini lapho i-AnkiDroid ivumela i-Syntax ukuthi yengeze kuyo, kungenjalo umhleli we-AnkiDroid, ugcwalisiwe</string>
     <string name="lookup_settings_anki_direct">Ngqo edekini</string>
-    <string name="lookup_settings_anki_direct_desc">Ngqo edekini. Okokuqala, i-WM Keyboard icela imvume ye-AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Ngqo edekini. Okokuqala, i-Syntax icela imvume ye-AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Isihleli se-AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">Umhleli wamanothi we-AnkiDroid uyavuleka, ugcwalisiwe, futhi ulondoloza inothi lapho. Akudingi mvume.</string>
     <string name="lookup_settings_anki_info">Indlela igama eliya ngayo ku-AnkiDroid njengekhadi lokuqashelwa. Ngqo emphemeni kwengeza ikadi ngaphandle kwesinye isinyathelo, futhi kucela imvume ye-AnkiDroid okokuqala ngqa. Isihleli se-AnkiDroid sivula inothi eligcwele, ukuze ulihlolise futhi ulondoloze. Okuzenzakalelayo kusebenzisa okokuqala lapho i-AnkiDroid ikuvumela, kanti isihleli kwezinye izimo. Okuzenzakalelayo kungokuzenzakalelayo.</string>
     <string name="lookup_settings_anki_subtitle">Indlela igama eliya ngayo ku-AnkiDroid</string>
     <string name="lookup_settings_anki_title">Engeza ku-Anki</string>
-    <string name="lookup_settings_deck_hint">Kwenziwe ekusebenziseni kokuqala. Uhlobo lwenothi olubizwa nge-WM Keyboard Look-up nalo lwenziwe.</string>
+    <string name="lookup_settings_deck_hint">Kwenziwe ekusebenziseni kokuqala. Uhlobo lwenothi olubizwa nge-Syntax Look-up nalo lwenziwe.</string>
     <string name="lookup_settings_deck_title">I-AnkiDroid deck</string>
     <string name="lookup_settings_forvo_hint">Akusho ukuthi kuphoqelekile. Thola ukhiye ku-api.forvo.com ukuze wengeze amazwi e-Forvo. Ayikaze ibekwe kusipele.</string>
     <string name="lookup_settings_forvo_title">Ukhiye we-API ye-Forvo</string>
@@ -7993,7 +7993,7 @@
     <string name="lookup_settings_tap_title">Thepha igama esikrinini</string>
     <string name="lookup_translations">Izinguqulo</string>
     <string name="lookup_voice_forvo">I-Forvo: %1$s</string>
-    <string name="media_listener_label">Izilawuli zemidiya ze-WM Keyboard</string>
+    <string name="media_listener_label">Izilawuli zemidiya ze-Syntax</string>
     <string name="models_cancel_download_desc">Khansela ukulanda</string>
     <string name="models_catalog_hide_desc">Fihla uhlu lwamamodeli</string>
     <string name="models_catalog_show_desc">Bonisa uhlu lwamamodeli</string>
@@ -8370,7 +8370,7 @@
     <string name="musicapps_off_body">Lawa makhaza awenzi lutho kuze kube ithuluzi lemidiya livuliwe futhi lisethwe ukuziphina ngenkathi umculo udlala.</string>
     <string name="musicapps_other_group">Ezinye izinhlelo zokusebenza</string>
     <string name="musicapps_players_group">Izidlali</string>
-    <string name="musicapps_reset_subtitle">Ibuyisela emuva ukumaka kwe-WM Keyboard yabadlali ekufakweni okusha</string>
+    <string name="musicapps_reset_subtitle">Ibuyisela emuva ukumaka kwe-Syntax yabadlali ekufakweni okusha</string>
     <string name="musicapps_reset_title">Setha kabusha ohlwini oluthunyelwe</string>
     <string name="musicapps_search_empty">Ayikho uhlelo lokusebenza olufakiwe oluhambisana nalokho.</string>
     <string name="musicapps_search_hint">Sesha izinhlelo zokusebenza ezifakiwe</string>
@@ -8941,7 +8941,7 @@
         <item quantity="other">Amakheli angu-%1$d, njengohlu</item>
     </plurals>
     <string name="offline_import_avro_done">Isichazamazwi se-Desktop Avro, sohlu lwabazongenela ukhetho lwesi-Bangla</string>
-    <string name="offline_import_bergamot_browser_note">Lezi zixhumanisi ziya kukhophi ye-WM Keyboard yefayela le-Mozilla ku-GitHub, evuleka kunoma yisiphi isiphequluli.</string>
+    <string name="offline_import_bergamot_browser_note">Lezi zixhumanisi ziya kukhophi ye-Syntax yefayela le-Mozilla ku-GitHub, evuleka kunoma yisiphi isiphequluli.</string>
     <string name="offline_import_bergamot_subtitle">Amáfayela amathathu noma amane aqondisiwe alandelwe kwenye ifoni, wonke kanye</string>
     <string name="offline_import_bergamot_waiting">Kugcinelwe %1$s. Kusadinga amanye amafayela alo, noma umtapo wolwazi we-Firefox Translations</string>
     <string name="offline_import_busy">Ukulanda kwento efanayo kuyaqhubeka. Zama futhi uma sekuqedile.</string>
@@ -9125,7 +9125,7 @@
     <string name="onboarding_persona_title">Yenze ibe ngeyakho</string>
     <string name="onboarding_recommended_badge">Kunconyiwe</string>
     <string name="onboarding_restore_action">Buyisela isipele</string>
-    <string name="onboarding_restore_info">Uyasuka kwenye ifoni noma ikhibhodi? Isipele esivela ku-WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys noma i-AnySoftKeyboard silungisa yonke into, futhi uhlelo lokusebenza lweqa imibuzo.</string>
+    <string name="onboarding_restore_info">Uyasuka kwenye ifoni noma ikhibhodi? Isipele esivela ku-Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys noma i-AnySoftKeyboard silungisa yonke into, futhi uhlelo lokusebenza lweqa imibuzo.</string>
     <string name="onboarding_restored_info">Isipele sakho sibuyiselwe. Vula ikhibhodi ngenhla, bese ucindezela Qeda.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Ukuswayipha okusheshayo kuhambisa isikhombisi. Cindezela ubambe, bese uswayipha ukuze ushintshe ulimi</string>
     <string name="onboarding_spacebar_cursor_language_title">Isikhombisi nolimi</string>
@@ -9163,7 +9163,7 @@
     <string name="onboarding_welcome_offline_info">Ukuthayipha kusebenza ungaxhunyiwe ku-inthanethi. Akudingeki ulande noma umise noma yini kuqala. Amathuluzi e-AI, amamodeli wezwi nama-API keys akuphoqelekile, futhi ungawangeza ngokuhamba kwesikhathi.</string>
     <string name="onboarding_welcome_required">Vula ikhibhodi ye-WM bese uyikhetha ukuze uqhubeke. Cindezela okuthi Yeqa phezulu esikrinini ukuze uyisethe kamuva.</string>
     <string name="onboarding_welcome_subtitle">Izinyathelo ezimbili bese uthayipha.</string>
-    <string name="onboarding_welcome_title">Siyakwamukela ku-WM Keyboard</string>
+    <string name="onboarding_welcome_title">Siyakwamukela ku-Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Ukuminyaniswa kokulayishwa kwezwi</string>
     <string name="panel_layout_editor_caption">Cindezela iseli ukuze ulishintshe. Amaseli engxenye aphethe izingxenye ezibukhoma zepaneli. Imigqa enengxenye yabelana ngobude obushiywa yimigqa yokhiye.</string>
@@ -9256,7 +9256,7 @@
     <string name="phone_sync_status_reachable">Kuyatholakala manje, kusesikhathini</string>
     <string name="phone_sync_status_sent">Kuthunyelwe u-%1$s, kulindelwe ukuthi kuqinisekiswe</string>
     <string name="phone_sync_status_waiting">Izinguquko ezivela ku-%1$s zilinde zona</string>
-    <string name="phone_sync_subtitle">Vumelanisa ngqo ngefoni esebenzisa i-WM Keyboard, ngaphandle kweseva phakathi</string>
+    <string name="phone_sync_subtitle">Vumelanisa ngqo ngefoni esebenzisa i-Syntax, ngaphandle kweseva phakathi</string>
     <string name="phone_sync_title">Amafoni nge-KDE Connect</string>
     <string name="phoneformats_add_action">Engeza ifomethi</string>
     <string name="phoneformats_add_body">Thayipha inombolo yocingo oyikopisha njalo. Ikhibhodi yenza ifomethi kuyo. Ungakwazi futhi ukuzibhalela ifomethi ngokwakho: u-X yinoma iyiphi idijithi, futhi idijithi oyithayiphayo kumele ifane.</string>
@@ -9734,7 +9734,7 @@
         <item quantity="one">Uhlelo lokusebenza lungenise %1$s ngesithonjana esingu-%2$d.</item>
         <item quantity="other">Uhlelo lokusebenza lungenise %1$s ngezithonjana ezingu-%2$d.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Lelo fayela akulona iphakethe lezithonjana le-WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Lelo fayela akulona iphakethe lezithonjana le-Syntax.</string>
     <string name="plugins_icons_import_read_error">Uhlelo lokusebenza alukwazanga ukufunda lelo fayela.</string>
     <string name="plugins_icons_import_repairs_intro">Uhlelo lokusebenza lushintshe lokhu ngesikhathi lungenisa:</string>
     <string name="plugins_icons_import_subtitle">Ivula ifayela le-.wmicons elabiwe ngumuntu</string>
@@ -9778,7 +9778,7 @@
     <string name="plugins_icons_pack_active_desc">Iyasebenza</string>
     <string name="plugins_icons_pack_author_suffix">, ngu-%1$s</string>
     <string name="plugins_icons_pack_builtin_name">Izithonjana ezakhelwe ngaphakathi</string>
-    <string name="plugins_icons_pack_builtin_supporting">Izimpawu Ezibonakalayo (ezichaziwe), isethi eza ne-WM Keyboard</string>
+    <string name="plugins_icons_pack_builtin_supporting">Izimpawu Ezibonakalayo (ezichaziwe), isethi eza ne-Syntax</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">Uhlelo lokusebenza lususa isithonjana saso esingu-%1$d kudivayisi yakho.</item>
         <item quantity="other">Uhlelo lokusebenza lususa izithonjana zaso ezingu-%1$d kudivayisi yakho.</item>
@@ -9841,7 +9841,7 @@
     <string name="plugins_log_title">Ilogi</string>
     <string name="plugins_module_title">Ama-plugin</string>
     <string name="plugins_new_since_update">Ukuvuselela kokugcina kungeze: %1$s. Azisebenzi kuze kube uzivula.</string>
-    <string name="plugins_not_a_plugin_error">Lelo fayela akulona i-plugin ye-WM Keyboard.</string>
+    <string name="plugins_not_a_plugin_error">Lelo fayela akulona i-plugin ye-Syntax.</string>
     <string name="plugins_parked_delete">Sula idatha egcinwe u-%1$s</string>
     <string name="plugins_parked_delete_confirm_body">Lokhu akukwazi ukuhlehliswa. Ukufaka i-plugin futhi kuzoyiqala ingenalutho.</string>
     <string name="plugins_parked_delete_confirm_title">Sula idatha egcinwe u-%1$s?</string>
@@ -10107,10 +10107,10 @@
     <string name="privacy_permissions_network_state_title">Isimo senethiwekhi</string>
     <string name="privacy_permissions_notifications_subtitle">Izilawuli zemidiya kukhibhodi, namakhodi esikhathi esisodwa avela kuzaziso zakho</string>
     <string name="privacy_permissions_notifications_title">Ukufinyelela kwesaziso</string>
-    <string name="privacy_permissions_one_entry_info">Ikhibhodi inezinkonzo ezinhlanu zokufinyeleleka: ukunyakaza komfundi wesikrini, ukufunda isikrini se-AI, isikrini esihlukanisiwe, izinkinobho zesistimu negundane lokuthinta. Ngayinye ihlukene ukuze uyinike amandla edinga wona kuphela. Uma lokhu kuvuliwe, i-Android ifaka uhlu lwenkonzo eyodwa ye-WM Keyboard esikhundleni salokho, futhi ukuyivula kunikeza ikhibhodi wonke amandla amahlanu ngesikhathi esisodwa. Ingxenye ngayinye isasebenza kuphela uma usebenzisa isici sayo.\n\n      Ukushintsha kufihla okungenayo kwendala, ngakho-ke vula entsha kuzilungiselelo zokufinyeleleka ze-Android ngemuva kwalokho. Ngokuzilungiselelo zokuphepha ezivikelekile ezinikezwe nge-Shizuku noma i-root, ikhibhodi ikwenzela lokho.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Faka ohlwini i-WM Keyboard kanye kuzilungiselelo zokufinyeleleka ze-Android, esikhundleni sokukwenza kanye ngesici ngasinye</string>
+    <string name="privacy_permissions_one_entry_info">Ikhibhodi inezinkonzo ezinhlanu zokufinyeleleka: ukunyakaza komfundi wesikrini, ukufunda isikrini se-AI, isikrini esihlukanisiwe, izinkinobho zesistimu negundane lokuthinta. Ngayinye ihlukene ukuze uyinike amandla edinga wona kuphela. Uma lokhu kuvuliwe, i-Android ifaka uhlu lwenkonzo eyodwa ye-Syntax esikhundleni salokho, futhi ukuyivula kunikeza ikhibhodi wonke amandla amahlanu ngesikhathi esisodwa. Ingxenye ngayinye isasebenza kuphela uma usebenzisa isici sayo.\n\n      Ukushintsha kufihla okungenayo kwendala, ngakho-ke vula entsha kuzilungiselelo zokufinyeleleka ze-Android ngemuva kwalokho. Ngokuzilungiselelo zokuphepha ezivikelekile ezinikezwe nge-Shizuku noma i-root, ikhibhodi ikwenzela lokho.</string>
+    <string name="privacy_permissions_one_entry_subtitle">Faka ohlwini i-Syntax kanye kuzilungiselelo zokufinyeleleka ze-Android, esikhundleni sokukwenza kanye ngesici ngasinye</string>
     <string name="privacy_permissions_one_entry_title">Okokungena kokufinyeleleka okukodwa</string>
-    <string name="privacy_permissions_one_entry_turn_on">Vula okufakiwe kwe-WM Keyboard kuzilungiselelo zokufinyeleleka ze-Android</string>
+    <string name="privacy_permissions_one_entry_turn_on">Vula okufakiwe kwe-Syntax kuzilungiselelo zokufinyeleleka ze-Android</string>
     <string name="privacy_permissions_overlay_subtitle">Inkinobho entantayo evula ikhibhodi ngaphandle kwenkambu yombhalo</string>
     <string name="privacy_permissions_overlay_title">Bonisa phezu kwezinye izinhlelo zokusebenza</string>
     <string name="privacy_permissions_runtime_group_title">Izimvume</string>
@@ -10134,7 +10134,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Impendulo yokudlidliza uma ucindezela ukhiye</string>
     <string name="privacy_permissions_vibrate_title">Ukudlidliza</string>
     <string name="privacy_qualcomm_licence_accept">Yamukela bese ulanda</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Ukuze usebenzise i-AI ku-NPU, ikhibhodi idinga i-runtime ye-QNN yakwa-Qualcomm yesiphequluli sefoni yakho (cishe i-%1$s). Ikhibhodi iyilanda kusukela kwiphakheji yakwa-Qualcomm uqobo ku-Maven Central, ngakho-ke i-Qualcomm ikunikeza lezi zifayela ngaphansi kwelayisensi yayo ye-AI Stack, hhayi i-WM Keyboard. Ilayisensi ithi kufanele ube neminyaka engu-18 noma ngaphezulu nokuthi uyayamukela imigomo yayo.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Ukuze usebenzise i-AI ku-NPU, ikhibhodi idinga i-runtime ye-QNN yakwa-Qualcomm yesiphequluli sefoni yakho (cishe i-%1$s). Ikhibhodi iyilanda kusukela kwiphakheji yakwa-Qualcomm uqobo ku-Maven Central, ngakho-ke i-Qualcomm ikunikeza lezi zifayela ngaphansi kwelayisensi yayo ye-AI Stack, hhayi i-Syntax. Ilayisensi ithi kufanele ube neminyaka engu-18 noma ngaphezulu nokuthi uyayamukela imigomo yayo.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Ilayisensi yakwa-Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU runtime</string>
     <string name="privacy_qualcomm_licence_view">Buka ilayisensi</string>
@@ -11548,7 +11548,7 @@
         <item quantity="one">Ifayela elingu-%1$d, %2$s</item>
         <item quantity="other">Amafayela angu-%1$d, %2$s</item>
     </plurals>
-    <string name="send_share_label">Thumela nge-WM Keyboard</string>
+    <string name="send_share_label">Thumela nge-Syntax</string>
     <string name="send_share_label_short">Thumela nge-WMK</string>
     <string name="send_share_mode_link">Isixhumanisi</string>
     <string name="send_share_mode_nearby">Eduze</string>
@@ -11559,10 +11559,10 @@
     <string name="send_share_sending">Ithumela ku-%1$s</string>
     <string name="send_share_sent">Ithunyelwe ku-%1$s</string>
     <string name="send_share_share">Yabelana</string>
-    <string name="send_share_sheet_info">Yongeza i-Send nge-WM Keyboard eshidini lokwabelana kwezinye izinhlelo zokusebenza, eduze kwezinhlelo zokusebenza owabelana ngazo. Lesi silungiselelo sivuliwe ngokuzenzakalelayo.</string>
-    <string name="send_share_sheet_subtitle">Thumela nge-WM Keyboard, eceleni kwezinhlelo zokusebenza oabelana nazo.</string>
+    <string name="send_share_sheet_info">Yongeza i-Send nge-Syntax eshidini lokwabelana kwezinye izinhlelo zokusebenza, eduze kwezinhlelo zokusebenza owabelana ngazo. Lesi silungiselelo sivuliwe ngokuzenzakalelayo.</string>
+    <string name="send_share_sheet_subtitle">Thumela nge-Syntax, eceleni kwezinhlelo zokusebenza oabelana nazo.</string>
     <string name="send_share_sheet_title">Bonisa kwamanye amashidi okwabelana ezinhlelo zokusebenza</string>
-    <string name="send_share_title">Thumela nge-WM Keyboard</string>
+    <string name="send_share_title">Thumela nge-Syntax</string>
     <string name="send_share_to">Ku-%1$s</string>
     <string name="send_share_unreadable">Lawo mafayela awakwazanga ukufundwa.</string>
     <string name="send_share_upload">Layisha</string>
@@ -12578,7 +12578,7 @@
     <string name="text_actions_settings_show_ask_ai">Buza i-AI eseshetini</string>
     <string name="text_actions_settings_show_look_up">Bheka eshidini</string>
     <string name="text_actions_settings_show_note">Gcina njengenothi ephepheni</string>
-    <string name="text_actions_settings_show_subtitle">Bonisa le nkinobho esikhwameni lapho i-WM Keyboard ivela khona kusuka kumenyu yokukhetha</string>
+    <string name="text_actions_settings_show_subtitle">Bonisa le nkinobho esikhwameni lapho i-Syntax ivela khona kusuka kumenyu yokukhetha</string>
     <string name="text_actions_settings_show_translate">Humusha eshidini</string>
     <string name="text_actions_settings_translate_info">Engeza i-WM Translate kumenyu eboniswa ezinye izinhlelo zokusebenza zombhalo okhethiwe. Ukuthepha kuvula ukuhunyushwa kokukhethiwe ngqo. Ithuluzi lokuhumusha kumele livulwe. Lesi silungiselelo sivaliwe ngokuzenzakalelayo.</string>
     <string name="text_actions_settings_translate_subtitle">Okufakiwe okuvuleka ngqo ekuhumusheni. Kudinga ithuluzi lokuhumusha</string>
@@ -13155,7 +13155,7 @@
         <item quantity="other">Kungeniswa izindikimba: kufundwe %d kuze kube manje</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Ifayela le-.clinktheme</string>
-    <string name="theme_import_damaged_error">Lolu luhlobo lwezindikimba ze-WM Keyboard, kodwa ifayela limeleleke noma aliphelele. Lingenise futhi, bese uthumela ifayela uqobo kunombhalo walo.</string>
+    <string name="theme_import_damaged_error">Lolu luhlobo lwezindikimba ze-Syntax, kodwa ifayela limeleleke noma aliphelele. Lingenise futhi, bese uthumela ifayela uqobo kunombhalo walo.</string>
     <string name="theme_import_done_message">Uhlelo lokusebenza lungenise i-%1$s.</string>
     <string name="theme_import_file_subtitle">Indikimba yekhibhodi ye-WM, noma i-ZIP yamandikimba amaningana</string>
     <string name="theme_import_file_title">Ifayela letimu</string>
@@ -13618,7 +13618,7 @@
     <string name="theme_skin_remove_action">Susa ubuciko bokhiye</string>
     <string name="theme_skin_section_body">Izinkinobho ezidwebwe ngesandla kusuka kufayela: uhlobo ngalunye lwesichasiselo oludwetshwe njengezingqimba zemibono yesimo, enemibala ngemibala yetimu ngokwayo. Isakhiwo sefayela sihambisana namadokhumenti wesikhumba sekhibhodi ye-Kyng. Ubuciko bezinkinobho buyashintsha imibala yezinkinobho, izinto zokwakha kanye nomphetho.</string>
     <string name="theme_skin_section_title">Ubuciko obusemqoka</string>
-    <string name="theme_skin_unreadable">Leli fayela alinawo ubuciko bokhiye i-WM Keyboard ebungabufunda.</string>
+    <string name="theme_skin_unreadable">Leli fayela alinawo ubuciko bokhiye i-Syntax ebungabufunda.</string>
     <string name="theme_sound_title">Umsindo wokhiye</string>
     <string name="theme_strip_sheet_title">Umugqa wesiphakamiso</string>
     <string name="theme_suggestion_bar_body">Umbala ongemuva kwemigoqo engenhla nangaphansi kwezikhiye. Le yimigqa yeziphakamiso, umugqa wamathuluzi, umugqa we-emoji, umugqa wezimpawu, umugqa wesichazamazwi, umugqa wombhalo omuhle kanye nama-macro okukhetha. Uma kukuthi \'Auto\', imigoqo ikhombisa umbala webhodi, noma isithombe sebhodi noma i-gradient. Amagama akulo mugqa agcina umbala wawo ovela ebhodini. Uma wenza lo mbala uhluke kakhulu kwebhodi, setha futhi nombhalo weziphakamiso eqenjini le-Panels and suggestions.</string>
@@ -13790,10 +13790,10 @@
     <string name="tool_open_page_subtitle">Ivula isikrini sayo kulolu hlelo lokusebenza</string>
     <string name="tool_open_screen_subtitle">Isikrini esigcwele, ngendlela isithonjana sesikrini sasekhaya esivula ngayo</string>
     <string name="tool_open_title">Vula ngaphandle kwekhibhodi</string>
-    <string name="tool_screen_not_current">Lesi sikhali sisebenza ngaphakathi kwe-WM Keyboard. Yenza i-WM Keyboard ibe ikhibhodi yakho ukuze uyivule lapha.</string>
-    <string name="tool_screen_starting">Iqala i-WM Keyboard…</string>
+    <string name="tool_screen_not_current">Lesi sikhali sisebenza ngaphakathi kwe-Syntax. Yenza i-Syntax ibe ikhibhodi yakho ukuze uyivule lapha.</string>
+    <string name="tool_screen_starting">Iqala i-Syntax…</string>
     <string name="tool_shortcut_field_hint">Umbhalo othayipha ngethuluzi ufinyelela lapha</string>
-    <string name="tool_shortcut_not_current">Ithuluzi livuleka ku-WM Keyboard, okungeyona ikhibhodi esetshenziswayo</string>
+    <string name="tool_shortcut_not_current">Ithuluzi livuleka ku-Syntax, okungeyona ikhibhodi esetshenziswayo</string>
     <string name="tool_shortcut_switch_action">Shintsha ikhibhodi</string>
     <string name="toolai_ai_action_append_info">Umphumela wengezwa ngemva kombhalo wakho. Umbhalo wakho uhlala unjengoba unjalo. Uma lokhu kuvaliwe, umphumela uthatha indawo yombhalo wakho.</string>
     <string name="toolai_ai_action_append_subtitle">Ukufaka esikhundleni kungeza umphumela ngemva kombhalo wakho esikhundleni sokuthatha indawo yawo</string>
@@ -13838,7 +13838,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Ngenisa kusuka ku-WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Iletha izenzo ze-WM Translate. Ukungenisa futhi kuzibuyekeza.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">I-WM Translate ayinazo izenzo zokwabelana ngazo.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">I-WM Translate ayiphendulanga. Kuyibuyekeze, noma uvule ukuxhumana kwayo kwe-WM Keyboard.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">I-WM Translate ayiphendulanga. Kuyibuyekeze, noma uvule ukuxhumana kwayo kwe-Syntax.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Kungeniswe isenzo esingu-%1$d kusuka ku-WM Translate.</item>
         <item quantity="other">Kungeniswe izenzo ezingu-%1$d kusuka ku-WM Translate.</item>
@@ -14097,9 +14097,9 @@
     <string name="toolai_ai_translate_to_hint">Isibonelo isiNgisi, isi-Bengali, isi-Japanese</string>
     <string name="toolai_ai_translate_to_label">Ulimi oqonde kulo lwesenzo sokuhumusha</string>
     <string name="toolai_api_key_yours_hint">Uhlelo lokusebenza lusebenzisa ukhiye wakho</string>
-    <string name="toolai_assistant_info">Ihlaba uhlu lwe-WM Keyboard phakathi kwezinhlelo zokusebenza zomsizi wedijithali we-Android. Lapho kukhethwe khona, ukucindezela isikhathi eside inkinobho yasekhaya noma yamandla, noma ukuswayela phezulu ekhoneni elingezansi, kuvula imenyu emfushane phezu kohlelo lokusebenza olukulo: buza ngesikrini, sichaze, usihlele, buza ngezwi, noma uqale ingxoxo. Ngayinye ivula ingxoxo ye-AI ngamamodeli namathuluzi ethuluzi le-AI, futhi akukho lutho oluthunyelwayo kuze kube yilapho uluthumela. Umbhalo wesikrini uza kuphela uma Sebenzisa umbhalo kusuka esikrinini kuvuliwe kuzilungiselelo zomsizi we-Android. Ngenkathi i-WM Keyboard ingumsizi, iphinde ibe ngumqaphi wenkulumo yefoni, isebenzisa izinjini esikrinini sokuthayipha ngezwi. Ukuvula lokhu akushintshi umsizi: khetha i-WM Keyboard ngaphansi komugqa ongezinselele ngezansi.</string>
-    <string name="toolai_assistant_pick_hint">Thepha uhlelo lokusebenza Lomsizi wedijithali kuleli khasi bese ukhetha i-WM Keyboard</string>
-    <string name="toolai_assistant_pick_subtitle">Vula izilungiselelo ze-Android, lapho i-WM Keyboard ingakhethwa khona</string>
+    <string name="toolai_assistant_info">Ihlaba uhlu lwe-Syntax phakathi kwezinhlelo zokusebenza zomsizi wedijithali we-Android. Lapho kukhethwe khona, ukucindezela isikhathi eside inkinobho yasekhaya noma yamandla, noma ukuswayela phezulu ekhoneni elingezansi, kuvula imenyu emfushane phezu kohlelo lokusebenza olukulo: buza ngesikrini, sichaze, usihlele, buza ngezwi, noma uqale ingxoxo. Ngayinye ivula ingxoxo ye-AI ngamamodeli namathuluzi ethuluzi le-AI, futhi akukho lutho oluthunyelwayo kuze kube yilapho uluthumela. Umbhalo wesikrini uza kuphela uma Sebenzisa umbhalo kusuka esikrinini kuvuliwe kuzilungiselelo zomsizi we-Android. Ngenkathi i-Syntax ingumsizi, iphinde ibe ngumqaphi wenkulumo yefoni, isebenzisa izinjini esikrinini sokuthayipha ngezwi. Ukuvula lokhu akushintshi umsizi: khetha i-Syntax ngaphansi komugqa ongezinselele ngezansi.</string>
+    <string name="toolai_assistant_pick_hint">Thepha uhlelo lokusebenza Lomsizi wedijithali kuleli khasi bese ukhetha i-Syntax</string>
+    <string name="toolai_assistant_pick_subtitle">Vula izilungiselelo ze-Android, lapho i-Syntax ingakhethwa khona</string>
     <string name="toolai_assistant_pick_title">Khetha umsizi wefoni</string>
     <string name="toolai_assistant_subtitle">Ukuthinta kumsizi kuvula imenyu yezenzo zengxoxo ye-AI</string>
     <string name="toolai_assistant_title">Sebenzisa njengomsizi wefoni</string>
@@ -14253,7 +14253,7 @@
     <string name="toolai_strip_suggest_chars_info">Mangaki abalingiswa abaphambi kwekhesari abaya kumodeli ngesicelo ngasinye. Umbhalo owengeziwe unika imodeli okuningi ongasebenza kukho futhi unikeze iziphakamiso ezingcono. Umbhalo omncane uyashesha, futhi okuncane kwalokho okubhala kuyathunyelwa.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Bangaki abalingiswa ngaphambi kokuba isikhombisi ngasinye sithumele isicelo</string>
     <string name="toolai_strip_suggest_chars_title">Umbhalo ozothunyelwa</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Futhi ithumela imiyalezo yokugcina esesikrinini, ukuze iziphakamiso zihambisane nengxoxo futhi ibhokisi lemiyalezo elingenalutho lithole isiqalo sempendulo. Idinga isevisi yokufunda isikrini se-WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Futhi ithumela imiyalezo yokugcina esesikrinini, ukuze iziphakamiso zihambisane nengxoxo futhi ibhokisi lemiyalezo elingenalutho lithole isiqalo sempendulo. Idinga isevisi yokufunda isikrini se-Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Sebenzisa ingxoxo esesikrinini</string>
     <string name="toolai_strip_suggest_composing_delay_title">Linda ngaphambi kokubuza phakathi negama</string>
     <string name="toolai_strip_suggest_composing_info">Ikhibhodi iphinde ibuze imodeli ngenkathi uphakathi kwegama, kanye nokuguqulwa kokufundwa kwesiShayina noma kwesiJapani. Lokhu kuthumela izicelo eziningi kakhulu, okubiza kakhulu kumhlinzeki okhokhelwayo. Imodeli ecabangayo ngaphambi kokuba iphendule ihamba kancane kakhulu kulokhu futhi yeqiwe.</string>
@@ -14536,7 +14536,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Gcina isithombe esigcwele se-4:3 esikhundleni sengxenye esesibukweni</string>
     <string name="tooldetail_camera_fullframe_title">Thumela isithombe sonke</string>
     <string name="tooldetail_camera_gallery_info">Lesi silungiselelo sivaliwe ngokuzenzakalelayo, ngoba izithombe ozithatha lapha ngokuvamile zithunyelwa kanye kuphela hhayi izithombe okufanele zigcinwe. Vuliwe: ikhibhodi ikopisha zonke izithombe kugalari futhi iyazithumela.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Futhi gcina izithombe ku-Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Futhi gcina izithombe ku-Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Londoloza kugalari</string>
     <string name="tooldetail_camera_haptics_title">Ama-Haptics</string>
     <string name="tooldetail_camera_info">Ikhibhodi inquma izithombe zibe yilokho okuboniswa isitholi-mibono, izigcine kusitoreji esiyimfihlo sohlelo lokusebenza bese izithumela engxoxweni. Akukho okungena kugalari yakho, futhi ikhamera isebenza kuphela ngenkathi ithuluzi livuliwe. Vula okuthi \"Thumela isithombe sonke\" uma ufuna isithombe esigcwele esingu-4:3 hhayi ingxenye esesitholi-mibono kuphela.</string>
@@ -14718,8 +14718,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Lokhu kuvula isithwebuli semibhalo sekhibhodi uqobo. Sithola ikhasi esithombeni sekhamera noma isithombe, sikuvumela ukuba uhambise amakhona aso, usicaba, futhi ungakwazi ukusihlanza sibe yiphepha elimhlophe ngombala, grey noma okumnyama nokumhlophe. Amakhasi asethwebuliwe abuya njengezithombe. Ikhibhodi iwafaka engxoxweni njengesithombe sekhamera uma ivuleka futhi. Konke kusebenza kudivayisi yakho, ngaphandle kwezinsizakalo ze-Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Skena usebenzisa iskena sekhibhodi esikhundleni se-Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Sebenzisa isithwebuli esakhelwe ngaphakathi</string>
-    <string name="tooldetail_doc_scan_gallery_info">Futhi igcina ikhasi ngalinye eliskeniwe ku-Pictures/WM Keyboard, ukuze ugcine ikhophi ngemva kokuba lithunyelwe. Lesi silungiselelo sicishiwe ngokuzenzakalelayo.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Futhi gcina amakhasi askeniwe ku-Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Futhi igcina ikhasi ngalinye eliskeniwe ku-Pictures/Syntax, ukuze ugcine ikhophi ngemva kokuba lithunyelwe. Lesi silungiselelo sicishiwe ngokuzenzakalelayo.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Futhi gcina amakhasi askeniwe ku-Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Londoloza kugalari</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Iskena esakhelwe ngaphakathi sivuleka esikhundleni sezinkinobho, njengeskena sombhalo, futhi uhlelo lokusebenza luhlala lubonakala ngenhla kwalo. Uma lokhu kuvalisekile, iskena sivuleka esikrinini esigcwele. Lesi silungiselelo sivuliwe ngokuzenzakalelayo.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Isikena esakhelwe ngaphakathi sivuleka esikhundleni samakhi, njengesikena sombhalo. Kuvaliwe: isikrini esigcwele</string>
@@ -14806,7 +14806,7 @@
     <string name="tooldetail_grammar_giella_installed">Inguqulo %1$s, %2$s. Hlola kuqala uma ikhibhodi isekulimi lolu.</string>
     <string name="tooldetail_grammar_giella_module_info">Ukuhlola ulimi kwe-GiellaLT kuyingxenye eyengeziwe yekhibhodi. Itholakala nesihloli sokuqala solimi osilandayo.</string>
     <string name="tooldetail_grammar_giella_size">Ukulandwa kuka-%1$s, %2$s</string>
-    <string name="tooldetail_grammar_info">Ukuhlola uhlelo lolimi kusebenza kudivayisi yakho nge-injini ye-Harper, efanayo naleyo engemuva kwe-harper-ls. Isebenza ungaxhunyiwe ku-inthanethi futhi ayilayishi lutho oluthayiphayo. Vula ithuluzi ngenkathi ubhala ukuze ubone izinkinga ngezilungiso zokucindezela okukodwa. I-chip yezilimi ezahlukene kuphaneli nayo ishintsha ulimi.\n\n      I-Harper ingaphinde isebenze njengesihloli sokupela se-Android. Imigqa engaphansi namamenyu okulungisa ngaphakathi kwezinye izinhlelo zokusebenza nawo avela kuyo. Inkinobho engenhla ivula isikrini sesihloli sokupela sesistimu. Khetha i-WM Keyboard lapho. Ilandela ulimi olukhetha ngenhla. Uma idivayisi yakho ifihla leso sikrini, inkinobho ivula izilungiselelo zendlela yokufaka esikhundleni salokho.</string>
+    <string name="tooldetail_grammar_info">Ukuhlola uhlelo lolimi kusebenza kudivayisi yakho nge-injini ye-Harper, efanayo naleyo engemuva kwe-harper-ls. Isebenza ungaxhunyiwe ku-inthanethi futhi ayilayishi lutho oluthayiphayo. Vula ithuluzi ngenkathi ubhala ukuze ubone izinkinga ngezilungiso zokucindezela okukodwa. I-chip yezilimi ezahlukene kuphaneli nayo ishintsha ulimi.\n\n      I-Harper ingaphinde isebenze njengesihloli sokupela se-Android. Imigqa engaphansi namamenyu okulungisa ngaphakathi kwezinye izinhlelo zokusebenza nawo avela kuyo. Inkinobho engenhla ivula isikrini sesihloli sokupela sesistimu. Khetha i-Syntax lapho. Ilandela ulimi olukhetha ngenhla. Uma idivayisi yakho ifihla leso sikrini, inkinobho ivula izilungiselelo zendlela yokufaka esikhundleni salokho.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Amaphutha okupela adwetshwa ngaphansi, futhi ukuthepha komunye akubonisi i-pop-up enezilungiso. Sebenzisa lokhu uma ufuna ukubona amaphutha bese uwaxazulula wena. Lesi silungiso sivaliwe ngokuzenzakalelayo.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Phawula amaphutha okupela kodwa unganikeli ngezilungiso</string>
     <string name="tooldetail_grammar_no_suggestions_title">Dwebela ngaphansi kuphela, akukho okuvelayo kokulungisa</string>
@@ -15016,8 +15016,8 @@
     <string name="tooldetail_launcher_route_untested">akuhloliwe</string>
     <string name="tooldetail_launcher_route_vivo">Ifasitela elincane le-vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Ifasitela elincane le-Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">Iyasebenza. Thepha ukuze uvumele i-WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">I-Shizuku itshelwe ukuthi ingaphinde ibuze futhi. Vumela i-WM Keyboard ohlwini lwezinhlelo zokusebenza ze-Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">Iyasebenza. Thepha ukuze uvumele i-Syntax</string>
+    <string name="tooldetail_launcher_shizuku_denied">I-Shizuku itshelwe ukuthi ingaphinde ibuze futhi. Vumela i-Syntax ohlwini lwezinhlelo zokusebenza ze-Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Ivumela izinhlelo zokusebenza ukuba zivuleke zintanta noma zihlukaniswe efonini ezinkala ukukwenza. Thepha ukuze uthole u-Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Kuvunyelwe. Amafasitela antantayo nesikrini esihlukanisiwe zingayisebenzisa lapho kungekho okunye okusebenzayo</string>
     <string name="tooldetail_launcher_shizuku_start">Ifakiwe, ayisebenzi. Thepha ukuze uyivule bese uyayiqala</string>
@@ -15116,7 +15116,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Yiziphi izinhlelo zokusebenza ezibalwa njengomculo. %1$d ezikhethiwe</string>
     <string name="tooldetail_mediactl_apps_title">Izidlali zomculo</string>
     <string name="tooldetail_mediactl_group">Ukulawula imidiya</string>
-    <string name="tooldetail_mediactl_info">I-Android ivumela kuphela uhlelo lokusebenza ukuthi lufunde ukudlalwa kwezinye izinhlelo zokusebenza ngesilaleli sezaziso. Isilaleli i-WM Keyboard esibhalisayo asifundi zaziso nhlobo. Sikhona ukuze ithuluzi lemidiya likwazi ukuthola iseshini eliyiqondisayo.</string>
+    <string name="tooldetail_mediactl_info">I-Android ivumela kuphela uhlelo lokusebenza ukuthi lufunde ukudlalwa kwezinye izinhlelo zokusebenza ngesilaleli sezaziso. Isilaleli i-Syntax esibhalisayo asifundi zaziso nhlobo. Sikhona ukuze ithuluzi lemidiya likwazi ukuthola iseshini eliyiqondisayo.</string>
     <string name="tooldetail_mediactl_pin_info">Iphini lesikhashana. Lihlala ekugcineni kwebha yamathuluzi, alikaze lishintshe amathuluzi oziphinele wona, futhi liyanyamalala uma umdlali enza njalo. Uma usuvele uliphinile ithuluzi lemidiya, akukho okushintshayo.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Beka ithuluzi lemidiya kubha yamathuluzi lodwa ngenkathi uhlelo lokusebenza lomculo ludlala</string>
     <string name="tooldetail_mediactl_pin_title">Phina ngenkathi umculo udlala</string>
@@ -15436,8 +15436,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Ilungisa cishe u-7% wekhodi elimele. Iphethe umbhalo omningi</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Ilungisa cishe u-15%. Ilungele ikhodi esikrinini</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Ilungisa cishe u-25%. Ilungele ikhodi oyiphrintayo</string>
-    <string name="tooldetail_qr_gen_gallery_info">Futhi igcina ikhodi ngayinye oyenzayo ku-Pictures/WM Keyboard. Lesi silungiselelo sicishiwe ngokuzenzakalelayo.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Futhi gcina amakhodi akhiqiziwe ku-Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Futhi igcina ikhodi ngayinye oyenzayo ku-Pictures/Syntax. Lesi silungiselelo sicishiwe ngokuzenzakalelayo.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Futhi gcina amakhodi akhiqiziwe ku-Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Gcina kugalari</string>
     <string name="tooldetail_qr_gen_send_image_desc">Njalo isithombe esicacile, esamukelwa yizo zonke izinhlelo zokusebenza</string>
     <string name="tooldetail_qr_gen_send_info">Ezinye izinhlelo zokusebenza zengxoxo zidweba isithombe esingenayo esicacile ngaphandle kwebhamuza. Lokho kungabukeka njengesitikha, nakuba kuthunyelwe njengesithombe. Imodi yesitikha inikeza uhlobo lwesitikha se-WhatsApp esikhundleni salokho, lapho uhlelo lokusebenza luyisekela khona.</string>
@@ -15515,10 +15515,10 @@
     <string name="tooldetail_remote_pair_code_field">Ikhodi ku-TV</string>
     <string name="tooldetail_remote_pair_connecting">Kuyaxhuma…</string>
     <string name="tooldetail_remote_pair_done">Kubhangqiwe. Isilawuli kude sikwiphaneli yesilawuli kude sekhibhodi.</string>
-    <string name="tooldetail_remote_pair_lg">Bheka i-TV: iyabuza ukuthi yamukela yini i-WM Keyboard. Khetha Yamukela ngesilawuli kude se-TV.</string>
+    <string name="tooldetail_remote_pair_lg">Bheka i-TV: iyabuza ukuthi yamukela yini i-Syntax. Khetha Yamukela ngesilawuli kude se-TV.</string>
     <string name="tooldetail_remote_pair_refused">I-TV ithe cha. Zama futhi wamukele ku-TV.</string>
     <string name="tooldetail_remote_pair_roku_blocked">I-Roku ayizamukeli izilawuli kude. Ku-Roku, vula Izilungiselelo, Uhlelo, Izilungiselelo zohlelo ezithuthukile, Lawula ngezinhlelo zokusebenza zeselula, bese uvumela ukufinyelela kunethiwekhi.</string>
-    <string name="tooldetail_remote_pair_samsung">Bheka ku-TV: ibuza ukuthi ivumele i-WM Keyboard. Khetha Vumela ngesilawuli kude se-TV.</string>
+    <string name="tooldetail_remote_pair_samsung">Bheka ku-TV: ibuza ukuthi ivumele i-Syntax. Khetha Vumela ngesilawuli kude se-TV.</string>
     <string name="tooldetail_remote_pair_timed_out">Akekho ophendule ku-TV ngesikhathi. Zama futhi wamukele umyalezo.</string>
     <string name="tooldetail_remote_pair_title">Bhangqa u-%1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Akukho mpendulo kule kheli. Qinisekisa ukuthi i-TV ivuliwe futhi ikwi-Wi-Fi eyodwa nalolu cingo.</string>
@@ -15660,8 +15660,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Uhlu alukwazanga ukutholakala. Thayipha ikheli leseva ngaphansi kokuthi Setha esikhundleni salokho.</string>
     <string name="tooldetail_speed_run_group">Ukugijima</string>
     <string name="tooldetail_speed_run_info">Ukusebenza kuthumela isignali kuseva izikhathi eziyishumi, bese kulanda ngesikhathi esibekwe lapha, bese kulayisha ngesikhathi esifanayo. Izinombolo ezisemqoka azifaki ingxenye yesihlanu yokuqala yokudluliswa ngakunye, lapho ukuxhumana kusavuleka khona.</string>
-    <string name="tooldetail_speed_save_gallery_info">Ikhophi yekhadi ngalinye olithumelayo igcinwa ku-Pictures/WM Keyboard. Inkinobho ethi Gcina kuphaneli igcina ikhadi kungakhathaliseki ukuthi lokhu kuvuliwe noma cha. Lesi silungiselelo sicishiwe ngokuzenzakalelayo.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Ikhophi yawo wonke amakhadi owathumelayo iya ku-Pictures/WM Keyboard. Inkinobho yokulondoloza yephaneli ilondoloza eyodwa kungakhathaliseki ukuthi lokhu kuvuliwe noma cha.</string>
+    <string name="tooldetail_speed_save_gallery_info">Ikhophi yekhadi ngalinye olithumelayo igcinwa ku-Pictures/Syntax. Inkinobho ethi Gcina kuphaneli igcina ikhadi kungakhathaliseki ukuthi lokhu kuvuliwe noma cha. Lesi silungiselelo sicishiwe ngokuzenzakalelayo.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Ikhophi yawo wonke amakhadi owathumelayo iya ku-Pictures/Syntax. Inkinobho yokulondoloza yephaneli ilondoloza eyodwa kungakhathaliseki ukuthi lokhu kuvuliwe noma cha.</string>
     <string name="tooldetail_speed_save_gallery_title">Gcina amakhadi athunyelwe kugalari</string>
     <string name="tooldetail_speed_send_mode_image">Isithombe</string>
     <string name="tooldetail_speed_send_mode_info">Indlela ikhadi losayizi wesitikha elithunyelwa ngayo. Isitikha sibonakala sikhulu sinengemuva elicacile, ezinhlelweni zokusebenza ezamukela izitikha. Isithombe sisebenza kuzo zonke izinhlelo zokusebenza. Amakhadi abanye osayizi ahlala ethunyelwa njengezithombe.</string>
@@ -16108,7 +16108,7 @@
     <string name="tooldetail_wiki_source_title">Lapho kumele kuseshwe khona</string>
     <string name="tooldetail_wmcalendar_backend_app">Ikhalenda le-WM</string>
     <string name="tooldetail_wmcalendar_backend_device">Ikhalenda lefoni</string>
-    <string name="tooldetail_wmcalendar_backend_info">Ikhalenda lefoni yikhalenda ngalinye ama-akhawunti akho avumelanisa nalo efonini, futhi lidinga ukufinyelela ekhalendeni. I-WM Calendar ayidingi ukufinyelela lapha: ikhibhodi icela uhlelo lokusebenza, olubuyisela i-WM Keyboard yangempela kuphela. Imicimbi evela ku-WM Calendar iyashintshwa futhi isuswe ku-WM Calendar; Vula kuhlelo lokusebenza kukuyisa lapho. Uma i-WM Calendar isusiwe, ithuluzi libuyela ekhalendeni lefoni.</string>
+    <string name="tooldetail_wmcalendar_backend_info">Ikhalenda lefoni yikhalenda ngalinye ama-akhawunti akho avumelanisa nalo efonini, futhi lidinga ukufinyelela ekhalendeni. I-WM Calendar ayidingi ukufinyelela lapha: ikhibhodi icela uhlelo lokusebenza, olubuyisela i-Syntax yangempela kuphela. Imicimbi evela ku-WM Calendar iyashintshwa futhi isuswe ku-WM Calendar; Vula kuhlelo lokusebenza kukuyisa lapho. Uma i-WM Calendar isusiwe, ithuluzi libuyela ekhalendeni lefoni.</string>
     <string name="tooldetail_wmcalendar_backend_subtitle">Ikhalenda eliboniswa yithuluzi futhi elingeza imicimbi emisha kulo.</string>
     <string name="tooldetail_wmcalendar_backend_title">Izigameko ezivela</string>
     <string name="tooldetail_wmcalendar_images_info">Isithombe sifundwa ocingweni, ngenjini ithuluzi le-OCR elingayisebenzisela ulimi lwakho lokuqala lwekhibhodi umuntu angalufunda: I-ML Kit, i-PaddleOCR noma iphakethe le-Tesseract. Isifundi esiku-inthanethi asikaze sicelewe, futhi akukho lutho olulandwayo ngakho: ngaphandle kwenjini elungele ucingo, Ikhalenda le-WM litshelwa ukuthi ukufunda kuhlulekile. Kuphela Ikhalenda langempela le-WM eliphendulwayo, futhi kuphela ngesithombe esabelana ngaso kumafayela aso.</string>
@@ -16123,7 +16123,7 @@
     <string name="tooldetail_wmcalendar_share_title">Yabelana nge-AI nge-WM Calendar</string>
     <string name="tooldetail_wmchroma_get_subtitle">Leli thuluzi lakhiwe ku-WM Chroma, umkhethi wombala ohlukile, ongrafakiwe</string>
     <string name="tooldetail_wmchroma_get_title">Thola i-WM Chroma</string>
-    <string name="tooldetail_wmchroma_open_subtitle">Amaphalethi, imibala yamuva kanye nokukhethwa kwesikrini kuvela ku-WM Chroma. Inkinobho yayo ethi Usebenza nge-WM Keyboard, ngaphansi kwethi Izilungiselelo, Isistimu, ivula futhi ivala isixhumanisi</string>
+    <string name="tooldetail_wmchroma_open_subtitle">Amaphalethi, imibala yamuva kanye nokukhethwa kwesikrini kuvela ku-WM Chroma. Inkinobho yayo ethi Usebenza nge-Syntax, ngaphansi kwethi Izilungiselelo, Isistimu, ivula futhi ivala isixhumanisi</string>
     <string name="tooldetail_wmchroma_open_title">Vula i-WM Chroma</string>
     <string name="tooldetail_wmnotes_missing">I-WM Notes ayifakiwe. Ngayo, la manani angafundwa futhi aguqulwe ku-WM Notes futhi.</string>
     <string name="tooldetail_wmnotes_share_follow">Hlala ngokuhambisanayo</string>
@@ -17737,7 +17737,7 @@
     <string name="update_action_later">Hhayi manje</string>
     <string name="update_action_notes">Yini entsha</string>
     <string name="update_action_update">Buyekeza manje</string>
-    <string name="update_card_available_body">Inguqulo entsha ye-WM Keyboard iku-Play Store. Iyalandwa ngemuva, futhi ukhetha ukuthi uyifaka nini.</string>
+    <string name="update_card_available_body">Inguqulo entsha ye-Syntax iku-Play Store. Iyalandwa ngemuva, futhi ukhetha ukuthi uyifaka nini.</string>
     <string name="update_card_available_body_versioned">Ikhibhodi ye-WM %1$s iku-%2$s. Uzikhethela ukuthi uyilanda nini futhi uyifaka nini.</string>
     <string name="update_card_available_title">Isibuyekezo siyatholakala</string>
     <string name="update_card_downloading_title">Iyalandwa isibuyekezo</string>
@@ -17835,7 +17835,7 @@
     <string name="video_gif_used_whole">Ividiyo yonke izosetshenziswa.</string>
     <string name="video_gif_working">Uma ufihla lokhu, i-GIF isenziwa. Ukuze ubone ukuthi iqhubeka kanjani noma uyikhansele, vula isikrini samaphakethe e-GIF angaxhunyiwe ku-inthanethi.</string>
     <string name="video_gif_working_more">Ividiyo elandelayo iza ngemva kwayo le.</string>
-    <string name="video_gif_working_shared">Leli fasitela lihlala livulekile kuze kube yilapho i-GIF iqedwa, ngoba i-WM Keyboard ingasebenzisa ividiyo eyabiwe kuphela ngenkathi ivulekile. Ungashintshela kolunye uhlelo lokusebenza. Uma i-Android ivaliwe leli fasitela kuqala, akukho okungeziwe.</string>
+    <string name="video_gif_working_shared">Leli fasitela lihlala livulekile kuze kube yilapho i-GIF iqedwa, ngoba i-Syntax ingasebenzisa ividiyo eyabiwe kuphela ngenkathi ivulekile. Ungashintshela kolunye uhlelo lokusebenza. Uma i-Android ivaliwe leli fasitela kuqala, akukho okungeziwe.</string>
     <string name="vocab_add_antonyms_label">Amagama aphikisayo, ahlukaniswe ngokukhomba</string>
     <string name="vocab_add_definition_label">Incazelo</string>
     <string name="vocab_add_example_label">Isigwebo sesibonelo</string>
@@ -17942,7 +17942,7 @@
     <string name="vocab_pack_translations_collapse_desc">Fihla izilimi zokuhumusha</string>
     <string name="vocab_pack_translations_expand_desc">Bonisa izilimi zokuhumusha</string>
     <string name="vocab_pack_translations_summary">Izinguqulo · %1$d kwezi-%2$d zezilimi</string>
-    <string name="vocab_packs_available_info">Izinhlu zamagama ezivela endaweni yokugcina idatha ye-WM Keyboard, ngezincazelo, ukubiza amagama nezibonelo ezivela ku-Wiktionary naku-WordNet.</string>
+    <string name="vocab_packs_available_info">Izinhlu zamagama ezivela endaweni yokugcina idatha ye-Syntax, ngezincazelo, ukubiza amagama nezibonelo ezivela ku-Wiktionary naku-WordNet.</string>
     <string name="vocab_packs_available_title">Iyatholakala ukuze ilandwe</string>
     <string name="vocab_packs_import_subtitle">Ifayela le-.wmvocab.json, njengoba uhlelo lokusebenza luthumela uhlu</string>
     <string name="vocab_packs_import_title">Ngenisa ifayela lephakethe</string>
@@ -18150,7 +18150,7 @@
     <string name="voice_input_error_no_speech">Azikho izwi elizwa</string>
     <string name="voice_input_error_other">Kuhlulekile ukuthola amagama</string>
     <string name="voice_input_error_permission">Iklhibhodi ye-WM idinga imvume yemibhobho</string>
-    <string name="voice_input_label">Okufakwayo kwezwi le-WM Keyboard</string>
+    <string name="voice_input_label">Okufakwayo kwezwi le-Syntax</string>
     <string name="voice_input_listening">Ngiyalalela…</string>
     <string name="voice_input_mic">Imakrofoni. Thepha ukuze uqedele</string>
     <string name="voice_input_retry">Zama futhi</string>
@@ -18327,9 +18327,9 @@
     <string name="voice_suppress_symbols_subtitle">Shiya ngaphandle izimpawu ezibhala umqaphi, ezifana no-@ $ kanye no-%</string>
     <string name="voice_suppress_symbols_title">Cindezela izimpawu</string>
     <string name="voice_system_info">Ukuqaphela kusebenzisa isiqapheli sezwi sedivayisi yakho. Ku-Android 12 nangemva kwalokho kusebenza kudivayisi yakho uma imodeli yolimi ifakiwe. Uma kungenjalo, umsindo uya kusevisi yesiqapheli ngenkathi ukhuluma. Cindezela ubambe imakrofoni ukuze ukhulume ngesitayela se-walkie-talkie. Kuyama uma uyidedela.</string>
-    <string name="voice_system_input_info">Ihlolisa i-WM Keyboard phakathi kwezinhlelo zokusebenza zokufaka ngezwi ze-Android, ukuze imakrofoni ebhokisini lusesho lwesiphequluli, uhlelo lokusebenza lwamamanothi noma isiqalisi isebenzise izinjini ezibekwe kule skrini ngaphandle kokuthi ikhibhodi ivulekile. Ulimi ngalunye lusebenzisa injini yalo, njengoba kunjena lapho. Ukuvula lokhu akuguquli ukufaka ngezwi kwefoni: khetha i-WM Keyboard ngaphansi komugqa ongezansi. Njengoba isiboni sefoni siyinjini, izicelo ziya kuyo. Vala lokhu bese i-WM Keyboard iphuma ohlwini.</string>
-    <string name="voice_system_input_pick_hint">Thepha okokufaka kwezwi kuleli khasi bese ukhetha i-WM Keyboard</string>
-    <string name="voice_system_input_pick_subtitle">Ivula izilungiselelo ze-Android, lapho i-WM Keyboard ingakhethwa khona</string>
+    <string name="voice_system_input_info">Ihlolisa i-Syntax phakathi kwezinhlelo zokusebenza zokufaka ngezwi ze-Android, ukuze imakrofoni ebhokisini lusesho lwesiphequluli, uhlelo lokusebenza lwamamanothi noma isiqalisi isebenzise izinjini ezibekwe kule skrini ngaphandle kokuthi ikhibhodi ivulekile. Ulimi ngalunye lusebenzisa injini yalo, njengoba kunjena lapho. Ukuvula lokhu akuguquli ukufaka ngezwi kwefoni: khetha i-Syntax ngaphansi komugqa ongezansi. Njengoba isiboni sefoni siyinjini, izicelo ziya kuyo. Vala lokhu bese i-Syntax iphuma ohlwini.</string>
+    <string name="voice_system_input_pick_hint">Thepha okokufaka kwezwi kuleli khasi bese ukhetha i-Syntax</string>
+    <string name="voice_system_input_pick_subtitle">Ivula izilungiselelo ze-Android, lapho i-Syntax ingakhethwa khona</string>
     <string name="voice_system_input_pick_title">Khetha okokufaka kwezwi lefoni</string>
     <string name="voice_system_input_subtitle">Nikela ngezinjini zezwi zekhibhodi njengokufaka kwezwi kwefoni</string>
     <string name="voice_system_input_title">Ukufakwa kwezwi kwezinye izinhlelo zokusebenza</string>

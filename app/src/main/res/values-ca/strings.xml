@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Llegeix codis QR i codis de barres al dispositiu sense serveis de Google (biblioteca nativa)</string>
     <string name="about_community_body">El grup de Telegram és el lloc més ràpid per fer preguntes, veure què han fet altres persones i assabentar-se primer de les novetats. Els errors s\'han de continuar enviant a GitHub, on es poden fer el seguiment fins a la solució. Mantén premut un compte per copiar-ne l\'enllaç.</string>
     <string name="about_community_title">Comunitat</string>
-    <string name="about_data_packs_body">L\'aplicació descarrega els paquets de dades del repositori de dades de WM Keyboard quan els necessiteu. Cada paquet manté la llicència de la seva font, tant si l\'instal·leu com si no.</string>
+    <string name="about_data_packs_body">L\'aplicació descarrega els paquets de dades del repositori de dades de Syntax quan els necessiteu. Cada paquet manté la llicència de la seva font, tant si l\'instal·leu com si no.</string>
     <string name="about_data_title">Dades i diagnòstic</string>
     <string name="about_debug_info_subtitle">Allò que el camp del davant ha demanat al teclat, per enganxar-ho en un informe d\'error</string>
     <string name="about_debug_info_title">Informació de depuració</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Un problema és la millor primera opció. Una altra persona pot tenir el mateix problema. El correu electrònic també és bo si el vostre informe és privat. En ambdós casos, envieu el text de diagnòstic de dalt amb el vostre informe. Indica quina versió i quin dispositiu és, i mai conté el text que heu escrit.</string>
     <string name="about_feedback_title">Comentaris</string>
     <string name="about_follow_subtitle">Consells, noves funcions i vídeos curts</string>
-    <string name="about_follow_title">Segueix WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard és programari lliure. Pots utilitzar-lo, modificar-lo i distribuir-lo a altres persones. Has de mantenir l\'avís de drets d\'autor i el text de la llicència amb ell.</string>
+    <string name="about_follow_title">Segueix Syntax</string>
+    <string name="about_free_software_body">Syntax és programari lliure. Pots utilitzar-lo, modificar-lo i distribuir-lo a altres persones. Has de mantenir l\'avís de drets d\'autor i el text de la llicència amb ell.</string>
     <string name="about_launcher_name_info">Això només canvia el nom sota la icona, al calaix d\'aplicacions i a la pantalla d\'inici. A tot arreu, com ara a la configuració d\'aplicacions d\'Android, la llista de teclats i les botigues d\'aplicacions, l\'aplicació manté el seu nom complet. Si heu obert l\'aplicació des de la seva icona, aquesta pantalla es torna a obrir quan canvieu el nom. El vostre llançador pot trigar uns segons a mostrar el nom nou. Si la icona desapareix de la pantalla d\'inici, torneu-la a afegir des del calaix d\'aplicacions.</string>
-    <string name="about_launcher_name_subtitle">Mostra \"WMK\" sota la icona de l\'aplicació, no \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Mostra \"WMK\" sota la icona de l\'aplicació, no \"Syntax\"</string>
     <string name="about_launcher_name_title">Nom curt de l\'aplicació</string>
     <string name="about_launcher_shown_info">Desactiva-ho per eliminar la icona. El teclat continuarà funcionant i aquests paràmetres encara seran a un toc de distància: la tecla de configuració del teclat, l\'entrada del teclat a la configuració del teclat d\'Android o un enllaç de configuració. Les dreceres de premsa llarga a la icona també desapareixeran. A Android 10 i versions posteriors, és possible que l\'Android torni a posar una icona que obri la pàgina d\'informació de l\'aplicació, ja que ho fa per a totes les aplicacions instal·lades que no tenen icona pròpia. Només les aplicacions que venien amb el telèfon se n\'escapen. Per aturar-ho per a totes les aplicacions, executa adb shell settings put global show_hidden_icon_apps_enabled 0 des d\'un ordinador.</string>
     <string name="about_launcher_shown_subtitle">La icona de l\'aplicació al calaix d\'aplicacions i a la pantalla d\'inici</string>
@@ -259,7 +259,7 @@
     <string name="about_setting_links_subtitle">Copieu un enllaç web que obri una configuració</string>
     <string name="about_setting_links_title">Enllaços de configuració</string>
     <string name="about_settings_app_title">Aplicació de configuració</string>
-    <string name="about_share_blurb">Prova WM Keyboard, una aplicació de teclat molt bona!</string>
+    <string name="about_share_blurb">Prova Syntax, una aplicació de teclat molt bona!</string>
     <string name="about_share_chooser_title">Comparteix el teclat WM</string>
     <string name="about_share_fdroid_link">Comparteix l\'enllaç de F-Droid</string>
     <string name="about_share_github_link">Comparteix l\'enllaç de GitHub</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Oscil·lació</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom emergent</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Trieu una eina i confirmeu on la col·loca el llançador</string>
     <string name="app_shortcuts_home_add_title">Afegeix una eina a la pantalla d\'inici</string>
     <string name="app_shortcuts_home_group">Pantalla d\'inici</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Drecera %1$s · toqueu-la per editar-la a Android</string>
     <string name="backup_android_shortcuts_off">El teclat no ofereix aquests elements mentre l\'opció Amplia les dreceres del diccionari d\'Android estigui desactivada</string>
     <string name="backup_android_shortcuts_title">Al diccionari personal d\'Android</string>
-    <string name="backup_android_unavailable_body">Android només comparteix el seu diccionari personal amb el teclat en ús. Fes que WM Keyboard sigui el teu teclat actual i torna-ho a provar.</string>
+    <string name="backup_android_unavailable_body">Android només comparteix el seu diccionari personal amb el teclat en ús. Fes que Syntax sigui el teu teclat actual i torna-ho a provar.</string>
     <string name="backup_android_unavailable_title">El diccionari d\'Android no està disponible</string>
     <string name="backup_auto_charging_info">Això és el que l\'aplicació sempre ha fet. Desactiva-ho si rarament carregues el dispositiu durant prou temps, perquè una còpia de seguretat que mai troba un carregador no s\'executa mai, i res t\'avisa que no ho ha fet. La tasca en si són uns segons de còpia, així que consumeix poca bateria.</string>
     <string name="backup_auto_charging_subtitle">Espera fins que el dispositiu estigui connectat</string>
@@ -1059,13 +1059,13 @@
     <string name="backup_auto_dest_imap_desc">Una carpeta al teu compte de correu electrònic. Necessita el servidor IMAP i una contrasenya</string>
     <string name="backup_auto_dest_mega_desc">Una carpeta al vostre MEGA, xifrada en aquest telèfon. Inicieu sessió amb el vostre correu electrònic i contrasenya</string>
     <string name="backup_auto_dest_nearby">Dispositiu proper</string>
-    <string name="backup_auto_dest_nearby_desc">Un ordinador amb WM Keyboard, mitjançant KDE Connect a la mateixa xarxa. Es crea quan l\'aparelles</string>
+    <string name="backup_auto_dest_nearby_desc">Un ordinador amb Syntax, mitjançant KDE Connect a la mateixa xarxa. Es crea quan l\'aparelles</string>
     <string name="backup_auto_dest_nfs_desc">Una carpeta en una exportació NFS a la vostra xarxa. Necessita el servidor i el camí d\'exportació</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">El teu compte de Microsoft, a la carpeta de l\'aplicació</string>
     <string name="backup_auto_dest_pcloud_desc">Una carpeta al vostre pCloud. Inicieu sessió amb el vostre correu electrònic i contrasenya</string>
     <string name="backup_auto_dest_profile">Un altre perfil</string>
-    <string name="backup_auto_dest_profile_desc">WM Keyboard al vostre espai privat o perfil de treball, en aquest telèfon. Només per a sincronització</string>
+    <string name="backup_auto_dest_profile_desc">Syntax al vostre espai privat o perfil de treball, en aquest telèfon. Només per a sincronització</string>
     <string name="backup_auto_dest_proton_desc">Una carpeta al vostre Proton Drive, xifrada en aquest telèfon. Inicieu sessió amb el vostre compte de Proton</string>
     <string name="backup_auto_dest_qnap_desc">Una carpeta compartida al vostre QNAP NAS. Cal l\'adreça i el compte de QTS</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Provant...</string>
     <string name="backup_location_type_subtitle">On haurien d\'anar les còpies de seguretat?</string>
     <string name="backup_location_type_title">Afegeix una ubicació</string>
-    <string name="backup_locations_info">Cada còpia de seguretat automàtica va a les ubicacions que marques a Còpia de seguretat automàtica. La sincronització utilitza les ubicacions que marques a Sincronitza dispositius. Res va a un servidor de WM Keyboard.</string>
+    <string name="backup_locations_info">Cada còpia de seguretat automàtica va a les ubicacions que marques a Còpia de seguretat automàtica. La sincronització utilitza les ubicacions que marques a Sincronitza dispositius. Res va a un servidor de Syntax.</string>
     <string name="backup_locations_title">Ubicacions</string>
     <string name="backup_mega_info">MEGA xifra cada fitxer d\'aquest telèfon abans de pujar-lo, tal com fa l\'aplicació MEGA. L\'aplicació manté la sessió d\'inici de sessió, no la vostra contrasenya. Per tancar-la, tanqueu la sessió a la configuració de seguretat de MEGA.</string>
     <string name="backup_move_word_desc">Mou %1$s a un idioma</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">La majoria de caixes NAS en una xarxa domèstica creen el seu propi certificat de seguretat, que cap autoritat ha signat. Amb això activat, l\'aplicació accepta aquest certificat, recorda el de la primera connexió i en refusa un de diferent més tard. Deixeu-ho desactivat per a un servidor que tingui un certificat signat.</string>
     <string name="backup_nas_own_cert_subtitle">La majoria de dispositius NAS d\'una xarxa domèstica utilitzen un certificat creat per ells mateixos. L\'aplicació recorda el certificat de la primera connexió i en rebutja un de diferent més endavant.</string>
     <string name="backup_nas_own_cert_title">Accepta el certificat del NAS</string>
-    <string name="backup_nas_path_hint_qnap">Des de la part superior del NAS, començant per una carpeta compartida, per exemple /Public/WM Keyboard. L\'aplicació crea les carpetes a sota de la compartida.</string>
-    <string name="backup_nas_path_hint_synology">Des de la part superior del NAS. /home/Drive és el vostre Synology Drive, així que /home/Drive/WM Keyboard hi posa les còpies de seguretat. L\'aplicació crea les últimes carpetes si no hi són.</string>
+    <string name="backup_nas_path_hint_qnap">Des de la part superior del NAS, començant per una carpeta compartida, per exemple /Public/Syntax. L\'aplicació crea les carpetes a sota de la compartida.</string>
+    <string name="backup_nas_path_hint_synology">Des de la part superior del NAS. /home/Drive és el vostre Synology Drive, així que /home/Drive/Syntax hi posa les còpies de seguretat. L\'aplicació crea les últimes carpetes si no hi són.</string>
     <string name="backup_nas_server_hint_qnap">Per exemple, nas.local o 192.168.1.20. L\'aplicació utilitza HTTPS al port 443 si no escriviu cap port. Els enllaços de myQNAPcloud no funcionen.</string>
     <string name="backup_nas_server_hint_synology">Per exemple, nas.local o 192.168.1.20:5001. L\'aplicació utilitza HTTPS al port 5001 si no escrius cap port. Les adreces de QuickConnect no funcionen.</string>
     <string name="backup_nas_server_label">Adreça</string>
@@ -1596,7 +1596,7 @@
     <string name="backup_nfs_port_label">Port NFS</string>
     <string name="backup_nfs_ports_hint">0 pregunta al servidor. Canvia-ho només si el servidor no té cap assignador de ports.</string>
     <string name="backup_nfs_uid_label">ID d\'usuari</string>
-    <string name="backup_not_a_backup">Aquest fitxer no és una còpia de seguretat de WM Keyboard.</string>
+    <string name="backup_not_a_backup">Aquest fitxer no és una còpia de seguretat de Syntax.</string>
     <string name="backup_not_a_settings_backup">Aquest fitxer no és una còpia de seguretat de la configuració del teclat WM.</string>
     <string name="backup_pause_day">1 dia</string>
     <string name="backup_pause_dialog_title">Quant de temps vols fer una pausa?</string>
@@ -1622,14 +1622,14 @@
     </plurals>
     <string name="backup_pick_words_title">Suprimeix paraules</string>
     <string name="backup_pick_words_unlisted">Només paraules que cap llista no té</string>
-    <string name="backup_profile_clips_subtitle">Cada text que copieu aquí va directament al porta-retalls de WM Keyboard de l\'altre perfil, mentre tots dos estiguin enllaçats. Les contrasenyes i altres retalls ocults no hi van mai. Si no està enllaçat, els retalls es sincronitzen amb la propera sincronització, quan Porta-retalls estigui marcat a Què se sincronitza.</string>
+    <string name="backup_profile_clips_subtitle">Cada text que copieu aquí va directament al porta-retalls de Syntax de l\'altre perfil, mentre tots dos estiguin enllaçats. Les contrasenyes i altres retalls ocults no hi van mai. Si no està enllaçat, els retalls es sincronitzen amb la propera sincronització, quan Porta-retalls estigui marcat a Què se sincronitza.</string>
     <string name="backup_profile_clips_title">Envia cada còpia immediatament</string>
     <string name="backup_profile_code_hint">Utilitzeu el mateix codi en ambdós perfils. Copieu aquest a l\'altre perfil, o enganxeu el codi des d\'allà.</string>
     <string name="backup_profile_code_invalid">Un codi té 20 lletres i dígits. Copieu-lo de l\'altre perfil i enganxeu-lo aquí.</string>
     <string name="backup_profile_code_label">Codi de vinculació</string>
     <string name="backup_profile_copy">Copia el codi</string>
     <string name="backup_profile_copy_command">Copia l\'ordre</string>
-    <string name="backup_profile_intro">Afegiu un altre perfil a WM Keyboard al vostre espai privat o perfil de treball també, i doneu a tots dos el mateix codi. Mentre tots dos s\'executin, es passaran els fitxers de sincronització en aquest telèfon. Res surt del telèfon.</string>
+    <string name="backup_profile_intro">Afegiu un altre perfil a Syntax al vostre espai privat o perfil de treball també, i doneu a tots dos el mateix codi. Mentre tots dos s\'executin, es passaran els fitxers de sincronització en aquest telèfon. Res surt del telèfon.</string>
     <string name="backup_profile_linked">Ara enllaçat a l\'altre perfil.</string>
     <string name="backup_profile_not_linked">No està enllaçat ara. L\'altre perfil està bloquejat o el teclat WM d\'allà no se sincronitza mitjançant l\'altre perfil.</string>
     <string name="backup_profile_paste">Enganxa un codi</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Comparteix els canvis amb els teus altres dispositius</string>
     <string name="backup_sync_enabled_title">Sincronitza aquest dispositiu</string>
     <string name="backup_sync_error_memory">Aquest dispositiu s\'ha quedat sense memòria durant la sincronització. Desmarqueu els adhesius o els temes a sincronitzar i torneu-ho a provar.</string>
-    <string name="backup_sync_error_newer">Un altre dispositiu executa una versió més nova de WM Keyboard, i els seus canvis estan segellats d\'una manera que aquesta versió no pot obrir. Actualitza l\'aplicació en aquest dispositiu.</string>
+    <string name="backup_sync_error_newer">Un altre dispositiu executa una versió més nova de Syntax, i els seus canvis estan segellats d\'una manera que aquesta versió no pot obrir. Actualitza l\'aplicació en aquest dispositiu.</string>
     <string name="backup_sync_error_passphrase">Un altre dispositiu utilitza una contrasenya diferent. Utilitzeu la mateixa contrasenya a tots els dispositius.</string>
     <string name="backup_sync_error_too_big">Massa gran perquè aquest dispositiu el sincronitzi: %1$s. La resta s\'ha sincronitzat.</string>
     <string name="backup_sync_error_too_big_remote">Un fitxer d\'un altre dispositiu és massa gran perquè aquest el pugui llegir, de manera que se n\'han omès els canvis. Desmarqueu els adhesius o temes en aquest dispositiu.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Mantén el teclat igual a tots els teus dispositius</string>
     <string name="backup_sync_needs_target">Marqueu una ubicació a Sincronització fins al final.</string>
     <string name="backup_sync_paired_info">Un ordinador vinculat passa a ser una ubicació des d\'aquí, Dispositiu proper, i queda marcat. La sincronització d\'aquest dispositiu s\'activa amb ell. Tots dos s\'envien els fitxers de sincronització mentre estan a la mateixa xarxa i el teclat està obert.</string>
-    <string name="backup_sync_paired_subtitle">Un ordinador amb WM Keyboard que vincules a través de KDE Connect se sincronitza amb aquest telèfon</string>
+    <string name="backup_sync_paired_subtitle">Un ordinador amb Syntax que vincules a través de KDE Connect se sincronitza amb aquest telèfon</string>
     <string name="backup_sync_paired_title">Sincronitza amb dispositius vinculats</string>
     <string name="backup_sync_screen_subtitle">Manteniu els vostres dispositius iguals</string>
     <string name="backup_sync_secrets_info">També se sincronitzen les claus d\'API i les contrasenyes dels serveis perquè no hàgiu de tornar-les a introduir a cada dispositiu. S\'encripten amb una contrasenya mestra abans de sortir del telèfon. Aquesta opció està desactivada per defecte.</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Tema</string>
     <string name="clink_community_loading">S\'està cercant l\'element a la pàgina de la comunitat de Clink…</string>
     <string name="clink_community_not_found">Aquest element ja no és a la pàgina de la comunitat de Clink, o està massa avall a la llista per trobar-lo.</string>
-    <string name="clink_community_not_importable">WM Keyboard importa temes i dissenys de Clink. Aquest tipus d\'element no té contrapartida aquí, de manera que el seu fitxer no s\'importarà.</string>
+    <string name="clink_community_not_importable">Syntax importa temes i dissenys de Clink. Aquest tipus d\'element no té contrapartida aquí, de manera que el seu fitxer no s\'importarà.</string>
     <string name="clink_community_open_page">Obre la p\'gina de la comunitat de Clink</string>
     <string name="clink_community_title">De Clink</string>
     <string name="clink_community_unknown_author">algú</string>
@@ -2228,7 +2228,7 @@
     <string name="clipboard_sensitive_info">Android permet que una aplicació marqui com a sensible el que posa al porta-retalls. Un gestor de contrasenyes ho fa quan copies un inici de sessió. Res més al teu dispositiu actua sobre aquesta marca, així que el teclat hi actua aquí. Un clip ocult es mostra com a punts al tauler. El teclat mai l\'ofereix com a xip d\'enganxament i mai el posa en una còpia de seguretat de la configuració. S\'esborra sol amb el temporitzador curt següent i no en la caducitat de l\'historial. Si fixes el clip, res d\'això s\'aplica, perquè fixar significa \"mantén això\".</string>
     <string name="clipboard_sensitive_subtitle">Què fer amb una contrasenya o un codi d\'un sol ús copiat</string>
     <string name="clipboard_sensitive_title">Clips sensibles</string>
-    <string name="clipboard_share_target_info">El text compartit va a l\'historial del porta-retalls, marcat com a Compartit, i no al porta-retalls del sistema. Activeu-lo a WM Keyboard al vostre perfil de treball o espai privat, i l\'opció Envia a un altre perfil d\'un clip al vostre teclat personal l\'ofereix a la pestanya del full de compartir d\'aquest perfil: només els clips que envieu d\'aquesta manera creuen, i arriben fins i tot quan el teclat no s\'està executant allà. Desactivat per defecte, de manera que l\'entrada es manté fora del full de compartir de tothom.</string>
+    <string name="clipboard_share_target_info">El text compartit va a l\'historial del porta-retalls, marcat com a Compartit, i no al porta-retalls del sistema. Activeu-lo a Syntax al vostre perfil de treball o espai privat, i l\'opció Envia a un altre perfil d\'un clip al vostre teclat personal l\'ofereix a la pestanya del full de compartir d\'aquest perfil: només els clips que envieu d\'aquesta manera creuen, i arriben fins i tot quan el teclat no s\'està executant allà. Desactivat per defecte, de manera que l\'entrada es manté fora del full de compartir de tothom.</string>
     <string name="clipboard_share_target_subtitle">Mostra el porta-retalls del teclat WM quan compartiu text, de manera que el text triat s\'emmagatzemi a l\'historial</string>
     <string name="clipboard_share_target_title">Afegeix al porta-retalls des del full de compartir</string>
     <string name="clipboard_sources_group">Captures de pantalla i l\'aplicació d\'origen</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">El teclat llegeix l\'aplicació en primer pla en el moment en què copieu, mitjançant l\'accés d\'ús. Algunes còpies no tenen cap aplicació d\'origen, per exemple, una còpia d\'una sincronització en segon pla. Res sobre l\'ús de les vostres aplicacions surt del dispositiu.</string>
     <string name="clipboard_track_source_subtitle">Registra de quina aplicació prové un retall. Mantén premut un retall per veure-ho. Aquesta opció requereix el permís d\'accés a l\'ús</string>
     <string name="clipboard_track_source_title">Mostra l\'aplicació d\'origen</string>
-    <string name="clipboard_trim_copies_info">L\'historial del porta-retalls elimina els espais i salts de línia al voltant del text que copieu, però el porta-retalls del sistema els manté, de manera que enganxar des del menú propi d\'una aplicació pot recuperar-los. Amb aquesta configuració activada, també es queden com a text pla al porta-retalls del sistema, independentment del que digui «Canvia també el porta-retalls del sistema». El text amb més d\'una línia només perd les línies en blanc anteriors i manté els espais abans de la primera línia perquè el codi copiat es mantingui alineat. El codi copiat com a una sola línia perd la sagnia. Res de l\'interior del text canvia i una còpia només d\'espais es manté tal com està. El mateix passa amb el text formatat, que perdria el format, imatges, fitxers, enllaços que una aplicació no copia com a text pla, còpies marcades o que semblen una contrasenya, còpies fetes en un camp de contrasenya i còpies que el teclat manté privades. Això només funciona mentre WM Keyboard sigui el vostre teclat i l\'historial del porta-retalls estigui activat, no mentre el mode d\'incògnit el pausar o el telèfon estigui blocat. A Android 13 i versions posteriors, la vista prèvia de còpia del telèfon es pot actualitzar o tornar a aparèixer amb el text retallat. A partir d\'Android 12, el text retallat compta com a copiat de WM Keyboard, de manera que enganxar-lo de nou a l\'aplicació d\'on prové pot mostrar el missatge d\'Android que indica que l\'aplicació ha enganxat des del porta-retalls. Aquesta configuració està desactivada per defecte.</string>
+    <string name="clipboard_trim_copies_info">L\'historial del porta-retalls elimina els espais i salts de línia al voltant del text que copieu, però el porta-retalls del sistema els manté, de manera que enganxar des del menú propi d\'una aplicació pot recuperar-los. Amb aquesta configuració activada, també es queden com a text pla al porta-retalls del sistema, independentment del que digui «Canvia també el porta-retalls del sistema». El text amb més d\'una línia només perd les línies en blanc anteriors i manté els espais abans de la primera línia perquè el codi copiat es mantingui alineat. El codi copiat com a una sola línia perd la sagnia. Res de l\'interior del text canvia i una còpia només d\'espais es manté tal com està. El mateix passa amb el text formatat, que perdria el format, imatges, fitxers, enllaços que una aplicació no copia com a text pla, còpies marcades o que semblen una contrasenya, còpies fetes en un camp de contrasenya i còpies que el teclat manté privades. Això només funciona mentre Syntax sigui el vostre teclat i l\'historial del porta-retalls estigui activat, no mentre el mode d\'incògnit el pausar o el telèfon estigui blocat. A Android 13 i versions posteriors, la vista prèvia de còpia del telèfon es pot actualitzar o tornar a aparèixer amb el text retallat. A partir d\'Android 12, el text retallat compta com a copiat de Syntax, de manera que enganxar-lo de nou a l\'aplicació d\'on prové pot mostrar el missatge d\'Android que indica que l\'aplicació ha enganxat des del porta-retalls. Aquesta configuració està desactivada per defecte.</string>
     <string name="clipboard_trim_copies_subtitle">Els espais i salts de línia al voltant del text pla també s\'eliminen del porta-retalls del sistema</string>
     <string name="clipboard_trim_copies_title">Retalla el text copiat</string>
     <string name="clipboard_tuck_after_expired">Quan s\'acabi el temps</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Quan feu una captura de pantalla d\'aquesta aplicació, el formulari de comentaris s\'obre amb aquesta captura de pantalla adjunta, llesta per enviar. No s\'envia res fins que premeu enviar. Aquesta configuració està desactivada per defecte.</string>
     <string name="feedback_screenshot_needs_14">Requereix Android 14 o posterior, que indica a una aplicació quan es fa una captura de pantalla</string>
     <string name="feedback_screenshot_not_saved">La pantalla no s\'ha pogut desar en aquesta versió d\'Android. Feu una captura de pantalla per adjuntar-la vós mateix.</string>
-    <string name="feedback_screenshot_saved">La pantalla es desa a la vostra galeria, a Pictures › WM Keyboard. Adjunteu-la al problema des d\'allà.</string>
+    <string name="feedback_screenshot_saved">La pantalla es desa a la vostra galeria, a Pictures › Syntax. Adjunteu-la al problema des d\'allà.</string>
     <string name="feedback_screenshot_subtitle">Fer una captura de pantalla d\'aquesta aplicació obrirà el formulari de comentaris amb aquesta pantalla</string>
     <string name="feedback_screenshot_title">Captura de pantalla per enviar comentaris</string>
     <string name="feedback_send_email">Correu electrònic</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">Què ens voleu explicar?</string>
     <string name="feedback_title">Envia comentaris</string>
     <string name="feedback_topic_copied">S\'ha copiat el vostre informe. Enganxeu-lo al tema que s\'obrirà.</string>
-    <string name="feedback_topic_copied_with_picture">S\'ha copiat l\'informe i la captura de pantalla es troba a Imatges › WM Keyboard. Enganxeu el text al tema que s\'obre i adjunteu la imatge.</string>
+    <string name="feedback_topic_copied_with_picture">S\'ha copiat l\'informe i la captura de pantalla es troba a Imatges › Syntax. Enganxeu el text al tema que s\'obre i adjunteu la imatge.</string>
     <string name="field_name_clipboard_entities">Fragments copiats</string>
     <string name="field_name_clipboard_list">Historial del porta-retalls</string>
     <string name="field_name_clipboard_search">Cerca al porta-retalls</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Les còpies de seguretat automàtiques també van aquí</string>
     <string name="files_servers_files_only">Només fitxers, sense còpies de seguretat automàtiques</string>
     <string name="files_servers_group">Servidors i núvols</string>
-    <string name="files_servers_info">L\'eina Fitxers els llista a «Ubicacions», on podeu obrir, afegir, canviar el nom i moure fitxers. Comparteixen una llista amb les ubicacions de Còpia de seguretat: una ubicació que configureu per a les còpies de seguretat es mostrarà aquí, i una que afegiu aquí només tindrà còpies de seguretat automàtiques si la marqueu a «Còpia de seguretat automàtica». Res va a un servidor de WM Keyboard.</string>
+    <string name="files_servers_info">L\'eina Fitxers els llista a «Ubicacions», on podeu obrir, afegir, canviar el nom i moure fitxers. Comparteixen una llista amb les ubicacions de Còpia de seguretat: una ubicació que configureu per a les còpies de seguretat es mostrarà aquí, i una que afegiu aquí només tindrà còpies de seguretat automàtiques si la marqueu a «Còpia de seguretat automàtica». Res va a un servidor de Syntax.</string>
     <string name="files_servers_remove_body">L\'aplicació oblida com iniciar-hi sessió i deixa d\'utilitzar-la, tant per a fitxers com per a còpies de seguretat. No s\'elimina res del servidor.</string>
     <string name="files_servers_subtitle">Els vostres propis servidors i comptes al núvol, a l\'apartat Llocs de l\'eina Fitxers</string>
     <string name="files_servers_title">Servidors i núvols</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">La mida del botó flotant. Un botó més gran és més fàcil de prémer i cobreix més aplicació a sota.</string>
     <string name="floating_button_size_subtitle">Mida del botó</string>
     <string name="floating_button_size_title">Mida</string>
-    <string name="floating_button_stay_away_info">Android atura WM Keyboard quan seleccioneu un altre teclat i el botó desapareix. Amb aquesta opció activada, el servei de botons del sistema dibuixa el botó. En obrir el teclat o una eina des d\'aquest, primer es torna a canviar a WM Keyboard i després s\'executa l\'acció premuda. Els botons del sistema i l\'obertura d\'una aplicació funcionen sense necessitat de canviar.</string>
+    <string name="floating_button_stay_away_info">Android atura Syntax quan seleccioneu un altre teclat i el botó desapareix. Amb aquesta opció activada, el servei de botons del sistema dibuixa el botó. En obrir el teclat o una eina des d\'aquest, primer es torna a canviar a Syntax i després s\'executa l\'acció premuda. Els botons del sistema i l\'obertura d\'una aplicació funcionen sense necessitat de canviar.</string>
     <string name="floating_button_stay_away_subtitle">Mantén el botó a la pantalla després de canviar a un altre teclat</string>
     <string name="floating_button_stay_away_subtitle_service">Cal que el servei de botons del sistema estigui activat a la configuració d\'accessibilitat d\'Android</string>
     <string name="floating_button_stay_away_title">Roman amb altres teclats</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Toca una foto</string>
     <string name="gh_change_button">Canvia la llar</string>
     <string name="gh_choose_button">Trieu una llar</string>
-    <string name="gh_revoke_note">Per retirar l\'accés des de la banda de Google, suprimiu WM Keyboard a les aplicacions de tercers del vostre compte de Google o a les aplicacions vinculades de l\'aplicació Google Home.</string>
+    <string name="gh_revoke_note">Per retirar l\'accés des de la banda de Google, suprimiu Syntax a les aplicacions de tercers del vostre compte de Google o a les aplicacions vinculades de l\'aplicació Google Home.</string>
     <string name="gh_unavailable">Les API de Google Home no es troben en aquesta compilació, o falten els serveis de Play en aquest telèfon.</string>
     <string name="grammar_module_title">Corrector gramatical</string>
     <string name="ha_ai_tools_subtitle">Les eines del xat inclouen les teves llars; cadascuna demana permís abans d\'actuar</string>
@@ -4488,7 +4488,7 @@
     <string name="home_screen_theme_edit_title">Edita el tema</string>
     <string name="home_screen_themes_title">Temes del teclat</string>
     <string name="home_search_desc">Cerca a la configuració</string>
-    <string name="home_setup_active_body">WM Keyboard és el teu teclat actiu.</string>
+    <string name="home_setup_active_body">Syntax és el teu teclat actiu.</string>
     <string name="home_setup_disabled_body">Activa el teclat WM a la configuració del sistema. Després, selecciona\'l com a teclat.</string>
     <string name="home_setup_enable_action">Activa el teclat</string>
     <string name="home_setup_enabled_body">El teclat WM està activat. Prem el botó de sota per canviar-hi.</string>
@@ -4554,7 +4554,7 @@
     <string name="import_choose_another">Tria un altre fitxer</string>
     <string name="import_clink_done">L\'aplicació ha desat %1$s. Obriu Temes per mirar-lo.</string>
     <string name="import_clink_file_body">Aquest és un tema de Clink. L\'aplicació el desa com a un tema vostre, i no hi canvia.</string>
-    <string name="import_clink_protected_body">Aquesta és una exportació de Clink empaquetada. Clink xifra aquests fitxers perquè només Clink els pugui obrir, i WM Keyboard no ho incompleix. Els temes dels repositoris de temes de Clink a GitHub són fitxers plans i s\'importen tal com són: afegiu-ne un com a repositori de complements o descarregueu el seu fitxer .clinktheme.</string>
+    <string name="import_clink_protected_body">Aquesta és una exportació de Clink empaquetada. Clink xifra aquests fitxers perquè només Clink els pugui obrir, i Syntax no ho incompleix. Els temes dels repositoris de temes de Clink a GitHub són fitxers plans i s\'importen tal com són: afegiu-ne un com a repositori de complements o descarregueu el seu fitxer .clinktheme.</string>
     <string name="import_clink_unreadable_body">L\'aplicació no pot llegir això com a tema de Clink. A Clink, obriu el menú de temes i trieu Exporta, després seleccioneu el fitxer .clinktheme que desa.</string>
     <string name="import_csv_body">Aquesta és una taula de fragments. L\'aplicació els afegeix als vostres, en una carpeta anomenada %1$s, perquè pugueu desactivar-los tots alhora.</string>
     <string name="import_csv_folder_fallback">Importat</string>
@@ -4581,7 +4581,7 @@
     <string name="import_encrypted_body">Una contrasenya protegeix aquesta còpia de seguretat. L\'aplicació no pot mostrar-te què hi ha a dins fins que l\'obris. Després d\'obrir-la, l\'aplicació et tornarà a preguntar abans de fer cap canvi.</string>
     <string name="import_encrypted_failed">L\'aplicació no ha pogut obrir la còpia de seguretat. La frase de contrasenya és incorrecta o el fitxer està malmès. No s\'ha modificat res al teu dispositiu.</string>
     <string name="import_encrypted_label">Contrasenya</string>
-    <string name="import_encrypted_newer">Aquesta còpia de seguretat ha estat feta per una versió més nova de WM Keyboard, que la segella d\'una manera que aquesta versió no pot obrir. Actualitzeu l\'aplicació i torneu-la a importar. No s\'ha modificat res al vostre dispositiu.</string>
+    <string name="import_encrypted_newer">Aquesta còpia de seguretat ha estat feta per una versió més nova de Syntax, que la segella d\'una manera que aquesta versió no pot obrir. Actualitzeu l\'aplicació i torneu-la a importar. No s\'ha modificat res al vostre dispositiu.</string>
     <string name="import_encrypted_title">Voleu obrir la còpia de seguretat?</string>
     <string name="import_espanso_body">Aquest és un fitxer Espanso. L\'aplicació afegeix els seus fragments als vostres, en una carpeta anomenada %1$s, perquè pugueu desactivar-los tots alhora.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4745,18 +4745,18 @@
     <string name="import_language_model_done">S\'ha importat el model de context per a %1$s</string>
     <string name="import_language_model_error">El teclat no pot llegir aquest model. Pot ser d\'una versió més nova del teclat o estar danyat.</string>
     <string name="import_layout_body">L\'aplicació afegeix la disposició a les vostres disposicions. La disposició roman desactivada. Per escriure-hi, activeu-la a Idiomes.</string>
-    <string name="import_link_archive_body">Aquest enllaç és un arxiu amb més d\'un fitxer que WM Keyboard pot importar.</string>
+    <string name="import_link_archive_body">Aquest enllaç és un arxiu amb més d\'un fitxer que Syntax pot importar.</string>
     <string name="import_link_archive_title">Tria un fitxer de l\'arxiu</string>
     <string name="import_link_confirm_artifact">Aquest enllaç és un artefacte de compilació.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub no permet que una aplicació descarregui un artefacte sense un compte, així que això passa a través de %1$s, un servei que WM Keyboard no opera. Per utilitzar GitHub directament, afegeix un token a la pantalla de Complements.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard utilitzarà el teu token de GitHub per obtenir-lo.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub no permet que una aplicació descarregui un artefacte sense un compte, així que això passa a través de %1$s, un servei que Syntax no opera. Per utilitzar GitHub directament, afegeix un token a la pantalla de Complements.</string>
+    <string name="import_link_confirm_artifact_token">Syntax utilitzarà el teu token de GitHub per obtenir-lo.</string>
     <string name="import_link_confirm_file">El teclat WM descarregarà %1$s des de %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard preguntarà a %1$s què conté aquest enllaç. No s\'importa res fins que ho confirmeu.</string>
-    <string name="import_link_confirm_signal">Aquest enllaç és un paquet d\'adhesius de Signal. WM Keyboard obtindrà el paquet de %1$s i te\'l mostrarà. No s\'afegeix res fins que ho confirmis.</string>
+    <string name="import_link_confirm_lookup">Syntax preguntarà a %1$s què conté aquest enllaç. No s\'importa res fins que ho confirmeu.</string>
+    <string name="import_link_confirm_signal">Aquest enllaç és un paquet d\'adhesius de Signal. Syntax obtindrà el paquet de %1$s i te\'l mostrarà. No s\'afegeix res fins que ho confirmis.</string>
     <string name="import_link_confirm_telegram">Aquest enllaç és un conjunt d\'adhesius de Telegram. El teclat WM obtindrà el conjunt de %1$s amb el vostre testimoni de bot i us el mostrarà. No s\'afegeix res fins que ho confirmeu.</string>
     <string name="import_link_error_download">La descàrrega no ha finalitzat.</string>
-    <string name="import_link_error_insecure">WM Keyboard només importa des d\'adreces https.</string>
-    <string name="import_link_error_network">WM Keyboard no pot accedir a aquest enllaç.</string>
+    <string name="import_link_error_insecure">Syntax només importa des d\'adreces https.</string>
+    <string name="import_link_error_network">Syntax no pot accedir a aquest enllaç.</string>
     <string name="import_link_error_not_a_link">No hi ha cap adreça web en el que has compartit.</string>
     <string name="import_link_error_nothing">Aquest enllaç no conté res que el teclat WM pugui importar.</string>
     <string name="import_link_field_label">Enllaç</string>
@@ -4799,7 +4799,7 @@
     <string name="import_not_a_backup">Aquest fitxer no és una còpia de seguretat del teclat WM.</string>
     <string name="import_not_a_plugin">Aquest fitxer no és un complement del teclat WM.</string>
     <string name="import_not_a_settings_backup">Aquest fitxer no és una còpia de seguretat de la configuració del teclat WM.</string>
-    <string name="import_not_a_sticker_pack">Aquest fitxer no és un paquet d\'adhesius de WM Keyboard.</string>
+    <string name="import_not_a_sticker_pack">Aquest fitxer no és un paquet d\'adhesius de Syntax.</string>
     <string name="import_offline_app_language_body">%1$s conté el text de l\'aplicació en un altre idioma. Importar-lo l\'instal·la, de manera que l\'aplicació pugui mostrar aquest idioma.</string>
     <string name="import_offline_app_language_title">Voleu instal·lar un idioma d\'interfície?</string>
     <string name="import_offline_body">%1$s conté fitxers que el teclat normalment descarrega, com ara llistes de paraules, parells de paraules o noms d\'emojis. Importar els instal·la.</string>
@@ -4871,11 +4871,11 @@
     <string name="import_signal_adding">S\'està afegint %1$d de %2$d</string>
     <string name="import_signal_author">Per %1$s</string>
     <string name="import_signal_caption">Signal no té cap botiga d\'adhesius. Una persona comparteix un paquet com a enllaç, i l\'enllaç conté la clau que obre els adhesius. L\'aplicació obté el paquet de l\'emmagatzematge d\'adhesius de Signal. L\'aplicació no utilitza un compte de Signal, i Signal no sap qui sou. Un paquet que afegiu es converteix en un dels vostres propis paquets. Els adhesius continuen sent obra de la persona que els va crear, així que afegiu només paquets que pugueu utilitzar.</string>
-    <string name="import_signal_chooser_label">Afegeix adhesius a WM Keyboard</string>
+    <string name="import_signal_chooser_label">Afegeix adhesius a Syntax</string>
     <string name="import_signal_downloading">Descarregant %1$d de %2$d</string>
     <string name="import_signal_error_bad_key">La clau d\'aquest enllaç no obre el paquet. Demaneu l\'enllaç de nou.</string>
     <string name="import_signal_error_not_found">Signal no té cap paquet amb aquest enllaç. El paquet s\'ha eliminat o l\'enllaç no està complet.</string>
-    <string name="import_signal_gallery_subtitle">Obre la galeria de la comunitat al vostre navegador. Premeu \"Afegeix a Signal\" en un paquet d\'allà i, a continuació, seleccioneu WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Obre la galeria de la comunitat al vostre navegador. Premeu \"Afegeix a Signal\" en un paquet d\'allà i, a continuació, seleccioneu Syntax.</string>
     <string name="import_signal_gallery_title">Troba paquets a signalstickers.org</string>
     <string name="import_signal_link_body">Enganxeu l\'enllaç del paquet. Un enllaç de paquet comença amb signal.art/addstickers. L\'aplicació mostra el paquet abans d\'afegir-lo.</string>
     <string name="import_signal_link_error">Aquest no és l\'enllaç d\'un paquet d\'adhesius de Signal.</string>
@@ -5147,7 +5147,7 @@
     <string name="import_telegram_bot_section_title">El teu bot</string>
     <string name="import_telegram_botfather_subtitle">Obre @BotFather a Telegram o al teu navegador</string>
     <string name="import_telegram_botfather_title">Crea un bot amb @BotFather</string>
-    <string name="import_telegram_caption">Telegram només dóna els seus conjunts d\'adhesius a altres aplicacions mitjançant un bot. Un bot és un compte de Telegram gratuït per a programes, i en podeu crear un en un minut. WM Keyboard utilitza el vostre bot per obtenir un conjunt. No utilitza el vostre compte personal de Telegram i no fa res més amb el bot. Els adhesius animats i de vídeo es converteixen en adhesius animats que podeu enviar a totes les aplicacions. Un conjunt que afegiu es converteix en un dels vostres propis paquets. Els adhesius continuen sent obra de la persona que els va crear, així que afegiu només conjunts que pugueu utilitzar.</string>
+    <string name="import_telegram_caption">Telegram només dóna els seus conjunts d\'adhesius a altres aplicacions mitjançant un bot. Un bot és un compte de Telegram gratuït per a programes, i en podeu crear un en un minut. Syntax utilitza el vostre bot per obtenir un conjunt. No utilitza el vostre compte personal de Telegram i no fa res més amb el bot. Els adhesius animats i de vídeo es converteixen en adhesius animats que podeu enviar a totes les aplicacions. Un conjunt que afegiu es converteix en un dels vostres propis paquets. Els adhesius continuen sent obra de la persona que els va crear, així que afegiu només conjunts que pugueu utilitzar.</string>
     <string name="import_telegram_chooser_label">Afegir adhesius al teclat WM</string>
     <string name="import_telegram_downloading">S\'està baixant %1$d de %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram no accepta el teu testimoni de bot. Torna a copiar-lo des de @BotFather.</string>
@@ -5308,7 +5308,7 @@
     <string name="kdeconnect_clipboard_send_info">Les contrasenyes i els codis mai no s\'envien sols. No s\'envia res des d\'un camp de contrasenya, o mentre l\'incògnit pausa el porta-retalls. La pestanya Envia encara pot enviar el porta-retalls quan ho demaneu.</string>
     <string name="kdeconnect_clipboard_send_subtitle">El text copiat aquí està llest per enganxar-se allà</string>
     <string name="kdeconnect_clipboard_send_title">Envia el porta-retalls d\'aquest telèfon</string>
-    <string name="kdeconnect_codes_info">Quan arriba un codi en una notificació, el telèfon envia el codi sol a l\'ordinador vinculat, mai el missatge en què venia. WM Keyboard a l\'ordinador l\'ofereix a sobre del cursor, i un escriptori KDE Connect el mostra com una notificació. Tot es queda a la vostra xarxa local. Això requereix que \"Codis de les notificacions\" estigui activat, a \"Escriptura\", perquè és el que llegeix les notificacions.</string>
+    <string name="kdeconnect_codes_info">Quan arriba un codi en una notificació, el telèfon envia el codi sol a l\'ordinador vinculat, mai el missatge en què venia. Syntax a l\'ordinador l\'ofereix a sobre del cursor, i un escriptori KDE Connect el mostra com una notificació. Tot es queda a la vostra xarxa local. Això requereix que \"Codis de les notificacions\" estigui activat, a \"Escriptura\", perquè és el que llegeix les notificacions.</string>
     <string name="kdeconnect_codes_subtitle">Un codi de verificació que arriba aquí també s\'ofereix a l\'ordinador</string>
     <string name="kdeconnect_codes_title">Envia codis d\'un sol ús</string>
     <string name="kdeconnect_device_battery">Informe de bateria</string>
@@ -5324,7 +5324,7 @@
     <string name="kdeconnect_devices_nearby">A prop</string>
     <string name="kdeconnect_devices_nearby_empty">Cercant... Obriu el KDE Connect a l\'ordinador</string>
     <string name="kdeconnect_devices_off">Activa KDE Connect per cercar ordinadors</string>
-    <string name="kdeconnect_devices_pair_code_info">Un ordinador amb WMK Desktop mostra un codi de vinculació a \"Còpia de seguretat i restauració › Sincronitza dispositius › Vincula un telèfon\". Apunteu la càmera d\'aquest telèfon cap a ell i obriu l\'enllaç: WM Keyboard s\'obre aquí i es vincula, sense cap codi per comparar.</string>
+    <string name="kdeconnect_devices_pair_code_info">Un ordinador amb WMK Desktop mostra un codi de vinculació a \"Còpia de seguretat i restauració › Sincronitza dispositius › Vincula un telèfon\". Apunteu la càmera d\'aquest telèfon cap a ell i obriu l\'enllaç: Syntax s\'obre aquí i es vincula, sense cap codi per comparar.</string>
     <string name="kdeconnect_devices_paired">Vinculat</string>
     <string name="kdeconnect_devices_screen_subtitle">Ordinadors vinculats i els que hi ha a prop</string>
     <string name="kdeconnect_devices_subtitle">%1$d vinculat</string>
@@ -5865,7 +5865,7 @@
     <string name="langemoji_emoji_grid_size_info">El tauler d\'emojis s\'ajusta a tantes columnes com permeti la seva amplada, i cada cel·la té almenys aquesta amplada. Una mida més petita inclou més emojis en una pantalla. Una mida més gran els estén, i cadascun és més fàcil de tocar. Quan la mida de l\'emoji següent necessita més espai que aquest, les cel·les creixen per adaptar-s\'hi.</string>
     <string name="langemoji_emoji_grid_size_subtitle">L\'amplada mínima de cada cel·la de la graella d\'emojis. Una mida més petita permet més columnes</string>
     <string name="langemoji_emoji_grid_size_title">Mida de la graella</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Els dispositius antics, i algunes marques, tenen un tipus de lletra d\'emoji més antic que els emojis més nous. Aquests emojis es mostren com una caixa buida (\"tofu\"). Aquesta configuració amaga tots els emojis que el tipus de lletra d\'emoji del teu dispositiu no pot dibuixar. Per veure\'ls tots, estableix el tipus de lletra d\'emoji anterior a \"Google\" (Noto Color Emoji). També pots instal·lar un tipus de lletra d\'emoji complet des dels complements, com Twemoji o OpenMoji. WM Keyboard no té cap tipus de lletra d\'emoji propi. Utilitza el tipus de lletra que seleccionis aquí.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Els dispositius antics, i algunes marques, tenen un tipus de lletra d\'emoji més antic que els emojis més nous. Aquests emojis es mostren com una caixa buida (\"tofu\"). Aquesta configuració amaga tots els emojis que el tipus de lletra d\'emoji del teu dispositiu no pot dibuixar. Per veure\'ls tots, estableix el tipus de lletra d\'emoji anterior a \"Google\" (Noto Color Emoji). També pots instal·lar un tipus de lletra d\'emoji complet des dels complements, com Twemoji o OpenMoji. Syntax no té cap tipus de lletra d\'emoji propi. Utilitza el tipus de lletra que seleccionis aquí.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">El tipus de lletra que heu seleccionat a dalt només cobreix els emojis amb què es va crear. Normalment, només la versió més recent té els emojis més nous. El teclat no amaga aquests emojis. Dibuixa cadascun amb el tipus de lletra d\'emoji del vostre dispositiu, així que encara el veieu, però amb un altre estil.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Omet els emojis que apareixen com un quadre buit al tauler, a la cerca i als suggeriments</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Amaga els emojis que el vostre dispositiu no pot mostrar</string>
@@ -6058,7 +6058,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Afegeix un idioma</string>
     <string name="langemoji_lang_app_name_first_info">Això posa el nom de l\'aplicació davant de l\'idioma a l\'etiqueta del selector. Android decideix com estilitza l\'etiqueta i el nom de l\'aplicació, com ara quin està en negreta o gris. Aquesta configuració només canvia el text de l\'etiqueta, no aquest estil.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">L\'etiqueta diu \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">L\'etiqueta diu \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Mostra primer el nom de l\'aplicació</string>
     <string name="langemoji_lang_app_rule_add">Estableix l\'idioma per a una aplicació</string>
     <string name="langemoji_lang_app_rule_info">Trieu una aplicació i l\'idioma en què s\'ha d\'obrir, o «Recorda l\'últim». Una regla té preferència sobre «Recorda l\'idioma per aplicació» per a aquesta aplicació. Encara podeu canviar d\'idioma mentre escriviu allà, i la regla s\'aplica de nou la propera vegada que torneu des d\'una altra aplicació.</string>
@@ -6087,7 +6087,7 @@
     <string name="langemoji_lang_keymaps_title">Dissenys de teclat</string>
     <string name="langemoji_lang_metered_subtitle">Configurat a l\'estalvi de dades, juntament amb les altres descàrregues</string>
     <string name="langemoji_lang_metered_title">Descàrregues amb dades mòbils</string>
-    <string name="langemoji_lang_os_switcher_info">El teclat registra cada disposició que actives com a subtipus de mètode d\'entrada d\'Android. El full \"Tria el mètode d\'entrada\" del sistema els enumera, i pots canviar entre ells allà. Desactiva-ho per mantenir el canvi d\'idioma només dins del teclat, amb la tecla 🌐, lliscant la barra espaiadora o amb el selector. El teclat llavors no proporciona cap subtipus al sistema, i el full l\'enumera com a \"WM Keyboard\" en lloc del nom d\'un idioma.\n\n      Registrar un idioma i fer que es pugui canviar són dues coses diferents. Android només enumera els idiomes que alguna cosa activa. Fins aleshores, Android els selecciona ell mateix a partir dels idiomes del teu dispositiu, i normalment en selecciona un. A Android 14 i versions posteriors, el teclat els activa tots per a tu. En versions anteriors, selecciona\'ls manualment a la configuració del sistema amb la fila següent.</string>
+    <string name="langemoji_lang_os_switcher_info">El teclat registra cada disposició que actives com a subtipus de mètode d\'entrada d\'Android. El full \"Tria el mètode d\'entrada\" del sistema els enumera, i pots canviar entre ells allà. Desactiva-ho per mantenir el canvi d\'idioma només dins del teclat, amb la tecla 🌐, lliscant la barra espaiadora o amb el selector. El teclat llavors no proporciona cap subtipus al sistema, i el full l\'enumera com a \"Syntax\" en lloc del nom d\'un idioma.\n\n      Registrar un idioma i fer que es pugui canviar són dues coses diferents. Android només enumera els idiomes que alguna cosa activa. Fins aleshores, Android els selecciona ell mateix a partir dels idiomes del teu dispositiu, i normalment en selecciona un. A Android 14 i versions posteriors, el teclat els activa tots per a tu. En versions anteriors, selecciona\'ls manualment a la configuració del sistema amb la fila següent.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Afegiu cada idioma al selector de mètodes d\'entrada del sistema</string>
     <string name="langemoji_lang_os_switcher_title">Llista els idiomes al selector d\'Android</string>
     <string name="langemoji_lang_per_app_title">Idioma per aplicació</string>
@@ -6764,7 +6764,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Un botó Zawgyi en els dissenys birmans escriu text per a tipus de lletra Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Permetre la sortida Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Un telèfon configurat per a Zawgyi té un tipus de lletra Zawgyi en lloc del seu tipus de lletra de Myanmar, i aquest tipus de lletra mostra les lletres Unicode en l\'ordre incorrecte. Les tecles i els suggeriments del teclat són Unicode, així que en aquests telèfons poden semblar trencats. Amb això activat, el teclat dibuixa el birmà amb la seva pròpia còpia de Noto Sans Myanmar, un tipus de lletra Unicode, independentment del tipus de lletra que utilitzi el telèfon. El tipus de lletra es descarrega una vegada des del repositori de dades de WM Keyboard (195 KB) la primera vegada que les tecles el necessiten. Un tipus de lletra de Myanmar que hàgiu triat a l\'apartat d\'Aparença continua tenint prioritat.</string>
+    <string name="languages_zawgyi_key_font_info">Un telèfon configurat per a Zawgyi té un tipus de lletra Zawgyi en lloc del seu tipus de lletra de Myanmar, i aquest tipus de lletra mostra les lletres Unicode en l\'ordre incorrecte. Les tecles i els suggeriments del teclat són Unicode, així que en aquests telèfons poden semblar trencats. Amb això activat, el teclat dibuixa el birmà amb la seva pròpia còpia de Noto Sans Myanmar, un tipus de lletra Unicode, independentment del tipus de lletra que utilitzi el telèfon. El tipus de lletra es descarrega una vegada des del repositori de dades de Syntax (195 KB) la primera vegada que les tecles el necessiten. Un tipus de lletra de Myanmar que hàgiu triat a l\'apartat d\'Aparença continua tenint prioritat.</string>
     <string name="languages_zawgyi_key_font_subtitle">Dibuixa les tecles birmanes en Noto Sans Myanmar, per a un telèfon la font del qual és Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Tipus de lletra de claus Unicode</string>
     <string name="launcherappicons_caption">Toqueu una aplicació per triar una altra icona per a ella de qualsevol paquet instal·lat. Les icones que el paquet mateix proporciona a l\'aplicació apareixen primer.</string>
@@ -7865,7 +7865,7 @@
     <string name="link_update_check_failed">La comprovació d\'una versió més nova ha fallat.</string>
     <string name="link_update_checking">Cercant una versió més recent…</string>
     <string name="link_update_lead_row">Aquest enllaç obre una configuració que el teclat WM %1$s no té.</string>
-    <string name="link_update_lead_screen">Aquest enllaç obre una pantalla que WM Keyboard %1$s no té.</string>
+    <string name="link_update_lead_screen">Aquest enllaç obre una pantalla que Syntax %1$s no té.</string>
     <string name="link_update_missing_body">L\'enllaç diu que la versió %1$s ja el té, per tant, una actualització no servirà de res. L\'enllaç pot tenir un error, o la configuració s\'ha mogut o s\'ha eliminat.</string>
     <string name="link_update_no_updater">Aquesta còpia de l\'aplicació no pot comprovar si hi ha actualitzacions. Cerqueu una versió més nova allà on vau obtenir l\'aplicació, o a les versions de GitHub.</string>
     <string name="link_update_no_updater_versioned">Aquesta còpia de l\'aplicació no pot comprovar si hi ha actualitzacions. Obteniu la versió %1$s o posterior on heu obtingut l\'aplicació, o des dels llançaments a GitHub.</string>
@@ -7971,15 +7971,15 @@
     <string name="lookup_screen_off">Activa la lectura de pantalla per cercar paraules a la pantalla</string>
     <string name="lookup_selection">Cerca \"%1$s\"</string>
     <string name="lookup_settings_anki_auto">Automàtic</string>
-    <string name="lookup_settings_anki_auto_desc">Directament al mall quan AnkiDroid permeti que WM Keyboard hi afegeixi contingut, si no, a l\'editor d\'AnkiDroid, ja emplenat</string>
+    <string name="lookup_settings_anki_auto_desc">Directament al mall quan AnkiDroid permeti que Syntax hi afegeixi contingut, si no, a l\'editor d\'AnkiDroid, ja emplenat</string>
     <string name="lookup_settings_anki_direct">Directament al mall</string>
-    <string name="lookup_settings_anki_direct_desc">Directament al mall. La primera vegada, WM Keyboard demana permís a AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Directament al mall. La primera vegada, Syntax demana permís a AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Editor d\'AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">L\'editor de notes d\'AnkiDroid s\'obre, emplenat, i hi deses la nota. No necessita cap permís.</string>
     <string name="lookup_settings_anki_info">Com s\'envia una paraula a AnkiDroid com a targeta de memòria. «Directament al macon» afegeix la targeta sense cap pas addicional i demana permís a AnkiDroid la primera vegada. «L\'editor d\'AnkiDroid» obre la nota emplenada perquè la reviseu i la guardeu. «Automàtic» utilitza la primera opció quan AnkiDroid ho permet i l\'editor en cas contrari. Per defecte, s\'utilitza l\'automàtic.</string>
     <string name="lookup_settings_anki_subtitle">Com va una paraula a AnkiDroid</string>
     <string name="lookup_settings_anki_title">Afegeix a l\'Anki</string>
-    <string name="lookup_settings_deck_hint">Fet en el primer ús. També es crea un tipus de nota anomenat WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">Fet en el primer ús. També es crea un tipus de nota anomenat Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">Baralla d\'AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Opcional. Aconsegueix una clau a api.forvo.com per afegir les veus de Forvo. Mai s\'inclou en una còpia de seguretat.</string>
     <string name="lookup_settings_forvo_title">Clau d\'API de Forvo</string>
@@ -8949,7 +8949,7 @@
         <item quantity="other">%1$d adreces, com a llista</item>
     </plurals>
     <string name="offline_import_avro_done">Diccionari d\'Avro d\'escriptori, per a la llista de candidats en bengalí</string>
-    <string name="offline_import_bergamot_browser_note">Aquests enllaços van a la còpia dels fitxers de Mozilla de WM Keyboard a GitHub, que s\'obre en qualsevol navegador.</string>
+    <string name="offline_import_bergamot_browser_note">Aquests enllaços van a la còpia dels fitxers de Mozilla de Syntax a GitHub, que s\'obre en qualsevol navegador.</string>
     <string name="offline_import_bergamot_subtitle">Tres o quatre fitxers d\'una adreça recuperats en un altre dispositiu, tots alhora</string>
     <string name="offline_import_bergamot_waiting">S\'ha guardat per a %1$s. Encara necessita els altres fitxers o la biblioteca de traduccions de Firefox</string>
     <string name="offline_import_busy">Ja s\'està descarregant el mateix fitxer. Torna-ho a provar quan acabi.</string>
@@ -9133,7 +9133,7 @@
     <string name="onboarding_persona_title">Fes-ho teu</string>
     <string name="onboarding_recommended_badge">Recomanat</string>
     <string name="onboarding_restore_action">Restaura una còpia de seguretat</string>
-    <string name="onboarding_restore_info">Canvies des d\'un altre telèfon o teclat? Una còpia de seguretat de WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys o AnySoftKeyboard ho configura tot, i l\'aplicació se salta les preguntes.</string>
+    <string name="onboarding_restore_info">Canvies des d\'un altre telèfon o teclat? Una còpia de seguretat de Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys o AnySoftKeyboard ho configura tot, i l\'aplicació se salta les preguntes.</string>
     <string name="onboarding_restored_info">La còpia de seguretat s\'ha restaurat. Activa el teclat a dalt i després prem Finalitza.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Un lliscament ràpid mou el cursor. Manteniu premut i llisqueu per canviar l\'idioma</string>
     <string name="onboarding_spacebar_cursor_language_title">Cursor i idioma</string>
@@ -9746,7 +9746,7 @@
         <item quantity="one">L\'aplicació ha importat %1$s amb %2$d icona.</item>
         <item quantity="other">L\'aplicació ha importat %1$s amb %2$d icones.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Aquest fitxer no és un paquet d\'icones de WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Aquest fitxer no és un paquet d\'icones de Syntax.</string>
     <string name="plugins_icons_import_read_error">L\'aplicació no ha pogut llegir aquest fitxer.</string>
     <string name="plugins_icons_import_repairs_intro">L\'aplicació ha canviat això durant la importació:</string>
     <string name="plugins_icons_import_subtitle">Obre un fitxer .wmicons que algú ha compartit</string>
@@ -9853,7 +9853,7 @@
     <string name="plugins_log_title">Registre</string>
     <string name="plugins_module_title">Connectors</string>
     <string name="plugins_new_since_update">L\'última actualització ha afegit: %1$s. Estan desactivats fins que els activeu.</string>
-    <string name="plugins_not_a_plugin_error">Aquest fitxer no és un connector de WM Keyboard.</string>
+    <string name="plugins_not_a_plugin_error">Aquest fitxer no és un connector de Syntax.</string>
     <string name="plugins_parked_delete">Elimina les dades que ha desat %1$s</string>
     <string name="plugins_parked_delete_confirm_body">Aquesta acció no es pot desfer. Si torneu a instal·lar el connector, començarà buit.</string>
     <string name="plugins_parked_delete_confirm_title">Voleu suprimir les dades que ha desat %1$s?</string>
@@ -10119,7 +10119,7 @@
     <string name="privacy_permissions_network_state_title">Estat de la xarxa</string>
     <string name="privacy_permissions_notifications_subtitle">Controls multimèdia al teclat i codis d\'un sol ús de les notificacions</string>
     <string name="privacy_permissions_notifications_title">Accés a les notificacions</string>
-    <string name="privacy_permissions_one_entry_info">El teclat té cinc serveis d\'accessibilitat: gestos de lector de pantalla, lectura de pantalla amb IA, pantalla dividida, botons del sistema i ratolí tàctil. Cadascun és independent perquè li pugueu donar només el poder que necessita. Amb això activat, Android llista un sol servei de WM Keyboard i activar-lo dóna al teclat els cinc poders alhora. Cada part només actua quan feu servir la seva funció.\n\n      El canvi amaga les entrades antigues, així que activeu la nova a la configuració d\'accessibilitat d\'Android després. Si teniu concedida la configuració segura d\'escriptura mitjançant Shizuku o root, el teclat ho farà per vosaltres.</string>
+    <string name="privacy_permissions_one_entry_info">El teclat té cinc serveis d\'accessibilitat: gestos de lector de pantalla, lectura de pantalla amb IA, pantalla dividida, botons del sistema i ratolí tàctil. Cadascun és independent perquè li pugueu donar només el poder que necessita. Amb això activat, Android llista un sol servei de Syntax i activar-lo dóna al teclat els cinc poders alhora. Cada part només actua quan feu servir la seva funció.\n\n      El canvi amaga les entrades antigues, així que activeu la nova a la configuració d\'accessibilitat d\'Android després. Si teniu concedida la configuració segura d\'escriptura mitjançant Shizuku o root, el teclat ho farà per vosaltres.</string>
     <string name="privacy_permissions_one_entry_subtitle">Llista el teclat WM una sola vegada a la configuració d\'accessibilitat d\'Android, en lloc de fer-ho un cop per funció</string>
     <string name="privacy_permissions_one_entry_title">Una entrada d\'accessibilitat</string>
     <string name="privacy_permissions_one_entry_turn_on">Activeu l\'entrada del teclat WM a la configuració d\'accessibilitat d\'Android</string>
@@ -10146,7 +10146,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Resposta hàptica en prémer una tecla</string>
     <string name="privacy_permissions_vibrate_title">Vibració</string>
     <string name="privacy_qualcomm_licence_accept">Accepta i descarrega</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Per executar la IA a l\'NPU, el teclat necessita el temps d\'execució QNN de Qualcomm per al xip del teu telèfon (uns %1$s). El teclat el descarrega des del propi paquet de Qualcomm a Maven Central, per la qual cosa Qualcomm et proporciona aquests fitxers sota la seva Llicència AI Stack, no WM Keyboard. La llicència diu que has de tenir 18 anys o més i que acceptes els seus termes.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Per executar la IA a l\'NPU, el teclat necessita el temps d\'execució QNN de Qualcomm per al xip del teu telèfon (uns %1$s). El teclat el descarrega des del propi paquet de Qualcomm a Maven Central, per la qual cosa Qualcomm et proporciona aquests fitxers sota la seva Llicència AI Stack, no Syntax. La llicència diu que has de tenir 18 anys o més i que acceptes els seus termes.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Llicència de Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Temps d\'execució de l\'NPU de Qualcomm</string>
     <string name="privacy_qualcomm_licence_view">Veure llicència</string>
@@ -12550,7 +12550,7 @@
     </plurals>
     <string name="supporters_hero_none">Sigues el primer a col·laborar</string>
     <string name="supporters_hero_tagline">Gratuït, sense anuncis i sense nivells de pagament, gràcies a persones com aquestes.</string>
-    <string name="supporters_intro">WM Keyboard és gratuït, sense anuncis i sense nivells de pagament. Aquestes persones hi han donat suport de totes maneres. Aquí només es mostra el nom que cadascú ha donat. La llista del lloc web també mostra el que ha donat cadascú.</string>
+    <string name="supporters_intro">Syntax és gratuït, sense anuncis i sense nivells de pagament. Aquestes persones hi han donat suport de totes maneres. Aquí només es mostra el nom que cadascú ha donat. La llista del lloc web també mostra el que ha donat cadascú.</string>
     <string name="supporters_just_now">Ara mateix</string>
     <string name="supporters_kind_member">Membre</string>
     <string name="supporters_kind_tip">Propina</string>
@@ -12589,7 +12589,7 @@
     <string name="text_actions_settings_show_ask_ai">Pregunta a la IA al full</string>
     <string name="text_actions_settings_show_look_up">Cerca al full</string>
     <string name="text_actions_settings_show_note">Desa com a nota al full</string>
-    <string name="text_actions_settings_show_subtitle">Mostra aquest botó al full des del qual WM Keyboard s\'obre des del menú de selecció</string>
+    <string name="text_actions_settings_show_subtitle">Mostra aquest botó al full des del qual Syntax s\'obre des del menú de selecció</string>
     <string name="text_actions_settings_show_translate">Tradueix al full</string>
     <string name="text_actions_settings_translate_info">Afegeix WM Translate al menú que mostren altres aplicacions per al text seleccionat. Un toc obre directament la traducció de la selecció. L\'eina de traducció ha d\'estar activada. Aquesta configuració està desactivada per defecte.</string>
     <string name="text_actions_settings_translate_subtitle">Una entrada que s\'obre directament a la traducció. Necessita l\'eina de traducció</string>
@@ -13166,9 +13166,9 @@
         <item quantity="other">S\'estan important temes: %d llegits fins ara</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Un fitxer .clinktheme</string>
-    <string name="theme_import_damaged_error">Això és un tema de WM Keyboard, però el fitxer està danyat o incomplet. Torneu-lo a exportar i envieu el fitxer en lloc del text.</string>
+    <string name="theme_import_damaged_error">Això és un tema de Syntax, però el fitxer està danyat o incomplet. Torneu-lo a exportar i envieu el fitxer en lloc del text.</string>
     <string name="theme_import_done_message">L\'aplicació ha importat %1$s.</string>
-    <string name="theme_import_file_subtitle">Un tema de WM Keyboard o un ZIP amb diversos</string>
+    <string name="theme_import_file_subtitle">Un tema de Syntax o un ZIP amb diversos</string>
     <string name="theme_import_file_title">Fitxer de tema</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">Un fitxer de tema .flex</string>
@@ -13195,7 +13195,7 @@
     <string name="theme_import_row_title">Importa un tema</string>
     <string name="theme_import_screenshot_subtitle">Els colors, la forma de les tecles i el fons, extrets d\'una foto d\'un teclat</string>
     <string name="theme_import_unreadable_error">L\'aplicació no ha pogut llegir el fitxer. És possible que sigui més gran de 64 MB o que ja no existeixi.</string>
-    <string name="theme_import_wrong_file_error">Aquest fitxer no és un tema de WM Keyboard.</string>
+    <string name="theme_import_wrong_file_error">Aquest fitxer no és un tema de Syntax.</string>
     <string name="theme_key_background_title">Fons de la tecla</string>
     <string name="theme_key_border_title">Vora de la tecla</string>
     <string name="theme_key_caps_art_section_body">Una imatge que es mostra a les mateixes tecles en lloc de darrere. La imatge de les tecles talla la imatge de fons del tema en trossos, un a cada tecla, i una d\'animada continua reproduint-se allà. El lliscador de difuminat de la imatge sota el tauler també difumina les peces.\n\n      La imatge del tema és la mateixa imatge que la imatge de fons sota el tauler. Si la canvieu o l\'elimineu en un lloc, canviarà en tots dos. Quan en seleccioneu una aquí, va a les tecles, i el tauler només mostra el seu color o gradient entre elles. La imatge de fons horitzontal, si en configureu una, la substitueix a les tecles en horitzontal.</string>
@@ -13629,7 +13629,7 @@
     <string name="theme_skin_remove_action">Elimina el fons de teclat</string>
     <string name="theme_skin_section_body">Tecles dibuixades a mà des d\'un fitxer: cada tipus de tecla es dibuixa com a capes de formes vectorials, acolorides pels colors propis del tema. La disposició del fitxer coincideix amb els documents de pell del teclat Kyng. El disseny de les tecles substitueix els colors, el material i la vora de les tecles.</string>
     <string name="theme_skin_section_title">Art clau</string>
-    <string name="theme_skin_unreadable">Aquest fitxer no té cap element gràfic de teclat que WM Keyboard pugui llegir.</string>
+    <string name="theme_skin_unreadable">Aquest fitxer no té cap element gràfic de teclat que Syntax pugui llegir.</string>
     <string name="theme_sound_title">So de les tecles</string>
     <string name="theme_strip_sheet_title">Barra de suggeriments</string>
     <string name="theme_suggestion_bar_body">El color darrere de les barres a sobre i a sota de les tecles. Aquesta és la barra de suggeriments, la fila de la barra d\'eines, la fila d\'emojis, la fila de símbols, la barra del diccionari, la barra de text elegant i les macros de selecció. En automàtic, les barres mostren el color del teclat, o la imatge o degradat del teclat. Les paraules de la barra mantenen el seu color del teclat. Si feu que aquest color sigui molt diferent del del teclat, configureu també el text de suggeriment al grup de Panells i suggeriments.</string>
@@ -13801,10 +13801,10 @@
     <string name="tool_open_page_subtitle">Obre la seva pròpia pantalla en aquesta aplicació</string>
     <string name="tool_open_screen_subtitle">Pantalla completa, tal com s\'obre des de la drecera de la pantalla d\'inici</string>
     <string name="tool_open_title">Obre fora del teclat</string>
-    <string name="tool_screen_not_current">Aquesta eina s\'executa dins de WM Keyboard. Feu que WM Keyboard sigui el vostre teclat per obrir-la aquí.</string>
+    <string name="tool_screen_not_current">Aquesta eina s\'executa dins de Syntax. Feu que Syntax sigui el vostre teclat per obrir-la aquí.</string>
     <string name="tool_screen_starting">S\'està iniciant el teclat WM…</string>
     <string name="tool_shortcut_field_hint">El text que escriu l\'eina apareix aquí</string>
-    <string name="tool_shortcut_not_current">L\'eina s\'obre a WM Keyboard, que no és el teclat en ús</string>
+    <string name="tool_shortcut_not_current">L\'eina s\'obre a Syntax, que no és el teclat en ús</string>
     <string name="tool_shortcut_switch_action">Canvia de teclat</string>
     <string name="toolai_ai_action_append_info">El resultat s\'afegeix després del vostre text. El vostre text es queda com està. Si està desactivat, el resultat ocupa el lloc del vostre text.</string>
     <string name="toolai_ai_action_append_subtitle">Substituir afegeix el resultat després del text en lloc de fer-ho al seu lloc</string>
@@ -14108,7 +14108,7 @@
     <string name="toolai_ai_translate_to_label">Idioma de destinació per a l\'acció de traducció</string>
     <string name="toolai_api_key_yours_hint">L\'aplicació utilitza la teva clau</string>
     <string name="toolai_assistant_info">Inclou el teclat WM entre les aplicacions d\'assistent digital d\'Android. Si el seleccioneu, una premsa llarga al botó d\'inici o d\'encesa, o lliscar cap amunt des d\'una cantonada inferior, obri un menú curt sobre l\'aplicació on sou: pregunteu sobre la pantalla, expliqueu-la, traduïu-la, pregunteu per veu o inicieu un xat. Cadascun obri el xat d\'IA amb els models i les eines de l\'eina d\'IA, i no s\'envia res fins que l\'envieu. El text de la pantalla només s\'hi inclou quan l\'opció Utilitza el text de la pantalla està activada a la configuració de l\'assistent d\'Android. Tot i que el teclat WM és l\'assistent, també és el reconeixedor de veu del telèfon, utilitzant els motors de la pantalla d\'escriptura per veu. Activar això no canvia l\'assistent: trieu el teclat WM a la fila de sota.</string>
-    <string name="toolai_assistant_pick_hint">Toca l\'aplicació d\'assistent digital en aquesta pàgina i tria WM Keyboard</string>
+    <string name="toolai_assistant_pick_hint">Toca l\'aplicació d\'assistent digital en aquesta pàgina i tria Syntax</string>
     <string name="toolai_assistant_pick_subtitle">Obre la configuració d\'Android, on es pot triar el teclat WM</string>
     <string name="toolai_assistant_pick_title">Tria l\'assistent del telèfon</string>
     <string name="toolai_assistant_subtitle">El gest de l\'assistent obre un menú d\'accions de xat d\'IA</string>
@@ -14263,7 +14263,7 @@
     <string name="toolai_strip_suggest_chars_info">Quants caràcters abans del cursor van al model amb cada sol·licitud. Més text dóna al model més elements per treballar i ofereix millors suggeriments. Menys text és més ràpid, i s\'envia menys del que escriviu.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Quants caràcters abans del cursor envia cada sol·licitud</string>
     <string name="toolai_strip_suggest_chars_title">Text a enviar</string>
-    <string name="toolai_strip_suggest_chat_subtitle">També envia els últims missatges de la pantalla, de manera que els suggeriments s\'ajusten a la conversa i un quadre de missatges buit rep l\'inici d\'una resposta. Requereix el servei de lectura de pantalla WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">També envia els últims missatges de la pantalla, de manera que els suggeriments s\'ajusten a la conversa i un quadre de missatges buit rep l\'inici d\'una resposta. Requereix el servei de lectura de pantalla Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Utilitza el xat de la pantalla</string>
     <string name="toolai_strip_suggest_composing_delay_title">Espereu abans de demanar a mig de paraula</string>
     <string name="toolai_strip_suggest_composing_info">El teclat també pregunta al model mentre estàs al mig d\'una paraula, i per a la conversió d\'una lectura xinesa o japonesa. Això envia moltes més peticions, la qual cosa costa més amb un proveïdor de pagament. Un model que raona abans de respondre és massa lent per a això i s\'omet.</string>
@@ -14546,7 +14546,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Conserva la imatge completa 4:3 en lloc de la part que es veu al visor</string>
     <string name="tooldetail_camera_fullframe_title">Envia la foto completa</string>
     <string name="tooldetail_camera_gallery_info">Aquesta configuració està desactivada per defecte, ja que les fotos que feu aquí normalment són per enviar una sola vegada i no per guardar-les. Activat: el teclat copia cada foto a la galeria i també l\'envia.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Mantén també les fotos a Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Mantén també les fotos a Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Desa a la galeria</string>
     <string name="tooldetail_camera_haptics_title">Hàptica</string>
     <string name="tooldetail_camera_info">El teclat retalla les fotos al que mostra el visor, les desa a l\'emmagatzematge privat de l\'aplicació i les envia al xat. Res va a la teva galeria i la càmera només funciona mentre l\'eina està oberta.\n\n      Activa \"Envia la foto sencera\" si vols la imatge completa en format 4:3 i no només la part que es veu al visor.</string>
@@ -14728,8 +14728,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Això obre l\'escàner de documents propi del teclat. Troba la pàgina a la imatge de la càmera o a una foto, et permet moure\'n les cantonades, l\'aplana i la pot netejar per deixar-la com a paper blanc en color, gris o blanc i negre. Les pàgines escanejades es retornen com a imatges. El teclat les posa al xat com una foto de la càmera quan es torna a obrir. Tot s\'executa al teu dispositiu, sense els serveis de Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Escaneja amb l\'escàner propi del teclat en lloc del de Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Utilitza l\'escàner integrat</string>
-    <string name="tooldetail_doc_scan_gallery_info">També desa cada pàgina escanejada a Pictures/WM Keyboard, de manera que conserveu una còpia un cop enviada. Aquesta configuració està desactivada per defecte.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Guarda també les pàgines escanejades a Imatges/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">També desa cada pàgina escanejada a Pictures/Syntax, de manera que conserveu una còpia un cop enviada. Aquesta configuració està desactivada per defecte.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Guarda també les pàgines escanejades a Imatges/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Desa a la galeria</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">L\'escàner integrat s\'obre al lloc de les tecles, com l\'escàner de text, i l\'aplicació es manté visible a sobre. Amb això desactivat, l\'escàner s\'obre a pantalla completa. Aquesta configuració està activada per defecte.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">L\'escàner integrat s\'obre en lloc de les tecles, com l\'escàner de text. Desactivat: pantalla completa</string>
@@ -14816,7 +14816,7 @@
     <string name="tooldetail_grammar_giella_installed">Versió %1$s, %2$s. Comprova primer quan el teclat està en aquest idioma.</string>
     <string name="tooldetail_grammar_giella_module_info">La verificació gramatical de GiellaLT és una part addicional del teclat. S\'obté amb el primer corrector gramatical que baixeu.</string>
     <string name="tooldetail_grammar_giella_size">Baixada de %1$s, %2$s</string>
-    <string name="tooldetail_grammar_info">La comprovació gramatical s\'executa al vostre dispositiu amb el motor Harper, el mateix que hi ha darrere de harper-ls. Funciona fora de línia i no penja res del que escriviu. Obriu l\'eina mentre escriviu per veure els problemes amb correccions d\'una sola pressió. El xip de dialecte al tauler també canvia el dialecte.\n\n      Harper també pot actuar com el corrector ortogràfic del sistema d\'Android. Els subratllats i els menús de correcció dins d\'altres aplicacions també provenen d\'aquí. El botó de dalt obre la pantalla del corrector ortogràfic del sistema. Seleccioneu WM Keyboard allà. Segueix el dialecte que seleccioneu a dalt. Si el vostre dispositiu amaga aquesta pantalla, el botó obre la configuració del mètode d\'entrada.</string>
+    <string name="tooldetail_grammar_info">La comprovació gramatical s\'executa al vostre dispositiu amb el motor Harper, el mateix que hi ha darrere de harper-ls. Funciona fora de línia i no penja res del que escriviu. Obriu l\'eina mentre escriviu per veure els problemes amb correccions d\'una sola pressió. El xip de dialecte al tauler també canvia el dialecte.\n\n      Harper també pot actuar com el corrector ortogràfic del sistema d\'Android. Els subratllats i els menús de correcció dins d\'altres aplicacions també provenen d\'aquí. El botó de dalt obre la pantalla del corrector ortogràfic del sistema. Seleccioneu Syntax allà. Segueix el dialecte que seleccioneu a dalt. Si el vostre dispositiu amaga aquesta pantalla, el botó obre la configuració del mètode d\'entrada.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Els errors ortogràfics estan subratllats, i tocar-ne un no mostra cap finestra emergent amb correccions. Utilitzeu això si només voleu veure els errors i corregir-los vosaltres mateixos. Aquesta configuració està desactivada per defecte.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Marca les faltes d\'ortografia però no ofereix correccions</string>
     <string name="tooldetail_grammar_no_suggestions_title">Només subratllat, sense finestra emergent de correcció</string>
@@ -15026,8 +15026,8 @@
     <string name="tooldetail_launcher_route_untested">no verificat</string>
     <string name="tooldetail_launcher_route_vivo">finestra petita de vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Finestra petita de Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">S\'està executant. Toqueu per permetre WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">S\'ha indicat a Shizuku que no ho torni a preguntar. Permeteu WM Keyboard a la llista d\'aplicacions de Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">S\'està executant. Toqueu per permetre Syntax</string>
+    <string name="tooldetail_launcher_shizuku_denied">S\'ha indicat a Shizuku que no ho torni a preguntar. Permeteu Syntax a la llista d\'aplicacions de Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Permet que les aplicacions s\'obrin flotants o dividides en telèfons que s\'hi neguen. Toqueu per obtenir Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Permès. Les finestres flotants i la pantalla dividida ho poden utilitzar on res més funcioni</string>
     <string name="tooldetail_launcher_shizuku_start">Instal·lat, no s\'està executant. Toqueu per obrir-lo i iniciar-lo</string>
@@ -15446,8 +15446,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Repara al voltant del 7% d\'un codi danyat. Conté la major quantitat de text</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Repara al voltant d\'un 15%. Adequat per a un codi en una pantalla</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Repara al voltant del 25%. Bo per a un codi que imprimiu</string>
-    <string name="tooldetail_qr_gen_gallery_info">També desa cada codi que creeu a Pictures/WM Keyboard. Aquesta configuració està desactivada per defecte.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Mantén també els codis generats a Imatges/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">També desa cada codi que creeu a Pictures/Syntax. Aquesta configuració està desactivada per defecte.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Mantén també els codis generats a Imatges/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Desa a la galeria</string>
     <string name="tooldetail_qr_gen_send_image_desc">Sempre una imatge senzilla, que totes les aplicacions accepten</string>
     <string name="tooldetail_qr_gen_send_info">Algunes aplicacions de xat dibuixen una imatge entrant senzilla sense bombolla. Això pot semblar un adhesiu, tot i que s\'ha enviat com a imatge. El mode d\'adhesius ofereix el tipus d\'adhesiu de WhatsApp en el seu lloc, on l\'aplicació ho admet.</string>
@@ -15525,10 +15525,10 @@
     <string name="tooldetail_remote_pair_code_field">Codi del televisor</string>
     <string name="tooldetail_remote_pair_connecting">S\'està connectant…</string>
     <string name="tooldetail_remote_pair_done">S\'ha vinculat. El comandament a distància es troba al tauler del comandament del teclat.</string>
-    <string name="tooldetail_remote_pair_lg">Mireu el televisor: pregunta si voleu acceptar WM Keyboard. Trieu Acceptar amb el comandament a distància propi del televisor.</string>
+    <string name="tooldetail_remote_pair_lg">Mireu el televisor: pregunta si voleu acceptar Syntax. Trieu Acceptar amb el comandament a distància propi del televisor.</string>
     <string name="tooldetail_remote_pair_refused">El televisor ha dit que no. Torneu-ho a provar i accepteu-ho al televisor.</string>
     <string name="tooldetail_remote_pair_roku_blocked">El Roku rebutja els comandaments. Al Roku, obriu Configuració, Sistema, Configuració avançada del sistema, Control per aplicacions mòbils i permeteu l\'accés a la xarxa.</string>
-    <string name="tooldetail_remote_pair_samsung">Mireu la televisi\': pregunta si voleu permetre WM Keyboard. Trieu Permetre amb el comandament propi de la televisi\'.</string>
+    <string name="tooldetail_remote_pair_samsung">Mireu la televisi\': pregunta si voleu permetre Syntax. Trieu Permetre amb el comandament propi de la televisi\'.</string>
     <string name="tooldetail_remote_pair_timed_out">Ningú ha respost a la televisió a temps. Torna-ho a provar i accepta l\'avís.</string>
     <string name="tooldetail_remote_pair_title">Vincular %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">No ha respost ningú en aquesta adreça. Comproveu que el televisor estigui engegat i connectat a la mateixa xarxa Wi-Fi que aquest telèfon.</string>
@@ -15670,8 +15670,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">No s\'ha pogut obtenir la llista. Escriu l\'adreça del servidor a Configuració en el seu lloc.</string>
     <string name="tooldetail_speed_run_group">L\'execució</string>
     <string name="tooldetail_speed_run_info">Una execució fa ping al servidor deu vegades, després descarrega durant el temps establert aquí i, finalment, penja durant el mateix temps. Les xifres principals deixen fora el primer cinquè de cada transferència, on les connexions encara s\'estan obrint.</string>
-    <string name="tooldetail_speed_save_gallery_info">Es guarda una còpia de cada targeta que envieu a Pictures/WM Keyboard. El botó Desa del tauler desa una targeta tant si aquesta opció està activada com si no. Aquesta configuració està desactivada per defecte.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Una còpia de cada targeta que envieu va a Pictures/WM Keyboard. El botó Desa del tauler en desa una, estigui activat o no.</string>
+    <string name="tooldetail_speed_save_gallery_info">Es guarda una còpia de cada targeta que envieu a Pictures/Syntax. El botó Desa del tauler desa una targeta tant si aquesta opció està activada com si no. Aquesta configuració està desactivada per defecte.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Una còpia de cada targeta que envieu va a Pictures/Syntax. El botó Desa del tauler en desa una, estigui activat o no.</string>
     <string name="tooldetail_speed_save_gallery_title">Desa les targetes enviades a la galeria</string>
     <string name="tooldetail_speed_send_mode_image">Imatge</string>
     <string name="tooldetail_speed_send_mode_info">Com s\'envia una targeta de la mida d\'un adhesiu. Un adhesiu es mostra gran amb un fons transparent, a les aplicacions que accepten adhesius. Una imatge funciona a totes les aplicacions. Les targetes de les altres mides s\'envien sempre com a imatges.</string>
@@ -15824,7 +15824,7 @@
     <string name="tooldetail_todo_sync_done">Sincronitzat. %1$d entrades, %2$d sortides, %3$d eliminades.</string>
     <string name="tooldetail_todo_sync_failed">La sincronització ha fallat: %1$s</string>
     <string name="tooldetail_todo_sync_group">Sincronització de l\'aplicació de tasques</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard llegeix i escriu la llista a través de l\'aplicació de tasques d\'aquest telèfon. Mai no es connecta al vostre servidor per si mateix; DAVx5 ho fa, segons el seu propi horari.\n\n      Les tasques que afegiu aquí apareixen a l\'aplicació de tasques, i les tasques que afegiu allà apareixen aquí. Les marques, les edicions i les supressions van en ambdues direccions. Els passos continuen sent passos. La llista de tasques pendents no té recordatoris, de manera que un recordatori establert a l\'aplicació de tasques es queda allà.\n\n      jtx Board no és compatible. El seu proveïdor només respon als adaptadors de sincronització, i un canvi escrit d\'aquesta manera mai no arriba al servidor.</string>
+    <string name="tooldetail_todo_sync_info">Syntax llegeix i escriu la llista a través de l\'aplicació de tasques d\'aquest telèfon. Mai no es connecta al vostre servidor per si mateix; DAVx5 ho fa, segons el seu propi horari.\n\n      Les tasques que afegiu aquí apareixen a l\'aplicació de tasques, i les tasques que afegiu allà apareixen aquí. Les marques, les edicions i les supressions van en ambdues direccions. Els passos continuen sent passos. La llista de tasques pendents no té recordatoris, de manera que un recordatori establert a l\'aplicació de tasques es queda allà.\n\n      jtx Board no és compatible. El seu proveïdor només respon als adaptadors de sincronització, i un canvi escrit d\'aquesta manera mai no arriba al servidor.</string>
     <string name="tooldetail_todo_sync_last">Darrera sincronització %1$s</string>
     <string name="tooldetail_todo_sync_never">Encara no s\'ha sincronitzat</string>
     <string name="tooldetail_todo_sync_no_list">La llista de tasques ha desaparegut. Tria\'n una altra.</string>
@@ -16133,7 +16133,7 @@
     <string name="tooldetail_wmcalendar_share_title">Comparteix la IA amb el Calendari WM</string>
     <string name="tooldetail_wmchroma_get_subtitle">Aquesta eina està construïda sobre WM Chroma, un selector de color independent, que no està instal·lat</string>
     <string name="tooldetail_wmchroma_get_title">Obteniu WM Chroma</string>
-    <string name="tooldetail_wmchroma_open_subtitle">Les paletes, els colors recents i les seleccions de pantalla provenen de WM Chroma. El seu commutador \'Treballar amb WM Keyboard\', a Configuració &gt; Sistema, activa i desactiva l\'enllaç</string>
+    <string name="tooldetail_wmchroma_open_subtitle">Les paletes, els colors recents i les seleccions de pantalla provenen de WM Chroma. El seu commutador \'Treballar amb Syntax\', a Configuració &gt; Sistema, activa i desactiva l\'enllaç</string>
     <string name="tooldetail_wmchroma_open_title">Obre WM Chroma</string>
     <string name="tooldetail_wmnotes_missing">WM Notes no està instal·lat. Amb aquesta aplicació, aquestes notes també es poden llegir i modificar a WM Notes.</string>
     <string name="tooldetail_wmnotes_share_follow">Anar al mateix ritme</string>
@@ -17746,8 +17746,8 @@
     <string name="update_action_later">Ara no</string>
     <string name="update_action_notes">Què hi ha de nou</string>
     <string name="update_action_update">Actualitza ara</string>
-    <string name="update_card_available_body">Hi ha una versió més recent de WM Keyboard a %1$s. Tu tries quan descarregar-la i quan instal·lar-la.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s està a la versió %2$s. Tu tries quan descarregar-lo i quan instal·lar-lo.</string>
+    <string name="update_card_available_body">Hi ha una versió més recent de Syntax a %1$s. Tu tries quan descarregar-la i quan instal·lar-la.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s està a la versió %2$s. Tu tries quan descarregar-lo i quan instal·lar-lo.</string>
     <string name="update_card_available_title">Actualització disponible</string>
     <string name="update_card_downloading_title">S\'està baixant l\'actualització</string>
     <string name="update_card_installing_body">L\'aplicació es reiniciarà en un moment.</string>
@@ -18158,7 +18158,7 @@
     <string name="voice_input_error_no_engine">No hi ha cap motor de veu preparat per a aquest idioma. Baixeu un model o configureu un servidor a Escriptura per veu.</string>
     <string name="voice_input_error_no_speech">No s\'ha sentit res</string>
     <string name="voice_input_error_other">No s\'han pogut esbrinar les paraules</string>
-    <string name="voice_input_error_permission">WM Keyboard necessita el permís del micròfon</string>
+    <string name="voice_input_error_permission">Syntax necessita el permís del micròfon</string>
     <string name="voice_input_label">Entrada de veu del teclat WM</string>
     <string name="voice_input_listening">S\'està escoltant...</string>
     <string name="voice_input_mic">Micròfon. Toqueu per finalitzar</string>
@@ -18336,9 +18336,9 @@
     <string name="voice_suppress_symbols_subtitle">Omet els símbols que escriu el reconeixedor, com ara @ $ i %</string>
     <string name="voice_suppress_symbols_title">Omet els símbols</string>
     <string name="voice_system_info">El reconeixement utilitza el reconeixedor de veu del teu dispositiu. A Android 12 i versions posteriors, s\'executa al dispositiu quan el model d\'idioma està instal·lat. Si no ho està, l\'àudio s\'envia al servei de reconeixement mentre parles. Mantén premut el micròfon per parlar a l\'estil walkie-talkie. S\'atura quan el deixes anar.</string>
-    <string name="voice_system_input_info">Llista WM Keyboard entre les aplicacions d\'entrada de veu d\'Android, de manera que el micròfon del quadre de cerca d\'un navegador, una aplicació de notes o un llançador pot utilitzar els motors configurats en aquesta pantalla sense que el teclat estigui obert. Cada idioma utilitza el seu propi motor, com ho fa aquí. Activar això no canvia l\'entrada de veu del telèfon: trieu WM Keyboard a la fila inferior. Amb el reconeixedor del telèfon com a motor, les sol·licituds hi van. Desactiveu això i WM Keyboard abandona la llista.</string>
-    <string name="voice_system_input_pick_hint">Toqueu Entrada de veu en aquesta pàgina i trieu WM Keyboard</string>
-    <string name="voice_system_input_pick_subtitle">Obre la configuració d\'Android, on es pot triar el WM Keyboard</string>
+    <string name="voice_system_input_info">Llista Syntax entre les aplicacions d\'entrada de veu d\'Android, de manera que el micròfon del quadre de cerca d\'un navegador, una aplicació de notes o un llançador pot utilitzar els motors configurats en aquesta pantalla sense que el teclat estigui obert. Cada idioma utilitza el seu propi motor, com ho fa aquí. Activar això no canvia l\'entrada de veu del telèfon: trieu Syntax a la fila inferior. Amb el reconeixedor del telèfon com a motor, les sol·licituds hi van. Desactiveu això i Syntax abandona la llista.</string>
+    <string name="voice_system_input_pick_hint">Toqueu Entrada de veu en aquesta pàgina i trieu Syntax</string>
+    <string name="voice_system_input_pick_subtitle">Obre la configuració d\'Android, on es pot triar el Syntax</string>
     <string name="voice_system_input_pick_title">Trieu l\'entrada de veu del telèfon</string>
     <string name="voice_system_input_subtitle">Ofereix els motors de veu del teclat com a entrada de veu del telèfon</string>
     <string name="voice_system_input_title">Entrada de veu per a altres aplicacions</string>

@@ -157,7 +157,7 @@
     <string name="about_follow_title">WM ਕੀਬੋਰਡ ਨੂੰ ਫਾਲੋ ਕਰੋ</string>
     <string name="about_free_software_body">WM ਕੀਬੋਰਡ ਮੁਫਤ ਸਾਫਟਵੇਅਰ ਹੈ। ਤੁਸੀਂ ਇਸਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ, ਇਸਨੂੰ ਬਦਲ ਸਕਦੇ ਹੋ ਅਤੇ ਇਸਨੂੰ ਦੂਜੇ ਲੋਕਾਂ ਨੂੰ ਦੇ ਸਕਦੇ ਹੋ। ਤੁਹਾਨੂੰ ਇਸਦੇ ਨਾਲ ਕਾਪੀਰਾਈਟ ਨੋਟਿਸ ਅਤੇ ਲਾਇਸੈਂਸ ਟੈਕਸਟ ਨੂੰ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ।</string>
     <string name="about_launcher_name_info">ਇਹ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਐਪ ਡ੍ਰਾਅਰ ਅਤੇ ਤੁਹਾਡੀ ਹੋਮ ਸਕ੍ਰੀਨ \'ਤੇ ਆਈਕਨ ਦੇ ਹੇਠਾਂ ਨਾਮ ਬਦਲਦਾ ਹੈ। ਬਾਕੀ ਹਰ ਥਾਂ, ਜਿਵੇਂ ਕਿ ਐਂਡਰੌਇਡ ਐਪ ਸੈਟਿੰਗਾਂ, ਕੀਬੋਰਡ ਸੂਚੀ ਅਤੇ ਐਪ ਸਟੋਰਾਂ ਵਿੱਚ, ਐਪ ਆਪਣਾ ਪੂਰਾ ਨਾਮ ਰੱਖਦੀ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਐਪ ਨੂੰ ਇਸਦੇ ਆਈਕਨ ਤੋਂ ਖੋਲ੍ਹਿਆ ਹੈ, ਤਾਂ ਜਦੋਂ ਤੁਸੀਂ ਨਾਮ ਬਦਲਦੇ ਹੋ ਤਾਂ ਇਹ ਸਕ੍ਰੀਨ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹ ਜਾਂਦੀ ਹੈ। ਤੁਹਾਡੇ ਲਾਂਚਰ ਨੂੰ ਨਵਾਂ ਨਾਮ ਦਿਖਾਉਣ ਵਿੱਚ ਕੁਝ ਸਕਿੰਟ ਲੱਗ ਸਕਦੇ ਹਨ। ਜੇਕਰ ਆਈਕਨ ਤੁਹਾਡੀ ਹੋਮ ਸਕ੍ਰੀਨ ਤੋਂ ਹਟ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇਸਨੂੰ ਐਪ ਡ੍ਰਾਅਰ ਤੋਂ ਦੁਬਾਰਾ ਸ਼ਾਮਲ ਕਰੋ।</string>
-    <string name="about_launcher_name_subtitle">ਐਪ ਆਈਕਨ ਦੇ ਹੇਠਾਂ \"WMK\" ਦਿਖਾਓ, ਨਾ ਕਿ \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">ਐਪ ਆਈਕਨ ਦੇ ਹੇਠਾਂ \"WMK\" ਦਿਖਾਓ, ਨਾ ਕਿ \"Syntax\"</string>
     <string name="about_launcher_name_title">ਛੋਟਾ ਐਪ ਨਾਮ</string>
     <string name="about_launcher_shown_info">ਆਈਕਨ ਨੂੰ ਹਟਾਉਣ ਲਈ ਇਸਨੂੰ ਬੰਦ ਕਰੋ। ਕੀਬੋਰਡ ਕੰਮ ਕਰਨਾ ਜਾਰੀ ਰੱਖਦਾ ਹੈ, ਅਤੇ ਇਹ ਸੈਟਿੰਗਾਂ ਹਾਲੇ ਵੀ ਇੱਕ ਟੈਪ ਦੀ ਦੂਰੀ \'ਤੇ ਹਨ: ਕੀਬੋਰਡ \'ਤੇ ਸੈਟਿੰਗਾਂ ਕੁੰਜੀ, ਐਂਡਰਾਇਡ ਦੀਆਂ ਕੀਬੋਰਡ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਕੀਬੋਰਡ ਦੀ ਐਂਟਰੀ, ਜਾਂ ਇੱਕ ਸੈਟਿੰਗ ਲਿੰਕ। ਆਈਕਨ \'ਤੇ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਦਬਾਉਣ ਵਾਲੇ ਸ਼ਾਰਟਕੱਟ ਵੀ ਇਸਦੇ ਨਾਲ ਚਲੇ ਜਾਂਦੇ ਹਨ। ਐਂਡਰਾਇਡ 10 ਅਤੇ ਨਵੇਂ ਵਰਜਨਾਂ \'ਤੇ, ਐਂਡਰਾਇਡ ਇੱਕ ਆਈਕਨ ਵਾਪਸ ਲਗਾ ਸਕਦਾ ਹੈ ਜੋ ਐਪ ਜਾਣਕਾਰੀ ਪੰਨੇ ਨੂੰ ਖੋਲ੍ਹਦਾ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਹਰੇਕ ਸਥਾਪਿਤ ਐਪ ਲਈ ਅਜਿਹਾ ਕਰਦਾ ਹੈ ਜਿਸਦਾ ਆਪਣਾ ਕੋਈ ਆਈਕਨ ਨਹੀਂ ਹੁੰਦਾ। ਸਿਰਫ਼ ਫੋਨ ਨਾਲ ਆਉਣ ਵਾਲੀਆਂ ਐਪਸ ਹੀ ਇਸ ਤੋਂ ਬਚਦੀਆਂ ਹਨ। ਹਰੇਕ ਐਪ ਲਈ ਇਸਨੂੰ ਰੋਕਣ ਲਈ, ਇੱਕ ਕੰਪਿਊਟਰ ਤੋਂ \'adb shell settings put global show_hidden_icon_apps_enabled 0\' ਚਲਾਓ।</string>
     <string name="about_launcher_shown_subtitle">ਤੁਹਾਡੇ ਐਪ ਡ੍ਰਾਅਰ ਅਤੇ ਤੁਹਾਡੀ ਹੋਮ ਸਕ੍ਰੀਨ \'ਤੇ ਐਪ ਆਈਕਨ</string>
@@ -602,7 +602,7 @@
     <string name="animations_wobble_label">ਹਿਲਣਾ-ਡੁਲਣਾ</string>
     <string name="animations_zoom_label">ਜ਼ੂਮ</string>
     <string name="animations_zoom_pop_label">ਜ਼ੂਮ ਪੌਪ</string>
-    <string name="app_name">WM ਕੀਬੋਰਡ</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">ਇੱਕ ਟੂਲ ਚੁਣੋ, ਫਿਰ ਪੁਸ਼ਟੀ ਕਰੋ ਕਿ ਤੁਹਾਡਾ ਲਾਂਚਰ ਇਸਨੂੰ ਕਿੱਥੇ ਰੱਖਦਾ ਹੈ</string>
     <string name="app_shortcuts_home_add_title">ਹੋਮ ਸਕ੍ਰੀਨ ਵਿੱਚ ਇੱਕ ਟੂਲ ਸ਼ਾਮਲ ਕਰੋ</string>
     <string name="app_shortcuts_home_group">ਹੋਮ ਸਕ੍ਰੀਨ</string>
@@ -1559,8 +1559,8 @@
     <string name="backup_nas_own_cert_info">ਹੋਮ ਨੈੱਟਵਰਕ \'ਤੇ ਜ਼ਿਆਦਾਤਰ NAS ਬਾਕਸ ਆਪਣਾ ਸੁਰੱਖਿਆ ਸਰਟੀਫਿਕੇਟ ਬਣਾਉਂਦੇ ਹਨ, ਜਿਸ \'ਤੇ ਕਿਸੇ ਅਥਾਰਟੀ ਨੇ ਦਸਤਖ਼ਤ ਨਹੀਂ ਕੀਤੇ ਹਨ। ਇਸ ਦੇ ਚਾਲੂ ਹੋਣ ਨਾਲ, ਐਪ ਉਸ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ, ਪਹਿਲੇ ਕਨੈਕਸ਼ਨ ਵਾਲੇ ਨੂੰ ਯਾਦ ਰੱਖਦਾ है, ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਕਿਸੇ ਵੱਖਰੇ ਤੋਂ ਇਨਕਾਰ ਕਰਦਾ ਹੈ। ਜਿਸ ਸਰਵਰ ਕੋਲ ਹਸਤਾਖਰਿਤ ਸਰਟੀਫਿਕੇਟ ਹੈ, ਉਸ ਲਈ ਇਸਨੂੰ ਬੰਦ ਰੱਖੋ।</string>
     <string name="backup_nas_own_cert_subtitle">ਘਰੇਲੂ ਨੈੱਟਵਰਕ \'ਤੇ ਜ਼ਿਆਦਾਤਰ NAS ਬਾਕਸ ਇੱਕ ਸਰਟੀਫਿਕੇਟ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹਨ ਜੋ ਉਹਨਾਂ ਨੇ ਖੁਦ ਬਣਾਇਆ ਹੈ। ਐਪ ਪਹਿਲੇ ਕਨੈਕਸ਼ਨ ਦੇ ਸਰਟੀਫਿਕੇਟ ਨੂੰ ਯਾਦ ਰੱਖਦੀ ਹੈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਕਿਸੇ ਵੱਖਰੇ ਸਰਟੀਫਿਕੇਟ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੰਦੀ ਹੈ।</string>
     <string name="backup_nas_own_cert_title">NAS ਦਾ ਸਰਟੀਫਿਕੇਟ ਸਵੀਕਾਰ ਕਰੋ</string>
-    <string name="backup_nas_path_hint_qnap">NAS ਦੇ ਸਿਖਰ ਤੋਂ, ਇੱਕ ਸਾਂਝੇ ਫੋਲਡਰ ਨਾਲ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋਏ, ਉਦਾਹਰਨ ਲਈ /Public/WM Keyboard। ਐਪ ਸ਼ੇਅਰ ਦੇ ਹੇਠਾਂ ਫੋਲਡਰ ਬਣਾਉਂਦਾ ਹੈ।</string>
-    <string name="backup_nas_path_hint_synology">NAS ਦੇ ਸਿਖਰ ਤੋਂ। /home/Drive ਤੁਹਾਡੀ Synology Drive ਹੈ, ਇਸਲਈ /home/Drive/WM Keyboard ਉੱਥੇ ਬੈਕਅੱਪ ਰੱਖਦਾ ਹੈ। ਜੇਕਰ ਫੋਲਡਰ ਨਹੀਂ ਹਨ ਤਾਂ ਐਪ ਆਖਰੀ ਫੋਲਡਰ ਬਣਾਉਂਦਾ ਹੈ।</string>
+    <string name="backup_nas_path_hint_qnap">NAS ਦੇ ਸਿਖਰ ਤੋਂ, ਇੱਕ ਸਾਂਝੇ ਫੋਲਡਰ ਨਾਲ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋਏ, ਉਦਾਹਰਨ ਲਈ /Public/Syntax। ਐਪ ਸ਼ੇਅਰ ਦੇ ਹੇਠਾਂ ਫੋਲਡਰ ਬਣਾਉਂਦਾ ਹੈ।</string>
+    <string name="backup_nas_path_hint_synology">NAS ਦੇ ਸਿਖਰ ਤੋਂ। /home/Drive ਤੁਹਾਡੀ Synology Drive ਹੈ, ਇਸਲਈ /home/Drive/Syntax ਉੱਥੇ ਬੈਕਅੱਪ ਰੱਖਦਾ ਹੈ। ਜੇਕਰ ਫੋਲਡਰ ਨਹੀਂ ਹਨ ਤਾਂ ਐਪ ਆਖਰੀ ਫੋਲਡਰ ਬਣਾਉਂਦਾ ਹੈ।</string>
     <string name="backup_nas_server_hint_qnap">ਉਦਾਹਰਣ ਲਈ, nas.local ਜਾਂ 192.168.1.20। ਜੇਕਰ ਤੁਸੀਂ ਕੋਈ ਪੋਰਟ ਨਹੀਂ ਟਾਈਪ ਕਰਦੇ, ਤਾਂ ਐਪ ਪੋਰਟ 443 \'ਤੇ HTTPS ਦੀ ਵਰਤੋਂ ਕਰਦੀ ਹੈ। myQNAPcloud ਲਿੰਕ ਕੰਮ ਨਹੀਂ ਕਰਦੇ।</string>
     <string name="backup_nas_server_hint_synology">ਉਦਾਹਰਨ ਲਈ, nas.local ਜਾਂ 192.168.1.20:5001। ਜੇ ਤੁਸੀਂ ਕੋਈ ਪੋਰਟ ਨਹੀਂ ਦੱਸਦੇ, ਤਾਂ ਐਪ ਪੋਰਟ 5001 \'ਤੇ HTTPS ਦੀ ਵਰਤੋਂ ਕਰਦੀ ਹੈ। QuickConnect ਪਤੇ ਕੰਮ ਨਹੀਂ ਕਰਦੇ।</string>
     <string name="backup_nas_server_label">ਪਤਾ</string>
@@ -3475,7 +3475,7 @@
     <string name="feedback_screenshot_info">ਜਦੋਂ ਤੁਸੀਂ ਇਸ ਐਪ ਦਾ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਂਦੇ ਹੋ, ਤਾਂ ਫੀਡਬੈਕ ਫਾਰਮ ਉਸ ਸਕ੍ਰੀਨਸ਼ਾਟ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਭੇਜਣ ਲਈ ਤਿਆਰ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਭੇਜੋ ਨਹੀਂ ਦਬਾਉਂਦੇ, ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ। ਇਹ ਸੈਟਿੰਗ ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ ਹੈ।</string>
     <string name="feedback_screenshot_needs_14">Android 14 ਜਾਂ ਬਾਅਦ ਦਾ ਵਰਜਨ ਚਾਹੀਦਾ ਹੈ, ਜੋ ਕਿਸੇ ਐਪ ਨੂੰ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਸਕ੍ਰੀਨਸ਼ਾਟ ਵਿੱਚ ਹੈ</string>
     <string name="feedback_screenshot_not_saved">ਇਸ ਐਂਡਰਾਇਡ ਸੰਸਕਰਣ \'ਤੇ ਸਕ੍ਰੀਨ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ ਸੀ। ਇਸਨੂੰ ਖੁਦ ਜੋੜਨ ਲਈ ਇੱਕ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲਓ।</string>
-    <string name="feedback_screenshot_saved">ਸਕ੍ਰੀਨ ਤੁਹਾਡੀ ਗੈਲਰੀ ਵਿੱਚ Pictures › WM Keyboard ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਗਈ ਹੈ। ਉੱਥੋਂ ਇਸਨੂੰ ਸਮੱਸਿਆ ਨਾਲ ਨੱਥੀ ਕਰੋ।</string>
+    <string name="feedback_screenshot_saved">ਸਕ੍ਰੀਨ ਤੁਹਾਡੀ ਗੈਲਰੀ ਵਿੱਚ Pictures › Syntax ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਗਈ ਹੈ। ਉੱਥੋਂ ਇਸਨੂੰ ਸਮੱਸਿਆ ਨਾਲ ਨੱਥੀ ਕਰੋ।</string>
     <string name="feedback_screenshot_subtitle">ਇਸ ਐਪ ਦਾ ਸਕ੍ਰੀਨਸ਼ਾਟ ਲੈਣ ਨਾਲ ਉਸ ਸਕ੍ਰੀਨ ਨਾਲ ਫੀਡਬੈਕ ਫਾਰਮ ਖੁੱਲ੍ਹ ਜਾਂਦਾ ਹੈ</string>
     <string name="feedback_screenshot_title">ਫੀਡਬੈਕ ਭੇਜਣ ਲਈ ਸਕ੍ਰੀਨਸ਼ਾਟ</string>
     <string name="feedback_send_email">ਈਮੇਲ</string>
@@ -3496,7 +3496,7 @@
     <string name="feedback_text_label">ਤੁਸੀਂ ਸਾਨੂੰ ਕੀ ਦੱਸਣਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
     <string name="feedback_title">ਫੀਡਬੈਕ ਭੇਜੋ</string>
     <string name="feedback_topic_copied">ਤੁਹਾਡੀ ਰਿਪੋਰਟ ਕਾਪੀ ਕਰ ਲਈ ਗਈ ਹੈ। ਇਸਨੂੰ ਖੁੱਲ੍ਹਣ ਵਾਲੇ ਵਿਸ਼ੇ ਵਿੱਚ ਪੇਸਟ ਕਰੋ।</string>
-    <string name="feedback_topic_copied_with_picture">ਤੁਹਾਡੀ ਰਿਪੋਰਟ ਕਾਪੀ ਕਰ ਲਈ ਗਈ ਹੈ, ਅਤੇ ਸਕ੍ਰੀਨ Pictures › WM Keyboard ਵਿੱਚ ਹੈ। ਖੁੱਲ੍ਹਣ ਵਾਲੇ ਵਿਸ਼ੇ ਵਿੱਚ ਟੈਕਸਟ ਪੇਸਟ ਕਰੋ, ਅਤੇ ਤਸਵੀਰ ਨੱਥੀ ਕਰੋ।</string>
+    <string name="feedback_topic_copied_with_picture">ਤੁਹਾਡੀ ਰਿਪੋਰਟ ਕਾਪੀ ਕਰ ਲਈ ਗਈ ਹੈ, ਅਤੇ ਸਕ੍ਰੀਨ Pictures › Syntax ਵਿੱਚ ਹੈ। ਖੁੱਲ੍ਹਣ ਵਾਲੇ ਵਿਸ਼ੇ ਵਿੱਚ ਟੈਕਸਟ ਪੇਸਟ ਕਰੋ, ਅਤੇ ਤਸਵੀਰ ਨੱਥੀ ਕਰੋ।</string>
     <string name="field_name_clipboard_entities">ਕਾਪੀ ਕੀਤੇ ਟੁਕੜੇ</string>
     <string name="field_name_clipboard_list">ਕਲਿੱਪਬੋਰਡ ਇਤਿਹਾਸ</string>
     <string name="field_name_clipboard_search">ਕਲਿੱਪਬੋਰਡ ਖੋਜ</string>
@@ -5989,7 +5989,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">ਭਾਸ਼ਾ ਸ਼ਾਮਲ ਕਰੋ</string>
     <string name="langemoji_lang_app_name_first_info">ਇਹ ਸਵਿੱਚਰ ਦੇ ਲੇਬਲ ਵਿੱਚ ਭਾਸ਼ਾ ਤੋਂ ਪਹਿਲਾਂ ਐਪ ਦਾ ਨਾਮ ਰੱਖਦਾ ਹੈ। ਐਂਡਰਾਇਡ ਇਹ ਫੈਸਲਾ ਕਰਦਾ ਹੈ ਕਿ ਲੇਬਲ ਅਤੇ ਐਪ ਦੇ ਨਾਮ ਨੂੰ ਕਿਵੇਂ ਸਟਾਈਲ ਕਰਨਾ ਹੈ, ਜਿਵੇਂ ਕਿ ਕਿਹੜਾ ਬੋਲਡ ਜਾਂ ਸਲੇਟੀ ਹੋਵੇਗਾ। ਇਹ ਸੈਟਿੰਗ ਸਿਰਫ਼ ਲੇਬਲ ਟੈਕਸਟ ਨੂੰ ਬਦਲਦੀ ਹੈ, ਉਸ ਸਟਾਈਲਿੰਗ ਨੂੰ ਨਹੀਂ।</string>
-    <string name="langemoji_lang_app_name_first_subtitle">ਲੇਬਲ \"WM Keyboard · &lt;language&gt;\" ਪੜ੍ਹਦਾ ਹੈ</string>
+    <string name="langemoji_lang_app_name_first_subtitle">ਲੇਬਲ \"Syntax · &lt;language&gt;\" ਪੜ੍ਹਦਾ ਹੈ</string>
     <string name="langemoji_lang_app_name_first_title">ਐਪ ਦਾ ਨਾਮ ਪਹਿਲਾਂ ਦਿਖਾਓ</string>
     <string name="langemoji_lang_app_rule_add">ਕਿਸੇ ਐਪ ਲਈ ਭਾਸ਼ਾ ਸੈੱਟ ਕਰੋ</string>
     <string name="langemoji_lang_app_rule_info">ਕੋਈ ਐਪ ਚੁਣੋ ਅਤੇ ਉਹ ਭਾਸ਼ਾ ਜਿਸ ਵਿੱਚ ਇਸਨੂੰ ਖੁੱਲ੍ਹਣਾ ਚਾਹੀਦਾ ਹੈ, ਜਾਂ ਆਖਰੀ ਯਾਦ ਰੱਖੋ ਚੁਣੋ। ਕਿਸੇ ਐਪ ਲਈ ਉਸ ਐਪ ਪ੍ਰਤੀ ਭਾਸ਼ਾ ਯਾਦ ਰੱਖੋ ਉੱਤੇ ਇੱਕ ਨਿਯਮ ਜਿੱਤਦਾ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਉੱਥੇ ਟਾਈਪ ਕਰਦੇ ਹੋ ਤਾਂ ਵੀ ਤੁਸੀਂ ਭਾਸ਼ਾ ਬਦਲ ਸਕਦੇ ਹੋ, ਅਤੇ ਜਦੋਂ ਤੁਸੀਂ ਅਗਲੀ ਵਾਰ ਕਿਸੇ ਹੋਰ ਐਪ ਤੋਂ ਵਾਪਸ ਆਉਂਦੇ ਹੋ ਤਾਂ ਨਿਯਮ ਦੁਬਾਰਾ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।</string>
@@ -8852,7 +8852,7 @@
         <item quantity="other">%1$d ਪਤੇ, ਸੂਚੀ ਵਜੋਂ</item>
     </plurals>
     <string name="offline_import_avro_done">ਡੈਸਕਟਾਪ Avro ਦੀ ਡਿਕਸ਼ਨਰੀ, ਬੰਗਲਾ ਉਮੀਦਵਾਰ ਸੂਚੀ ਲਈ</string>
-    <string name="offline_import_bergamot_browser_note">ਇਹ ਲਿੰਕ GitHub \'ਤੇ Mozilla ਦੀਆਂ ਫਾਈਲਾਂ ਦੀ WM Keyboard ਦੀ ਕਾਪੀ ਵੱਲ ਜਾਂਦੇ ਹਨ, ਜੋ ਕਿਸੇ ਵੀ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀ ਹੈ।</string>
+    <string name="offline_import_bergamot_browser_note">ਇਹ ਲਿੰਕ GitHub \'ਤੇ Mozilla ਦੀਆਂ ਫਾਈਲਾਂ ਦੀ Syntax ਦੀ ਕਾਪੀ ਵੱਲ ਜਾਂਦੇ ਹਨ, ਜੋ ਕਿਸੇ ਵੀ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀ ਹੈ।</string>
     <string name="offline_import_bergamot_subtitle">ਕਿਸੇ ਦਿਸ਼ਾ ਦੀਆਂ ਤਿੰਨ ਜਾਂ ਚਾਰ ਫ਼ਾਈਲਾਂ ਕਿਸੇ ਹੋਰ ਡੀਵਾਈਸ \'ਤੇ, ਇੱਕੋ ਵਾਰ ਲਿਆਂਦੀਆਂ ਗਈਆਂ</string>
     <string name="offline_import_bergamot_waiting">%1$s ਲਈ ਰੱਖਿਆ ਗਿਆ ਹੈ। ਇਸ ਨੂੰ ਅਜੇ ਵੀ ਆਪਣੀਆਂ ਹੋਰ ਫ਼ਾਈਲਾਂ, ਜਾਂ ਫ਼ਾਇਰਫਾਕਸ ਟਰਾਂਸਲੇਸ਼ਨਸ ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਲੋੜ ਹੈ</string>
     <string name="offline_import_busy">ਉਸੇ ਚੀਜ਼ ਦਾ ਡਾਊਨਲੋਡ ਚੱਲ ਰਿਹਾ ਹੈ। ਪੂਰਾ ਹੋਣ \'ਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
@@ -13678,7 +13678,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">WM Translate ਤੋਂ ਆਯਾਤ ਕਰੋ</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">WM Translate ਦੀਆਂ ਕਾਰਵਾਈਆਂ ਨੂੰ ਲੈ ਕੇ ਆਉਂਦਾ ਹੈ। ਦੁਬਾਰਾ ਇੰਪੋਰਟ ਕਰਨ ਨਾਲ ਉਹ ਅੱਪਡੇਟ ਹੋ ਜਾਂਦੇ ਹਨ।</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate ਕੋਲ ਸਾਂਝਾ ਕਰਨ ਲਈ ਕੋਈ ਕਾਰਵਾਈਆਂ ਨਹੀਂ ਹਨ।</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ। ਇਸਨੂੰ ਅੱਪਡੇਟ ਕਰੋ, ਜਾਂ ਇਸਦਾ WM Keyboard ਕਨੈਕਸ਼ਨ ਚਾਲੂ ਕਰੋ।</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ਨੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ। ਇਸਨੂੰ ਅੱਪਡੇਟ ਕਰੋ, ਜਾਂ ਇਸਦਾ Syntax ਕਨੈਕਸ਼ਨ ਚਾਲੂ ਕਰੋ।</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">WM ਟਰਾਂਸਲੇਟ ਤੋਂ %1$d ਕਾਰਵਾਈ ਆਯੁਤ ਕੀਤੀ ਗਈ।</item>
         <item quantity="other">WM ਟਰਾਂਸਲੇਟ ਤੋਂ %1$d ਕਾਰਵਾਈਆਂ ਆਯੁਤ ਕੀਤੀਆਂ ਗਈਆਂ।</item>
@@ -14369,7 +14369,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">ਵਿਊਫਾਈਂਡਰ ਵਿੱਚ ਹਿੱਸੇ ਦੀ ਬਜਾਏ ਪੂਰੀ 4:3 ਤਸਵੀਰ ਰੱਖੋ</string>
     <string name="tooldetail_camera_fullframe_title">ਪੂਰੀ ਫੋਟੋ ਭੇਜੋ</string>
     <string name="tooldetail_camera_gallery_info">ਇਹ ਸੈਟਿੰਗ ਡਿਫੌਲਟ ਰੂਪ ਵਿੱਚ ਬੰਦ ਹੁੰਦੀ ਹੈ, ਕਿਉਂਕਿ ਇੱਥੇ ਲਈਆਂ ਗਈਆਂ ਫੋਟੋਆਂ ਆਮ ਤੌਰ \'ਤੇ ਇੱਕ ਵਾਰ ਭੇਜਣ ਲਈ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਸੁਰੱਖਿਅਤ ਰੱਖਣ ਲਈ ਨਹੀਂ। ਚਾਲੂ: ਕੀਬੋਰਡ ਹਰ ਫੋਟੋ ਨੂੰ ਗੈਲਰੀ ਵਿੱਚ ਕਾਪੀ ਕਰਦਾ ਹੈ ਅਤੇ ਇਸਨੂੰ ਭੇਜਦਾ ਵੀ ਹੈ।</string>
-    <string name="tooldetail_camera_gallery_subtitle">ਫੋਟੋਆਂ ਨੂੰ Pictures/WM Keyboard ਵਿੱਚ ਵੀ ਰੱਖੋ</string>
+    <string name="tooldetail_camera_gallery_subtitle">ਫੋਟੋਆਂ ਨੂੰ Pictures/Syntax ਵਿੱਚ ਵੀ ਰੱਖੋ</string>
     <string name="tooldetail_camera_gallery_title">ਗੈਲਰੀ ਵਿੱਚ ਸੇਵ ਕਰੋ</string>
     <string name="tooldetail_camera_haptics_title">ਹੈਪਟਿਕਸ</string>
     <string name="tooldetail_camera_info">ਕੀਬੋਰਡ ਫੋਟੋਆਂ ਨੂੰ ਉਸ ਹਿੱਸੇ ਤੱਕ ਕੱਟਦਾ ਹੈ ਜੋ ਵਿਊਫਾਈਂਡਰ ਦਿਖਾਉਂਦਾ ਹੈ, ਉਹਨਾਂ ਨੂੰ ਐਪ ਦੇ ਨਿੱਜੀ ਸਟੋਰੇਜ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਹੈ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਚੈਟ ਵਿੱਚ ਭੇਜਦਾ ਹੈ। ਕੁਝ ਵੀ ਤੁਹਾਡੀ ਗੈਲਰੀ ਵਿੱਚ ਨਹੀਂ ਜਾਂਦਾ, ਅਤੇ ਕੈਮਰਾ ਸਿਰਫ਼ ਉਦੋਂ ਹੀ ਚੱਲਦਾ ਹੈ ਜਦੋਂ ਟੂਲ ਖੁੱਲ੍ਹਾ ਹੁੰਦਾ ਹੈ।\n\n      ਜੇਕਰ ਤੁਸੀਂ ਪੂਰੀ 4:3 ਤਸਵੀਰ ਚਾਹੁੰਦੇ ਹੋ ਅਤੇ ਸਿਰਫ਼ ਵਿਊਫਾਈਂਡਰ ਵਾਲਾ ਹਿੱਸਾ ਨਹੀਂ, ਤਾਂ “ਪੂਰੀ ਫੋਟੋ ਭੇਜੋ” ਨੂੰ ਚਾਲੂ ਕਰੋ।</string>
@@ -14551,8 +14551,8 @@
     <string name="tooldetail_doc_scan_builtin_info">ਇਹ ਕੀਬੋਰਡ ਦਾ ਆਪਣਾ ਡੌਕੂਮੈਂਟ ਸਕੈਨਰ ਖੋਲ੍ਹਦਾ ਹੈ। ਇਹ ਕੈਮਰੇ ਦੀ ਤਸਵੀਰ ਜਾਂ ਫੋਟੋ ਵਿੱਚ ਪੰਨੇ ਨੂੰ ਲੱਭਦਾ ਹੈ, ਤੁਹਾਨੂੰ ਇਸਦੇ ਕੋਨਿਆਂ ਨੂੰ ਹਿਲਾਉਣ ਦਿੰਦਾ ਹੈ, ਇਸਨੂੰ ਫਲੈਟ ਕਰਦਾ ਹੈ, ਅਤੇ ਇਸਨੂੰ ਰੰਗ, ਸਲੇਟੀ ਜਾਂ ਕਾਲੇ ਅਤੇ ਚਿੱਟੇ ਵਿੱਚ ਚਿੱਟੇ ਕਾਗਜ਼ ਵਾਂਗ ਸਾਫ਼ ਕਰ ਸਕਦਾ ਹੈ। ਸਕੈਨ ਕੀਤੇ ਪੰਨੇ ਚਿੱਤਰਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਵਾਪਸ ਆਉਂਦੇ ਹਨ। ਕੀਬੋਰਡ ਉਹਨਾਂ ਨੂੰ ਚੈਟ ਵਿੱਚ ਕੈਮਰਾ ਫੋਟੋ ਵਾਂਗ ਪਾ ਦਿੰਦਾ ਹੈ ਜਦੋਂ ਇਹ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਸਭ ਕੁਝ ਤੁਹਾਡੀ ਡਿਵਾਈਸ \'ਤੇ ਚੱਲਦਾ ਹੈ, Google Play ਸੇਵਾਵਾਂ ਤੋਂ ਬਿਨਾਂ।</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">ਗੂਗਲ ਦੇ ਸਕੈਨਰ ਦੀ ਬਜਾਏ ਕੀਬੋਰਡ ਦੇ ਆਪਣੇ ਸਕੈਨਰ ਨਾਲ ਸਕੈਨ ਕਰੋ</string>
     <string name="tooldetail_doc_scan_builtin_title">ਬਿਲਟ-ਇਨ ਸਕੈਨਰ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
-    <string name="tooldetail_doc_scan_gallery_info">ਹਰੇਕ ਸਕੈਨ ਕੀਤੇ ਪੰਨੇ ਨੂੰ Pictures/WM Keyboard ਵਿੱਚ ਵੀ ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਹੈ, ਤਾਂ ਜੋ ਭੇਜੇ ਜਾਣ ਤੋਂ ਬਾਅਦ ਤੁਸੀਂ ਇੱਕ ਕਾਪੀ ਰੱਖ ਸਕੋ। ਇਹ ਸੈਟਿੰਗ ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ ਹੈ।</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">ਸਕੈਨ ਕੀਤੇ ਪੰਨਿਆਂ ਨੂੰ Pictures/WM Keyboard ਵਿੱਚ ਵੀ ਰੱਖੋ</string>
+    <string name="tooldetail_doc_scan_gallery_info">ਹਰੇਕ ਸਕੈਨ ਕੀਤੇ ਪੰਨੇ ਨੂੰ Pictures/Syntax ਵਿੱਚ ਵੀ ਸੁਰੱਖਿਅਤ ਕਰਦਾ ਹੈ, ਤਾਂ ਜੋ ਭੇਜੇ ਜਾਣ ਤੋਂ ਬਾਅਦ ਤੁਸੀਂ ਇੱਕ ਕਾਪੀ ਰੱਖ ਸਕੋ। ਇਹ ਸੈਟਿੰਗ ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ ਹੈ।</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">ਸਕੈਨ ਕੀਤੇ ਪੰਨਿਆਂ ਨੂੰ Pictures/Syntax ਵਿੱਚ ਵੀ ਰੱਖੋ</string>
     <string name="tooldetail_doc_scan_gallery_title">ਗੈਲਰੀ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰੋ</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">ਬਿਲਟ-ਇਨ ਸਕੈਨਰ ਕੁੰਜੀਆਂ ਦੀ ਥਾਂ \'ਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਜਿਵੇਂ ਕਿ ਟੈਕਸਟ ਸਕੈਨਰ, ਅਤੇ ਐਪ ਇਸਦੇ ਉੱਪਰ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ। ਇਸਦੇ ਬੰਦ ਹੋਣ ਨਾਲ, ਸਕੈਨਰ ਪੂਰੀ ਸਕ੍ਰੀਨ \'ਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਇਹ ਸੈਟਿੰਗ ਡਿਫਾਲਟ ਤੌਰ \'ਤੇ ਚਾਲੂ ਹੈ।</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">ਬਿਲਟ-ਇਨ ਸਕੈਨਰ ਕੁੰਜੀਆਂ ਦੀ ਬਜਾਏ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਟੈਕਸਟ ਸਕੈਨਰ ਵਾਂਗ। ਬੰਦ: ਪੂਰੀ ਸਕ੍ਰੀਨ</string>
@@ -15255,8 +15255,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">ਖਰਾਬ ਕੋਡ ਦਾ ਲਗਭਗ 7% ਹਿੱਸਾ ਠੀਕ ਕਰਦਾ ਹੈ। ਸਭ ਤੋਂ ਵੱਧ ਟੈਕਸਟ ਰੱਖਦਾ ਹੈ</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">ਲਗਭਗ 15% ਮੁਰੰਮਤ ਕਰਦਾ ਹੈ। ਸਕ੍ਰੀਨ \'ਤੇ ਕੋਡ ਲਈ ਵਧੀਆ ਹੈ</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">ਲਗਭਗ 25% ਮੁਰੰਮਤ ਕਰਦਾ ਹੈ। ਤੁਹਾਡੇ ਦੁਆਰਾ ਪ੍ਰਿੰਟ ਕੀਤੇ ਕੋਡ ਲਈ ਵਧੀਆ</string>
-    <string name="tooldetail_qr_gen_gallery_info">ਇਹ ਤੁਹਾਡੇ ਦੁਆਰਾ ਬਣਾਏ ਗਏ ਹਰੇਕ ਕੋਡ ਨੂੰ Pictures/WM Keyboard ਵਿੱਚ ਵੀ ਸੇਵ ਕਰਦਾ ਹੈ। ਇਹ ਸੈਟਿੰਗ ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ ਹੁੰਦੀ ਹੈ।</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">ਤਿਆਰ ਕੀਤੇ ਕੋਡਾਂ ਨੂੰ Pictures/WM Keyboard ਵਿੱਚ ਵੀ ਰੱਖੋ</string>
+    <string name="tooldetail_qr_gen_gallery_info">ਇਹ ਤੁਹਾਡੇ ਦੁਆਰਾ ਬਣਾਏ ਗਏ ਹਰੇਕ ਕੋਡ ਨੂੰ Pictures/Syntax ਵਿੱਚ ਵੀ ਸੇਵ ਕਰਦਾ ਹੈ। ਇਹ ਸੈਟਿੰਗ ਮੂਲ ਰੂਪ ਵਿੱਚ ਬੰਦ ਹੁੰਦੀ ਹੈ।</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">ਤਿਆਰ ਕੀਤੇ ਕੋਡਾਂ ਨੂੰ Pictures/Syntax ਵਿੱਚ ਵੀ ਰੱਖੋ</string>
     <string name="tooldetail_qr_gen_gallery_title">ਗੈਲਰੀ ਵਿੱਚ ਸੇਵ ਕਰੋ</string>
     <string name="tooldetail_qr_gen_send_image_desc">ਹਮੇਸ਼ਾ ਇੱਕ ਸਾਦਾ ਚਿੱਤਰ, ਜਿਸਨੂੰ ਹਰ ਐਪ ਸਵੀਕਾਰ ਕਰਦੀ ਹੈ</string>
     <string name="tooldetail_qr_gen_send_info">ਕੁਝ ਚੈਟ ਐਪਸ ਬਿਨਾਂ ਬੁਲਬੁਲੇ ਦੇ ਇੱਕ ਸਾਦੀ ਇਨਕਮਿੰਗ ਤਸਵੀਰ ਦਿਖਾਉਂਦੇ ਹਨ। ਇਹ ਇੱਕ ਸਟਿੱਕਰ ਵਾਂਗ ਦਿਖਾਈ ਦੇ ਸਕਦਾ ਹੈ, ਭਾਵੇਂ ਕਿ ਇਸਨੂੰ ਇੱਕ ਚਿੱਤਰ ਵਜੋਂ ਭੇਜਿਆ ਗਿਆ ਸੀ। ਸਟਿੱਕਰ ਮੋਡ ਇਸ ਦੀ ਬਜਾਏ WhatsApp ਸਟਿੱਕਰ ਕਿਸਮ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦਾ ਹੈ, ਜਿੱਥੇ ਐਪ ਇਸਦਾ ਸਮਰਥਨ ਕਰਦੀ ਹੈ।</string>
@@ -15479,8 +15479,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">ਸੂਚੀ ਪ੍ਰਾਪਤ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ। ਇਸ ਦੀ ਬਜਾਏ ਸੈੱਟਅੱਪ ਦੇ ਅਧੀਨ ਸਰਵਰ ਦਾ ਪਤਾ ਟਾਈਪ ਕਰੋ।</string>
     <string name="tooldetail_speed_run_group">ਰਨ</string>
     <string name="tooldetail_speed_run_info">ਇੱਕ ਰਨ ਸਰਵਰ ਨੂੰ ਦਸ ਵਾਰ ਪਿੰਗ ਕਰਦਾ ਹੈ, ਫਿਰ ਇੱਥੇ ਸੈੱਟ ਕੀਤੇ ਸਮੇਂ ਲਈ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ, ਫਿਰ ਉਸੇ ਸਮੇਂ ਲਈ ਅੱਪਲੋਡ ਕਰਦਾ ਹੈ। ਸੁਰਖੀ ਦੇ ਨੰਬਰ ਹਰੇਕ ਟ੍ਰਾਂਸਫਰ ਦੇ ਪਹਿਲੇ ਪੰਜਵੇਂ ਹਿੱਸੇ ਨੂੰ ਛੱਡ ਦਿੰਦੇ ਹਨ, ਜਿੱਥੇ ਕਨੈਕਸ਼ਨ ਅਜੇ ਖੁੱਲ੍ਹ ਰਹੇ ਹੁੰਦੇ ਹਨ।</string>
-    <string name="tooldetail_speed_save_gallery_info">ਤੁਹਾਡੇ ਦੁਆਰਾ ਭੇਜੇ ਗਏ ਹਰੇਕ ਕਾਰਡ ਦੀ ਇੱਕ ਕਾਪੀ Pictures/WM Keyboard ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਪੈਨਲ \'ਤੇ ਸੇਵ ਬਟਨ ਇੱਕ ਕਾਰਡ ਨੂੰ ਸੇਵ ਕਰਦਾ ਹੈ ਭਾਵੇਂ ਇਹ ਚਾਲੂ ਹੋਵੇ ਜਾਂ ਨਾ। ਇਹ ਸੈਟਿੰਗ ਡਿਫੌਲਟ ਤੌਰ \'ਤੇ ਬੰਦ ਹੈ।</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">ਤੁਹਾਡੇ ਦੁਆਰਾ ਭੇਜੇ ਗਏ ਹਰ ਕਾਰਡ ਦੀ ਇੱਕ ਕਾਪੀ Pictures/WM Keyboard ਵਿੱਚ ਜਾਂਦੀ ਹੈ। ਪੈਨਲ ਦਾ ਸੇਵ ਬਟਨ ਇੱਕ ਨੂੰ ਸੇਵ ਕਰਦਾ ਹੈ ਭਾਵੇਂ ਇਹ ਚਾਲੂ ਹੋਵੇ ਜਾਂ ਨਾ।</string>
+    <string name="tooldetail_speed_save_gallery_info">ਤੁਹਾਡੇ ਦੁਆਰਾ ਭੇਜੇ ਗਏ ਹਰੇਕ ਕਾਰਡ ਦੀ ਇੱਕ ਕਾਪੀ Pictures/Syntax ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਪੈਨਲ \'ਤੇ ਸੇਵ ਬਟਨ ਇੱਕ ਕਾਰਡ ਨੂੰ ਸੇਵ ਕਰਦਾ ਹੈ ਭਾਵੇਂ ਇਹ ਚਾਲੂ ਹੋਵੇ ਜਾਂ ਨਾ। ਇਹ ਸੈਟਿੰਗ ਡਿਫੌਲਟ ਤੌਰ \'ਤੇ ਬੰਦ ਹੈ।</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">ਤੁਹਾਡੇ ਦੁਆਰਾ ਭੇਜੇ ਗਏ ਹਰ ਕਾਰਡ ਦੀ ਇੱਕ ਕਾਪੀ Pictures/Syntax ਵਿੱਚ ਜਾਂਦੀ ਹੈ। ਪੈਨਲ ਦਾ ਸੇਵ ਬਟਨ ਇੱਕ ਨੂੰ ਸੇਵ ਕਰਦਾ ਹੈ ਭਾਵੇਂ ਇਹ ਚਾਲੂ ਹੋਵੇ ਜਾਂ ਨਾ।</string>
     <string name="tooldetail_speed_save_gallery_title">ਭੇਜੇ ਗਏ ਕਾਰਡਾਂ ਨੂੰ ਗੈਲਰੀ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰੋ</string>
     <string name="tooldetail_speed_send_mode_image">ਤਸਵੀਰ</string>
     <string name="tooldetail_speed_send_mode_info">ਸਟਿੱਕਰ ਆਕਾਰ ਦਾ ਕਾਰਡ ਕਿਵੇਂ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ। ਸਟਿੱਕਰ ਸਵੀਕਾਰ ਕਰਨ ਵਾਲੀਆਂ ਐਪਾਂ ਵਿੱਚ ਸਟਿੱਕਰ ਸਾਫ਼ ਪਿਛੋਕੜ ਨਾਲ ਵੱਡਾ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ। ਇੱਕ ਤਸਵੀਰ ਹਰ ਐਪ ਵਿੱਚ ਕੰਮ ਕਰਦੀ ਹੈ। ਹੋਰ ਆਕਾਰਾਂ ਦੇ ਕਾਰਡ ਹਮੇਸ਼ਾ ਤਸਵੀਰਾਂ ਵਜੋਂ ਭੇਜੇ ਜਾਂਦੇ ਹਨ।</string>

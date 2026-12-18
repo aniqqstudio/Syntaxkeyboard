@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Default sistem (%1$s)</string>
     <string name="about_app_language_title">Bahasa aplikasi</string>
     <string name="about_app_title">Aplikasi</string>
-    <string name="about_bug_report_email_subject">Laporan bug WM Keyboard</string>
+    <string name="about_bug_report_email_subject">Laporan bug Syntax</string>
     <string name="about_bundled_addis_scribe_used">Model Offline Sherpa untuk bahasa Amharic, Tigrinya, Afaan Oromo, dan Swahili, diunduh atas permintaan</string>
     <string name="about_bundled_aiowebostv_used">Pendaftaran TV LG ditampilkan saat remote TV dipasangkan dengannya</string>
     <string name="about_bundled_androidx_used">Toolkit antarmuka pengguna, navigasi, DataStore, CameraX, dan isi otomatis</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Masalah adalah pilihan pertama yang lebih baik. Orang lain mungkin memiliki masalah yang sama. Email juga bagus jika laporan Anda bersifat pribadi. Dalam kedua kasus tersebut, kirimkan teks Diagnostik di atas bersama laporan Anda. Teks tersebut berisi informasi build dan perangkat ini, dan tidak pernah berisi teks yang Anda ketik.</string>
     <string name="about_feedback_title">Masukan</string>
     <string name="about_follow_subtitle">Tips, fitur baru, dan video pendek</string>
-    <string name="about_follow_title">Ikuti WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard adalah perangkat lunak bebas. Anda dapat menggunakannya, mengubahnya, dan memberikannya kepada orang lain. Anda harus menyertakan pemberitahuan hak cipta dan teks lisensi bersamanya.</string>
+    <string name="about_follow_title">Ikuti Syntax</string>
+    <string name="about_free_software_body">Syntax adalah perangkat lunak bebas. Anda dapat menggunakannya, mengubahnya, dan memberikannya kepada orang lain. Anda harus menyertakan pemberitahuan hak cipta dan teks lisensi bersamanya.</string>
     <string name="about_launcher_name_info">Ini hanya mengubah nama di bawah ikon, di laci aplikasi, dan di layar utama Anda. Di tempat lain, seperti setelan aplikasi Android, daftar keyboard, dan toko aplikasi, aplikasi tetap menggunakan nama lengkapnya. Jika Anda membuka aplikasi dari ikonnya, layar ini akan terbuka kembali saat Anda mengubah nama. Peluncur Anda mungkin memerlukan beberapa detik untuk menampilkan nama baru. Jika ikon hilang dari layar utama, tambahkan kembali dari laci aplikasi.</string>
-    <string name="about_launcher_name_subtitle">Tampilkan \"WMK\" di bawah ikon aplikasi, bukan \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Tampilkan \"WMK\" di bawah ikon aplikasi, bukan \"Syntax\"</string>
     <string name="about_launcher_name_title">Nama aplikasi singkat</string>
     <string name="about_launcher_shown_info">Matikan ini untuk menghapus ikon. Papan ketik tetap berfungsi, dan pengaturan ini masih dapat diakses dengan satu ketukan: tombol pengaturan pada papan ketik, entri papan ketik di pengaturan papan ketik Android, atau tautan pengaturan. Pintasan tekan lama pada ikon juga akan ikut hilang. Pada Android 10 dan yang lebih baru, Android mungkin akan menampilkan kembali ikon yang membuka halaman info Aplikasi, karena Android melakukan hal tersebut untuk setiap aplikasi terinstal yang tidak memiliki ikon sendiri. Hanya aplikasi bawaan ponsel yang tidak terpengaruh. Untuk menghentikannya pada semua aplikasi, jalankan adb shell settings put global show_hidden_icon_apps_enabled 0 dari komputer.</string>
     <string name="about_launcher_shown_subtitle">Ikon aplikasi di laci aplikasi dan di layar utama Anda</string>
@@ -259,12 +259,12 @@
     <string name="about_setting_links_subtitle">Salin tautan web yang membuka satu pengaturan</string>
     <string name="about_setting_links_title">Tautan pengaturan</string>
     <string name="about_settings_app_title">Aplikasi pengaturan</string>
-    <string name="about_share_blurb">Coba WM Keyboard, aplikasi papan ketik yang sangat bagus!</string>
+    <string name="about_share_blurb">Coba Syntax, aplikasi papan ketik yang sangat bagus!</string>
     <string name="about_share_chooser_title">Bagikan Keyboard WM</string>
     <string name="about_share_fdroid_link">Bagikan tautan F-Droid</string>
     <string name="about_share_github_link">Bagikan tautan GitHub</string>
     <string name="about_share_play_link">Bagikan tautan Play Store</string>
-    <string name="about_social_cd">WM Keyboard di %1$s, %2$s</string>
+    <string name="about_social_cd">Syntax di %1$s, %2$s</string>
     <string name="about_source_title">Kode sumber</string>
     <string name="about_storage_subtitle">Lihat apa yang disimpan aplikasi di perangkat Anda, dan hapus</string>
     <string name="about_storage_title">Penyimpanan</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Bahasa</item>
         <item quantity="other">Bahasa</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Add-on ini memerlukan versi WM Keyboard yang lebih baru.</string>
+    <string name="addon_detail_needs_newer_app">Add-on ini memerlukan versi Syntax yang lebih baru.</string>
     <string name="addon_detail_not_found">Aplikasi tidak dapat menemukan pengaya tersebut. Repositori mungkin telah berubah.</string>
     <string name="addon_detail_offline_body">Layar ini menampilkan data yang disimpan aplikasi saat instalasi. Aplikasi tidak dapat membaca repositori sekarang, sehingga tidak dapat memeriksa pembaruan.</string>
     <string name="addon_detail_plugins_off_body">Plugin nonaktif. Aktifkan “Izinkan plugin” di bawah Alat › Plugin. Kemudian instal add-on ini.\n      Alat Plugin pada bilah alat adalah pengaturan yang berbeda. Ini hanya mengontrol di mana panel terbuka.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Goyangan</string>
     <string name="animations_zoom_label">Zum</string>
     <string name="animations_zoom_pop_label">Zoom pop</string>
-    <string name="app_name">Papan Ketik WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Pilih alat, lalu konfirmasikan tempat peluncur Anda menempatkannya</string>
     <string name="app_shortcuts_home_add_title">Tambahkan alat ke layar utama</string>
     <string name="app_shortcuts_home_group">Layar beranda</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Pintasan %1$s · ketuk untuk mengeditnya di Android</string>
     <string name="backup_android_shortcuts_off">Keyboard tidak menawarkan ini saat pintasan Perluas kamus Android nonaktif</string>
     <string name="backup_android_shortcuts_title">Di kamus pribadi Android</string>
-    <string name="backup_android_unavailable_body">Android hanya membagikan kamus pribadinya dengan papan ketik yang sedang digunakan. Jadikan WM Keyboard sebagai papan ketik Anda saat ini, lalu coba lagi.</string>
+    <string name="backup_android_unavailable_body">Android hanya membagikan kamus pribadinya dengan papan ketik yang sedang digunakan. Jadikan Syntax sebagai papan ketik Anda saat ini, lalu coba lagi.</string>
     <string name="backup_android_unavailable_title">Kamus Android tidak tersedia</string>
     <string name="backup_auto_charging_info">Ini adalah perilaku aplikasi yang biasanya. Matikan jika Anda jarang mengisi daya perangkat cukup lama, karena cadangan yang tidak pernah menemukan pengisi daya tidak akan pernah berjalan, dan tidak ada pemberitahuan jika cadangan gagal. Prosesnya sendiri hanya memakan waktu beberapa detik untuk menyalin, jadi tidak banyak menguras baterai.</string>
     <string name="backup_auto_charging_subtitle">Tunggu sampai perangkat Anda terhubung ke pengisi daya</string>
@@ -1059,13 +1059,13 @@
     <string name="backup_auto_dest_imap_desc">Folder di akun email Anda. Folder ini memerlukan server IMAP dan kata sandi</string>
     <string name="backup_auto_dest_mega_desc">Sebuah folder di MEGA Anda, dienkripsi di ponsel ini. Masuk dengan email dan kata sandi Anda</string>
     <string name="backup_auto_dest_nearby">Perangkat terdekat</string>
-    <string name="backup_auto_dest_nearby_desc">Komputer dengan WM Keyboard, melalui KDE Connect di jaringan yang sama. Dibuat saat Anda memasangkannya</string>
+    <string name="backup_auto_dest_nearby_desc">Komputer dengan Syntax, melalui KDE Connect di jaringan yang sama. Dibuat saat Anda memasangkannya</string>
     <string name="backup_auto_dest_nfs_desc">Folder dalam ekspor NFS di jaringan Anda. Memerlukan server dan jalur ekspor</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Akun Microsoft Anda, di dalam folder aplikasi</string>
     <string name="backup_auto_dest_pcloud_desc">Folder di pCloud Anda. Masuk dengan email dan kata sandi Anda</string>
     <string name="backup_auto_dest_profile">Profil lainnya</string>
-    <string name="backup_auto_dest_profile_desc">WM Keyboard di ruang pribadi atau profil kerja Anda pada ponsel ini. Hanya untuk sinkronisasi</string>
+    <string name="backup_auto_dest_profile_desc">Syntax di ruang pribadi atau profil kerja Anda pada ponsel ini. Hanya untuk sinkronisasi</string>
     <string name="backup_auto_dest_proton_desc">Folder di Proton Drive Anda, dienkripsi di ponsel ini. Masuk dengan akun Proton Anda</string>
     <string name="backup_auto_dest_qnap_desc">Folder bersama di QNAP NAS Anda. Memerlukan alamatnya dan akun QTS Anda</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Sebagian besar perangkat NAS di jaringan rumah membuat sertifikat keamanannya sendiri, yang tidak ditandatangani oleh otoritas mana pun. Dengan opsi ini aktif, aplikasi akan menerima sertifikat tersebut, mengingat sertifikat dari sambungan pertama, dan menolak sertifikat yang berbeda di kemudian hari. Nonaktifkan opsi ini untuk server yang memiliki sertifikat bertandatangan.</string>
     <string name="backup_nas_own_cert_subtitle">Sebagian besar kotak NAS di jaringan rumah menggunakan sertifikat yang mereka buat sendiri. Aplikasi mengingat sertifikat dari koneksi pertama dan menolak sertifikat yang berbeda nanti.</string>
     <string name="backup_nas_own_cert_title">Terima sertifikat NAS</string>
-    <string name="backup_nas_path_hint_qnap">Dari bagian atas NAS, dimulai dengan folder bersama, misalnya /Public/WM Keyboard. Aplikasi membuat folder di bawah berbagi.</string>
-    <string name="backup_nas_path_hint_synology">Dari bagian atas NAS. /home/Drive adalah Synology Drive Anda, jadi /home/Drive/WM Keyboard menempatkan cadangan di sana. Aplikasi akan membuat folder terakhir jika belum ada.</string>
+    <string name="backup_nas_path_hint_qnap">Dari bagian atas NAS, dimulai dengan folder bersama, misalnya /Public/Syntax. Aplikasi membuat folder di bawah berbagi.</string>
+    <string name="backup_nas_path_hint_synology">Dari bagian atas NAS. /home/Drive adalah Synology Drive Anda, jadi /home/Drive/Syntax menempatkan cadangan di sana. Aplikasi akan membuat folder terakhir jika belum ada.</string>
     <string name="backup_nas_server_hint_qnap">Misalnya, nas.local atau 192.168.1.20. Aplikasi menggunakan HTTPS pada port 443 jika Anda tidak mengetikkan port. Tautan myQNAPcloud tidak berfungsi.</string>
     <string name="backup_nas_server_hint_synology">Misalnya, nas.local atau 192.168.1.20:5001. Aplikasi menggunakan HTTPS pada port 5001 jika Anda tidak mengetikkan port. Alamat QuickConnect tidak berfungsi.</string>
     <string name="backup_nas_server_label">Alamat</string>
@@ -1596,8 +1596,8 @@
     <string name="backup_nfs_port_label">Port NFS</string>
     <string name="backup_nfs_ports_hint">0 menanyakan server. Ubah ini hanya jika server tidak memiliki portmapper.</string>
     <string name="backup_nfs_uid_label">ID Pengguna</string>
-    <string name="backup_not_a_backup">File tersebut bukan cadangan WM Keyboard.</string>
-    <string name="backup_not_a_settings_backup">File tersebut bukan cadangan pengaturan WM Keyboard.</string>
+    <string name="backup_not_a_backup">File tersebut bukan cadangan Syntax.</string>
+    <string name="backup_not_a_settings_backup">File tersebut bukan cadangan pengaturan Syntax.</string>
     <string name="backup_pause_day">1 hari</string>
     <string name="backup_pause_dialog_title">Jeda untuk berapa lama?</string>
     <string name="backup_pause_hour">1 jam</string>
@@ -1629,13 +1629,13 @@
     <string name="backup_profile_code_label">Kode penautan</string>
     <string name="backup_profile_copy">Salin kode</string>
     <string name="backup_profile_copy_command">Salin perintah</string>
-    <string name="backup_profile_intro">Tambahkan Profil lainnya di WM Keyboard di ruang pribadi atau profil kerja Anda juga, dan berikan kode yang sama pada keduanya. Saat keduanya berjalan, mereka saling memberikan file sinkronisasi di ponsel ini. Tidak ada yang keluar dari ponsel.</string>
+    <string name="backup_profile_intro">Tambahkan Profil lainnya di Syntax di ruang pribadi atau profil kerja Anda juga, dan berikan kode yang sama pada keduanya. Saat keduanya berjalan, mereka saling memberikan file sinkronisasi di ponsel ini. Tidak ada yang keluar dari ponsel.</string>
     <string name="backup_profile_linked">Sekarang ditautkan ke profil lainnya.</string>
-    <string name="backup_profile_not_linked">Tidak ditautkan saat ini. Profil lain terkunci, atau WM Keyboard di sana tidak disinkronkan melalui Profil lain.</string>
+    <string name="backup_profile_not_linked">Tidak ditautkan saat ini. Profil lain terkunci, atau Syntax di sana tidak disinkronkan melalui Profil lain.</string>
     <string name="backup_profile_paste">Tempel kode</string>
     <string name="backup_profile_paste_failed">Papan klip tidak memiliki kode pasangan.</string>
     <string name="backup_profile_separated">Android 17 dan versi yang lebih baru memisahkan aplikasi di profil yang berbeda. Agar kedua salinan dapat saling terhubung, jalankan perintah ini sekali dari komputer dengan adb. Profil lainnya menampilkan perintahnya sendiri: jalankan perintah tersebut juga. Lalu, mulai ulang ponsel.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Profil lain tidak merespons. Buka kunci profil tersebut, buka WM Keyboard di sana, dan pastikan profil tersebut disinkronkan melalui Profil lain dengan kode yang sama.</string>
+    <string name="backup_profile_test_failed">Profil lain tidak merespons. Buka kunci profil tersebut, buka Syntax di sana, dan pastikan profil tersebut disinkronkan melalui Profil lain dengan kode yang sama.</string>
     <string name="backup_profile_test_ok">Berhasil. Profil lain merespons.</string>
     <string name="backup_proton_captcha">Proton ingin memastikan bahwa Anda adalah manusia. Masuk sekali di proton.me pada peramban di jaringan ini, lalu coba lagi di sini.</string>
     <string name="backup_proton_info">Proton Drive mengenkripsi setiap file di ponsel ini, seperti yang dilakukan aplikasi Proton. Proton belum memiliki antarmuka publik untuk aplikasi seperti ini, sehingga Proton dapat mengubahnya, dan cadangan dapat berhenti hingga aplikasi diperbarui. Aplikasi ini menyimpan sesi masuk dan kata sandi kunci Anda dalam bentuk terlindungi, bukan kata sandi Anda.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Bagikan perubahan dengan perangkat Anda yang lain</string>
     <string name="backup_sync_enabled_title">Sinkronkan perangkat ini</string>
     <string name="backup_sync_error_memory">Perangkat ini kehabisan memori saat menyinkronkan. Hapus centang pada stiker atau tema di item yang disinkronkan, lalu sinkronkan lagi.</string>
-    <string name="backup_sync_error_newer">Perangkat lain menjalankan versi WM Keyboard yang lebih baru, dan perubahannya disegel sedemikian rupa sehingga versi ini tidak dapat membukanya. Perbarui aplikasi di perangkat ini.</string>
+    <string name="backup_sync_error_newer">Perangkat lain menjalankan versi Syntax yang lebih baru, dan perubahannya disegel sedemikian rupa sehingga versi ini tidak dapat membukanya. Perbarui aplikasi di perangkat ini.</string>
     <string name="backup_sync_error_passphrase">Perangkat lain menggunakan frasa sandi yang berbeda. Gunakan frasa sandi yang sama di setiap perangkat.</string>
     <string name="backup_sync_error_too_big">Terlalu besar untuk disinkronkan oleh perangkat ini: %1$s. Yang lainnya berhasil disinkronkan.</string>
     <string name="backup_sync_error_too_big_remote">File dari perangkat lain terlalu besar untuk dibaca oleh perangkat ini, sehingga perubahannya dilewati. Hapus centang stiker atau tema di perangkat tersebut.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Jaga agar papan ketik Anda tetap sama di semua perangkat Anda</string>
     <string name="backup_sync_needs_target">Centang lokasi di Sync.</string>
     <string name="backup_sync_paired_info">Komputer yang dipasangkan menjadi lokasi di sini, Perangkat terdekat, dan dicentang. Sinkronkan perangkat ini diaktifkan dengannya. Keduanya saling mengirim file sinkronisasi saat keduanya berada di jaringan yang sama dan papan ketik terbuka.</string>
-    <string name="backup_sync_paired_subtitle">Komputer dengan WM Keyboard yang Anda pasangkan melalui KDE Connect akan disinkronkan dengan ponsel ini</string>
+    <string name="backup_sync_paired_subtitle">Komputer dengan Syntax yang Anda pasangkan melalui KDE Connect akan disinkronkan dengan ponsel ini</string>
     <string name="backup_sync_paired_title">Sinkronkan dengan perangkat yang dipasangkan</string>
     <string name="backup_sync_screen_subtitle">Selaraskan perangkat Anda</string>
     <string name="backup_sync_secrets_info">Juga menyinkronkan kunci API dan kata sandi layanan Anda, sehingga Anda tidak perlu mengetiknya ulang di setiap perangkat. Kunci tersebut dienkripsi dengan frase sandi sebelum meninggalkan ponsel. Pengaturan ini mati secara default.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Bobot</string>
     <string name="bergamot_module_title">Mesin Terjemahan Firefox</string>
     <string name="chewing_module_title">Mesin Zhuyin Chewing</string>
-    <string name="clink_community_file_body">Clink hanya memberikan item komunitasnya ke aplikasi Clink, jadi WM Keyboard tidak dapat mengunduh item ini. Ekspor dari Clink (atau minta file tersebut kepada orang yang membagikannya), lalu impor file tersebut di sini.</string>
+    <string name="clink_community_file_body">Clink hanya memberikan item komunitasnya ke aplikasi Clink, jadi Syntax tidak dapat mengunduh item ini. Ekspor dari Clink (atau minta file tersebut kepada orang yang membagikannya), lalu impor file tersebut di sini.</string>
     <string name="clink_community_file_group">Memasukkan</string>
     <string name="clink_community_import_subtitle">File .clinktheme atau .clinklayout, atau JSON Clink</string>
     <string name="clink_community_import_title">Impor file Clink</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Tema</string>
     <string name="clink_community_loading">Mencari item di halaman komunitas Clink…</string>
     <string name="clink_community_not_found">Item ini tidak lagi ada di halaman komunitas Clink, atau posisinya terlalu jauh ke bawah dalam daftar sehingga tidak dapat ditemukan.</string>
-    <string name="clink_community_not_importable">WM Keyboard mengimpor tema dan tata letak Clink. Item semacam ini tidak memiliki padanan di sini, sehingga filenya tidak akan diimpor.</string>
+    <string name="clink_community_not_importable">Syntax mengimpor tema dan tata letak Clink. Item semacam ini tidak memiliki padanan di sini, sehingga filenya tidak akan diimpor.</string>
     <string name="clink_community_open_page">Buka halaman komunitas Clink</string>
     <string name="clink_community_title">Dari Clink</string>
     <string name="clink_community_unknown_author">seseorang</string>
@@ -2228,7 +2228,7 @@
     <string name="clipboard_sensitive_info">Android memungkinkan aplikasi menandai apa yang diletakkan di papan klip sebagai sensitif. Pengelola kata sandi melakukan ini saat Anda menyalin login. Tidak ada hal lain di perangkat Anda yang bertindak berdasarkan tanda itu, jadi papan ketik bertindak di sini. Klip tersembunyi muncul sebagai titik di panel. Papan ketik tidak pernah menawarkannya sebagai chip tempel dan tidak pernah memasukkannya ke dalam cadangan pengaturan. Klip itu menghapus dirinya sendiri pada pengatur waktu singkat di bawah dan bukan pada kedaluwarsa riwayat. Jika Anda menyematkan klip, tidak ada yang berlaku, karena sematan berarti \"simpan ini\".</string>
     <string name="clipboard_sensitive_subtitle">Apa yang harus dilakukan dengan kata sandi atau kode sekali pakai yang disalin</string>
     <string name="clipboard_sensitive_title">Klip sensitif</string>
-    <string name="clipboard_share_target_info">Teks yang dibagikan masuk ke riwayat papan klip, ditandai Dibagikan, dan bukan ke papan klip sistem. Aktifkan di WM Keyboard di profil kerja atau ruang pribadi Anda, dan opsi \"Kirim ke profil lain\" pada klip di papan tik pribadi Anda akan menampilkannya di tab lembar berbagi profil tersebut: hanya klip yang Anda kirim dengan cara itulah yang berpindah, dan klip tersebut akan tiba bahkan saat papan tik di sana tidak berjalan. Nonaktif secara default, sehingga entri tersebut tidak muncul di lembar berbagi orang lain.</string>
+    <string name="clipboard_share_target_info">Teks yang dibagikan masuk ke riwayat papan klip, ditandai Dibagikan, dan bukan ke papan klip sistem. Aktifkan di Syntax di profil kerja atau ruang pribadi Anda, dan opsi \"Kirim ke profil lain\" pada klip di papan tik pribadi Anda akan menampilkannya di tab lembar berbagi profil tersebut: hanya klip yang Anda kirim dengan cara itulah yang berpindah, dan klip tersebut akan tiba bahkan saat papan tik di sana tidak berjalan. Nonaktif secara default, sehingga entri tersebut tidak muncul di lembar berbagi orang lain.</string>
     <string name="clipboard_share_target_subtitle">Menampilkan papan klip Keyboard WM saat Anda membagikan teks, sehingga teks yang dipilih masuk ke riwayat</string>
     <string name="clipboard_share_target_title">Tambahkan ke papan klip dari lembar bagikan</string>
     <string name="clipboard_sources_group">Tangkapan layar dan aplikasi sumber</string>
@@ -3170,7 +3170,7 @@
     <string name="emojimix_send_title">Kirim sebagai</string>
     <string name="emojimix_sources_address_info">Dengan Tambah sumber, Anda menempelkan alamat. Ini bisa berupa daftar campuran, yang memberikan dua emoji dan alamat gambar dari masing-masing campuran tersebut. Ini bisa berupa alamat satu gambar campuran: keyboard menentukan alamat lainnya darinya, dan juga memerlukan daftar untuk mengetahui campuran apa saja yang ada. Ini juga bisa berupa mixer, yang menjawab dua emoji apa pun dengan campurannya: tempel satu contoh, atau tulis {left} dan {right} di tempat emoji berada. Impor file juga mengambil daftar yang Anda simpan di ponsel ini. Keyboard hanya terhubung ke alamat di sumber yang Anda tambahkan.</string>
     <string name="emojimix_sources_empty">Tambahkan sumber untuk menggunakan ini.</string>
-    <string name="emojimix_sources_info">WM Keyboard hadir tanpa campuran emoji. Sumber adalah tempat mendapatkannya, dan Anda dapat menambahkan sendiri. Anda dapat mengimpor gambar campuran, sebagai file zip atau folder. Beri nama setiap gambar sesuai dengan dua emoji, seperti 1f603_1f601.png atau 😃_😁.png. Gambar yang diimpor akan disalin ke ponsel ini dan berfungsi tanpa koneksi.</string>
+    <string name="emojimix_sources_info">Syntax hadir tanpa campuran emoji. Sumber adalah tempat mendapatkannya, dan Anda dapat menambahkan sendiri. Anda dapat mengimpor gambar campuran, sebagai file zip atau folder. Beri nama setiap gambar sesuai dengan dua emoji, seperti 1f603_1f601.png atau 😃_😁.png. Gambar yang diimpor akan disalin ke ponsel ini dan berfungsi tanpa koneksi.</string>
     <string name="emojimix_sources_title">Sumber</string>
     <string name="emojimix_style_chip_label">Satu chip</string>
     <string name="emojimix_style_info">Bagaimana strip saran menawarkan campuran emoji. Miniatur menunjukkan gambar kecil dari campuran pada strip itu sendiri. Satu tombol menunjukkan tombol tunggal yang membuka campuran. Baris di atas menambahkan baris terpisah dari campuran di atas strip. Defaultnya adalah Miniatur.</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Saat Anda mengambil tangkapan layar aplikasi ini, formulir masukan akan terbuka dengan tangkapan layar tersebut dilampirkan, siap dikirim. Tidak ada yang dikirim sampai Anda menekan kirim. Pengaturan ini nonaktif secara default.</string>
     <string name="feedback_screenshot_needs_14">Memerlukan Android 14 atau versi yang lebih baru, yang memberi tahu aplikasi saat berada dalam tangkapan layar</string>
     <string name="feedback_screenshot_not_saved">Layar tidak dapat disimpan pada versi Android ini. Ambil tangkapan layar untuk melampirkannya sendiri.</string>
-    <string name="feedback_screenshot_saved">Tangkapan layar disimpan di galeri Anda, di Gambar › WM Keyboard. Lampirkan ke laporan dari sana.</string>
+    <string name="feedback_screenshot_saved">Tangkapan layar disimpan di galeri Anda, di Gambar › Syntax. Lampirkan ke laporan dari sana.</string>
     <string name="feedback_screenshot_subtitle">Mengambil screenshot aplikasi ini akan membuka formulir masukan dengan layar tersebut</string>
     <string name="feedback_screenshot_title">Tangkapan layar untuk mengirim masukan</string>
     <string name="feedback_send_email">Email</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">Apa yang ingin Anda sampaikan kepada kami?</string>
     <string name="feedback_title">Kirim masukan</string>
     <string name="feedback_topic_copied">Laporan Anda telah disalin. Tempelkan di topik yang terbuka.</string>
-    <string name="feedback_topic_copied_with_picture">Laporan Anda disalin, dan layar ada di Gambar › WM Keyboard. Tempel teks di topik yang terbuka, dan lampirkan gambar tersebut.</string>
+    <string name="feedback_topic_copied_with_picture">Laporan Anda disalin, dan layar ada di Gambar › Syntax. Tempel teks di topik yang terbuka, dan lampirkan gambar tersebut.</string>
     <string name="field_name_clipboard_entities">Fragmen yang disalin</string>
     <string name="field_name_clipboard_list">Riwayat papan klip</string>
     <string name="field_name_clipboard_search">Pencarian papan klip</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Pencadangan otomatis juga masuk ke sini</string>
     <string name="files_servers_files_only">File saja, tanpa pencadangan otomatis</string>
     <string name="files_servers_group">Server dan awan</string>
-    <string name="files_servers_info">Alat File mencantumkan ini di bawah Tempat, tempat Anda dapat membuka, menambahkan, mengubah nama, dan memindahkan file di atasnya. Tempat-tempat ini berbagi satu daftar dengan lokasi di Cadangan: lokasi yang Anda siapkan untuk cadangan akan ditampilkan di sini, dan lokasi yang Anda tambahkan di sini hanya akan mendapatkan cadangan otomatis jika Anda mencentangnya pada Cadangan otomatis. Tidak ada yang dikirim ke server WM Keyboard.</string>
+    <string name="files_servers_info">Alat File mencantumkan ini di bawah Tempat, tempat Anda dapat membuka, menambahkan, mengubah nama, dan memindahkan file di atasnya. Tempat-tempat ini berbagi satu daftar dengan lokasi di Cadangan: lokasi yang Anda siapkan untuk cadangan akan ditampilkan di sini, dan lokasi yang Anda tambahkan di sini hanya akan mendapatkan cadangan otomatis jika Anda mencentangnya pada Cadangan otomatis. Tidak ada yang dikirim ke server Syntax.</string>
     <string name="files_servers_remove_body">Aplikasi akan melupakan cara masuk ke sana dan berhenti menggunakannya, untuk file dan pencadangan. Tidak ada yang dihapus di server.</string>
     <string name="files_servers_subtitle">Server Anda sendiri dan akun cloud, di bawah Tempat di alat File</string>
     <string name="files_servers_title">Server dan cloud</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">Ukuran tombol mengambang. Tombol yang lebih besar lebih mudah ditekan dan menutupi lebih banyak bagian aplikasi di bawahnya.</string>
     <string name="floating_button_size_subtitle">Seberapa besar tombolnya</string>
     <string name="floating_button_size_title">Ukuran</string>
-    <string name="floating_button_stay_away_info">Android menghentikan WM Keyboard saat Anda memilih keyboard lain, dan tombol tersebut ikut hilang. Dengan mengaktifkan ini, layanan tombol sistem akan menggambar tombol tersebut sebagai gantinya. Membuka keyboard atau alat darinya akan beralih kembali ke WM Keyboard terlebih dahulu, lalu menjalankan apa yang Anda tekan. Tombol sistem dan membuka aplikasi berfungsi tanpa harus beralih.</string>
+    <string name="floating_button_stay_away_info">Android menghentikan Syntax saat Anda memilih keyboard lain, dan tombol tersebut ikut hilang. Dengan mengaktifkan ini, layanan tombol sistem akan menggambar tombol tersebut sebagai gantinya. Membuka keyboard atau alat darinya akan beralih kembali ke Syntax terlebih dahulu, lalu menjalankan apa yang Anda tekan. Tombol sistem dan membuka aplikasi berfungsi tanpa harus beralih.</string>
     <string name="floating_button_stay_away_subtitle">Biarkan tombol tetap di layar setelah Anda beralih ke keyboard lain</string>
     <string name="floating_button_stay_away_subtitle_service">Memerlukan layanan tombol sistem yang aktif di pengaturan aksesibilitas Android</string>
     <string name="floating_button_stay_away_title">Tetap dengan keyboard lain</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Ketuk pada foto</string>
     <string name="gh_change_button">Ubah beranda</string>
     <string name="gh_choose_button">Pilih rumah</string>
-    <string name="gh_revoke_note">Untuk mencabut akses di sisi Google, hapus WM Keyboard di bawah aplikasi pihak ketiga akun Google Anda, atau di aplikasi tertaut aplikasi Google Home.</string>
+    <string name="gh_revoke_note">Untuk mencabut akses di sisi Google, hapus Syntax di bawah aplikasi pihak ketiga akun Google Anda, atau di aplikasi tertaut aplikasi Google Home.</string>
     <string name="gh_unavailable">API Google Home tidak ada dalam build ini, atau layanan Play tidak ada di ponsel ini.</string>
     <string name="grammar_module_title">Pemeriksa tata bahasa</string>
     <string name="ha_ai_tools_subtitle">Alat obrolan mencakup rumah Anda; masing-masing akan meminta izin sebelum bertindak</string>
@@ -4487,10 +4487,10 @@
     <string name="home_screen_theme_edit_title">Edit tema</string>
     <string name="home_screen_themes_title">Tema papan ketik</string>
     <string name="home_search_desc">Cari pengaturan</string>
-    <string name="home_setup_active_body">WM Keyboard adalah papan ketik aktif Anda.</string>
-    <string name="home_setup_disabled_body">Aktifkan WM Keyboard di pengaturan sistem. Kemudian pilih sebagai keyboard Anda.</string>
+    <string name="home_setup_active_body">Syntax adalah papan ketik aktif Anda.</string>
+    <string name="home_setup_disabled_body">Aktifkan Syntax di pengaturan sistem. Kemudian pilih sebagai keyboard Anda.</string>
     <string name="home_setup_enable_action">Aktifkan papan ketik</string>
-    <string name="home_setup_enabled_body">WM Keyboard diaktifkan. Tekan tombol di bawah untuk beralih ke sana.</string>
+    <string name="home_setup_enabled_body">Syntax diaktifkan. Tekan tombol di bawah untuk beralih ke sana.</string>
     <string name="home_setup_switch_action">Ganti papan ketik</string>
     <string name="home_setup_title">Pengaturan</string>
     <string name="home_shortcut_add_action">Tambahkan</string>
@@ -4553,7 +4553,7 @@
     <string name="import_choose_another">Pilih file lain</string>
     <string name="import_clink_done">Aplikasi menyimpan %1$s. Buka Tema untuk melihatnya.</string>
     <string name="import_clink_file_body">Ini adalah tema dari Clink. Aplikasi menyimpannya sebagai tema Anda, dan tidak beralih ke tema tersebut.</string>
-    <string name="import_clink_protected_body">Ini adalah ekspor Clink yang dikemas. Clink mengenkripsi ini sehingga hanya Clink yang dapat membukanya, dan WM Keyboard tidak merusak hal tersebut. Tema dari repositori tema Clink di GitHub adalah file biasa dan diimpor sebagaimana adanya: tambahkan satu sebagai repositori pengaya, atau unduh file .clinktheme-nya.</string>
+    <string name="import_clink_protected_body">Ini adalah ekspor Clink yang dikemas. Clink mengenkripsi ini sehingga hanya Clink yang dapat membukanya, dan Syntax tidak merusak hal tersebut. Tema dari repositori tema Clink di GitHub adalah file biasa dan diimpor sebagaimana adanya: tambahkan satu sebagai repositori pengaya, atau unduh file .clinktheme-nya.</string>
     <string name="import_clink_unreadable_body">Aplikasi tidak dapat membaca file tersebut sebagai tema Clink. Di Clink, buka menu tema dan pilih Ekspor, lalu pilih file .clinktheme yang disimpannya.</string>
     <string name="import_csv_body">Ini adalah tabel cuplikan. Aplikasi menambahkannya ke milik Anda, dalam folder bernama %1$s, sehingga Anda dapat mematikan semuanya sekaligus.</string>
     <string name="import_csv_folder_fallback">Diimpor</string>
@@ -4580,7 +4580,7 @@
     <string name="import_encrypted_body">Kata sandi melindungi cadangan ini. Aplikasi tidak dapat menunjukkan kepada Anda apa yang ada di dalamnya sampai Anda membukanya. Setelah terbuka, aplikasi akan bertanya lagi sebelum mengubah apa pun.</string>
     <string name="import_encrypted_failed">Aplikasi tidak dapat membuka cadangan. Frasa sandi salah, atau file rusak. Tidak ada yang berubah di perangkat Anda.</string>
     <string name="import_encrypted_label">Frasa sandi</string>
-    <string name="import_encrypted_newer">Cadangan ini dibuat oleh versi WM Keyboard yang lebih baru, yang menyegelnya dengan cara yang tidak dapat dibuka oleh versi ini. Perbarui aplikasi, lalu impor ulang. Tidak ada yang berubah di perangkat Anda.</string>
+    <string name="import_encrypted_newer">Cadangan ini dibuat oleh versi Syntax yang lebih baru, yang menyegelnya dengan cara yang tidak dapat dibuka oleh versi ini. Perbarui aplikasi, lalu impor ulang. Tidak ada yang berubah di perangkat Anda.</string>
     <string name="import_encrypted_title">Buka cadangan?</string>
     <string name="import_espanso_body">Ini adalah file Espanso. Aplikasi menambahkan cuplikannya ke milik Anda, dalam folder bernama %1$s, sehingga Anda dapat mematikan semuanya sekaligus.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4744,23 +4744,23 @@
     <string name="import_language_model_done">Model konteks untuk %1$s berhasil diimpor</string>
     <string name="import_language_model_error">Keyboard tidak dapat membaca model ini. Model mungkin berasal dari versi keyboard yang lebih baru, atau rusak.</string>
     <string name="import_layout_body">Aplikasi menambahkan tata letak ke tata letak Anda. Tata letak tetap nonaktif. Untuk mengetik dengannya, aktifkan di Bahasa.</string>
-    <string name="import_link_archive_body">Tautan ini adalah arsip dengan lebih dari satu file yang dapat diimpor oleh WM Keyboard.</string>
+    <string name="import_link_archive_body">Tautan ini adalah arsip dengan lebih dari satu file yang dapat diimpor oleh Syntax.</string>
     <string name="import_link_archive_title">Pilih file dari arsip</string>
     <string name="import_link_confirm_artifact">Tautan ini adalah artefak build.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub tidak mengizinkan aplikasi mengunduh artefak tanpa akun, jadi ini melalui %1$s, layanan yang tidak dioperasikan oleh WM Keyboard. Untuk menggunakan GitHub secara langsung, tambahkan token di layar Addons.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard akan menggunakan token GitHub Anda untuk mendapatkannya.</string>
-    <string name="import_link_confirm_file">WM Keyboard akan mengunduh %1$s dari %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard akan menanyakan %1$s apa isi tautan ini. Tidak ada yang diimpor sampai Anda mengonfirmasinya.</string>
-    <string name="import_link_confirm_signal">Tautan ini adalah paket stiker Signal. WM Keyboard akan mengambil paket dari %1$s dan menunjukkannya kepada Anda. Tidak ada yang ditambahkan sampai Anda mengonfirmasinya.</string>
-    <string name="import_link_confirm_telegram">Tautan ini adalah set stiker Telegram. WM Keyboard akan mengambil set tersebut dari %1$s dengan token bot Anda dan menampilkannya kepada Anda. Tidak ada yang ditambahkan sampai Anda mengonfirmasinya.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub tidak mengizinkan aplikasi mengunduh artefak tanpa akun, jadi ini melalui %1$s, layanan yang tidak dioperasikan oleh Syntax. Untuk menggunakan GitHub secara langsung, tambahkan token di layar Addons.</string>
+    <string name="import_link_confirm_artifact_token">Syntax akan menggunakan token GitHub Anda untuk mendapatkannya.</string>
+    <string name="import_link_confirm_file">Syntax akan mengunduh %1$s dari %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax akan menanyakan %1$s apa isi tautan ini. Tidak ada yang diimpor sampai Anda mengonfirmasinya.</string>
+    <string name="import_link_confirm_signal">Tautan ini adalah paket stiker Signal. Syntax akan mengambil paket dari %1$s dan menunjukkannya kepada Anda. Tidak ada yang ditambahkan sampai Anda mengonfirmasinya.</string>
+    <string name="import_link_confirm_telegram">Tautan ini adalah set stiker Telegram. Syntax akan mengambil set tersebut dari %1$s dengan token bot Anda dan menampilkannya kepada Anda. Tidak ada yang ditambahkan sampai Anda mengonfirmasinya.</string>
     <string name="import_link_error_download">Unduhan tidak selesai.</string>
-    <string name="import_link_error_insecure">WM Keyboard hanya mengimpor dari alamat https.</string>
+    <string name="import_link_error_insecure">Syntax hanya mengimpor dari alamat https.</string>
     <string name="import_link_error_network">Papan Tik WM tidak dapat menjangkau tautan ini.</string>
     <string name="import_link_error_not_a_link">Tidak ada alamat web dalam apa yang Anda bagikan.</string>
-    <string name="import_link_error_nothing">Tautan ini tidak berisi apa pun yang dapat diimpor oleh WM Keyboard.</string>
+    <string name="import_link_error_nothing">Tautan ini tidak berisi apa pun yang dapat diimpor oleh Syntax.</string>
     <string name="import_link_field_label">Tautan</string>
     <string name="import_link_label">Impor dari tautan</string>
-    <string name="import_link_pick_other_body">Tidak satu pun dari ini adalah format milik WM Keyboard. Anda masih dapat memilih salah satu, dan WM Keyboard akan membacanya untuk melihat apa itu.</string>
+    <string name="import_link_pick_other_body">Tidak satu pun dari ini adalah format milik Syntax. Anda masih dapat memilih salah satu, dan Syntax akan membacanya untuk melihat apa itu.</string>
     <string name="import_link_pick_title">Pilih berkas</string>
     <string name="import_link_progress_bytes">%1$s dari %2$s</string>
     <string name="import_link_progress_title">Mengambil berkas</string>
@@ -4770,7 +4770,7 @@
     <string name="import_link_row_subtitle">Tempel alamat tema, tata letak, paket, atau repositori</string>
     <string name="import_link_row_title">Impor dari tautan</string>
     <string name="import_link_title">Impor dari tautan?</string>
-    <string name="import_link_token_body">Token bersifat opsional. WM Keyboard hanya memerlukannya untuk artefak build dan file di repositori pribadi. Token hanya dikirim ke GitHub, tidak pernah dimasukkan ke dalam cadangan, dan Anda dapat menghapusnya di sini kapan saja.</string>
+    <string name="import_link_token_body">Token bersifat opsional. Syntax hanya memerlukannya untuk artefak build dan file di repositori pribadi. Token hanya dikirim ke GitHub, tidak pernah dimasukkan ke dalam cadangan, dan Anda dapat menghapusnya di sini kapan saja.</string>
     <string name="import_link_token_label">Token</string>
     <string name="import_link_token_set">Atur</string>
     <string name="import_link_token_title">Token GitHub</string>
@@ -4795,10 +4795,10 @@
     <string name="import_multiling_title">Dari Multiling O Keyboard</string>
     <string name="import_name_label">Nama</string>
     <string name="import_name_title">Impor %1$s?</string>
-    <string name="import_not_a_backup">File tersebut bukan cadangan WM Keyboard.</string>
-    <string name="import_not_a_plugin">File tersebut bukan plugin WM Keyboard.</string>
+    <string name="import_not_a_backup">File tersebut bukan cadangan Syntax.</string>
+    <string name="import_not_a_plugin">File tersebut bukan plugin Syntax.</string>
     <string name="import_not_a_settings_backup">File tersebut bukan cadangan pengaturan Papan Ketik WM.</string>
-    <string name="import_not_a_sticker_pack">File tersebut bukan paket stiker WM Keyboard.</string>
+    <string name="import_not_a_sticker_pack">File tersebut bukan paket stiker Syntax.</string>
     <string name="import_offline_app_language_body">%1$s menyimpan teks aplikasi dalam bahasa lain. Impor akan menginstalnya, sehingga aplikasi dapat menampilkan bahasa tersebut.</string>
     <string name="import_offline_app_language_title">Instal bahasa antarmuka?</string>
     <string name="import_offline_body">%1$s menyimpan file yang biasanya diunduh oleh keyboard, seperti daftar kata, pasangan kata, atau nama emoji. Impor akan menginstalnya.</string>
@@ -4874,7 +4874,7 @@
     <string name="import_signal_downloading">Mengunduh %1$d dari %2$d</string>
     <string name="import_signal_error_bad_key">Kunci dalam tautan ini tidak membuka paket. Minta tautan lagi.</string>
     <string name="import_signal_error_not_found">Signal tidak memiliki paket dengan tautan ini. Paket telah dihapus, atau tautan tidak lengkap.</string>
-    <string name="import_signal_gallery_subtitle">Membuka galeri komunitas di peramban Anda. Tekan \"Add to Signal\" pada paket di sana, lalu pilih WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Membuka galeri komunitas di peramban Anda. Tekan \"Add to Signal\" pada paket di sana, lalu pilih Syntax.</string>
     <string name="import_signal_gallery_title">Temukan paket di signalstickers.org</string>
     <string name="import_signal_link_body">Tempel tautan paket tersebut. Tautan paket dimulai dengan signal.art/addstickers. Aplikasi akan menampilkan paket sebelum menambahkannya.</string>
     <string name="import_signal_link_error">Itu bukan tautan paket stiker Signal.</string>
@@ -5145,8 +5145,8 @@
     <string name="import_telegram_bot_section_title">Bot Anda</string>
     <string name="import_telegram_botfather_subtitle">Membuka @BotFather di Telegram atau di browser Anda</string>
     <string name="import_telegram_botfather_title">Buat bot dengan @BotFather</string>
-    <string name="import_telegram_caption">Telegram memberikan set stikernya ke aplikasi lain hanya melalui bot. Bot adalah akun Telegram gratis untuk program, dan Anda bisa membuatnya dalam satu menit. WM Keyboard menggunakan bot Anda untuk mendapatkan set. Ini tidak menggunakan akun Telegram Anda sendiri, dan tidak melakukan hal lain dengan bot tersebut. Stiker animasi dan video menjadi stiker animasi yang bisa Anda kirim di setiap aplikasi. Set yang Anda tambahkan menjadi salah satu paket Anda sendiri. Stiker tetap menjadi karya orang yang membuatnya, jadi tambahkan hanya set yang boleh Anda gunakan.</string>
-    <string name="import_telegram_chooser_label">Tambahkan stiker ke WM Keyboard</string>
+    <string name="import_telegram_caption">Telegram memberikan set stikernya ke aplikasi lain hanya melalui bot. Bot adalah akun Telegram gratis untuk program, dan Anda bisa membuatnya dalam satu menit. Syntax menggunakan bot Anda untuk mendapatkan set. Ini tidak menggunakan akun Telegram Anda sendiri, dan tidak melakukan hal lain dengan bot tersebut. Stiker animasi dan video menjadi stiker animasi yang bisa Anda kirim di setiap aplikasi. Set yang Anda tambahkan menjadi salah satu paket Anda sendiri. Stiker tetap menjadi karya orang yang membuatnya, jadi tambahkan hanya set yang boleh Anda gunakan.</string>
+    <string name="import_telegram_chooser_label">Tambahkan stiker ke Syntax</string>
     <string name="import_telegram_downloading">Mengunduh %1$d dari %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram tidak menerima token bot Anda. Salin kembali dari @BotFather.</string>
     <string name="import_telegram_error_no_token">Tambahkan token bot Anda terlebih dahulu. Layar set stiker Telegram memberi tahu Anda cara mendapatkannya.</string>
@@ -5307,7 +5307,7 @@
     <string name="kdeconnect_clipboard_send_info">Kata sandi dan kode tidak pernah dikirim dengan sendirinya. Tidak ada yang dikirim dari kolom kata sandi, atau saat penyamaran menjeda papan klip. Tab Kirim masih dapat mengirim papan klip saat Anda memintanya.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Teks yang disalin di sini siap untuk ditempel di sana</string>
     <string name="kdeconnect_clipboard_send_title">Kirim papan klip ponsel ini</string>
-    <string name="kdeconnect_codes_info">Saat kode tiba dalam notifikasi, ponsel hanya mengirimkan kode tersebut ke komputer yang dipasangkan, bukan pesan asalnya. WM Keyboard di komputer akan menampilkannya di atas kursor, dan desktop KDE Connect akan menampilkannya sebagai notifikasi. Semuanya tetap berada di jaringan lokal Anda. Fitur ini memerlukan \"Kode dari notifikasi\" yang diaktifkan di bawah \"Mengetik\", karena itulah yang membaca notifikasi.</string>
+    <string name="kdeconnect_codes_info">Saat kode tiba dalam notifikasi, ponsel hanya mengirimkan kode tersebut ke komputer yang dipasangkan, bukan pesan asalnya. Syntax di komputer akan menampilkannya di atas kursor, dan desktop KDE Connect akan menampilkannya sebagai notifikasi. Semuanya tetap berada di jaringan lokal Anda. Fitur ini memerlukan \"Kode dari notifikasi\" yang diaktifkan di bawah \"Mengetik\", karena itulah yang membaca notifikasi.</string>
     <string name="kdeconnect_codes_subtitle">Kode verifikasi yang tiba di sini juga ditawarkan di komputer</string>
     <string name="kdeconnect_codes_title">Kirim kode sekali pakai</string>
     <string name="kdeconnect_device_battery">Laporan baterai</string>
@@ -5323,7 +5323,7 @@
     <string name="kdeconnect_devices_nearby">Di sekitar</string>
     <string name="kdeconnect_devices_nearby_empty">Mencari… Buka KDE Connect di komputer</string>
     <string name="kdeconnect_devices_off">Aktifkan KDE Connect untuk mencari komputer</string>
-    <string name="kdeconnect_devices_pair_code_info">Komputer dengan WMK Desktop menampilkan kode pemasangan di bawah Cadangkan &amp; pulihkan › Sinkronkan perangkat › Pasangkan ponsel. Arahkan kamera ponsel ini ke sana dan buka tautannya: WM Keyboard terbuka di sini dan terpasang, tanpa kode untuk dibandingkan.</string>
+    <string name="kdeconnect_devices_pair_code_info">Komputer dengan WMK Desktop menampilkan kode pemasangan di bawah Cadangkan &amp; pulihkan › Sinkronkan perangkat › Pasangkan ponsel. Arahkan kamera ponsel ini ke sana dan buka tautannya: Syntax terbuka di sini dan terpasang, tanpa kode untuk dibandingkan.</string>
     <string name="kdeconnect_devices_paired">Dipasangkan</string>
     <string name="kdeconnect_devices_screen_subtitle">Komputer yang dipasangkan, dan yang ada di sekitar</string>
     <string name="kdeconnect_devices_subtitle">%1$d dipasangkan</string>
@@ -5394,7 +5394,7 @@
     <string name="kdeconnect_pipeline_info">Mati: apa yang dikirim komputer diketik persis. Nyala: papan ketik Latin di meja menulis bahasa Bengali melalui Avro, serta saran dan koreksi otomatis diterapkan.</string>
     <string name="kdeconnect_pipeline_subtitle">Jalankan kuncinya melalui tata letak papan ketik ini, seperti papan ketik perangkat keras</string>
     <string name="kdeconnect_pipeline_title">Gunakan bahasa papan tik</string>
-    <string name="kdeconnect_receive_files_info">File yang dikirim oleh komputer yang dipasangkan akan disimpan ke Unduhan, di dalam folder WM Keyboard, dan ditambahkan ke riwayat papan klip. Pengaturan ini aktif secara default.</string>
+    <string name="kdeconnect_receive_files_info">File yang dikirim oleh komputer yang dipasangkan akan disimpan ke Unduhan, di dalam folder Syntax, dan ditambahkan ke riwayat papan klip. Pengaturan ini aktif secara default.</string>
     <string name="kdeconnect_receive_files_subtitle">Disimpan ke Unduhan, di Papan Ketik WM, dan ditambahkan ke riwayat papan klip</string>
     <string name="kdeconnect_receive_files_title">Terima file</string>
     <string name="kdeconnect_refresh">Segarkan</string>
@@ -5408,7 +5408,7 @@
     <string name="kdeconnect_share_connecting">Mencari komputer Anda…</string>
     <string name="kdeconnect_share_label">Kirim ke komputer</string>
     <string name="kdeconnect_share_none">Tidak ada komputer yang dipasangkan yang dapat dijangkau</string>
-    <string name="kdeconnect_share_off">KDE Connect nonaktif di WM Keyboard</string>
+    <string name="kdeconnect_share_off">KDE Connect nonaktif di Syntax</string>
     <string name="kdeconnect_share_sending">Mengirim ke %1$s…</string>
     <string name="kdeconnect_share_sent">Dikirim ke %1$s</string>
     <string name="kdeconnect_share_sheet_info">Menambahkan komputer yang dipasangkan ke menu bagikan aplikasi lain, sehingga Anda dapat mengirim file atau tautan ke komputer tersebut dari aplikasi apa pun. Ini hanya muncul setelah komputer dipasangkan. Pengaturan ini aktif secara default.</string>
@@ -5752,7 +5752,7 @@
     <string name="langemoji_emoji_added_import_none">Tidak ada yang perlu ditambahkan. Papan ketik sudah memiliki semua emoji dalam file ini.</string>
     <string name="langemoji_emoji_added_import_subtitle">Tambahkan setiap emoji yang belum dimiliki papan ketik, dari daftar di unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Impor emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Setiap rilis Unicode menambahkan emoji baru. Sampai pembaruan WM Keyboard menyertakannya, Anda dapat menambahkannya di sini. Emoji yang ditambahkan muncul di akhir tabnya di panel emoji. Anda dapat mencarinya berdasarkan nama dan kata kuncinya, menjadikannya favorit, dan emoji tersebut akan muncul di Terbaru. Saat pembaruan menyertakan emoji tersebut, baris di sini akan memberitahukannya dan Anda dapat menghapusnya. Emoji yang ditambahkan masuk ke cadangan Anda dan disinkronkan dengan pengaturan Anda.</string>
+    <string name="langemoji_emoji_added_info">Setiap rilis Unicode menambahkan emoji baru. Sampai pembaruan Syntax menyertakannya, Anda dapat menambahkannya di sini. Emoji yang ditambahkan muncul di akhir tabnya di panel emoji. Anda dapat mencarinya berdasarkan nama dan kata kuncinya, menjadikannya favorit, dan emoji tersebut akan muncul di Terbaru. Saat pembaruan menyertakan emoji tersebut, baris di sini akan memberitahukannya dan Anda dapat menghapusnya. Emoji yang ditambahkan masuk ke cadangan Anda dan disinkronkan dengan pengaturan Anda.</string>
     <string name="langemoji_emoji_added_keywords_hint">Pisahkan dengan koma. Pencarian akan menemukan emoji berdasarkan namanya dan kata-kata ini.</string>
     <string name="langemoji_emoji_added_keywords_label">Kata kunci</string>
     <string name="langemoji_emoji_added_list_title">Emoji yang Anda tambahkan</string>
@@ -5864,7 +5864,7 @@
     <string name="langemoji_emoji_grid_size_info">Panel emoji menyesuaikan jumlah kolom sesuai lebar yang tersedia, dan setiap sel memiliki lebar minimal sekian. Ukuran yang lebih kecil memuat lebih banyak emoji dalam satu layar. Ukuran yang lebih besar menyebarkannya, dan masing-masing lebih mudah ditekan. Saat ukuran emoji di bawah membutuhkan ruang lebih dari ini, sel akan membesar untuk menyesuaikannya.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Seberapa lebar setiap sel kisi emoji, setidaknya. Ukuran yang lebih kecil memuat lebih banyak kolom</string>
     <string name="langemoji_emoji_grid_size_title">Ukuran kisi</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Perangkat lama, dan beberapa merek, memiliki font emoji yang lebih lama dari emoji terbaru. Emoji tersebut kemudian muncul sebagai kotak \"tofu\" kosong. Pengaturan ini menyembunyikan setiap emoji yang tidak dapat digambar oleh font emoji perangkat Anda. Untuk melihat semuanya, atur font emoji di atas ke \"Google\" (Noto Color Emoji). Anda juga dapat menginstal font emoji lengkap dari Addons, seperti Twemoji atau OpenMoji. WM Keyboard tidak memiliki font emoji sendiri. Ia menggunakan font yang Anda pilih di sini.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Perangkat lama, dan beberapa merek, memiliki font emoji yang lebih lama dari emoji terbaru. Emoji tersebut kemudian muncul sebagai kotak \"tofu\" kosong. Pengaturan ini menyembunyikan setiap emoji yang tidak dapat digambar oleh font emoji perangkat Anda. Untuk melihat semuanya, atur font emoji di atas ke \"Google\" (Noto Color Emoji). Anda juga dapat menginstal font emoji lengkap dari Addons, seperti Twemoji atau OpenMoji. Syntax tidak memiliki font emoji sendiri. Ia menggunakan font yang Anda pilih di sini.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Font yang Anda pilih di atas hanya mencakup emoji yang disertakan saat dibuat. Biasanya hanya rilis terbaru yang memiliki emoji terbaru. Keyboard tidak menyembunyikan emoji tersebut. Keyboard menggambar masing-masing emoji menggunakan font emoji perangkat Anda, sehingga Anda tetap dapat melihatnya, tetapi dalam gaya yang berbeda.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Lewati emoji yang muncul sebagai kotak kosong di panel, pencarian, dan saran</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Sembunyikan emoji yang tidak dapat ditampilkan oleh perangkat Anda</string>
@@ -6057,7 +6057,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Tambahkan bahasa</string>
     <string name="langemoji_lang_app_name_first_info">Ini menempatkan nama aplikasi di depan bahasa pada label pengalih. Android memutuskan bagaimana gaya label dan nama aplikasi, seperti mana yang tebal atau abu-abu. Pengaturan ini hanya mengubah teks label, bukan gaya tersebut.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Label bertuliskan \"WM Keyboard · &lt;bahasa&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Label bertuliskan \"Syntax · &lt;bahasa&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Tampilkan nama aplikasi terlebih dahulu</string>
     <string name="langemoji_lang_app_rule_add">Atur bahasa untuk aplikasi</string>
     <string name="langemoji_lang_app_rule_info">Pilih aplikasi dan bahasa yang harus digunakan saat membukanya, atau Ingat yang terakhir. Aturan akan mengabaikan Ingat bahasa per aplikasi untuk aplikasi tersebut. Anda tetap dapat mengubah bahasa saat mengetik di sana, dan aturan akan berlaku kembali saat Anda kembali dari aplikasi lain.</string>
@@ -6086,7 +6086,7 @@
     <string name="langemoji_lang_keymaps_title">Tata letak tombol</string>
     <string name="langemoji_lang_metered_subtitle">Konfirmasi pengunduhan bahasa saat Anda tidak menggunakan Wi-Fi</string>
     <string name="langemoji_lang_metered_title">Tanya sebelum mengunduh melalui data seluler</string>
-    <string name="langemoji_lang_os_switcher_info">Papan ketik mendaftarkan setiap tata letak yang Anda aktifkan sebagai subtipe metode input Android. Lembar \"Pilih metode input\" sistem kemudian mencantumkannya, dan Anda dapat beralih di antaranya di sana. Matikan ini untuk menjaga peralihan bahasa hanya di dalam papan ketik, dengan tombol 🌐, geser bilah spasi, atau pemilih. Papan ketik kemudian tidak memberikan subtipe ke sistem, dan lembar tersebut mencantumkannya sebagai \"WM Keyboard\" alih-alih sebagai satu nama bahasa.\n\n      Untuk mendaftarkan bahasa dan membuatnya dapat dialihkan adalah dua hal yang berbeda. Android hanya mencantumkan bahasa yang diaktifkan oleh sesuatu. Sampai saat itu, Android memilihnya sendiri dari bahasa perangkat Anda, dan biasanya memilih satu. Pada Android 14 dan yang lebih baru, papan ketik mengaktifkan semuanya untuk Anda. Pada versi yang lebih lama, pilih secara manual di pengaturan sistem dengan baris di bawah.</string>
+    <string name="langemoji_lang_os_switcher_info">Papan ketik mendaftarkan setiap tata letak yang Anda aktifkan sebagai subtipe metode input Android. Lembar \"Pilih metode input\" sistem kemudian mencantumkannya, dan Anda dapat beralih di antaranya di sana. Matikan ini untuk menjaga peralihan bahasa hanya di dalam papan ketik, dengan tombol 🌐, geser bilah spasi, atau pemilih. Papan ketik kemudian tidak memberikan subtipe ke sistem, dan lembar tersebut mencantumkannya sebagai \"Syntax\" alih-alih sebagai satu nama bahasa.\n\n      Untuk mendaftarkan bahasa dan membuatnya dapat dialihkan adalah dua hal yang berbeda. Android hanya mencantumkan bahasa yang diaktifkan oleh sesuatu. Sampai saat itu, Android memilihnya sendiri dari bahasa perangkat Anda, dan biasanya memilih satu. Pada Android 14 dan yang lebih baru, papan ketik mengaktifkan semuanya untuk Anda. Pada versi yang lebih lama, pilih secara manual di pengaturan sistem dengan baris di bawah.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Tambahkan setiap bahasa ke pengalih metode input sistem</string>
     <string name="langemoji_lang_os_switcher_title">Daftar bahasa di pengalih Android</string>
     <string name="langemoji_lang_per_app_title">Bahasa per aplikasi</string>
@@ -6549,7 +6549,7 @@
     <string name="languages_phonetic_english_switch_title">Aktifkan pada bilah saran</string>
     <string name="languages_phonetic_english_title">Ketik kata bahasa Inggris sebagai bahasa Inggris</string>
     <string name="languages_phonetic_guide_action">Buka panduan</string>
-    <string name="languages_phonetic_guide_subtitle">Setiap aturan beserta contohnya, di situs web WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">Setiap aturan beserta contohnya, di situs web Syntax</string>
     <string name="languages_phonetic_guide_title">Panduan lengkap</string>
     <string name="languages_phonetic_siblings_info">Pengetikan romanisasi bersifat fleksibel, jadi saat Anda menekan spasi, papan ketik dapat mengganti apa yang Anda ketik dengan kata kamus yang terdengar sama. asi menjadi আছি, kata yang biasanya dimaksudkan oleh orang. Hal ini tetap terjadi meskipun koreksi otomatis nonaktif, karena ini merupakan bagian dari cara %1$s diketik. Nonaktifkan fitur ini untuk selalu mendapatkan apa yang dieja oleh aturan pengetikan. Kata kamus akan tetap muncul di baris saran, sehingga Anda dapat mengetuk salah satunya. Ejaan yang diketahui memiliki pengaturannya sendiri di atas.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Ketik asi untuk mendapatkan আছি alih-alih আসি</string>
@@ -6763,7 +6763,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Tombol Zawgyi pada tata letak bahasa Burma menulis teks untuk font Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Izinkan output Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Ponsel yang diatur untuk Zawgyi memiliki font Zawgyi sebagai pengganti font Myanmar-nya, dan font tersebut menampilkan huruf Unicode dalam urutan yang salah. Tombol dan saran papan ketik menggunakan Unicode, jadi pada ponsel seperti itu, tampilannya bisa terlihat rusak. Dengan mengaktifkan ini, papan ketik akan menampilkan bahasa Burma menggunakan salinannya sendiri dari Noto Sans Myanmar, sebuah font Unicode, terlepas dari font apa yang digunakan ponsel. Font tersebut diunduh sekali dari repositori data WM Keyboard (195 KB) saat pertama kali tombol membutuhkannya. Font Myanmar yang Anda pilih di bawah Tampilan tetap akan diutamakan.</string>
+    <string name="languages_zawgyi_key_font_info">Ponsel yang diatur untuk Zawgyi memiliki font Zawgyi sebagai pengganti font Myanmar-nya, dan font tersebut menampilkan huruf Unicode dalam urutan yang salah. Tombol dan saran papan ketik menggunakan Unicode, jadi pada ponsel seperti itu, tampilannya bisa terlihat rusak. Dengan mengaktifkan ini, papan ketik akan menampilkan bahasa Burma menggunakan salinannya sendiri dari Noto Sans Myanmar, sebuah font Unicode, terlepas dari font apa yang digunakan ponsel. Font tersebut diunduh sekali dari repositori data Syntax (195 KB) saat pertama kali tombol membutuhkannya. Font Myanmar yang Anda pilih di bawah Tampilan tetap akan diutamakan.</string>
     <string name="languages_zawgyi_key_font_subtitle">Gambar tombol Burma dalam Noto Sans Myanmar, untuk ponsel yang font bawaannya adalah Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Font kunci Unicode</string>
     <string name="launcherappicons_caption">Ketuk aplikasi untuk memilih ikon lain untuk aplikasi tersebut dari paket apa pun yang terinstal. Ikon yang disediakan oleh paket itu sendiri untuk aplikasi akan didahulukan.</string>
@@ -7865,7 +7865,7 @@
     <string name="link_update_check_failed">Pemeriksaan untuk versi yang lebih baru gagal.</string>
     <string name="link_update_checking">Mencari versi yang lebih baru…</string>
     <string name="link_update_lead_row">Tautan ini membuka setelan yang tidak dimiliki oleh Keyboard WM %1$s.</string>
-    <string name="link_update_lead_screen">Tautan ini membuka layar yang tidak dimiliki oleh WM Keyboard %1$s.</string>
+    <string name="link_update_lead_screen">Tautan ini membuka layar yang tidak dimiliki oleh Syntax %1$s.</string>
     <string name="link_update_missing_body">Tautan tersebut menyatakan bahwa versi %1$s memilikinya, jadi pembaruan tidak akan membantu. Tautan tersebut mungkin salah, atau pengaturannya dipindahkan atau dihapus.</string>
     <string name="link_update_no_updater">Salinan aplikasi ini tidak dapat memeriksa pembaruan. Cari versi yang lebih baru di tempat Anda mendapatkan aplikasi ini, atau di rilis di GitHub.</string>
     <string name="link_update_no_updater_versioned">Salinan aplikasi ini tidak dapat memeriksa pembaruan. Dapatkan versi %1$s atau yang lebih baru di tempat Anda mendapatkan aplikasi ini, atau dari rilis di GitHub.</string>
@@ -7971,15 +7971,15 @@
     <string name="lookup_screen_off">Aktifkan pembacaan layar untuk mencari kata-kata di layar</string>
     <string name="lookup_selection">Cari “%1$s”</string>
     <string name="lookup_settings_anki_auto">Otomatis</string>
-    <string name="lookup_settings_anki_auto_desc">Langsung ke dek saat AnkiDroid mengizinkan WM Keyboard menambahkannya, jika tidak, editor AnkiDroid akan diisi</string>
+    <string name="lookup_settings_anki_auto_desc">Langsung ke dek saat AnkiDroid mengizinkan Syntax menambahkannya, jika tidak, editor AnkiDroid akan diisi</string>
     <string name="lookup_settings_anki_direct">Langsung ke dek</string>
-    <string name="lookup_settings_anki_direct_desc">Langsung ke dek. Pertama kali, WM Keyboard akan meminta izin AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Langsung ke dek. Pertama kali, Syntax akan meminta izin AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Editor AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">Editor catatan AnkiDroid terbuka, sudah terisi, dan Anda menyimpan catatan di sana. Tidak memerlukan izin.</string>
     <string name="lookup_settings_anki_info">Bagaimana sebuah kata masuk ke AnkiDroid sebagai kartu flash. Langsung ke dek menambahkan kartu tanpa langkah lebih lanjut, dan meminta izin AnkiDroid untuk pertama kalinya. Editor AnkiDroid membuka catatan yang sudah terisi, untuk Anda periksa dan simpan. Otomatis menggunakan opsi pertama saat AnkiDroid mengizinkannya, dan editor untuk selebihnya. Defaultnya adalah Otomatis.</string>
     <string name="lookup_settings_anki_subtitle">Bagaimana sebuah kata masuk ke AnkiDroid</string>
     <string name="lookup_settings_anki_title">Tambahkan ke Anki</string>
-    <string name="lookup_settings_deck_hint">Dibuat pada penggunaan pertama. Jenis catatan bernama WM Keyboard Look-up juga dibuat.</string>
+    <string name="lookup_settings_deck_hint">Dibuat pada penggunaan pertama. Jenis catatan bernama Syntax Look-up juga dibuat.</string>
     <string name="lookup_settings_deck_title">Dek AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Opsional. Dapatkan kunci di api.forvo.com untuk menambahkan suara Forvo. Kunci ini tidak akan pernah disertakan dalam cadangan.</string>
     <string name="lookup_settings_forvo_title">Kunci API Forvo</string>
@@ -8378,7 +8378,7 @@
     <string name="musicapps_off_body">Tanda centang ini tidak berfungsi sampai alat media aktif dan diatur untuk menyematkan diri saat musik diputar.</string>
     <string name="musicapps_other_group">Aplikasi lain</string>
     <string name="musicapps_players_group">Pemutar</string>
-    <string name="musicapps_reset_subtitle">Mengembalikan centang WM Keyboard pemutar pada instalasi baru</string>
+    <string name="musicapps_reset_subtitle">Mengembalikan centang Syntax pemutar pada instalasi baru</string>
     <string name="musicapps_reset_title">Reset ke daftar bawaan</string>
     <string name="musicapps_search_empty">Tidak ada aplikasi terinstal yang cocok dengan itu.</string>
     <string name="musicapps_search_hint">Cari aplikasi terinstal</string>
@@ -8949,7 +8949,7 @@
         <item quantity="other">%1$d alamat, sebagai daftar</item>
     </plurals>
     <string name="offline_import_avro_done">Kamus Desktop Avro, untuk daftar kandidat bahasa Bengali</string>
-    <string name="offline_import_bergamot_browser_note">Tautan ini mengarah ke salinan berkas Mozilla milik WM Keyboard di GitHub, yang akan terbuka di peramban apa pun.</string>
+    <string name="offline_import_bergamot_browser_note">Tautan ini mengarah ke salinan berkas Mozilla milik Syntax di GitHub, yang akan terbuka di peramban apa pun.</string>
     <string name="offline_import_bergamot_subtitle">Tiga atau empat file suatu arah yang diambil di perangkat lain, sekaligus</string>
     <string name="offline_import_bergamot_waiting">Disimpan untuk %1$s. Masih memerlukan file lainnya, atau pustaka Terjemahan Firefox</string>
     <string name="offline_import_busy">Unduhan yang sama sedang berjalan. Coba lagi setelah selesai.</string>
@@ -9133,7 +9133,7 @@
     <string name="onboarding_persona_title">Jadikan milik Anda</string>
     <string name="onboarding_recommended_badge">Direkomendasikan</string>
     <string name="onboarding_restore_action">Pulihkan cadangan</string>
-    <string name="onboarding_restore_info">Pindah dari ponsel atau papan ketik lain? Cadangan dari WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys, atau AnySoftKeyboard akan mengatur semuanya, dan aplikasi akan melewati pertanyaan.</string>
+    <string name="onboarding_restore_info">Pindah dari ponsel atau papan ketik lain? Cadangan dari Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys, atau AnySoftKeyboard akan mengatur semuanya, dan aplikasi akan melewati pertanyaan.</string>
     <string name="onboarding_restored_info">Cadangan Anda telah dipulihkan. Aktifkan keyboard di atas, lalu tekan Selesai.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Geser cepat untuk memindahkan kursor. Tekan dan tahan, lalu geser untuk mengubah bahasa</string>
     <string name="onboarding_spacebar_cursor_language_title">Kursor dan bahasa</string>
@@ -9171,7 +9171,7 @@
     <string name="onboarding_welcome_offline_info">Mengetik berfungsi secara offline. Anda tidak perlu mengunduh atau menyiapkan apa pun terlebih dahulu. Alat AI, model suara, dan kunci API bersifat opsional, dan Anda dapat menambahkannya nanti.</string>
     <string name="onboarding_welcome_required">Aktifkan Papan Ketik WM dan pilih untuk melanjutkan. Tekan Lewati di bagian atas layar untuk mengaturnya nanti.</string>
     <string name="onboarding_welcome_subtitle">Dua langkah dan Anda siap mengetik.</string>
-    <string name="onboarding_welcome_title">Selamat datang di WM Keyboard</string>
+    <string name="onboarding_welcome_title">Selamat datang di Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Kompresi unggahan suara</string>
     <string name="panel_layout_editor_caption">Tekan sel untuk mengubahnya. Sel komponen menampung bagian langsung dari panel. Baris dengan komponen berbagi tinggi yang disisakan oleh baris tombol.</string>
@@ -9251,7 +9251,7 @@
     <string name="paperless_wifi_only_info">Pemindaian diunggah hanya melalui Wi-Fi atau koneksi lain yang tidak menggunakan kuota data. Pada data seluler, pemindaian akan menunggu di ponsel dan diunggah nanti.</string>
     <string name="paperless_wifi_only_subtitle">Pemindaian menunggu jaringan yang tidak terbatas</string>
     <string name="paperless_wifi_only_title">Unggah hanya melalui Wi-Fi</string>
-    <string name="passthrough_service_label">Gestur WM Keyboard</string>
+    <string name="passthrough_service_label">Gestur Syntax</string>
     <string name="phone_sync_background_info">Tanpa ini, ponsel hanya akan terhubung saat papan tombol terbuka di keduanya, atau saat KDE Connect tetap aktif di latar belakang di salah satunya. Dengan ini, ponsel ini mengaktifkan tautan KDE Connect selama sekitar 45 detik setiap 15 menit saat terhubung ke Wi-Fi. Apa pun yang menunggu ponsel lain, atau darinya, akan dikirimkan jika ponsel tersebut juga mendengarkan pada saat itu, jadi aktifkan di keduanya. Android menentukan kapan pemeriksaan benar-benar berjalan dan memperpanjang jeda saat ponsel menganggur, sehingga hal ini membuat pertemuan lebih mungkin terjadi daripada pasti. Fitur ini sedikit mengonsumsi baterai. Nonaktif secara default.</string>
     <string name="phone_sync_background_subtitle">Sekitar 45 detik setiap 15 menit menggunakan Wi-Fi, agar ponsel dapat terhubung saat papan tombol ditutup</string>
     <string name="phone_sync_background_title">Cari di latar belakang</string>
@@ -9264,7 +9264,7 @@
     <string name="phone_sync_status_reachable">Dalam jangkauan sekarang, terbaru</string>
     <string name="phone_sync_status_sent">Terkirim %1$s, menunggu konfirmasi</string>
     <string name="phone_sync_status_waiting">Perubahan dari %1$s sedang menunggunya</string>
-    <string name="phone_sync_subtitle">Sinkronisasi langsung dengan ponsel lain yang menjalankan WM Keyboard, tanpa server di tengahnya</string>
+    <string name="phone_sync_subtitle">Sinkronisasi langsung dengan ponsel lain yang menjalankan Syntax, tanpa server di tengahnya</string>
     <string name="phone_sync_title">Ponsel melalui KDE Connect</string>
     <string name="phoneformats_add_action">Tambahkan format</string>
     <string name="phoneformats_add_body">Ketik nomor telepon yang sering Anda salin. Papan ketik akan membuat format darinya. Anda juga dapat menulis format sendiri: X adalah angka apa pun, dan angka yang Anda ketik harus cocok.</string>
@@ -9746,7 +9746,7 @@
         <item quantity="one">Aplikasi mengimpor %1$s dengan %2$d ikon.</item>
         <item quantity="other">Aplikasi mengimpor %1$s dengan %2$d ikon.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">File tersebut bukan paket ikon WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">File tersebut bukan paket ikon Syntax.</string>
     <string name="plugins_icons_import_read_error">Aplikasi tidak dapat membaca file tersebut.</string>
     <string name="plugins_icons_import_repairs_intro">Aplikasi mengubah ini saat proses impor:</string>
     <string name="plugins_icons_import_subtitle">Membuka file .wmicons yang dibagikan seseorang</string>
@@ -9790,7 +9790,7 @@
     <string name="plugins_icons_pack_active_desc">Aktif</string>
     <string name="plugins_icons_pack_author_suffix">, oleh %1$s</string>
     <string name="plugins_icons_pack_builtin_name">Ikon bawaan</string>
-    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (outlined), set yang disertakan dengan WM Keyboard</string>
+    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (outlined), set yang disertakan dengan Syntax</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">Aplikasi menghapus %1$d ikonnya dari perangkat Anda.</item>
         <item quantity="other">Aplikasi menghapus %1$d ikonnya dari perangkat Anda.</item>
@@ -9836,7 +9836,7 @@
     <string name="plugins_install_actions_intro">Ini menambahkan hal berikut ke bilah di atas teks yang Anda pilih:</string>
     <string name="plugins_install_checking_title">Memeriksa plugin…</string>
     <string name="plugins_install_confirm_title">Instal “%1$s”?</string>
-    <string name="plugins_install_default_description">Plugin WM Keyboard.</string>
+    <string name="plugins_install_default_description">Plugin Syntax.</string>
     <string name="plugins_install_done_message">Aplikasi telah menginstal %1$s.</string>
     <string name="plugins_install_failed_error">Aplikasi tidak dapat menginstal plugin tersebut.</string>
     <string name="plugins_install_file_subtitle">Pilih file .wmplugin</string>
@@ -10119,8 +10119,8 @@
     <string name="privacy_permissions_network_state_title">Status jaringan</string>
     <string name="privacy_permissions_notifications_subtitle">Kontrol media pada papan ketik, dan kode sekali pakai dari notifikasi Anda</string>
     <string name="privacy_permissions_notifications_title">Akses notifikasi</string>
-    <string name="privacy_permissions_one_entry_info">Keyboard ini memiliki lima layanan aksesibilitas: gestur pembaca layar, pembaca layar AI, layar terbagi, tombol sistem, dan tetikus sentuh. Masing-masing terpisah sehingga Anda dapat memberikan hanya daya yang dibutuhkannya. Dengan opsi ini aktif, Android mencantumkan satu layanan WM Keyboard sebagai gantinya, dan mengaktifkannya memberi keyboard kelima daya sekaligus. Setiap bagian tetap bertindak hanya saat Anda menggunakan fiturnya.\n\n      Beralih akan menyembunyikan entri lama, jadi aktifkan yang baru di pengaturan aksesibilitas Android setelahnya. Dengan izin pengaturan aman yang diberikan melalui Shizuku atau root, keyboard akan melakukannya untuk Anda.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Cantumkan WM Keyboard sekali di pengaturan aksesibilitas Android, alih-alih sekali per fitur</string>
+    <string name="privacy_permissions_one_entry_info">Keyboard ini memiliki lima layanan aksesibilitas: gestur pembaca layar, pembaca layar AI, layar terbagi, tombol sistem, dan tetikus sentuh. Masing-masing terpisah sehingga Anda dapat memberikan hanya daya yang dibutuhkannya. Dengan opsi ini aktif, Android mencantumkan satu layanan Syntax sebagai gantinya, dan mengaktifkannya memberi keyboard kelima daya sekaligus. Setiap bagian tetap bertindak hanya saat Anda menggunakan fiturnya.\n\n      Beralih akan menyembunyikan entri lama, jadi aktifkan yang baru di pengaturan aksesibilitas Android setelahnya. Dengan izin pengaturan aman yang diberikan melalui Shizuku atau root, keyboard akan melakukannya untuk Anda.</string>
+    <string name="privacy_permissions_one_entry_subtitle">Cantumkan Syntax sekali di pengaturan aksesibilitas Android, alih-alih sekali per fitur</string>
     <string name="privacy_permissions_one_entry_title">Satu entri aksesibilitas</string>
     <string name="privacy_permissions_one_entry_turn_on">Aktifkan entri Keyboard WM di pengaturan aksesibilitas Android</string>
     <string name="privacy_permissions_overlay_subtitle">Tombol mengambang yang membuka keyboard tanpa kolom teks</string>
@@ -10146,7 +10146,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Umpan balik haptik saat Anda menekan tombol</string>
     <string name="privacy_permissions_vibrate_title">Getaran</string>
     <string name="privacy_qualcomm_licence_accept">Terima dan unduh</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Untuk menjalankan AI di NPU, papan ketik memerlukan runtime QNN Qualcomm untuk chip ponsel Anda (sekitar %1$s). Papan ketik mengunduhnya dari paket Qualcomm sendiri di Maven Central, sehingga Qualcomm memberikan file ini kepada Anda di bawah Lisensi AI Stack-nya, bukan WM Keyboard. Lisensi menyatakan bahwa Anda harus berusia 18 tahun atau lebih dan Anda menerima persyaratannya.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Untuk menjalankan AI di NPU, papan ketik memerlukan runtime QNN Qualcomm untuk chip ponsel Anda (sekitar %1$s). Papan ketik mengunduhnya dari paket Qualcomm sendiri di Maven Central, sehingga Qualcomm memberikan file ini kepada Anda di bawah Lisensi AI Stack-nya, bukan Syntax. Lisensi menyatakan bahwa Anda harus berusia 18 tahun atau lebih dan Anda menerima persyaratannya.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Lisensi Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Runtime NPU Qualcomm</string>
     <string name="privacy_qualcomm_licence_view">Lihat lisensi</string>
@@ -11560,7 +11560,7 @@
         <item quantity="one">%1$d file, %2$s</item>
         <item quantity="other">%1$d file, %2$s</item>
     </plurals>
-    <string name="send_share_label">Kirim dengan WM Keyboard</string>
+    <string name="send_share_label">Kirim dengan Syntax</string>
     <string name="send_share_label_short">Kirim dengan WMK</string>
     <string name="send_share_mode_link">Tautan</string>
     <string name="send_share_mode_nearby">Sekitar</string>
@@ -11572,9 +11572,9 @@
     <string name="send_share_sent">Dikirim ke %1$s</string>
     <string name="send_share_share">Bagikan</string>
     <string name="send_share_sheet_info">Menambahkan Kirim dengan Keyboard WM ke lembar bagikan aplikasi lain, di samping aplikasi yang Anda bagikan. Pengaturan ini aktif secara default.</string>
-    <string name="send_share_sheet_subtitle">Kirim dengan WM Keyboard, di samping aplikasi yang Anda bagikan.</string>
+    <string name="send_share_sheet_subtitle">Kirim dengan Syntax, di samping aplikasi yang Anda bagikan.</string>
     <string name="send_share_sheet_title">Tampilkan di lembar berbagi aplikasi lain</string>
-    <string name="send_share_title">Kirim dengan WM Keyboard</string>
+    <string name="send_share_title">Kirim dengan Syntax</string>
     <string name="send_share_to">Ke %1$s</string>
     <string name="send_share_unreadable">File tersebut tidak dapat dibaca.</string>
     <string name="send_share_upload">Unggah</string>
@@ -12551,7 +12551,7 @@
     </plurals>
     <string name="supporters_hero_none">Jadilah yang pertama untuk berkontribusi</string>
     <string name="supporters_hero_tagline">Gratis, tanpa iklan dan tanpa tingkat berbayar, berkat orang-orang seperti mereka.</string>
-    <string name="supporters_intro">WM Keyboard gratis, tanpa iklan dan tanpa tingkat berbayar. Orang-orang ini tetap mendukungnya. Hanya nama yang diberikan masing-masing yang ditampilkan di sini. Daftar di situs web juga menunjukkan apa yang diberikan masing-masing.</string>
+    <string name="supporters_intro">Syntax gratis, tanpa iklan dan tanpa tingkat berbayar. Orang-orang ini tetap mendukungnya. Hanya nama yang diberikan masing-masing yang ditampilkan di sini. Daftar di situs web juga menunjukkan apa yang diberikan masing-masing.</string>
     <string name="supporters_just_now">Baru saja</string>
     <string name="supporters_kind_member">Anggota</string>
     <string name="supporters_kind_tip">Tip</string>
@@ -12590,7 +12590,7 @@
     <string name="text_actions_settings_show_ask_ai">Tanya AI di lembar</string>
     <string name="text_actions_settings_show_look_up">Cari di lembar</string>
     <string name="text_actions_settings_show_note">Simpan sebagai catatan di lembar</string>
-    <string name="text_actions_settings_show_subtitle">Tampilkan tombol ini pada lembar yang dibuka WM Keyboard dari menu pilihan</string>
+    <string name="text_actions_settings_show_subtitle">Tampilkan tombol ini pada lembar yang dibuka Syntax dari menu pilihan</string>
     <string name="text_actions_settings_show_translate">Terjemahkan di lembar</string>
     <string name="text_actions_settings_translate_info">Menambahkan WM Translate ke menu yang ditampilkan aplikasi lain untuk teks yang dipilih. Ketukan akan langsung membuka terjemahan dari teks yang dipilih. Alat Terjemahan harus diaktifkan. Pengaturan ini mati secara default.</string>
     <string name="text_actions_settings_translate_subtitle">Entri yang langsung membuka terjemahan. Memerlukan alat Terjemahan</string>
@@ -13167,9 +13167,9 @@
         <item quantity="other">Mengimpor tema: %d telah dibaca</item>
     </plurals>
     <string name="theme_import_clink_subtitle">File .clinktheme</string>
-    <string name="theme_import_damaged_error">Itu adalah tema WM Keyboard, tetapi file rusak atau tidak lengkap. Ekspor lagi, lalu kirim filenya sendiri, bukan teksnya.</string>
+    <string name="theme_import_damaged_error">Itu adalah tema Syntax, tetapi file rusak atau tidak lengkap. Ekspor lagi, lalu kirim filenya sendiri, bukan teksnya.</string>
     <string name="theme_import_done_message">Aplikasi telah mengimpor %1$s.</string>
-    <string name="theme_import_file_subtitle">Tema WM Keyboard, atau file ZIP berisi beberapa tema</string>
+    <string name="theme_import_file_subtitle">Tema Syntax, atau file ZIP berisi beberapa tema</string>
     <string name="theme_import_file_title">File tema</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">Sebuah file tema .flex</string>
@@ -13630,7 +13630,7 @@
     <string name="theme_skin_remove_action">Hapus seni tombol</string>
     <string name="theme_skin_section_body">Tombol yang digambar tangan dari sebuah file: setiap jenis tombol digambar sebagai lapisan bentuk vektor, diwarnai dengan warna tema itu sendiri. Tata letak file cocok dengan dokumen skin keyboard Kyng. Seni tombol menggantikan warna, bahan, dan batas tombol.</string>
     <string name="theme_skin_section_title">Seni tombol</string>
-    <string name="theme_skin_unreadable">File ini tidak memiliki seni tombol yang dapat dibaca oleh WM Keyboard.</string>
+    <string name="theme_skin_unreadable">File ini tidak memiliki seni tombol yang dapat dibaca oleh Syntax.</string>
     <string name="theme_sound_title">Suara tombol</string>
     <string name="theme_strip_sheet_title">Bilah saran</string>
     <string name="theme_suggestion_bar_body">Warna di belakang bilah di atas dan di bawah tombol. Ini adalah strip saran, baris bilah alat, baris emoji, baris simbol, bilah kamus, bilah teks mewah, dan makro pilihan. Pada mode Otomatis, bilah menampilkan warna papan, atau gambar papan, atau gradien. Kata-kata pada strip tetap mempertahankan warnanya dari papan. Jika Anda membuat warna ini sangat berbeda dari papan, atur juga Teks saran di grup Panel dan saran.</string>
@@ -13802,10 +13802,10 @@
     <string name="tool_open_page_subtitle">Membuka layar sendiri di aplikasi ini</string>
     <string name="tool_open_screen_subtitle">Layar penuh, seperti cara ikon layar beranda membukanya</string>
     <string name="tool_open_title">Buka di luar keyboard</string>
-    <string name="tool_screen_not_current">Alat ini berjalan di dalam WM Keyboard. Jadikan WM Keyboard sebagai papan ketik Anda untuk membukanya di sini.</string>
+    <string name="tool_screen_not_current">Alat ini berjalan di dalam Syntax. Jadikan Syntax sebagai papan ketik Anda untuk membukanya di sini.</string>
     <string name="tool_screen_starting">Memulai Papan Tombol WM…</string>
     <string name="tool_shortcut_field_hint">Teks yang diketik alat akan muncul di sini</string>
-    <string name="tool_shortcut_not_current">Alat ini terbuka di WM Keyboard, yang bukan keyboard yang sedang digunakan</string>
+    <string name="tool_shortcut_not_current">Alat ini terbuka di Syntax, yang bukan keyboard yang sedang digunakan</string>
     <string name="tool_shortcut_switch_action">Beralih papan ketik</string>
     <string name="toolai_ai_action_append_info">Hasilnya ditambahkan setelah teks Anda. Teks Anda tetap seperti apa adanya. Jika ini dimatikan, hasilnya akan menggantikan teks Anda.</string>
     <string name="toolai_ai_action_append_subtitle">Ganti menambahkan hasil setelah teks Anda, bukan menggantikannya</string>
@@ -13850,7 +13850,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Impor dari WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Membawa tindakan WM Translate. Mengimpor ulang akan memperbaruinya.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate tidak memiliki tindakan untuk dibagikan.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate tidak merespons. Perbarui, atau aktifkan koneksi WM Keyboard-nya.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate tidak merespons. Perbarui, atau aktifkan koneksi Syntax-nya.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Mengimpor %1$d tindakan dari WM Translate.</item>
         <item quantity="other">Mengimpor %1$d tindakan dari WM Translate.</item>
@@ -14109,9 +14109,9 @@
     <string name="toolai_ai_translate_to_hint">Contohnya Bahasa Inggris, Bengali, Jepang</string>
     <string name="toolai_ai_translate_to_label">Bahasa target untuk tindakan Terjemahkan</string>
     <string name="toolai_api_key_yours_hint">Aplikasi menggunakan kunci Anda</string>
-    <string name="toolai_assistant_info">Mendaftarkan WM Keyboard di antara aplikasi asisten digital Android. Setelah dipilih, tekan lama pada tombol beranda atau daya, atau usap ke atas dari sudut bawah, akan membuka menu singkat di atas aplikasi tempat Anda berada: tanyakan tentang layar, jelaskan, terjemahkan, tanyakan melalui suara, atau mulai obrolan. Masing-masing membuka obrolan AI dengan model dan alat alat AI, dan tidak ada yang dikirim sampai Anda mengirimkannya. Teks layar hanya disertakan saat Gunakan teks dari layar diaktifkan di setelan asisten Android. Saat WM Keyboard bertindak sebagai asisten, ia juga menjadi pengenal ucapan ponsel, menggunakan mesin di layar pengetikan suara. Mengaktifkan ini tidak mengubah asisten: pilih WM Keyboard di bawah baris di bawah ini.</string>
-    <string name="toolai_assistant_pick_hint">Ketuk aplikasi Asisten digital di halaman ini dan pilih WM Keyboard</string>
-    <string name="toolai_assistant_pick_subtitle">Membuka setelan Android, tempat WM Keyboard dapat dipilih</string>
+    <string name="toolai_assistant_info">Mendaftarkan Syntax di antara aplikasi asisten digital Android. Setelah dipilih, tekan lama pada tombol beranda atau daya, atau usap ke atas dari sudut bawah, akan membuka menu singkat di atas aplikasi tempat Anda berada: tanyakan tentang layar, jelaskan, terjemahkan, tanyakan melalui suara, atau mulai obrolan. Masing-masing membuka obrolan AI dengan model dan alat alat AI, dan tidak ada yang dikirim sampai Anda mengirimkannya. Teks layar hanya disertakan saat Gunakan teks dari layar diaktifkan di setelan asisten Android. Saat Syntax bertindak sebagai asisten, ia juga menjadi pengenal ucapan ponsel, menggunakan mesin di layar pengetikan suara. Mengaktifkan ini tidak mengubah asisten: pilih Syntax di bawah baris di bawah ini.</string>
+    <string name="toolai_assistant_pick_hint">Ketuk aplikasi Asisten digital di halaman ini dan pilih Syntax</string>
+    <string name="toolai_assistant_pick_subtitle">Membuka setelan Android, tempat Syntax dapat dipilih</string>
     <string name="toolai_assistant_pick_title">Pilih asisten telepon</string>
     <string name="toolai_assistant_subtitle">Gestur asisten membuka menu tindakan obrolan AI</string>
     <string name="toolai_assistant_title">Gunakan sebagai asisten ponsel</string>
@@ -14265,7 +14265,7 @@
     <string name="toolai_strip_suggest_chars_info">Berapa banyak karakter sebelum kursor yang dikirim ke model pada setiap permintaan. Lebih banyak teks memberi model lebih banyak referensi untuk bekerja dan memberikan saran yang lebih baik. Lebih sedikit teks akan lebih cepat, dan lebih sedikit dari apa yang Anda tulis yang dikirim.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Berapa banyak karakter sebelum kursor yang dikirim setiap permintaan</string>
     <string name="toolai_strip_suggest_chars_title">Teks untuk dikirim</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Juga mengirimkan pesan terakhir di layar, sehingga saran sesuai dengan percakapan dan kotak pesan kosong mendapatkan awal balasan. Memerlukan layanan pembaca layar WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Juga mengirimkan pesan terakhir di layar, sehingga saran sesuai dengan percakapan dan kotak pesan kosong mendapatkan awal balasan. Memerlukan layanan pembaca layar Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Gunakan obrolan di layar</string>
     <string name="toolai_strip_suggest_composing_delay_title">Tunggu sebelum meminta di tengah kata</string>
     <string name="toolai_strip_suggest_composing_info">Papan tombol juga bertanya kepada model saat Anda berada di tengah-tengah kata, dan untuk konversi pembacaan bahasa Mandarin atau Jepang. Ini mengirimkan lebih banyak permintaan, yang memerlukan biaya lebih mahal dengan penyedia berbayar. Model yang bernalar sebelum menjawab terlalu lambat untuk ini dan akan dilewati.</string>
@@ -14548,7 +14548,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Pertahankan gambar 4:3 penuh alih-alih bagian di jendela bidik</string>
     <string name="tooldetail_camera_fullframe_title">Kirim seluruh foto</string>
     <string name="tooldetail_camera_gallery_info">Setelan ini nonaktif secara default, karena foto yang Anda ambil di sini biasanya hanya untuk sekali kirim dan bukan untuk disimpan. Aktif: keyboard menyalin setiap foto ke galeri dan juga mengirimkannya.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Simpan juga foto di Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Simpan juga foto di Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Simpan ke galeri</string>
     <string name="tooldetail_camera_haptics_title">Haptik</string>
     <string name="tooldetail_camera_info">Papan ketik memotong foto sesuai dengan apa yang ditampilkan jendela bidik, menyimpannya di penyimpanan pribadi aplikasi, dan mengirimkannya ke obrolan. Tidak ada yang masuk ke galeri Anda, dan kamera hanya berjalan saat alat terbuka.\n\n      Aktifkan “Kirim seluruh foto” jika Anda menginginkan gambar 4:3 penuh dan bukan hanya bagian yang ada di jendela bidik.</string>
@@ -14730,8 +14730,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Ini membuka pemindai dokumen bawaan papan ketik. Pemindai ini menemukan halaman dalam gambar kamera atau foto, memungkinkan Anda memindahkan sudutnya, meratakannya, dan dapat membersihkannya menjadi kertas putih dalam warna, abu-abu, atau hitam putih. Halaman yang dipindai kembali sebagai gambar. Papan ketik memasukkannya ke dalam obrolan seperti foto kamera saat dibuka kembali. Semuanya berjalan di perangkat Anda, tanpa layanan Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Pindai dengan pemindai bawaan papan ketik alih-alih milik Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Gunakan pemindai bawaan</string>
-    <string name="tooldetail_doc_scan_gallery_info">Juga menyimpan setiap halaman yang dipindai ke Gambar/WM Keyboard, sehingga Anda menyimpan salinannya setelah dikirim. Setelan ini mati secara default.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Simpan juga halaman yang dipindai di Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Juga menyimpan setiap halaman yang dipindai ke Gambar/Syntax, sehingga Anda menyimpan salinannya setelah dikirim. Setelan ini mati secara default.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Simpan juga halaman yang dipindai di Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Simpan ke galeri</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Pemindai bawaan terbuka di tempat tombol, seperti pemindai teks, dan aplikasi tetap terlihat di atasnya. Jika dimatikan, pemindai terbuka di layar penuh. Pengaturan ini aktif secara default.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Pemindai bawaan terbuka sebagai pengganti tombol, seperti pemindai teks. Nonaktif: layar penuh</string>
@@ -14818,7 +14818,7 @@
     <string name="tooldetail_grammar_giella_installed">Versi %1$s, %2$s. Memeriksa terlebih dahulu saat keyboard berada dalam bahasa ini.</string>
     <string name="tooldetail_grammar_giella_module_info">Pemeriksaan tata bahasa GiellaLT adalah bagian tambahan dari kibor. Ini diambil dengan pemeriksa tata bahasa pertama yang Anda unduh.</string>
     <string name="tooldetail_grammar_giella_size">%1$s unduhan, %2$s</string>
-    <string name="tooldetail_grammar_info">Pemeriksaan tata bahasa berjalan di perangkat Anda dengan mesin Harper, mesin yang sama di balik harper-ls. Ini bekerja secara offline dan tidak mengunggah apa pun yang Anda ketik. Buka alat saat Anda menulis untuk melihat masalah dengan perbaikan sekali tekan. Chip dialek pada panel juga mengubah dialek.\n\n      Harper juga dapat bertindak sebagai pemeriksa ejaan sistem Android. Garis bawah dan menu koreksi di dalam aplikasi lain juga berasal darinya. Tombol di atas membuka layar pemeriksa ejaan sistem. Pilih WM Keyboard di sana. Ini mengikuti dialek yang Anda pilih di atas. Jika perangkat Anda menyembunyikan layar tersebut, tombol tersebut akan membuka pengaturan metode input sebagai gantinya.</string>
+    <string name="tooldetail_grammar_info">Pemeriksaan tata bahasa berjalan di perangkat Anda dengan mesin Harper, mesin yang sama di balik harper-ls. Ini bekerja secara offline dan tidak mengunggah apa pun yang Anda ketik. Buka alat saat Anda menulis untuk melihat masalah dengan perbaikan sekali tekan. Chip dialek pada panel juga mengubah dialek.\n\n      Harper juga dapat bertindak sebagai pemeriksa ejaan sistem Android. Garis bawah dan menu koreksi di dalam aplikasi lain juga berasal darinya. Tombol di atas membuka layar pemeriksa ejaan sistem. Pilih Syntax di sana. Ini mengikuti dialek yang Anda pilih di atas. Jika perangkat Anda menyembunyikan layar tersebut, tombol tersebut akan membuka pengaturan metode input sebagai gantinya.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Kesalahan ejaan diberi garis bawah, dan ketukan padanya tidak menampilkan jendela pop-up berisi koreksi. Gunakan ini jika Anda hanya ingin melihat kesalahan dan memperbaikinya sendiri. Pengaturan ini nonaktif secara default.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Tandai kesalahan ejaan tetapi jangan tawarkan koreksi</string>
     <string name="tooldetail_grammar_no_suggestions_title">Garis bawah saja, tidak ada popup perbaikan</string>
@@ -15028,8 +15028,8 @@
     <string name="tooldetail_launcher_route_untested">belum diperiksa</string>
     <string name="tooldetail_launcher_route_vivo">jendela kecil vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Jendela kecil Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">Berjalan. Ketuk untuk mengizinkan WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">Shizuku diperintahkan untuk tidak bertanya lagi. Izinkan WM Keyboard di daftar aplikasi Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">Berjalan. Ketuk untuk mengizinkan Syntax</string>
+    <string name="tooldetail_launcher_shizuku_denied">Shizuku diperintahkan untuk tidak bertanya lagi. Izinkan Syntax di daftar aplikasi Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Memungkinkan aplikasi terbuka melayang atau terbagi di ponsel yang melarangnya. Ketuk untuk mendapatkan Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Diizinkan. Jendela mengambang dan layar terpisah dapat menggunakannya jika tidak ada hal lain yang berfungsi</string>
     <string name="tooldetail_launcher_shizuku_start">Terinstal, tidak berjalan. Ketuk untuk membuka dan memulainya</string>
@@ -15128,7 +15128,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Aplikasi mana yang dihitung sebagai musik. %1$d dipilih</string>
     <string name="tooldetail_mediactl_apps_title">Pemutar musik</string>
     <string name="tooldetail_mediactl_group">Kontrol media</string>
-    <string name="tooldetail_mediactl_info">Android hanya mengizinkan aplikasi membaca pemutaran aplikasi lain melalui pendengar notifikasi. Pendengar yang didaftarkan WM Keyboard tidak membaca notifikasi sama sekali. Ini ada agar alat media dapat menemukan sesi yang dikendalikannya.</string>
+    <string name="tooldetail_mediactl_info">Android hanya mengizinkan aplikasi membaca pemutaran aplikasi lain melalui pendengar notifikasi. Pendengar yang didaftarkan Syntax tidak membaca notifikasi sama sekali. Ini ada agar alat media dapat menemukan sesi yang dikendalikannya.</string>
     <string name="tooldetail_mediactl_pin_info">Sematan ini bersifat sementara. Sematan akan muncul di akhir toolbar, tidak akan pernah memindahkan alat yang Anda sematkan sendiri, dan akan hilang saat pemutar ditutup. Jika Anda sudah menyematkan alat media, tidak ada yang berubah.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Letakkan alat media di bilah alat secara terpisah saat aplikasi musik sedang diputar</string>
     <string name="tooldetail_mediactl_pin_title">Sematkan saat musik diputar</string>
@@ -15448,8 +15448,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Memperbaiki sekitar 7% kode yang rusak. Menampung teks paling banyak</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Memperbaiki sekitar 15%. Bagus untuk kode di layar</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Memperbaiki sekitar 25%. Bagus untuk kode yang Anda cetak</string>
-    <string name="tooldetail_qr_gen_gallery_info">Juga menyimpan setiap kode yang Anda buat ke Pictures/WM Keyboard. Setelan ini nonaktif secara default.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Simpan juga kode yang dibuat di Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Juga menyimpan setiap kode yang Anda buat ke Pictures/Syntax. Setelan ini nonaktif secara default.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Simpan juga kode yang dibuat di Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Simpan ke galeri</string>
     <string name="tooldetail_qr_gen_send_image_desc">Selalu berupa gambar biasa, yang dapat diterima oleh semua aplikasi</string>
     <string name="tooldetail_qr_gen_send_info">Beberapa aplikasi obrolan menampilkan gambar masuk biasa tanpa gelembung. Itu bisa terlihat seperti stiker, meskipun dikirim sebagai gambar. Mode stiker menawarkan tipe stiker WhatsApp sebagai gantinya, jika aplikasi mendukungnya.</string>
@@ -15527,10 +15527,10 @@
     <string name="tooldetail_remote_pair_code_field">Kode di TV</string>
     <string name="tooldetail_remote_pair_connecting">Menghubungkan…</string>
     <string name="tooldetail_remote_pair_done">Tersambung. Remote berada di panel Remote keyboard.</string>
-    <string name="tooldetail_remote_pair_lg">Lihat ke TV: TV menanyakan apakah ingin menerima WM Keyboard. Pilih Terima dengan remote TV itu sendiri.</string>
+    <string name="tooldetail_remote_pair_lg">Lihat ke TV: TV menanyakan apakah ingin menerima Syntax. Pilih Terima dengan remote TV itu sendiri.</string>
     <string name="tooldetail_remote_pair_refused">TV menolak. Coba lagi dan setujui di TV.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Roku menolak remote. Di Roku, buka Pengaturan, Sistem, Pengaturan sistem tingkat lanjut, Kontrol oleh aplikasi seluler, dan izinkan akses jaringan.</string>
-    <string name="tooldetail_remote_pair_samsung">Lihat TV: TV menanyakan apakah akan mengizinkan WM Keyboard. Pilih Izinkan dengan remote TV itu sendiri.</string>
+    <string name="tooldetail_remote_pair_samsung">Lihat TV: TV menanyakan apakah akan mengizinkan Syntax. Pilih Izinkan dengan remote TV itu sendiri.</string>
     <string name="tooldetail_remote_pair_timed_out">Tidak ada yang merespons di TV tepat waktu. Coba lagi dan terima dialog konfirmasi.</string>
     <string name="tooldetail_remote_pair_title">Pasangkan %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Tidak ada respons di alamat tersebut. Periksa apakah TV menyala dan terhubung ke Wi-Fi yang sama dengan ponsel ini.</string>
@@ -15672,8 +15672,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Daftar tidak dapat diambil. Ketik alamat server di bawah Pengaturan sebagai gantinya.</string>
     <string name="tooldetail_speed_run_group">Lari</string>
     <string name="tooldetail_speed_run_info">Pengerjaan akan melakukan ping ke server sepuluh kali, kemudian mengunduh selama waktu yang ditetapkan di sini, lalu mengunggah selama waktu yang sama. Angka utama mengabaikan seperlima bagian pertama dari setiap transfer, di mana koneksi masih dalam proses pembukaan.</string>
-    <string name="tooldetail_speed_save_gallery_info">Salinan dari setiap kartu yang Anda kirim disimpan ke Pictures/WM Keyboard. Tombol Simpan pada panel akan menyimpan kartu terlepas dari pengaturan ini aktif atau tidak. Pengaturan ini nonaktif secara default.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Salinan setiap kartu yang Anda kirim masuk ke Pictures/WM Keyboard. Tombol Simpan pada panel akan menyimpan satu kartu terlepas dari apakah ini aktif atau tidak.</string>
+    <string name="tooldetail_speed_save_gallery_info">Salinan dari setiap kartu yang Anda kirim disimpan ke Pictures/Syntax. Tombol Simpan pada panel akan menyimpan kartu terlepas dari pengaturan ini aktif atau tidak. Pengaturan ini nonaktif secara default.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Salinan setiap kartu yang Anda kirim masuk ke Pictures/Syntax. Tombol Simpan pada panel akan menyimpan satu kartu terlepas dari apakah ini aktif atau tidak.</string>
     <string name="tooldetail_speed_save_gallery_title">Simpan kartu yang dikirim ke galeri</string>
     <string name="tooldetail_speed_send_mode_image">Gambar</string>
     <string name="tooldetail_speed_send_mode_info">Cara kartu berukuran Stiker dikirim. Stiker ditampilkan besar dengan latar belakang transparan, di aplikasi yang mendukung stiker. Gambar berfungsi di setiap aplikasi. Kartu dengan ukuran lain selalu dikirim sebagai gambar.</string>
@@ -15826,7 +15826,7 @@
     <string name="tooldetail_todo_sync_done">Disinkronkan. %1$d masuk, %2$d keluar, %3$d dihapus.</string>
     <string name="tooldetail_todo_sync_failed">Sinkronisasi gagal: %1$s</string>
     <string name="tooldetail_todo_sync_group">Sinkronisasi aplikasi tugas</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard membaca dan menulis daftar melalui aplikasi tugas di ponsel ini. Aplikasi ini tidak pernah terhubung ke server Anda sendiri; DAVx5 yang melakukannya, sesuai jadwalnya sendiri.\n\n      Tugas yang Anda tambahkan di sini akan muncul di aplikasi tugas, dan tugas yang Anda tambahkan di sana akan muncul di sini. Centang, edit, dan hapus akan disinkronkan dua arah. Langkah-langkah tetap menjadi langkah-langkah. Daftar tugas tidak memiliki pengingat, jadi pengingat yang diatur di aplikasi tugas akan tetap ada di sana.\n\n      jtx Board tidak didukung. Penyedianya hanya menjawab adaptor sinkronisasi, dan perubahan yang ditulis dengan cara tersebut tidak akan pernah mencapai server.</string>
+    <string name="tooldetail_todo_sync_info">Syntax membaca dan menulis daftar melalui aplikasi tugas di ponsel ini. Aplikasi ini tidak pernah terhubung ke server Anda sendiri; DAVx5 yang melakukannya, sesuai jadwalnya sendiri.\n\n      Tugas yang Anda tambahkan di sini akan muncul di aplikasi tugas, dan tugas yang Anda tambahkan di sana akan muncul di sini. Centang, edit, dan hapus akan disinkronkan dua arah. Langkah-langkah tetap menjadi langkah-langkah. Daftar tugas tidak memiliki pengingat, jadi pengingat yang diatur di aplikasi tugas akan tetap ada di sana.\n\n      jtx Board tidak didukung. Penyedianya hanya menjawab adaptor sinkronisasi, dan perubahan yang ditulis dengan cara tersebut tidak akan pernah mencapai server.</string>
     <string name="tooldetail_todo_sync_last">Terakhir disinkronkan %1$s</string>
     <string name="tooldetail_todo_sync_never">Belum disinkronkan</string>
     <string name="tooldetail_todo_sync_no_list">Daftar tugas hilang. Pilih yang lain.</string>
@@ -17749,8 +17749,8 @@
     <string name="update_action_later">Tidak sekarang</string>
     <string name="update_action_notes">Apa yang baru</string>
     <string name="update_action_update">Perbarui sekarang</string>
-    <string name="update_card_available_body">Versi WM Keyboard yang lebih baru tersedia di Play Store. Versi ini diunduh di latar belakang, dan Anda dapat memilih kapan akan menginstalnya.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s ada di %2$s. Anda memilih kapan harus mengunduh dan kapan harus menginstalnya.</string>
+    <string name="update_card_available_body">Versi Syntax yang lebih baru tersedia di Play Store. Versi ini diunduh di latar belakang, dan Anda dapat memilih kapan akan menginstalnya.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s ada di %2$s. Anda memilih kapan harus mengunduh dan kapan harus menginstalnya.</string>
     <string name="update_card_available_title">Pembaruan tersedia</string>
     <string name="update_card_downloading_title">Mengunduh pembaruan</string>
     <string name="update_card_installing_body">Aplikasi akan dimulai ulang sebentar lagi.</string>
@@ -17847,7 +17847,7 @@
     <string name="video_gif_used_whole">Seluruh video akan digunakan.</string>
     <string name="video_gif_working">Jika Anda menyembunyikan ini, GIF tetap akan dibuat. Untuk melihat prosesnya atau membatalkannya, buka layar paket GIF Offline.</string>
     <string name="video_gif_working_more">Video berikutnya akan muncul setelah ini.</string>
-    <string name="video_gif_working_shared">Jendela ini tetap terbuka hingga GIF selesai, karena WM Keyboard mungkin hanya menggunakan video bersama saat terbuka. Anda dapat beralih ke aplikasi lain. Jika Android menutup jendela ini terlebih dahulu, tidak ada yang ditambahkan.</string>
+    <string name="video_gif_working_shared">Jendela ini tetap terbuka hingga GIF selesai, karena Syntax mungkin hanya menggunakan video bersama saat terbuka. Anda dapat beralih ke aplikasi lain. Jika Android menutup jendela ini terlebih dahulu, tidak ada yang ditambahkan.</string>
     <string name="vocab_add_antonyms_label">Antonim, dipisahkan dengan koma</string>
     <string name="vocab_add_definition_label">Definisi</string>
     <string name="vocab_add_example_label">Contoh kalimat</string>
@@ -17954,7 +17954,7 @@
     <string name="vocab_pack_translations_collapse_desc">Sembunyikan bahasa terjemahan</string>
     <string name="vocab_pack_translations_expand_desc">Tampilkan bahasa terjemahan</string>
     <string name="vocab_pack_translations_summary">Terjemahan · %1$d dari %2$d bahasa</string>
-    <string name="vocab_packs_available_info">Daftar kata dari repositori data WM Keyboard, dengan definisi, pelafalan, dan contoh dari Wiktionary dan WordNet.</string>
+    <string name="vocab_packs_available_info">Daftar kata dari repositori data Syntax, dengan definisi, pelafalan, dan contoh dari Wiktionary dan WordNet.</string>
     <string name="vocab_packs_available_title">Tersedia untuk diunduh</string>
     <string name="vocab_packs_import_subtitle">File .wmvocab.json, seperti daftar yang diekspor aplikasi</string>
     <string name="vocab_packs_import_title">Impor file paket</string>
@@ -18161,8 +18161,8 @@
     <string name="voice_input_error_no_engine">Tidak ada mesin suara yang siap untuk bahasa ini. Unduh model atau siapkan server di Pengetikan suara.</string>
     <string name="voice_input_error_no_speech">Tidak mendengar apa pun</string>
     <string name="voice_input_error_other">Tidak dapat mengenali kata-kata</string>
-    <string name="voice_input_error_permission">WM Keyboard memerlukan izin mikrofon</string>
-    <string name="voice_input_label">Input suara WM Keyboard</string>
+    <string name="voice_input_error_permission">Syntax memerlukan izin mikrofon</string>
+    <string name="voice_input_label">Input suara Syntax</string>
     <string name="voice_input_listening">Mendengarkan…</string>
     <string name="voice_input_mic">Mikrofon. Ketuk untuk selesai</string>
     <string name="voice_input_retry">Coba lagi</string>
@@ -18339,9 +18339,9 @@
     <string name="voice_suppress_symbols_subtitle">Abaikan simbol yang ditulis oleh pengenal, seperti @ $ dan %</string>
     <string name="voice_suppress_symbols_title">Sembunyikan simbol</string>
     <string name="voice_system_info">Pengenalan menggunakan pengenal ucapan perangkat Anda. Pada Android 12 ke atas, fitur ini berjalan di perangkat Anda saat model bahasa terinstal. Jika tidak, audio akan dikirim ke layanan pengenal saat Anda berbicara. Tekan dan tahan mikrofon untuk berbicara dengan gaya walkie-talkie. Fitur ini akan berhenti saat Anda melepasnya.</string>
-    <string name="voice_system_input_info">Mendaftarkan WM Keyboard di antara aplikasi masukan suara Android, sehingga mikrofon di kotak pencarian browser, aplikasi catatan, atau peluncur dapat menggunakan mesin yang disiapkan di layar ini tanpa papan tombol terbuka. Setiap bahasa menggunakan mesinnya sendiri, seperti di sini. Mengaktifkan ini tidak mengubah masukan suara ponsel: pilih WM Keyboard di bawah baris di bawah ini. Dengan pengenal ponsel sebagai mesinnya, permintaan diteruskan ke sana. Matikan ini dan WM Keyboard keluar dari daftar.</string>
+    <string name="voice_system_input_info">Mendaftarkan Syntax di antara aplikasi masukan suara Android, sehingga mikrofon di kotak pencarian browser, aplikasi catatan, atau peluncur dapat menggunakan mesin yang disiapkan di layar ini tanpa papan tombol terbuka. Setiap bahasa menggunakan mesinnya sendiri, seperti di sini. Mengaktifkan ini tidak mengubah masukan suara ponsel: pilih Syntax di bawah baris di bawah ini. Dengan pengenal ponsel sebagai mesinnya, permintaan diteruskan ke sana. Matikan ini dan Syntax keluar dari daftar.</string>
     <string name="voice_system_input_pick_hint">Ketuk Masukan suara di halaman ini dan pilih Papan Tik WM</string>
-    <string name="voice_system_input_pick_subtitle">Membuka setelan Android, tempat WM Keyboard dapat dipilih</string>
+    <string name="voice_system_input_pick_subtitle">Membuka setelan Android, tempat Syntax dapat dipilih</string>
     <string name="voice_system_input_pick_title">Pilih masukan suara ponsel</string>
     <string name="voice_system_input_subtitle">Tawarkan mesin suara kibor sebagai masukan suara telepon</string>
     <string name="voice_system_input_title">Masukan suara untuk aplikasi lain</string>

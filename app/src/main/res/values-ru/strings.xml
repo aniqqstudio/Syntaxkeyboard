@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Системный язык (%1$s)</string>
     <string name="about_app_language_title">Язык приложения</string>
     <string name="about_app_title">Приложение</string>
-    <string name="about_bug_report_email_subject">Отчет об ошибке WM Keyboard</string>
+    <string name="about_bug_report_email_subject">Отчет об ошибке Syntax</string>
     <string name="about_bundled_addis_scribe_used">Офлайн-модели Sherpa для амхарского, тигринья, афаан оромо и суахили, загружаемые по запросу</string>
     <string name="about_bundled_aiowebostv_used">Регистрация телевизора LG отображается, когда пульт ДУ телевизора сопрягается с ним</string>
     <string name="about_bundled_androidx_used">Инструментарий пользовательского интерфейса, навигация, DataStore, CameraX и автозаполнение</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Считывает QR-коды и штрихкоды на устройстве без использования сервисов Google (нативная библиотека)</string>
     <string name="about_community_body">Группа в Telegram — это самое быстрое место, чтобы задать вопрос, посмотреть, что сделали другие, и первыми узнать о релизе. Ошибки по-прежнему отправляйте на GitHub, где их можно отследить до исправления. Нажмите и удерживайте аккаунт, чтобы скопировать ссылку на него.</string>
     <string name="about_community_title">Сообщество</string>
-    <string name="about_data_packs_body">Приложение загружает пакеты данных из репозитория WM Keyboard по мере необходимости. Каждый пакет сохраняет лицензию своего источника, независимо от того, установили вы его или нет.</string>
+    <string name="about_data_packs_body">Приложение загружает пакеты данных из репозитория Syntax по мере необходимости. Каждый пакет сохраняет лицензию своего источника, независимо от того, установили вы его или нет.</string>
     <string name="about_data_title">Данные и диагностика</string>
     <string name="about_debug_info_subtitle">Запрос клавиатуры от поля ввода для вставки в отчет об ошибке</string>
     <string name="about_debug_info_title">Отладочная информация</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Лучше всего сначала создать тикет с проблемой. У другого пользователя может возникнуть такая же проблема. Электронная почта также подойдет, если ваш отчет конфиденциален. В обоих случаях присылайте текст диагностики, приведенный выше, вместе с вашим отчетом. Он содержит информацию о сборке и устройстве, и никогда не содержит текст, который вы вводили.</string>
     <string name="about_feedback_title">Обратная связь</string>
     <string name="about_follow_subtitle">Советы, новые функции и короткие видео</string>
-    <string name="about_follow_title">Подписывайтесь на WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard — это свободное программное обеспечение. Вы можете использовать его, изменять и передавать другим людям. Вы должны сохранить уведомление об авторских правах и текст лицензии вместе с ним.</string>
+    <string name="about_follow_title">Подписывайтесь на Syntax</string>
+    <string name="about_free_software_body">Syntax — это свободное программное обеспечение. Вы можете использовать его, изменять и передавать другим людям. Вы должны сохранить уведомление об авторских правах и текст лицензии вместе с ним.</string>
     <string name="about_launcher_name_info">Это меняет только имя под значком в меню приложений и на главном экране. Везде в другом месте, например, в настройках приложений Android, списке клавиатур и магазинах приложений, приложение сохраняет свое полное имя. Если вы открыли приложение через его значок, этот экран откроется снова при изменении имени. Вашему лаунчеру может потребоваться несколько секунд, чтобы отобразить новое имя. Если значок исчез с главного экрана, добавьте его снова из меню приложений.</string>
-    <string name="about_launcher_name_subtitle">Показывать «WMK» под значком приложения, а не «WM Keyboard»</string>
+    <string name="about_launcher_name_subtitle">Показывать «WMK» под значком приложения, а не «Syntax»</string>
     <string name="about_launcher_name_title">Короткое название приложения</string>
     <string name="about_launcher_shown_info">Отключите это, чтобы убрать значок. Клавиатура продолжит работать, а доступ к настройкам останется: через клавишу настроек на клавиатуре, запись клавиатуры в настройках Android или ссылку на настройки. Ярлыки долгого нажатия на значке также исчезнут. В Android 10 и новее система может вернуть значок, открывающий страницу информации о приложении, так как это происходит для всех установленных приложений без собственного значка. Это не затрагивает только приложения, предустановленные на телефоне. Чтобы отключить это для всех приложений, выполните команду adb shell settings put global show_hidden_icon_apps_enabled 0 с компьютера.</string>
     <string name="about_launcher_shown_subtitle">Значок приложения в меню приложений и на главном экране</string>
@@ -259,12 +259,12 @@
     <string name="about_setting_links_subtitle">Скопировать веб-ссылку, открывающую одну настройку</string>
     <string name="about_setting_links_title">Настройка ссылок</string>
     <string name="about_settings_app_title">Приложение настроек</string>
-    <string name="about_share_blurb">Попробуйте WM Keyboard, отличное приложение для клавиатуры!</string>
-    <string name="about_share_chooser_title">Поделиться WM Keyboard</string>
+    <string name="about_share_blurb">Попробуйте Syntax, отличное приложение для клавиатуры!</string>
+    <string name="about_share_chooser_title">Поделиться Syntax</string>
     <string name="about_share_fdroid_link">Поделиться ссылкой на F-Droid</string>
     <string name="about_share_github_link">Поделиться ссылкой на GitHub</string>
     <string name="about_share_play_link">Поделиться ссылкой на Play Store</string>
-    <string name="about_social_cd">WM Keyboard на %1$s, %2$s</string>
+    <string name="about_social_cd">Syntax на %1$s, %2$s</string>
     <string name="about_source_title">Исходный код</string>
     <string name="about_storage_subtitle">Посмотрите, что приложение хранит на вашем устройстве, и удалите это</string>
     <string name="about_storage_title">Хранилище</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Язык</item>
         <item quantity="other">Языки</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Для этого дополнения требуется более новая версия WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Для этого дополнения требуется более новая версия Syntax.</string>
     <string name="addon_detail_not_found">Приложение не может найти это дополнение. Возможно, репозиторий изменился.</string>
     <string name="addon_detail_offline_body">На этом экране показаны данные, сохраненные приложением во время установки. Приложение сейчас не может прочитать репозиторий, поэтому не может проверить наличие обновлений.</string>
     <string name="addon_detail_plugins_off_body">Плагины отключены. Включите «Разрешить плагины» в разделе Инструменты › Плагины. Затем установите это дополнение.\n      Инструмент «Плагины» на панели инструментов имеет другую настройку. Он управляет только тем, где открывается панель.</string>
@@ -607,7 +607,7 @@
     <string name="animations_wobble_label">Колебание</string>
     <string name="animations_zoom_label">Масштаб</string>
     <string name="animations_zoom_pop_label">Масштаб с появлением</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Выберите инструмент, а затем подтвердите, куда его поместит ваш лаунчер</string>
     <string name="app_shortcuts_home_add_title">Добавить инструмент на главный экран</string>
     <string name="app_shortcuts_home_group">Главный экран</string>
@@ -1036,7 +1036,7 @@
     <string name="backup_android_shortcut_subtitle">Ярлык %1$s · нажмите, чтобы изменить в Android</string>
     <string name="backup_android_shortcuts_off">Клавиатура не предлагает их, пока отключена функция «Раскрывать ярлыки словаря Android»</string>
     <string name="backup_android_shortcuts_title">В персональном словаре Android</string>
-    <string name="backup_android_unavailable_body">Android предоставляет доступ к личному словарю только используемой в данный момент клавиатуре. Сделайте WM Keyboard клавиатурой по умолчанию, а затем попробуйте снова.</string>
+    <string name="backup_android_unavailable_body">Android предоставляет доступ к личному словарю только используемой в данный момент клавиатуре. Сделайте Syntax клавиатурой по умолчанию, а затем попробуйте снова.</string>
     <string name="backup_android_unavailable_title">Словарь Android недоступен</string>
     <string name="backup_auto_charging_info">Так приложение работало всегда. Отключите это, если вы редко заряжаете устройство достаточно долго, потому что резервное копирование, которое никогда не находит зарядное устройство, никогда не выполняется, и ничто не сообщает вам об этом. Сама работа занимает несколько секунд копирования, поэтому она почти не расходует заряд батареи.</string>
     <string name="backup_auto_charging_subtitle">Ждать подключения устройства к зарядке</string>
@@ -1058,7 +1058,7 @@
     <string name="backup_auto_dest_imap_desc">Папка в вашей учетной записи электронной почты. Требуется IMAP-сервер и пароль</string>
     <string name="backup_auto_dest_mega_desc">Папка в MEGA, зашифрованная на этом телефоне. Войдите с помощью email и пароля</string>
     <string name="backup_auto_dest_nearby">Устройство поблизости</string>
-    <string name="backup_auto_dest_nearby_desc">Компьютер с WM Keyboard через KDE Connect в той же сети. Создается при сопряжении</string>
+    <string name="backup_auto_dest_nearby_desc">Компьютер с Syntax через KDE Connect в той же сети. Создается при сопряжении</string>
     <string name="backup_auto_dest_nfs_desc">Папка в экспорте NFS в вашей сети. Требуется сервер и путь экспорта</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Ваша учетная запись Microsoft, в папке приложения</string>
@@ -1553,7 +1553,7 @@
     <string name="backup_location_testing">Тестирование…</string>
     <string name="backup_location_type_subtitle">Куда сохранять резервные копии?</string>
     <string name="backup_location_type_title">Добавить местоположение</string>
-    <string name="backup_locations_info">Каждое автоматическое резервное копирование выполняется в места, отмеченные в разделе «Автоматическое резервное копирование». Синхронизация использует места, отмеченные в разделе «Синхронизация устройств». Данные не отправляются на сервер WM Keyboard.</string>
+    <string name="backup_locations_info">Каждое автоматическое резервное копирование выполняется в места, отмеченные в разделе «Автоматическое резервное копирование». Синхронизация использует места, отмеченные в разделе «Синхронизация устройств». Данные не отправляются на сервер Syntax.</string>
     <string name="backup_locations_title">Местоположения</string>
     <string name="backup_mega_info">MEGA шифрует каждый файл на этом телефоне перед отправкой, как и приложение MEGA. Приложение сохраняет сеанс входа, а не ваш пароль. Чтобы завершить его, закройте сеанс в настройках безопасности MEGA.</string>
     <string name="backup_move_word_desc">Перенести %1$s в язык</string>
@@ -1577,8 +1577,8 @@
     <string name="backup_nas_own_cert_info">Большинство сетевых хранилищ (NAS) в домашней сети создают собственный сертификат безопасности, который не подписан ни одним центром сертификации. Если этот параметр включен, приложение принимает этот сертификат, запоминает сертификат от первого подключения и отклоняет другой в дальнейшем. Отключите это для сервера с подписанным сертификатом.</string>
     <string name="backup_nas_own_cert_subtitle">Большинство NAS-серверов в домашней сети используют самостоятельно созданный сертификат. Приложение запоминает сертификат первого подключения и отклоняет другой в дальнейшем.</string>
     <string name="backup_nas_own_cert_title">Принять сертификат сетевого хранилища (NAS)</string>
-    <string name="backup_nas_path_hint_qnap">С корневого каталога NAS, начиная с общей папки, например /Public/WM Keyboard. Приложение создает папки внутри общей папки.</string>
-    <string name="backup_nas_path_hint_synology">С корня NAS. /home/Drive — это ваш Synology Drive, поэтому /home/Drive/WM Keyboard сохраняет резервные копии туда. Приложение создаст последние папки, если их нет.</string>
+    <string name="backup_nas_path_hint_qnap">С корневого каталога NAS, начиная с общей папки, например /Public/Syntax. Приложение создает папки внутри общей папки.</string>
+    <string name="backup_nas_path_hint_synology">С корня NAS. /home/Drive — это ваш Synology Drive, поэтому /home/Drive/Syntax сохраняет резервные копии туда. Приложение создаст последние папки, если их нет.</string>
     <string name="backup_nas_server_hint_qnap">Например, nas.local или 192.168.1.20. Приложение использует HTTPS на порту 443, если порт не указан. Ссылки myQNAPcloud не работают.</string>
     <string name="backup_nas_server_hint_synology">Например, nas.local или 192.168.1.20:5001. Приложение использует HTTPS на порту 5001, если порт не указан. Адреса QuickConnect не работают.</string>
     <string name="backup_nas_server_label">Адрес</string>
@@ -1595,8 +1595,8 @@
     <string name="backup_nfs_port_label">Порт NFS</string>
     <string name="backup_nfs_ports_hint">0 запрашивает сервер. Изменяйте это только в том случае, если на сервере нет портмаппера.</string>
     <string name="backup_nfs_uid_label">Идентификатор пользователя</string>
-    <string name="backup_not_a_backup">Этот файл не является резервной копией WM Keyboard.</string>
-    <string name="backup_not_a_settings_backup">Этот файл не является резервной копией настроек WM Keyboard.</string>
+    <string name="backup_not_a_backup">Этот файл не является резервной копией Syntax.</string>
+    <string name="backup_not_a_settings_backup">Этот файл не является резервной копией настроек Syntax.</string>
     <string name="backup_pause_day">1 день</string>
     <string name="backup_pause_dialog_title">На сколько приостановить?</string>
     <string name="backup_pause_hour">1 час</string>
@@ -1634,7 +1634,7 @@
     <string name="backup_profile_paste">Вставить код</string>
     <string name="backup_profile_paste_failed">В буфере обмена нет кода сопряжения.</string>
     <string name="backup_profile_separated">Android 17 и более поздних версий изолирует приложения в разных профилях. Чтобы эти две копии могли взаимодействовать, выполните эту команду один раз с компьютера с помощью adb. В другом профиле отображается собственная команда: запустите и ее. Затем перезагрузите телефон.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Другой профиль не ответил. Разблокируйте его, откройте там WM Keyboard и убедитесь, что она синхронизируется через Другой профиль с тем же кодом.</string>
+    <string name="backup_profile_test_failed">Другой профиль не ответил. Разблокируйте его, откройте там Syntax и убедитесь, что она синхронизируется через Другой профиль с тем же кодом.</string>
     <string name="backup_profile_test_ok">Работает. Другой профиль ответил.</string>
     <string name="backup_proton_captcha">Proton хочет убедиться, что вы человек. Войдите один раз на proton.me в браузере в этой сети и попробуйте снова здесь.</string>
     <string name="backup_proton_info">Proton Drive шифрует каждый файл на этом телефоне, как это делают приложения Proton. У Proton пока нет публичного интерфейса для таких приложений, поэтому Proton может изменить его, и резервное копирование может остановиться до обновления приложения. Приложение хранит сеанс входа и пароль вашего ключа в защищенном виде, а не ваш пароль.</string>
@@ -1925,7 +1925,7 @@
     <string name="backup_word_weight_label">Вес</string>
     <string name="bergamot_module_title">Движок Firefox Translations</string>
     <string name="chewing_module_title">Движок ввода Чжуинь (Chewing)</string>
-    <string name="clink_community_file_body">Clink передает элементы сообщества только своему приложению, поэтому WM Keyboard не может скачать этот элемент. Экспортируйте его из Clink (или попросите файл у того, кто им поделился), а затем импортируйте этот файл сюда.</string>
+    <string name="clink_community_file_body">Clink передает элементы сообщества только своему приложению, поэтому Syntax не может скачать этот элемент. Экспортируйте его из Clink (или попросите файл у того, кто им поделился), а затем импортируйте этот файл сюда.</string>
     <string name="clink_community_file_group">Импорт</string>
     <string name="clink_community_import_subtitle">Файл .clinktheme, .clinklayout или JSON от Clink</string>
     <string name="clink_community_import_title">Импортировать файл Clink</string>
@@ -1938,7 +1938,7 @@
     <string name="clink_community_kind_theme">Тема</string>
     <string name="clink_community_loading">Поиск элемента на странице сообщества Clink…</string>
     <string name="clink_community_not_found">Этот элемент больше не находится на странице сообщества Clink или находится слишком далеко в списке, чтобы его можно было найти.</string>
-    <string name="clink_community_not_importable">WM Keyboard импортирует темы и макеты Clink. Этот тип элемента не имеет аналогов здесь, поэтому его файл не будет импортирован.</string>
+    <string name="clink_community_not_importable">Syntax импортирует темы и макеты Clink. Этот тип элемента не имеет аналогов здесь, поэтому его файл не будет импортирован.</string>
     <string name="clink_community_open_page">Открыть страницу сообщества Clink</string>
     <string name="clink_community_title">От Clink</string>
     <string name="clink_community_unknown_author">кто-то</string>
@@ -1957,7 +1957,7 @@
     <string name="clip_detects_test_result">Найдено:\n      %1$s</string>
     <string name="clip_detects_test_title">Попробовать распознавание</string>
     <string name="clip_share_added">Добавлено в буфер обмена клавиатуры</string>
-    <string name="clip_share_label">Добавить в буфер обмена WM Keyboard</string>
+    <string name="clip_share_label">Добавить в буфер обмена Syntax</string>
     <string name="clip_share_label_short">Добавить в буфер обмена WMK</string>
     <string name="clipboard_backspace_undoes_paste_info">Эта настройка включена по умолчанию. Сразу после вставки одно нажатие клавиши Backspace удаляет все, что вы вставили. Это работает для клавиши и инструмента вставки, фрагмента с панели буфера обмена или панели подсказок, а также каомодзи или другого текста, добавляемого панелью клавиатуры. После того как вы начнете печатать, переместите курсор или смените текстовое поле, клавиша Backspace снова будет удалять по одному символу. Это не работает для вставки из собственного меню приложения или в терминале.</string>
     <string name="clipboard_backspace_undoes_paste_subtitle">Одно нажатие клавиши возврата после вставки удаляет весь вставленный текст</string>
@@ -3522,7 +3522,7 @@
     <string name="feedback_screenshot_info">Когда вы делаете скриншот этого приложения, открывается форма обратной связи с прикрепленным скриншотом, готовая к отправке. Ничего не отправляется, пока вы не нажмете кнопку отправки. Эта настройка выключена по умолчанию.</string>
     <string name="feedback_screenshot_needs_14">Требуется Android 14 или новее, чтобы приложение знало, когда оно попадает на снимок экрана</string>
     <string name="feedback_screenshot_not_saved">Не удалось сохранить снимок экрана на этой версии Android. Сделайте снимок экрана самостоятельно, чтобы прикрепить его.</string>
-    <string name="feedback_screenshot_saved">Снимок экрана сохранен в галерее, в папке Картинки › WM Keyboard. Прикрепите его к проблеме оттуда.</string>
+    <string name="feedback_screenshot_saved">Снимок экрана сохранен в галерее, в папке Картинки › Syntax. Прикрепите его к проблеме оттуда.</string>
     <string name="feedback_screenshot_subtitle">Создание скриншота этого приложения открывает форму обратной связи с этим экраном</string>
     <string name="feedback_screenshot_title">Скриншот для отправки отзыва</string>
     <string name="feedback_send_email">Электронная почта</string>
@@ -3543,7 +3543,7 @@
     <string name="feedback_text_label">Что вы хотите нам рассказать?</string>
     <string name="feedback_title">Отправить отзыв</string>
     <string name="feedback_topic_copied">Ваш отчет скопирован. Вставьте его в открывающуюся тему.</string>
-    <string name="feedback_topic_copied_with_picture">Ваш отчет скопирован, а скриншот находится в папке Pictures › WM Keyboard. Вставьте текст в открывшуюся тему и прикрепите изображение.</string>
+    <string name="feedback_topic_copied_with_picture">Ваш отчет скопирован, а скриншот находится в папке Pictures › Syntax. Вставьте текст в открывшуюся тему и прикрепите изображение.</string>
     <string name="field_name_clipboard_entities">Скопированные фрагменты</string>
     <string name="field_name_clipboard_list">История буфера обмена</string>
     <string name="field_name_clipboard_search">Поиск по буферу обмена</string>
@@ -3773,7 +3773,7 @@
     <string name="floating_button_size_info">Размер плавающей кнопки. Кнопку большего размера легче нажимать, и она закрывает большую часть приложения под ней.</string>
     <string name="floating_button_size_subtitle">Размер кнопки</string>
     <string name="floating_button_size_title">Размер</string>
-    <string name="floating_button_stay_away_info">Android останавливает WM Keyboard, когда вы выбираете другую клавиатуру, и кнопка исчезает вместе с ней. Если эта функция включена, кнопку рисует служба системных кнопок. Открытие клавиатуры или инструмента из нее сначала переключает обратно на WM Keyboard, а затем выполняет нажатое действие. Системные кнопки и открытие приложения работают без переключения.</string>
+    <string name="floating_button_stay_away_info">Android останавливает Syntax, когда вы выбираете другую клавиатуру, и кнопка исчезает вместе с ней. Если эта функция включена, кнопку рисует служба системных кнопок. Открытие клавиатуры или инструмента из нее сначала переключает обратно на Syntax, а затем выполняет нажатое действие. Системные кнопки и открытие приложения работают без переключения.</string>
     <string name="floating_button_stay_away_subtitle">Оставлять кнопку на экране после переключения на другую клавиатуру</string>
     <string name="floating_button_stay_away_subtitle_service">Требуется включить службу системных кнопок в настройках специальный возможностей Android</string>
     <string name="floating_button_stay_away_title">Остаться с другими клавиатурами</string>
@@ -4173,7 +4173,7 @@
     <string name="gallery_tap_title">Нажмите на фото</string>
     <string name="gh_change_button">Сменить дом</string>
     <string name="gh_choose_button">Выбрать дом</string>
-    <string name="gh_revoke_note">Чтобы отозвать доступ со стороны Google, удалите WM Keyboard в разделе сторонних приложений вашей учетной записи Google или в связанных приложениях Google Home.</string>
+    <string name="gh_revoke_note">Чтобы отозвать доступ со стороны Google, удалите Syntax в разделе сторонних приложений вашей учетной записи Google или в связанных приложениях Google Home.</string>
     <string name="gh_unavailable">API Google Home отсутствуют в этой сборке, или на этом телефоне нет сервисов Play.</string>
     <string name="grammar_module_title">Проверка грамматики</string>
     <string name="ha_ai_tools_subtitle">Инструменты чата включают ваши дома; каждый из них запрашивает подтверждение перед действием</string>
@@ -4490,8 +4490,8 @@
     <string name="home_screen_theme_edit_title">Редактировать тему</string>
     <string name="home_screen_themes_title">Темы клавиатуры</string>
     <string name="home_search_desc">Настройки поиска</string>
-    <string name="home_setup_active_body">WM Keyboard — ваша активная клавиатура.</string>
-    <string name="home_setup_disabled_body">Включите WM Keyboard в системных настройках. Затем выберите её в качестве клавиатуры.</string>
+    <string name="home_setup_active_body">Syntax — ваша активная клавиатура.</string>
+    <string name="home_setup_disabled_body">Включите Syntax в системных настройках. Затем выберите её в качестве клавиатуры.</string>
     <string name="home_setup_enable_action">Включить клавиатуру</string>
     <string name="home_setup_enabled_body">Клавиатура WM включена. Нажмите кнопку ниже, чтобы переключиться на нее.</string>
     <string name="home_setup_switch_action">Переключить клавиатуру</string>
@@ -4542,7 +4542,7 @@
     <string name="hue_pair_subtitle">Нажмите круглую кнопку на мосту, затем в течение тридцати секунд нажмите «Сопряжение». Мост предоставит клавиатуре собственный ключ.</string>
     <string name="hue_paired">Сопряжено. Сертификат моста закреплен: другой мост по этому адресу будет отклонен.</string>
     <string name="imagegen_module_title">Генератор стикеров</string>
-    <string name="ime_name">WM Keyboard</string>
+    <string name="ime_name">Syntax</string>
     <string name="import_anki_body">Это колода Anki. Приложение превратит её в словарь.</string>
     <string name="import_anki_title">Импортировать карточки?</string>
     <string name="import_api_keys_note">Файл содержит ключи API. Они заменят ключи, установленные вами здесь.</string>
@@ -4556,7 +4556,7 @@
     <string name="import_choose_another">Выбрать другой файл</string>
     <string name="import_clink_done">Приложение сохранило %1$s. Откройте «Темы», чтобы посмотреть.</string>
     <string name="import_clink_file_body">Это тема из Clink. Приложение сохраняет ее как вашу тему, но не переключается на нее автоматически.</string>
-    <string name="import_clink_protected_body">Это запакованный экспорт Clink. Clink шифрует их так, чтобы их открывал только Clink, и WM Keyboard не нарушает это. Темы из репозиториев тем Clink на GitHub являются обычными файлами и импортируются как есть: добавьте тему в качестве репозитория дополнений или скачайте её файл .clinktheme.</string>
+    <string name="import_clink_protected_body">Это запакованный экспорт Clink. Clink шифрует их так, чтобы их открывал только Clink, и Syntax не нарушает это. Темы из репозиториев тем Clink на GitHub являются обычными файлами и импортируются как есть: добавьте тему в качестве репозитория дополнений или скачайте её файл .clinktheme.</string>
     <string name="import_clink_unreadable_body">Приложению не удалось прочитать этот файл как тему Clink. В Clink откройте меню тем и выберите пункт Экспорт, а затем укажите сохраненный файл .clinktheme.</string>
     <string name="import_csv_body">Это таблица фрагментов. Приложение добавит их к вашим в папку с названием %1$s, чтобы вы могли отключить их все сразу.</string>
     <string name="import_csv_folder_fallback">Импортировано</string>
@@ -4583,13 +4583,13 @@
     <string name="import_encrypted_body">Эта резервная копия защищена парольной фразой. Приложение не может показать вам, что внутри, пока вы ее не откроете. После открытия приложение снова спросит вас, прежде чем что-либо менять.</string>
     <string name="import_encrypted_failed">Приложению не удалось открыть резервную копию. Неверная кодовая фраза или файл поврежден. Ничего на вашем устройстве не изменилось.</string>
     <string name="import_encrypted_label">Парольная фраза</string>
-    <string name="import_encrypted_newer">Эта резервная копия создана более новой версией WM Keyboard, которая зашифровывает ее способом, недоступным для открытия этой версией. Обновите приложение и повторите импорт. На вашем устройстве ничего не изменилось.</string>
+    <string name="import_encrypted_newer">Эта резервная копия создана более новой версией Syntax, которая зашифровывает ее способом, недоступным для открытия этой версией. Обновите приложение и повторите импорт. На вашем устройстве ничего не изменилось.</string>
     <string name="import_encrypted_title">Открыть резервную копию?</string>
     <string name="import_espanso_body">Это файл Espanso. Приложение добавляет свои сниппеты к вашим в папку под названием %1$s, чтобы вы могли отключить их все сразу.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">Это файл Espanso, но приложение не смогло прочитать из него ни одного сниппета.</string>
     <string name="import_espanso_title">Нечего импортировать</string>
-    <string name="import_file_label">Импорт в WM Keyboard</string>
+    <string name="import_file_label">Импорт в Syntax</string>
     <string name="import_file_unreadable">Приложение не может прочитать этот файл.</string>
     <string name="import_flex_language_body">Этот языковой пакет FlorisBoard содержит следующие таблицы: %1$s. Приложение установит первую из них, которую можно использовать для ввода (Cangjie, Quick или по чертам).</string>
     <string name="import_flex_language_title">Языковой пакет из FlorisBoard</string>
@@ -4747,23 +4747,23 @@
     <string name="import_language_model_done">Контекстная модель для %1$s импортирована</string>
     <string name="import_language_model_error">База данных не может быть прочитана. Возможно, она от более новой версии или повреждена.</string>
     <string name="import_layout_body">Приложение добавляет раскладку к вашим раскладкам. Раскладка остается выключенной. Чтобы печатать с ее помощью, включите ее в разделе «Языки».</string>
-    <string name="import_link_archive_body">Эта ссылка является архивом с более чем одним файлом, который может импортировать WM Keyboard.</string>
+    <string name="import_link_archive_body">Эта ссылка является архивом с более чем одним файлом, который может импортировать Syntax.</string>
     <string name="import_link_archive_title">Выберите файл из архива</string>
     <string name="import_link_confirm_artifact">Эта ссылка является артефактом сборки.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub не позволяет приложению скачивать артефакты без учетной записи, поэтому это происходит через %1$s, сервис, которым WM Keyboard не управляет. Чтобы использовать GitHub напрямую, добавьте токен на экране дополнений.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard будет использовать ваш токен GitHub для получения этого.</string>
-    <string name="import_link_confirm_file">WM Keyboard загрузит %1$s из %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard запросит у %1$s, что содержит эта ссылка. Ничего не будет импортировано, пока вы не подтвердите это.</string>
-    <string name="import_link_confirm_signal">Эта ссылка ведет на набор стикеров Signal. WM Keyboard получит набор с %1$s и покажет его вам. Ничего не будет добавлено, пока вы не подтвердите действие.</string>
-    <string name="import_link_confirm_telegram">Эта ссылка ведет на набор стикеров Telegram. WM Keyboard получит набор с %1$s, используя ваш токен бота, и покажет его вам. Ничего не будет добавлено, пока вы не подтвердите это.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub не позволяет приложению скачивать артефакты без учетной записи, поэтому это происходит через %1$s, сервис, которым Syntax не управляет. Чтобы использовать GitHub напрямую, добавьте токен на экране дополнений.</string>
+    <string name="import_link_confirm_artifact_token">Syntax будет использовать ваш токен GitHub для получения этого.</string>
+    <string name="import_link_confirm_file">Syntax загрузит %1$s из %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax запросит у %1$s, что содержит эта ссылка. Ничего не будет импортировано, пока вы не подтвердите это.</string>
+    <string name="import_link_confirm_signal">Эта ссылка ведет на набор стикеров Signal. Syntax получит набор с %1$s и покажет его вам. Ничего не будет добавлено, пока вы не подтвердите действие.</string>
+    <string name="import_link_confirm_telegram">Эта ссылка ведет на набор стикеров Telegram. Syntax получит набор с %1$s, используя ваш токен бота, и покажет его вам. Ничего не будет добавлено, пока вы не подтвердите это.</string>
     <string name="import_link_error_download">Загрузка не завершилась.</string>
-    <string name="import_link_error_insecure">WM Keyboard импортирует только с адресов https.</string>
-    <string name="import_link_error_network">WM Keyboard не может получить доступ к этой ссылке.</string>
+    <string name="import_link_error_insecure">Syntax импортирует только с адресов https.</string>
+    <string name="import_link_error_network">Syntax не может получить доступ к этой ссылке.</string>
     <string name="import_link_error_not_a_link">В том, чем вы поделились, нет веб-адреса.</string>
-    <string name="import_link_error_nothing">Эта ссылка не содержит ничего, что WM Keyboard может импортировать.</string>
+    <string name="import_link_error_nothing">Эта ссылка не содержит ничего, что Syntax может импортировать.</string>
     <string name="import_link_field_label">Ссылка</string>
     <string name="import_link_label">Импорт по ссылке</string>
-    <string name="import_link_pick_other_body">Ни один из них не является собственным форматом WM Keyboard. Вы все равно можете выбрать один из них, и WM Keyboard попытается его прочитать.</string>
+    <string name="import_link_pick_other_body">Ни один из них не является собственным форматом Syntax. Вы все равно можете выбрать один из них, и Syntax попытается его прочитать.</string>
     <string name="import_link_pick_title">Выберите файл</string>
     <string name="import_link_progress_bytes">%1$s из %2$s</string>
     <string name="import_link_progress_title">Получение файла</string>
@@ -4773,7 +4773,7 @@
     <string name="import_link_row_subtitle">Вставьте адрес темы, раскладки, пакета или репозитория</string>
     <string name="import_link_row_title">Импорт по ссылке</string>
     <string name="import_link_title">Импортировать по ссылке?</string>
-    <string name="import_link_token_body">Токен не обязателен. WM Keyboard нужен только для артефактов сборки и файлов в приватном репозитории. Он отправляется только в GitHub, никогда не помещается в резервную копию, и вы можете удалить его здесь в любое время.</string>
+    <string name="import_link_token_body">Токен не обязателен. Syntax нужен только для артефактов сборки и файлов в приватном репозитории. Он отправляется только в GitHub, никогда не помещается в резервную копию, и вы можете удалить его здесь в любое время.</string>
     <string name="import_link_token_label">Токен</string>
     <string name="import_link_token_set">Установить</string>
     <string name="import_link_token_title">Токен GitHub</string>
@@ -4798,10 +4798,10 @@
     <string name="import_multiling_title">Из Multiling O Keyboard</string>
     <string name="import_name_label">Имя</string>
     <string name="import_name_title">Импортировать %1$s?</string>
-    <string name="import_not_a_backup">Этот файл не является резервной копией WM Keyboard.</string>
+    <string name="import_not_a_backup">Этот файл не является резервной копией Syntax.</string>
     <string name="import_not_a_plugin">Этот файл не является плагином для клавиатуры WM.</string>
     <string name="import_not_a_settings_backup">Этот файл не является резервной копией настроек клавиатуры WM.</string>
-    <string name="import_not_a_sticker_pack">Этот файл не является набором стикеров WM Keyboard.</string>
+    <string name="import_not_a_sticker_pack">Этот файл не является набором стикеров Syntax.</string>
     <string name="import_offline_app_language_body">%1$s содержит текст приложения на другом языке. Импорт устанавливает его, чтобы приложение могло отображать этот язык.</string>
     <string name="import_offline_app_language_title">Установить язык интерфейса?</string>
     <string name="import_offline_body">%1$s содержит файлы, которые клавиатура обычно загружает, такие как списки слов, пары слов или названия эмодзи. Импорт устанавливает их.</string>
@@ -4823,7 +4823,7 @@
     <string name="import_offline_rime_title">Установить схемы RIME?</string>
     <string name="import_offline_title">Установить языковые файлы?</string>
     <string name="import_open_editor_action">Открыть редактор</string>
-    <string name="import_plugin_default_description">Плагин для WM Keyboard.</string>
+    <string name="import_plugin_default_description">Плагин для Syntax.</string>
     <string name="import_plugin_failed">Приложению не удалось установить этот плагин.</string>
     <string name="import_plugin_install_title">Установить «%1$s»?</string>
     <string name="import_plugin_installed">Приложение установило %1$s. Откройте его в инструменте «Плагины».</string>
@@ -4873,11 +4873,11 @@
     <string name="import_signal_adding">Добавление %1$d из %2$d</string>
     <string name="import_signal_author">Автор: %1$s</string>
     <string name="import_signal_caption">В Signal нет магазина стикеров. Пользователь делится набором по ссылке, которая содержит ключ для доступа к стикерам. Приложение получает набор из хранилища стикеров Signal. Приложение не использует учетную запись Signal, и Signal не узнает, кто вы. Добавленный набор становится одним из ваших собственных. Стикеры остаются собственностью их создателя, поэтому добавляйте только те наборы, которые вы можете использовать.</string>
-    <string name="import_signal_chooser_label">Добавить стикеры в WM Keyboard</string>
+    <string name="import_signal_chooser_label">Добавить стикеры в Syntax</string>
     <string name="import_signal_downloading">Загрузка %1$d из %2$d</string>
     <string name="import_signal_error_bad_key">Ключ в этой ссылке не открывает набор. Запросите ссылку снова.</string>
     <string name="import_signal_error_not_found">В Signal нет набора по этой ссылке. Набор был удален или ссылка неполная.</string>
-    <string name="import_signal_gallery_subtitle">Открывает галерею сообщества в вашем браузере. Нажмите «Add to Signal» на наборе стикеров, а затем выберите WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Открывает галерею сообщества в вашем браузере. Нажмите «Add to Signal» на наборе стикеров, а затем выберите Syntax.</string>
     <string name="import_signal_gallery_title">Найти наборы на signalstickers.org</string>
     <string name="import_signal_link_body">Вставьте ссылку на набор. Ссылка на набор начинается с signal.art/addstickers. Приложение покажет набор перед его добавлением.</string>
     <string name="import_signal_link_error">Это не ссылка на набор стикеров Signal.</string>
@@ -5147,8 +5147,8 @@
     <string name="import_telegram_bot_section_title">Ваш бот</string>
     <string name="import_telegram_botfather_subtitle">Открывает @BotFather в Telegram или в вашем браузере</string>
     <string name="import_telegram_botfather_title">Создать бота через @BotFather</string>
-    <string name="import_telegram_caption">Telegram предоставляет свои наборы стикеров другим приложениям только через бота. Бот — это бесплатная учетная запись Telegram для программ, которую можно создать за минуту. WM Keyboard использует вашего бота для получения набора. Он не использует вашу личную учетную запись Telegram и больше ничего не делает с ботом. Анимированные и видеостикеры становятся анимированными стикерами, которые можно отправлять в любом приложении. Добавленный вами набор становится одним из ваших собственных пакетов. Стикеры остаются собственностью их создателя, поэтому добавляйте только те наборы, которые вы можете использовать.</string>
-    <string name="import_telegram_chooser_label">Добавить стикеры в WM Keyboard</string>
+    <string name="import_telegram_caption">Telegram предоставляет свои наборы стикеров другим приложениям только через бота. Бот — это бесплатная учетная запись Telegram для программ, которую можно создать за минуту. Syntax использует вашего бота для получения набора. Он не использует вашу личную учетную запись Telegram и больше ничего не делает с ботом. Анимированные и видеостикеры становятся анимированными стикерами, которые можно отправлять в любом приложении. Добавленный вами набор становится одним из ваших собственных пакетов. Стикеры остаются собственностью их создателя, поэтому добавляйте только те наборы, которые вы можете использовать.</string>
+    <string name="import_telegram_chooser_label">Добавить стикеры в Syntax</string>
     <string name="import_telegram_downloading">Загрузка %1$d из %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram не принимает ваш токен бота. Скопируйте его снова из @BotFather.</string>
     <string name="import_telegram_error_no_token">Сначала добавьте токен бота. Инструкцию о том, как его получить, можно найти на экране наборов стикеров Telegram.</string>
@@ -5181,7 +5181,7 @@
     <string name="import_unreadable_body">Файл недоступен. Возможно, он был перемещен или удален, либо приложение, предоставившее его, ограничило доступ.</string>
     <string name="import_unreadable_title">Приложение не может открыть этот файл</string>
     <string name="import_unrecognized_body">Клавиатура не может прочитать этот файл. Это не тема, раскладка, набор сниппетов, набор стикеров, набор иконок, плагин или резервная копия.</string>
-    <string name="import_unrecognized_title">Не является файлом WM Keyboard</string>
+    <string name="import_unrecognized_title">Не является файлом Syntax</string>
     <string name="import_vocab_body">«%1$s» добавлено в ваши наборы словаря. Для его слов будут созданы карточки, напоминания и упражнения.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">Импортировано %d слово.</item>
@@ -5309,7 +5309,7 @@
     <string name="kdeconnect_clipboard_send_info">Пароли и коды никогда не отправляются автоматически. Ничего не отправляется из полей пароля или когда режим инкогнито приостанавливает работу буфера обмена. Вкладка «Отправить» по-прежнему может отправить содержимое буфера обмена по вашему запросу.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Текст, скопированный здесь, готов к вставке там</string>
     <string name="kdeconnect_clipboard_send_title">Отправить буфер обмена этого телефона</string>
-    <string name="kdeconnect_codes_info">Когда код приходит в уведомлении, телефон отправляет только сам код на сопряженный компьютер, а не сообщение, в котором он пришел. WM Keyboard на компьютере предлагает его над курсором, а рабочий стол KDE Connect показывает его как уведомление. Все остается в вашей локальной сети. Для этого необходимо включить «Коды из уведомлений» в разделе «Ввод», так как именно это считывает уведомления.</string>
+    <string name="kdeconnect_codes_info">Когда код приходит в уведомлении, телефон отправляет только сам код на сопряженный компьютер, а не сообщение, в котором он пришел. Syntax на компьютере предлагает его над курсором, а рабочий стол KDE Connect показывает его как уведомление. Все остается в вашей локальной сети. Для этого необходимо включить «Коды из уведомлений» в разделе «Ввод», так как именно это считывает уведомления.</string>
     <string name="kdeconnect_codes_subtitle">Код подтверждения, который приходит сюда, также отображается на компьютере</string>
     <string name="kdeconnect_codes_title">Отправка одноразовых кодов</string>
     <string name="kdeconnect_device_battery">Отчет о заряде батареи</string>
@@ -5325,7 +5325,7 @@
     <string name="kdeconnect_devices_nearby">Поблизости</string>
     <string name="kdeconnect_devices_nearby_empty">Поиск… Откройте KDE Connect на компьютере</string>
     <string name="kdeconnect_devices_off">Включите KDE Connect для поиска компьютеров</string>
-    <string name="kdeconnect_devices_pair_code_info">Компьютер с WMK Desktop отображает код сопряжения в разделе «Резервное копирование и восстановление» › «Синхронизация устройств» › «Сопряжение телефона». Наведите камеру этого телефона на код и откройте ссылку: WM Keyboard откроется здесь и выполнит сопряжение без необходимости сверки кода.</string>
+    <string name="kdeconnect_devices_pair_code_info">Компьютер с WMK Desktop отображает код сопряжения в разделе «Резервное копирование и восстановление» › «Синхронизация устройств» › «Сопряжение телефона». Наведите камеру этого телефона на код и откройте ссылку: Syntax откроется здесь и выполнит сопряжение без необходимости сверки кода.</string>
     <string name="kdeconnect_devices_paired">Сопряжено</string>
     <string name="kdeconnect_devices_screen_subtitle">Сопряженные компьютеры и те, что находятся поблизости</string>
     <string name="kdeconnect_devices_subtitle">Сопряжено: %1$d</string>
@@ -5396,8 +5396,8 @@
     <string name="kdeconnect_pipeline_info">Выкл: то, что отправляет компьютер, вводится в точности. Вкл: латинская клавиатура на столе пишет на бенгальском через Avro, применяются подсказки и автокоррекция.</string>
     <string name="kdeconnect_pipeline_subtitle">Пропускать нажатия клавиш через раскладку этой клавиатуры, как на аппаратной клавиатуре</string>
     <string name="kdeconnect_pipeline_title">Использовать язык клавиатуры</string>
-    <string name="kdeconnect_receive_files_info">Файлы, отправленные сопряженным компьютером, сохраняются в папку «Загрузки» в каталоге WM Keyboard и добавляются в историю буфера обмена. По умолчанию эта настройка включена.</string>
-    <string name="kdeconnect_receive_files_subtitle">Сохранено в папку «Загрузки» в WM Keyboard и добавлено в историю буфера обмена</string>
+    <string name="kdeconnect_receive_files_info">Файлы, отправленные сопряженным компьютером, сохраняются в папку «Загрузки» в каталоге Syntax и добавляются в историю буфера обмена. По умолчанию эта настройка включена.</string>
+    <string name="kdeconnect_receive_files_subtitle">Сохранено в папку «Загрузки» в Syntax и добавлено в историю буфера обмена</string>
     <string name="kdeconnect_receive_files_title">Получать файлы</string>
     <string name="kdeconnect_refresh">Обновить</string>
     <string name="kdeconnect_remote_typing_info">Позволяет клавиатуре сопряженного компьютера осуществлять ввод в текстовое поле на этом телефоне. Это работает, пока отображается эта клавиатура, и после ее скрытия до тех пор, пока выбранное вами поле остается активным, поэтому терминал может использовать весь экран. Открытие другого приложения или поля завершает этот процесс до тех пор, пока клавиатура снова не появится. Это никогда не работает, пока телефон заблокирован.</string>
@@ -5410,7 +5410,7 @@
     <string name="kdeconnect_share_connecting">Поиск вашего компьютера…</string>
     <string name="kdeconnect_share_label">Отправить на компьютер</string>
     <string name="kdeconnect_share_none">Нет доступных сопряженных компьютеров</string>
-    <string name="kdeconnect_share_off">KDE Connect выключен в WM Keyboard</string>
+    <string name="kdeconnect_share_off">KDE Connect выключен в Syntax</string>
     <string name="kdeconnect_share_sending">Отправка на %1$s…</string>
     <string name="kdeconnect_share_sent">Отправлено на %1$s</string>
     <string name="kdeconnect_share_sheet_info">Добавляет сопряженный компьютер в меню «Поделиться» других приложений, чтобы вы могли отправить на него файл или ссылку из любого приложения. Отображается только после сопряжения с компьютером. Эта настройка включена по умолчанию.</string>
@@ -5866,7 +5866,7 @@
     <string name="langemoji_emoji_grid_size_info">Панель эмодзи вмещает столько столбцов, сколько позволяет её ширина, при этом каждая ячейка имеет минимальную заданную ширину. Меньший размер позволяет разместить больше эмодзи на одном экране. Больший размер делает их крупнее, и по ним легче попасть. Если эмодзи требует больше места, чем задано, ячейки увеличиваются, чтобы вместить его.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Минимальная ширина каждой ячейки сетки эмодзи. Меньший размер позволяет разместить больше столбцов</string>
     <string name="langemoji_emoji_grid_size_title">Размер сетки</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">На старых устройствах и некоторых брендах шрифт эмодзи может быть устаревшим. Такие эмодзи отображаются как пустые квадраты («тофу»). Эта настройка скрывает все эмодзи, которые не поддерживаются шрифтом вашего устройства. Чтобы видеть их все, установите для шрифта эмодзи значение «Google» (Noto Color Emoji). Вы также можете установить полный шрифт эмодзи из дополнений, например Twemoji или OpenMoji. У WM Keyboard нет собственного шрифта эмодзи. Она использует шрифт, который вы выберете здесь.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">На старых устройствах и некоторых брендах шрифт эмодзи может быть устаревшим. Такие эмодзи отображаются как пустые квадраты («тофу»). Эта настройка скрывает все эмодзи, которые не поддерживаются шрифтом вашего устройства. Чтобы видеть их все, установите для шрифта эмодзи значение «Google» (Noto Color Emoji). Вы также можете установить полный шрифт эмодзи из дополнений, например Twemoji или OpenMoji. У Syntax нет собственного шрифта эмодзи. Она использует шрифт, который вы выберете здесь.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Выбранный вами шрифт поддерживает только те эмодзи, которые были в него включены при создании. Обычно только самые новые версии содержат актуальные эмодзи. Клавиатура не скрывает такие эмодзи, а отрисовывает их с помощью системного шрифта вашего устройства, поэтому вы все равно увидите их, но в другом стиле.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Пропускать эмодзи, которые отображаются как пустой квадрат на панели, в поиске и подсказках</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Скрывать эмодзи, которые не отображаются на вашем устройстве</string>
@@ -6059,7 +6059,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Добавить язык</string>
     <string name="langemoji_lang_app_name_first_info">Это помещает название приложения перед языком в метке переключателя. Android сам решает, как стилизовать метку и название приложения, например, какое из них будет жирным или серым. Эта настройка меняет только текст метки, а не стиль.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Надпись гласит \"WM Keyboard · &lt;язык&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Надпись гласит \"Syntax · &lt;язык&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Сначала показывать название приложения</string>
     <string name="langemoji_lang_app_rule_add">Установить язык для приложения</string>
     <string name="langemoji_lang_app_rule_info">Выберите приложение и язык, который должен открываться в нем, либо вариант \"Запоминать последний\". Это правило имеет приоритет над настройкой \"Запоминать язык для каждого приложения\". Вы по-прежнему можете менять язык во время набора текста, и правило снова применится при следующем возвращении из другого приложения.</string>
@@ -6088,7 +6088,7 @@
     <string name="langemoji_lang_keymaps_title">Раскладки клавиш</string>
     <string name="langemoji_lang_metered_subtitle">Подтверждать загрузку языковых пакетов при использовании мобильного интернета</string>
     <string name="langemoji_lang_metered_title">Спрашивать перед загрузкой через мобильную сеть</string>
-    <string name="langemoji_lang_os_switcher_info">Клавиатура регистрирует каждую включенную вами раскладку как подтип метода ввода Android. Системное меню «Выбор метода ввода» затем отображает их, и вы можете переключаться между ними. Отключите эту функцию, чтобы переключение языков происходило только внутри клавиатуры с помощью клавиши 🌐, свайпа по пробелу или переключателя. В этом случае клавиатура не передает подтипы системе, и в меню она отображается как «WM Keyboard», а не как название языка.\n\n      Регистрация языка и возможность его переключения — это разные вещи. Android отображает только те языки, которые были активированы. До этого момента Android выбирает их самостоятельно из языков вашего устройства, обычно выбирая один. В Android 14 и новее клавиатура активирует их все автоматически. В более старых версиях выбирайте их вручную в системных настройках с помощью строки ниже.</string>
+    <string name="langemoji_lang_os_switcher_info">Клавиатура регистрирует каждую включенную вами раскладку как подтип метода ввода Android. Системное меню «Выбор метода ввода» затем отображает их, и вы можете переключаться между ними. Отключите эту функцию, чтобы переключение языков происходило только внутри клавиатуры с помощью клавиши 🌐, свайпа по пробелу или переключателя. В этом случае клавиатура не передает подтипы системе, и в меню она отображается как «Syntax», а не как название языка.\n\n      Регистрация языка и возможность его переключения — это разные вещи. Android отображает только те языки, которые были активированы. До этого момента Android выбирает их самостоятельно из языков вашего устройства, обычно выбирая один. В Android 14 и новее клавиатура активирует их все автоматически. В более старых версиях выбирайте их вручную в системных настройках с помощью строки ниже.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Добавить каждый язык в переключатель методов ввода системы</string>
     <string name="langemoji_lang_os_switcher_title">Показывать языки в переключателе Android</string>
     <string name="langemoji_lang_per_app_title">Язык для каждого приложения</string>
@@ -6551,7 +6551,7 @@
     <string name="languages_phonetic_english_switch_title">Включить на панели подсказок</string>
     <string name="languages_phonetic_english_title">Вводите английские слова как есть</string>
     <string name="languages_phonetic_guide_action">Открыть руководство</string>
-    <string name="languages_phonetic_guide_subtitle">Все правила с примерами на веб-сайте WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">Все правила с примерами на веб-сайте Syntax</string>
     <string name="languages_phonetic_guide_title">Полное руководство</string>
     <string name="languages_phonetic_siblings_info">Романизированный ввод нестрогий, поэтому при нажатии пробела клавиатура может заменить введенный текст словом из словаря, которое звучит так же. asi превращается в আছি — слово, которое обычно имеют в виду. Это происходит даже при выключенной автокоррекции, так как это часть правил ввода %1$s. Отключите эту функцию, чтобы всегда получать именно то, что диктуют правила ввода. Слова из словаря по-прежнему будут отображаться в строке подсказок, чтобы вы могли выбрать одно из них. Известные варианты написания имеют свои настройки выше.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Введите asi, чтобы получить আছি вместо আসি</string>
@@ -6765,7 +6765,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Кнопка Zawgyi на бирманских раскладках позволяет писать текст для шрифтов Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Разрешить вывод Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">В телефоне, настроенном на кодировку Zawgyi, вместо бирманского шрифта Unicode используется шрифт Zawgyi, который отображает символы Unicode в неверном порядке. Клавиши и варианты предсказаний клавиатуры основаны на стандарте Unicode, поэтому на таком телефоне они могут выглядеть искаженно. При включении этой функции клавиатура отображает бирманский текст, используя собственную копию шрифта Noto Sans Myanmar (шрифт Unicode), независимо от того, какой шрифт использует система. Этот шрифт загружается один раз из репозитория WM Keyboard (195 КБ) при первом использовании клавиш. Бирманский шрифт, выбранный вами в настройках оформления, по-прежнему имеет приоритет.</string>
+    <string name="languages_zawgyi_key_font_info">В телефоне, настроенном на кодировку Zawgyi, вместо бирманского шрифта Unicode используется шрифт Zawgyi, который отображает символы Unicode в неверном порядке. Клавиши и варианты предсказаний клавиатуры основаны на стандарте Unicode, поэтому на таком телефоне они могут выглядеть искаженно. При включении этой функции клавиатура отображает бирманский текст, используя собственную копию шрифта Noto Sans Myanmar (шрифт Unicode), независимо от того, какой шрифт использует система. Этот шрифт загружается один раз из репозитория Syntax (195 КБ) при первом использовании клавиш. Бирманский шрифт, выбранный вами в настройках оформления, по-прежнему имеет приоритет.</string>
     <string name="languages_zawgyi_key_font_subtitle">Отображение бирманских клавиш шрифтом Noto Sans Myanmar для телефонов, использующих Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Шрифт клавиш Unicode</string>
     <string name="launcherappicons_caption">Нажмите на приложение, чтобы выбрать для него другой значок из любого установленного пакета. Значки, которые сам пакет предоставляет приложению, идут первыми.</string>
@@ -7262,7 +7262,7 @@
     <string name="layout_editor_import_done_on_message">Приложение импортировало %1$s и включило его. Проведите по пробелу или удерживайте клавишу с глобусом, чтобы переключиться на него.</string>
     <string name="layout_editor_import_subtitle">Открывает файл .wmlayout.json, которым кто-то поделился</string>
     <string name="layout_editor_import_title">Импорт раскладки</string>
-    <string name="layout_editor_import_wrong_file_error">Этот файл не является раскладкой WM Keyboard.</string>
+    <string name="layout_editor_import_wrong_file_error">Этот файл не является раскладкой Syntax.</string>
     <string name="layout_editor_inherited_layer_caption">Это встроенная сетка для слоя %1$s. Если вы внесете здесь изменения, этот макет получит собственную копию.</string>
     <string name="layout_editor_insert_key_action">Добавить клавишу после</string>
     <string name="layout_editor_json_applied_title">Применено, с изменениями</string>
@@ -7867,7 +7867,7 @@
     <string name="link_update_check_failed">Проверка наличия новой версии не удалась.</string>
     <string name="link_update_checking">Поиск новой версии…</string>
     <string name="link_update_lead_row">Эта ссылка открывает настройку, которой нет в клавиатуре WM %1$s.</string>
-    <string name="link_update_lead_screen">Эта ссылка открывает экран, которого нет в WM Keyboard %1$s.</string>
+    <string name="link_update_lead_screen">Эта ссылка открывает экран, которого нет в Syntax %1$s.</string>
     <string name="link_update_missing_body">По ссылке указано, что версия %1$s содержит это, поэтому обновление не поможет. Ссылка может содержать ошибку, или настройка была перемещена или удалена.</string>
     <string name="link_update_no_updater">Эта копия приложения не может проверять наличие обновлений. Ищите более новую версию там, где вы скачали приложение, или в релизах на GitHub.</string>
     <string name="link_update_no_updater_versioned">Эта копия приложения не может проверить наличие обновлений. Получите версию %1$s или новее там, где вы скачали приложение, или в выпусках на GitHub.</string>
@@ -7918,7 +7918,7 @@
     <string name="location_lookup_address_info">Клавиатура один раз отправляет точку с выбранной вами точностью на сервер адресов для каждого действия «поделиться». Сервер по умолчанию — Nominatim от OpenStreetMap. Если выключено, никакие данные о вашем местоположении не покидают телефон, пока вы сами не отправите текст.</string>
     <string name="location_lookup_address_subtitle">Показывать улицу и город, а не только цифры</string>
     <string name="location_lookup_address_title">Найти адрес</string>
-    <string name="location_map_link_card">Страница WM Keyboard с кнопкой для каждой карты</string>
+    <string name="location_map_link_card">Страница Syntax с кнопкой для каждой карты</string>
     <string name="location_map_link_geo">geo: ссылка, открывает собственное картографическое приложение читателя</string>
     <string name="location_map_link_info">Картографический сервис, который открывается по ссылке общего доступа к местоположению. По умолчанию используется Google Карты.</string>
     <string name="location_map_link_subtitle">Карта, которую открывает общая ссылка</string>
@@ -7973,15 +7973,15 @@
     <string name="lookup_screen_off">Включите чтение с экрана, чтобы искать слова на экране</string>
     <string name="lookup_selection">Найти «%1$s»</string>
     <string name="lookup_settings_anki_auto">Автоматически</string>
-    <string name="lookup_settings_anki_auto_desc">Сразу в колоду, когда AnkiDroid позволяет WM Keyboard добавлять в нее, иначе — в заполненный редактор AnkiDroid</string>
+    <string name="lookup_settings_anki_auto_desc">Сразу в колоду, когда AnkiDroid позволяет Syntax добавлять в нее, иначе — в заполненный редактор AnkiDroid</string>
     <string name="lookup_settings_anki_direct">Прямо в колоду</string>
-    <string name="lookup_settings_anki_direct_desc">Прямо в колоду. При первом использовании WM Keyboard запросит разрешение для AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Прямо в колоду. При первом использовании Syntax запросит разрешение для AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Редактор AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">Открывается редактор заметок AnkiDroid с заполненными данными, где вы можете сохранить заметку. Разрешения не требуются.</string>
     <string name="lookup_settings_anki_info">Как слово отправляется в AnkiDroid в качестве карточки. «Сразу в колоду» добавляет карточку без дополнительных шагов и запрашивает разрешение AnkiDroid при первом использовании. «Редактор AnkiDroid» открывает заполненную заметку для проверки и сохранения. «Автоматически» использует первый вариант, если AnkiDroid разрешает, и редактор в противном случае. По умолчанию используется значение «Автоматически».</string>
     <string name="lookup_settings_anki_subtitle">Как слово попадает в AnkiDroid</string>
     <string name="lookup_settings_anki_title">Добавить в Anki</string>
-    <string name="lookup_settings_deck_hint">Создается при первом использовании. Также создается тип заметки с названием WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">Создается при первом использовании. Также создается тип заметки с названием Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">Колода AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Необязательно. Получите ключ на api.forvo.com, чтобы добавить голоса Forvo. Он никогда не добавляется в резервную копию.</string>
     <string name="lookup_settings_forvo_title">Ключ API Forvo</string>
@@ -8003,7 +8003,7 @@
     <string name="lookup_settings_tap_title">Нажмите на слово на экране</string>
     <string name="lookup_translations">Переводы</string>
     <string name="lookup_voice_forvo">Forvo: %1$s</string>
-    <string name="media_listener_label">Мультимедийные клавиши WM Keyboard</string>
+    <string name="media_listener_label">Мультимедийные клавиши Syntax</string>
     <string name="models_cancel_download_desc">Отменить загрузку</string>
     <string name="models_catalog_hide_desc">Скрыть список моделей</string>
     <string name="models_catalog_show_desc">Показать список моделей</string>
@@ -8380,7 +8380,7 @@
     <string name="musicapps_off_body">Эти отметки не работают, пока медиа-инструмент не включен и не настроен на закрепление во время воспроизведения музыки.</string>
     <string name="musicapps_other_group">Другие приложения</string>
     <string name="musicapps_players_group">Плееры</string>
-    <string name="musicapps_reset_subtitle">Восстанавливает настройки WM Keyboard для плееров при чистой установке</string>
+    <string name="musicapps_reset_subtitle">Восстанавливает настройки Syntax для плееров при чистой установке</string>
     <string name="musicapps_reset_title">Сбросить до исходного списка</string>
     <string name="musicapps_search_empty">Нет установленных приложений, соответствующих запросу.</string>
     <string name="musicapps_search_hint">Поиск установленных приложений</string>
@@ -8951,7 +8951,7 @@
         <item quantity="other">%1$d адресов списком</item>
     </plurals>
     <string name="offline_import_avro_done">Словарь Desktop Avro для списка вариантов на бенгальском языке</string>
-    <string name="offline_import_bergamot_browser_note">Эти ссылки ведут на копию файлов Mozilla на GitHub для WM Keyboard, которая открывается в любом браузере.</string>
+    <string name="offline_import_bergamot_browser_note">Эти ссылки ведут на копию файлов Mozilla на GitHub для Syntax, которая открывается в любом браузере.</string>
     <string name="offline_import_bergamot_subtitle">Три или четыре файла направления, загруженные на другом устройстве одновременно</string>
     <string name="offline_import_bergamot_waiting">Сохранено для %1$s. Требуются другие файлы или библиотека Firefox Translations</string>
     <string name="offline_import_busy">Загрузка того же элемента уже выполняется. Попробуйте еще раз, когда она завершится.</string>
@@ -9135,7 +9135,7 @@
     <string name="onboarding_persona_title">Настройте под себя</string>
     <string name="onboarding_recommended_badge">Рекомендуется</string>
     <string name="onboarding_restore_action">Восстановить резервную копию</string>
-    <string name="onboarding_restore_info">Переходите с другого телефона или клавиатуры? Резервная копия из WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys или AnySoftKeyboard настроит всё автоматически, и приложение пропустит вопросы.</string>
+    <string name="onboarding_restore_info">Переходите с другого телефона или клавиатуры? Резервная копия из Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys или AnySoftKeyboard настроит всё автоматически, и приложение пропустит вопросы.</string>
     <string name="onboarding_restored_info">Ваша резервная копия восстановлена. Включите клавиатуру выше, затем нажмите «Готово».</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Быстрый свайп перемещает курсор. Нажмите и удерживайте, затем свайпните, чтобы сменить язык</string>
     <string name="onboarding_spacebar_cursor_language_title">Курсор и язык</string>
@@ -9173,7 +9173,7 @@
     <string name="onboarding_welcome_offline_info">Ввод работает офлайн. Вам не нужно ничего скачивать или настраивать заранее. Инструменты ИИ, голосовые модели и ключи API являются опциональными, и вы можете добавить их позже.</string>
     <string name="onboarding_welcome_required">Включите клавиатуру WM и выберите ее, чтобы продолжить. Нажмите «Пропустить» в верхней части экрана, чтобы настроить ее позже.</string>
     <string name="onboarding_welcome_subtitle">Два шага, и вы готовы к набору текста.</string>
-    <string name="onboarding_welcome_title">Добро пожаловать в WM Keyboard</string>
+    <string name="onboarding_welcome_title">Добро пожаловать в Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Сжатие при загрузке голоса</string>
     <string name="panel_layout_editor_caption">Нажмите на ячейку, чтобы изменить ее. Ячейки компонентов содержат активные части панели. Строки с компонентом делят высоту, оставленную строками клавиш.</string>
@@ -9253,11 +9253,11 @@
     <string name="paperless_wifi_only_info">Сканы выгружаются только при подключении к Wi-Fi или другой сети, не учитывающей трафик. При использовании мобильного интернета они остаются на телефоне и выгружаются позже.</string>
     <string name="paperless_wifi_only_subtitle">Сканирования ждут нелимитированную сеть</string>
     <string name="paperless_wifi_only_title">Загружать только по Wi-Fi</string>
-    <string name="passthrough_service_label">Жесты WM Keyboard</string>
+    <string name="passthrough_service_label">Жесты Syntax</string>
     <string name="phone_sync_background_info">Без этого телефоны связываются только тогда, когда клавиатура открыта на обоих, или пока KDE Connect работает в фоне на одном из них. С этой функцией телефон устанавливает соединение KDE Connect примерно на 45 секунд каждые 15 минут при подключении к Wi-Fi. Любые данные, ожидающие отправки на другой телефон или с него, передаются, если другой телефон в этот момент тоже прослушивает сеть, поэтому включите ее на обоих устройствах. Android сама решает, когда запускать проверку, и увеличивает интервалы, когда телефон неактивен, поэтому это повышает вероятность встречи, но не гарантирует ее. Это расходует немного заряда батареи. По умолчанию отключено.</string>
     <string name="phone_sync_background_subtitle">Около 45 секунд каждые 15 минут по Wi-Fi, чтобы телефоны могли взаимодействовать при закрытой клавиатуре</string>
     <string name="phone_sync_background_title">Искать их в фоновом режиме</string>
-    <string name="phone_sync_info">Отметьте телефон или планшет, сопряженный по KDE Connect, и устройства будут напрямую передавать файлы синхронизации по Wi-Fi без промежуточного сервера. Изменения объединяются по тем же правилам, что и в любом другом месте. Изменение ждет на каждом телефоне, пока другое устройство не окажется в зоне доступа, а затем отправляется. Оба телефона должны прослушивать в один момент: с открытой клавиатурой на обоих или с включенной опцией поиска в фоне. Ничто промежуточное не удерживает файлы, пока одно из устройств выключено или отсутствует, поэтому оно получает все при следующей встрече. Если нужно передать изменения на телефон, который никогда не бывает в одной сети Wi-Fi, добавьте доступное обоим место, например, папку WebDAV или компьютер с WM Keyboard, сопряженный с обоими устройствами.</string>
+    <string name="phone_sync_info">Отметьте телефон или планшет, сопряженный по KDE Connect, и устройства будут напрямую передавать файлы синхронизации по Wi-Fi без промежуточного сервера. Изменения объединяются по тем же правилам, что и в любом другом месте. Изменение ждет на каждом телефоне, пока другое устройство не окажется в зоне доступа, а затем отправляется. Оба телефона должны прослушивать в один момент: с открытой клавиатурой на обоих или с включенной опцией поиска в фоне. Ничто промежуточное не удерживает файлы, пока одно из устройств выключено или отсутствует, поэтому оно получает все при следующей встрече. Если нужно передать изменения на телефон, который никогда не бывает в одной сети Wi-Fi, добавьте доступное обоим место, например, папку WebDAV или компьютер с Syntax, сопряженный с обоими устройствами.</string>
     <string name="phone_sync_kde_off">KDE Connect отключен. Включите инструмент для синхронизации с телефоном</string>
     <string name="phone_sync_pair_title">Создать пару с телефоном</string>
     <string name="phone_sync_status_done">Актуально, последняя синхронизация %1$s</string>
@@ -9266,7 +9266,7 @@
     <string name="phone_sync_status_reachable">Доступно, актуально</string>
     <string name="phone_sync_status_sent">Отправлено %1$s, ожидание подтверждения</string>
     <string name="phone_sync_status_waiting">Изменения от %1$s ожидают его</string>
-    <string name="phone_sync_subtitle">Прямая синхронизация с другим телефоном под управлением WM Keyboard без участия промежуточного сервера</string>
+    <string name="phone_sync_subtitle">Прямая синхронизация с другим телефоном под управлением Syntax без участия промежуточного сервера</string>
     <string name="phone_sync_title">Телефоны через KDE Connect</string>
     <string name="phoneformats_add_action">Добавить формат</string>
     <string name="phoneformats_add_body">Введите номер телефона, который вы часто копируете. Клавиатура создаст на его основе формат. Вы также можете написать формат самостоятельно: X — это любая цифра, и введенная вами цифра должна соответствовать.</string>
@@ -9748,7 +9748,7 @@
         <item quantity="one">Приложение импортировало %1$s с %2$d значком.</item>
         <item quantity="other">Приложение импортировало %1$s с %2$d значками.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Этот файл не является пакетом значков WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Этот файл не является пакетом значков Syntax.</string>
     <string name="plugins_icons_import_read_error">Приложение не смогло прочитать этот файл.</string>
     <string name="plugins_icons_import_repairs_intro">Приложение внесло следующие изменения при импорте:</string>
     <string name="plugins_icons_import_subtitle">Открывает файл .wmicons, которым поделился другой пользователь</string>
@@ -9792,7 +9792,7 @@
     <string name="plugins_icons_pack_active_desc">Активно</string>
     <string name="plugins_icons_pack_author_suffix">, автор: %1$s</string>
     <string name="plugins_icons_pack_builtin_name">Встроенные иконки</string>
-    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (контурные), набор, поставляемый с WM Keyboard</string>
+    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (контурные), набор, поставляемый с Syntax</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">Приложение удаляет свой %1$d значок с вашего устройства.</item>
         <item quantity="other">Приложение удаляет свои %1$d значков с вашего устройства.</item>
@@ -9838,7 +9838,7 @@
     <string name="plugins_install_actions_intro">Это добавляет следующие элементы на панель над выделенным текстом:</string>
     <string name="plugins_install_checking_title">Проверка плагина…</string>
     <string name="plugins_install_confirm_title">Установить «%1$s»?</string>
-    <string name="plugins_install_default_description">Плагин для WM Keyboard.</string>
+    <string name="plugins_install_default_description">Плагин для Syntax.</string>
     <string name="plugins_install_done_message">Приложение установило %1$s.</string>
     <string name="plugins_install_failed_error">Приложению не удалось установить этот плагин.</string>
     <string name="plugins_install_file_subtitle">Выберите файл .wmplugin</string>
@@ -10075,7 +10075,7 @@
     <string name="privacy_lock_use_pin">Использовать PIN-код</string>
     <string name="privacy_native_downloads_confirm_action">Включить</string>
     <string name="privacy_native_downloads_confirm_title">Скачать файлы, которые не были проверены F-Droid?</string>
-    <string name="privacy_native_downloads_info">Эта сборка F-Droid не включает нативные библиотеки для некоторых функций, таких как офлайн-голосовой ввод и проверка грамматики. Если этот параметр включен, клавиатура загружает библиотеку при первом использовании функции из репозитория данных WM Keyboard на GitHub. Включая это, вы соглашаетесь обойти проверки F-Droid: F-Droid не собирал и не проверял эти файлы. Перед использованием файла клавиатура сравнивает его с контрольной суммой, встроенной в приложение. Вы также можете импортировать файлы самостоятельно в разделе Настройки › О приложении › Хранилище.</string>
+    <string name="privacy_native_downloads_info">Эта сборка F-Droid не включает нативные библиотеки для некоторых функций, таких как офлайн-голосовой ввод и проверка грамматики. Если этот параметр включен, клавиатура загружает библиотеку при первом использовании функции из репозитория данных Syntax на GitHub. Включая это, вы соглашаетесь обойти проверки F-Droid: F-Droid не собирал и не проверял эти файлы. Перед использованием файла клавиатура сравнивает его с контрольной суммой, встроенной в приложение. Вы также можете импортировать файлы самостоятельно в разделе Настройки › О приложении › Хранилище.</string>
     <string name="privacy_native_downloads_title">Загрузить библиотеки функций</string>
     <string name="privacy_on_device_info">Ввод текста полностью работает на этом устройстве. Списки слов, предсказания, автокоррекция, транслитерация и поиск эмодзи являются частью приложения, и ни один из них не требует подключения к сети. В приложении нет телеметрии и аналитики. Только инструмент использует сеть, и только в тот момент, когда вы его нажимаете: перевод, погода, веб-поиск, поиск изображений, GIF, стикеры, поиск в словаре и инструменты ИИ. Вы можете отключить каждый из них на экране инструментов.</string>
     <string name="privacy_other_apps_group_title">Другие приложения</string>
@@ -10120,10 +10120,10 @@
     <string name="privacy_permissions_network_state_title">Состояние сети</string>
     <string name="privacy_permissions_notifications_subtitle">Управление медиа на клавиатуре и одноразовые коды из ваших уведомлений</string>
     <string name="privacy_permissions_notifications_title">Доступ к уведомлениям</string>
-    <string name="privacy_permissions_one_entry_info">У клавиатуры есть пять служб специальной возможности: жесты чтения с экрана, ИИ-чтение с экрана, разделенный экран, системные кнопки и сенсорная мышь. Каждая из них отдельна, поэтому вы можете предоставить ей только те полномочия, которые ей необходимы. Если эта функция включена, Android отображает вместо этого одну службу WM Keyboard, и ее включение дает клавиатуре все пять полномочий одновременно. Каждая часть по-прежнему действует только тогда, когда вы используете ее функцию.\n\n      Переключение скрывает старые элементы, поэтому после этого включите новый в настройках специальной возможности Android. Если безопасные настройки разрешены через Shizuku или root, клавиатура сделает это за вас.</string>
+    <string name="privacy_permissions_one_entry_info">У клавиатуры есть пять служб специальной возможности: жесты чтения с экрана, ИИ-чтение с экрана, разделенный экран, системные кнопки и сенсорная мышь. Каждая из них отдельна, поэтому вы можете предоставить ей только те полномочия, которые ей необходимы. Если эта функция включена, Android отображает вместо этого одну службу Syntax, и ее включение дает клавиатуре все пять полномочий одновременно. Каждая часть по-прежнему действует только тогда, когда вы используете ее функцию.\n\n      Переключение скрывает старые элементы, поэтому после этого включите новый в настройках специальной возможности Android. Если безопасные настройки разрешены через Shizuku или root, клавиатура сделает это за вас.</string>
     <string name="privacy_permissions_one_entry_subtitle">Отображать клавиатуру WM в настройках специаранных возможностей Android один раз, а не для каждой функции</string>
     <string name="privacy_permissions_one_entry_title">Одна запись специальной возможности</string>
-    <string name="privacy_permissions_one_entry_turn_on">Включите пункт WM Keyboard в настройках специальной возможности Android</string>
+    <string name="privacy_permissions_one_entry_turn_on">Включите пункт Syntax в настройках специальной возможности Android</string>
     <string name="privacy_permissions_overlay_subtitle">Плавающая кнопка, которая открывает клавиатуру без текстового поля</string>
     <string name="privacy_permissions_overlay_title">Отображение поверх других приложений</string>
     <string name="privacy_permissions_runtime_group_title">Разрешения</string>
@@ -10147,7 +10147,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Тактильный отклик при нажатии клавиши</string>
     <string name="privacy_permissions_vibrate_title">Вибрация</string>
     <string name="privacy_qualcomm_licence_accept">Принять и скачать</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Для работы ИИ на NPU клавиатуре требуется среда выполнения Qualcomm QNN для чипа вашего телефона (около %1$s). Клавиатура загружает ее из собственного пакета Qualcomm на Maven Central, поэтому файлы предоставляются компанией Qualcomm в соответствии с ее лицензией AI Stack, а не WM Keyboard. Лицензия требует, чтобы вам было 18 лет или больше и чтобы вы приняли её условия.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Для работы ИИ на NPU клавиатуре требуется среда выполнения Qualcomm QNN для чипа вашего телефона (около %1$s). Клавиатура загружает ее из собственного пакета Qualcomm на Maven Central, поэтому файлы предоставляются компанией Qualcomm в соответствии с ее лицензией AI Stack, а не Syntax. Лицензия требует, чтобы вам было 18 лет или больше и чтобы вы приняли её условия.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Лицензия Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Среда выполнения Qualcomm NPU</string>
     <string name="privacy_qualcomm_licence_view">Просмотреть лицензию</string>
@@ -11567,7 +11567,7 @@
         <item quantity="one">%1$d файл, %2$s</item>
         <item quantity="other">%1$d файлов, %2$s</item>
     </plurals>
-    <string name="send_share_label">Отправить с помощью WM Keyboard</string>
+    <string name="send_share_label">Отправить с помощью Syntax</string>
     <string name="send_share_label_short">Отправить через WMK</string>
     <string name="send_share_mode_link">Ссылка</string>
     <string name="send_share_mode_nearby">Поблизости</string>
@@ -11579,9 +11579,9 @@
     <string name="send_share_sent">Отправлено: %1$s</string>
     <string name="send_share_share">Поделиться</string>
     <string name="send_share_sheet_info">Добавляет «Отправить с помощью клавиатуры WM» на лист шеринга других приложений, рядом с приложениями, в которые вы делитесь контентом. Эта настройка включена по умолчанию.</string>
-    <string name="send_share_sheet_subtitle">Отправляйте с помощью WM Keyboard рядом с приложениями, в которые вы делитесь.</string>
+    <string name="send_share_sheet_subtitle">Отправляйте с помощью Syntax рядом с приложениями, в которые вы делитесь.</string>
     <string name="send_share_sheet_title">Показывать в меню «Поделиться» других приложений</string>
-    <string name="send_share_title">Отправить с помощью WM Keyboard</string>
+    <string name="send_share_title">Отправить с помощью Syntax</string>
     <string name="send_share_to">Кому: %1$s</string>
     <string name="send_share_unreadable">Эти файлы не удалось прочитать.</string>
     <string name="send_share_upload">Загрузить</string>
@@ -11808,7 +11808,7 @@
     <string name="shell_debug_log_level_info_label">Информация</string>
     <string name="shell_debug_log_level_warn_label">Предупреждение</string>
     <string name="shell_debug_log_line_copied_info">Приложение скопировало эту строку.</string>
-    <string name="shell_debug_log_report_subject">Диагностика WM Keyboard</string>
+    <string name="shell_debug_log_report_subject">Диагностика Syntax</string>
     <string name="shell_debug_log_report_title">Отчет</string>
     <string name="shell_debug_log_share_subtitle">Отправьте отчет по электронной почте, в баг-трекер или приложение для заметок</string>
     <string name="shell_debug_log_share_title">Поделиться диагностикой</string>
@@ -12597,7 +12597,7 @@
     <string name="text_actions_settings_show_ask_ai">Спросить ИИ на листе</string>
     <string name="text_actions_settings_show_look_up">Найти на листе</string>
     <string name="text_actions_settings_show_note">Сохранить как заметку на листе</string>
-    <string name="text_actions_settings_show_subtitle">Показывать эту кнопку на панели, которую WM Keyboard открывает из меню выбора</string>
+    <string name="text_actions_settings_show_subtitle">Показывать эту кнопку на панели, которую Syntax открывает из меню выбора</string>
     <string name="text_actions_settings_show_translate">Переводить на панели</string>
     <string name="text_actions_settings_translate_info">Добавляет переводчик WM в меню, которое другие приложения показывают для выделенного текста. Нажатие открывает перевод выделенного фрагмента напрямую. Инструмент перевода должен быть включен. Эта настройка отключена по умолчанию.</string>
     <string name="text_actions_settings_translate_subtitle">Элемент, который сразу открывает перевод. Требуется инструмент «Перевод»</string>
@@ -13178,7 +13178,7 @@
         <item quantity="other">Импорт тем: прочитано %d</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Файл .clinktheme</string>
-    <string name="theme_import_damaged_error">Это тема WM Keyboard, но файл поврежден или неполный. Экспортируйте ее снова, а затем отправьте сам файл, а не его текст.</string>
+    <string name="theme_import_damaged_error">Это тема Syntax, но файл поврежден или неполный. Экспортируйте ее снова, а затем отправьте сам файл, а не его текст.</string>
     <string name="theme_import_done_message">Приложение импортировало %1$s.</string>
     <string name="theme_import_file_subtitle">Тема клавиатуры WM или ZIP-архив с несколькими темами</string>
     <string name="theme_import_file_title">Файл темы</string>
@@ -13207,7 +13207,7 @@
     <string name="theme_import_row_title">Импортировать тему</string>
     <string name="theme_import_screenshot_subtitle">Цвета, форма клавиш и фон, считанные с изображения клавиатуры</string>
     <string name="theme_import_unreadable_error">Приложению не удалось прочитать этот файл. Возможно, его размер превышает 64 МБ, или он больше не существует.</string>
-    <string name="theme_import_wrong_file_error">Этот файл не является темой WM Keyboard.</string>
+    <string name="theme_import_wrong_file_error">Этот файл не является темой Syntax.</string>
     <string name="theme_key_background_title">Фон клавиш</string>
     <string name="theme_key_border_title">Граница клавиш</string>
     <string name="theme_key_caps_art_section_body">Изображение, отображаемое прямо на клавишах, а не позади них. Картинка на клавишах разрезает фоновое изображение темы на кусочки (по одному на каждой клавише), и анимированное изображение продолжает там воспроизводиться. Ползунок размытия изображения в разделе «Клавиатура» размывает и эти кусочки.\n\n      Картинка темы совпадает с фоновым изображением в разделе «Клавиатура». Если вы измените или удалите ее в одном месте, она изменится в обоих. Когда вы выбираете картинку здесь, она помещается на клавиши, а между ними клавиатура отображает только ее цвет или градиент. Альбомное фоновое изображение, если оно установлено, заменяет его на клавишах в альбомном режиме.</string>
@@ -13642,7 +13642,7 @@
     <string name="theme_skin_remove_action">Удалить фоновый рисунок</string>
     <string name="theme_skin_section_body">Нарисованные от руки клавиши из файла: каждый тип клавиши нарисован в виде слоев векторных фигур, окрашенных в собственные цвета темы. Макет файла соответствует документам скинов клавиатуры Kyng. Оформление клавиш заменяет их цвета, материал и границу.</string>
     <string name="theme_skin_section_title">Оформление клавиш</string>
-    <string name="theme_skin_unreadable">В этом файле нет ключевой графики, которую WM Keyboard может прочитать.</string>
+    <string name="theme_skin_unreadable">В этом файле нет ключевой графики, которую Syntax может прочитать.</string>
     <string name="theme_sound_title">Звук клавиш</string>
     <string name="theme_strip_sheet_title">Панель подсказок</string>
     <string name="theme_suggestion_bar_body">Цвет фона для полос над и под клавишами. Это панель предложений, панель инструментов, панель эмодзи, панель символов, панель словаря, панель красивого текста и макросы выделения. В режиме «Авто» полосы отображают цвет клавиатуры, её изображение или градиент. Слова на панели сохраняют свой цвет с клавиатуры. Если вы сделаете этот цвет сильно отличающимся от цвета клавиатуры, также настройте «Текст предложений» в группе «Панели и предложения».</string>
@@ -13816,10 +13816,10 @@
     <string name="tool_open_page_subtitle">Открывает собственный экран в этом приложении</string>
     <string name="tool_open_screen_subtitle">Во весь экран, так же как он открывается с иконки на главном экране</string>
     <string name="tool_open_title">Открыть вне клавиатуры</string>
-    <string name="tool_screen_not_current">Этот инструмент работает внутри WM Keyboard. Сделайте WM Keyboard своей клавиатурой, чтобы открыть его здесь.</string>
+    <string name="tool_screen_not_current">Этот инструмент работает внутри Syntax. Сделайте Syntax своей клавиатурой, чтобы открыть его здесь.</string>
     <string name="tool_screen_starting">Запуск клавиатуры WM…</string>
     <string name="tool_shortcut_field_hint">Текст, вводимый инструментом, попадает сюда</string>
-    <string name="tool_shortcut_not_current">Инструмент открывается в WM Keyboard, которая не используется в данный момент</string>
+    <string name="tool_shortcut_not_current">Инструмент открывается в Syntax, которая не используется в данный момент</string>
     <string name="tool_shortcut_switch_action">Переключить клавиатуру</string>
     <string name="toolai_ai_action_append_info">Результат добавляется после вашего текста. Ваш текст остается прежним. Если эта функция отключена, результат заменяет ваш текст.</string>
     <string name="toolai_ai_action_append_subtitle">Замена добавляет результат после вашего текста, а не вместо него</string>
@@ -13940,7 +13940,7 @@
     <string name="toolai_ai_builtin_wikipedia_subtitle">Читает краткое содержание статьи на языке Википедии, который использует инструмент энциклопедии</string>
     <string name="toolai_ai_builtin_wikipedia_title">Википедия</string>
     <string name="toolai_ai_builtin_wm_docs_subtitle">Поиск по документации этой клавиатуры для ответов на вопросы о самой клавиатуре. На сайт документации отправляются только поисковые запросы.</string>
-    <string name="toolai_ai_builtin_wm_docs_title">Документация WM Keyboard</string>
+    <string name="toolai_ai_builtin_wm_docs_title">Документация Syntax</string>
     <string name="toolai_ai_chat_delete_body">Это удалит %1$s. Отменить это действие будет невозможно.</string>
     <string name="toolai_ai_chat_delete_many_body">Выбранные чаты будут удалены навсегда. Это действие нельзя отменить.</string>
     <plurals name="toolai_ai_chat_delete_many_title">
@@ -14124,8 +14124,8 @@
     <string name="toolai_ai_translate_to_label">Целевой язык для действия перевода</string>
     <string name="toolai_api_key_yours_hint">Приложение использует ваш ключ</string>
     <string name="toolai_assistant_info">Включает клавиатуру WM в список цифровых помощников Android. После выбора долее нажатие на кнопку «Домой» или питания, либо свайп вверх от нижнего угла открывает меню поверх открытого приложения: спросить об экране, объяснить его, перевести, задать вопрос голосом или начать чат. Каждый вариант открывает ИИ-чат с моделями и инструментами ИИ, при этом ничего не отправляется до вашего подтверждения. Текст с экрана передается только если в настройках помощника Android включен параметр «Использовать текст с экрана». Пока клавиатура WM является помощником, она также выполняет роль средства распознавания речи телефона, используя движки с экрана «Голосовой ввод». Включение этой функции не меняет помощника: выберите клавиатуру WM в строке ниже.</string>
-    <string name="toolai_assistant_pick_hint">Нажмите на приложение «Цифровой помощник» на этой странице и выберите WM Keyboard</string>
-    <string name="toolai_assistant_pick_subtitle">Открывает настройки Android, где можно выбрать WM Keyboard</string>
+    <string name="toolai_assistant_pick_hint">Нажмите на приложение «Цифровой помощник» на этой странице и выберите Syntax</string>
+    <string name="toolai_assistant_pick_subtitle">Открывает настройки Android, где можно выбрать Syntax</string>
     <string name="toolai_assistant_pick_title">Выберите ассистента телефона</string>
     <string name="toolai_assistant_subtitle">Жест помощника открывает меню действий ИИ-чата</string>
     <string name="toolai_assistant_title">Использовать в качестве помощника телефона</string>
@@ -14278,7 +14278,7 @@
     <string name="toolai_strip_suggest_chars_info">Количество символов перед курсором, передаваемых модели с каждым запросом. Больший объем текста дает модели больше контекста для работы и обеспечивает лучшие подсказки. Меньший объем ускоряет работу и уменьшает количество отправляемого текста.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Сколько символов перед курсором отправляется с каждым запросом</string>
     <string name="toolai_strip_suggest_chars_title">Текст для отправки</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Также отправляет последние сообщения с экрана, чтобы подсказки соответствовали беседе, а пустое поле ввода получало начало ответа. Требуется служба чтения экрана WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Также отправляет последние сообщения с экрана, чтобы подсказки соответствовали беседе, а пустое поле ввода получало начало ответа. Требуется служба чтения экрана Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Использовать чат на экране</string>
     <string name="toolai_strip_suggest_composing_delay_title">Ждать перед запросом в середине слова</string>
     <string name="toolai_strip_suggest_composing_info">Клавиатура также обращается к модели прямо во время набора слова, а также для преобразования китайского или японского чтения. Это приводит к отправке множества дополнительных запросов, что стоит дороже у платных провайдеров. Модель, которая рассуждает перед ответом, работает для этого слишком медленно, поэтому пропускается.</string>
@@ -14561,7 +14561,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Сохранять полное изображение 4:3 вместо части, видимой в видоискателе</string>
     <string name="tooldetail_camera_fullframe_title">Отправить фото целиком</string>
     <string name="tooldetail_camera_gallery_info">Эта настройка по умолчанию выключена, так как фотографии, сделанные здесь, обычно отправляются один раз и не предназначены для хранения. Включено: клавиатура копирует каждую фотографию в галерею, а также отправляет ее.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Также сохранять фотографии в Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Также сохранять фотографии в Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Сохранить в галерею</string>
     <string name="tooldetail_camera_haptics_title">Тактильная отдача</string>
     <string name="tooldetail_camera_info">Клавиатура обрезает фотографии до области, видимой в видоискателе, сохраняет их в закрытом хранилище приложения и отправляет в чат. Ничего не попадает в вашу галерею, а камера работает только тогда, когда открыт инструмент.\n\n      Включите «Отправлять фото целиком», если хотите отправлять полное изображение 4:3, а не только часть, видимую в видоискателе.</string>
@@ -14743,8 +14743,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Это открывает собственный сканер документов клавиатуры. Он находит страницу на снимке камеры или фотографии, позволяет перемещать углы, выравнивает ее и может очистить до белой бумаги в цвете, оттенках серого или черно-белом варианте. Отсканированные страницы возвращаются в виде изображений. Клавиатура вставляет их в чат как фото с камеры при следующем открытии. Все работает на вашем устройстве без сервисов Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Сканирование с помощью собственного сканера клавиатуры вместо сканера Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Использовать встроенный сканер</string>
-    <string name="tooldetail_doc_scan_gallery_info">Также сохраняет каждую отсканированную страницу в Pictures/WM Keyboard, чтобы у вас осталась копия после ее отправки. Эта настройка отключена по умолчанию.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Также сохранять отсканированные страницы в Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Также сохраняет каждую отсканированную страницу в Pictures/Syntax, чтобы у вас осталась копия после ее отправки. Эта настройка отключена по умолчанию.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Также сохранять отсканированные страницы в Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Сохранить в галерею</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Встроенный сканер открывается на месте клавиш, как текстовый сканер, а приложение остается видимым над ним. Если этот параметр отключен, сканер открывается на весь экран. Эта настройка включена по умолчанию.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Встроенный сканер открывается вместо клавиш, как сканер текста. Выкл.: на весь экран</string>
@@ -14838,7 +14838,7 @@
     <string name="tooldetail_grammar_providers_group">Проверка</string>
     <string name="tooldetail_grammar_providers_info">Кто проверяет ваш текст, и в каком порядке. Проверка переходит к первому активному средству проверки, которое поддерживает язык, на котором вы пишете, а если оно не может ответить, то к следующему.\n\n      Harper работает на телефоне, без подключения к Интернету, и проверяет только английский язык. С ним ничего из того, что вы пишете, не покидает телефон.\n\n      LanguageTool проверяет более 30 языков, но работает на сервере, поэтому текст в поле каждый раз отправляется на сервер для проверки (на api.languagetool.org, общедоступный сервер LanguageTool), если вы не укажете адрес сервера, который запускаете самостоятельно. Он выключен, пока вы его не включите. Текст не отправляется, если вы вводите пароль или работаете в режиме инкогнито. Общедоступный сервер обрабатывает до 20 проверок в минуту, поэтому длинная заметка проверяется по частям.</string>
     <string name="tooldetail_grammar_system_group">Системный уровень</string>
-    <string name="tooldetail_grammar_system_subtitle">Установить WM Keyboard в качестве средства проверки орфографии Android</string>
+    <string name="tooldetail_grammar_system_subtitle">Установить Syntax в качестве средства проверки орфографии Android</string>
     <string name="tooldetail_grammar_system_title">Использовать Harper везде</string>
     <string name="tooldetail_handwriting_auto_space_info">Добавляет пробел между словами, которые вы пишете одно за другим, поэтому вам не нужно нажимать пробел между ними. Эта настройка включена по умолчанию.</string>
     <string name="tooldetail_handwriting_auto_space_subtitle">Ставить пробел между словами, которые вы пишете одно за другим</string>
@@ -15041,8 +15041,8 @@
     <string name="tooldetail_launcher_route_untested">не проверено</string>
     <string name="tooldetail_launcher_route_vivo">Маленькое окно vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Маленькое окно Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">Запущено. Нажмите, чтобы разрешить WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">Приложению Shizuku было запрещено спрашивать снова. Разрешите WM Keyboard в списке приложений Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">Запущено. Нажмите, чтобы разрешить Syntax</string>
+    <string name="tooldetail_launcher_shizuku_denied">Приложению Shizuku было запрещено спрашивать снова. Разрешите Syntax в списке приложений Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Позволяет открывать приложения в плавающем или разделенном режиме на телефонах, которые это запрещают. Нажмите, чтобы получить Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Разрешено. Плавающие окна и разделенный экран могут использовать это там, где ничто другое не работает</string>
     <string name="tooldetail_launcher_shizuku_start">Установлено, не запущенно. Нажмите, чтобы открыть и запустить</string>
@@ -15141,7 +15141,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Какие приложения считаются музыкальными. Выбрано: %1$d</string>
     <string name="tooldetail_mediactl_apps_title">Музыкальные плееры</string>
     <string name="tooldetail_mediactl_group">Управление медиа</string>
-    <string name="tooldetail_mediactl_info">Android позволяет приложению считывать воспроизведение других приложений только через прослушиватель уведомлений. Прослушиватель, который регистрирует WM Keyboard, вообще не считывает уведомления. Он существует для того, чтобы медиа-инструмент мог найти сеанс, которым он управляет.</string>
+    <string name="tooldetail_mediactl_info">Android позволяет приложению считывать воспроизведение других приложений только через прослушиватель уведомлений. Прослушиватель, который регистрирует Syntax, вообще не считывает уведомления. Он существует для того, чтобы медиа-инструмент мог найти сеанс, которым он управляет.</string>
     <string name="tooldetail_mediactl_pin_info">Закрепление является временным. Оно размещается в конце панели инструментов, никогда не перемещает инструменты, которые вы закрепили самостоятельно, и исчезает, когда плеер закрывается. Если вы уже закрепили медиа-инструмент, ничего не изменится.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Закрепить медиа-инструмент на панели инструментов во время воспроизведения музыки</string>
     <string name="tooldetail_mediactl_pin_title">Закрепить во время воспроизведения музыки</string>
@@ -15461,8 +15461,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Восстанавливает около 7% поврежденного кода. Вмещает больше всего текста</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Восстанавливает около 15%. Подходит для кода на экране</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Восстанавливает около 25%. Хорошо подходит для кода, который вы распечатываете</string>
-    <string name="tooldetail_qr_gen_gallery_info">Также сохраняет каждый созданный вами код в Pictures/WM Keyboard. Эта настройка по умолчанию выключена.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Также сохранять созданные коды в Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Также сохраняет каждый созданный вами код в Pictures/Syntax. Эта настройка по умолчанию выключена.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Также сохранять созданные коды в Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Сохранить в галерею</string>
     <string name="tooldetail_qr_gen_send_image_desc">Всегда обычное изображение, которое принимает любое приложение</string>
     <string name="tooldetail_qr_gen_send_info">Некоторые приложения для чата отображают входящее изображение как обычную картинку без «пузыря». Это может выглядеть как стикер, даже если оно было отправлено как изображение. Режим стикеров предлагает использовать тип стикера WhatsApp, если приложение его поддерживает.</string>
@@ -15685,8 +15685,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Не удалось получить список. Введите адрес сервера в разделе «Настройка».</string>
     <string name="tooldetail_speed_run_group">Запуск</string>
     <string name="tooldetail_speed_run_info">Тест пингует сервер десять раз, затем загружает данные в течение установленного времени, а затем выгружает их столько же. Итоговые цифры не учитывают первую пятую часть каждой передачи, когда соединения еще только устанавливаются.</string>
-    <string name="tooldetail_speed_save_gallery_info">Копия каждой отправленной карточки сохраняется в папку Pictures/WM Keyboard. Кнопка сохранения на панели сохраняет карточку независимо от этого параметра. Данная настройка по умолчанию отключена.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Копия каждой отправленной вами карточки сохраняется в Pictures/WM Keyboard. Кнопка «Сохранить» на панели сохраняет карточку независимо от того, включена эта настройка или нет.</string>
+    <string name="tooldetail_speed_save_gallery_info">Копия каждой отправленной карточки сохраняется в папку Pictures/Syntax. Кнопка сохранения на панели сохраняет карточку независимо от этого параметра. Данная настройка по умолчанию отключена.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Копия каждой отправленной вами карточки сохраняется в Pictures/Syntax. Кнопка «Сохранить» на панели сохраняет карточку независимо от того, включена эта настройка или нет.</string>
     <string name="tooldetail_speed_save_gallery_title">Сохранять отправленные карточки в галерею</string>
     <string name="tooldetail_speed_send_mode_image">Изображение</string>
     <string name="tooldetail_speed_send_mode_info">Способ отправки карточки размером со стикер. Стикер отображается крупно на прозрачном фоне в приложениях, поддерживающих стикеры. Картинка работает в любом приложении. Карточки других размеров всегда отправляются как картинки.</string>
@@ -15839,7 +15839,7 @@
     <string name="tooldetail_todo_sync_done">Синхронизировано. Входящие: %1$d, исходящие: %2$d, удалено: %3$d.</string>
     <string name="tooldetail_todo_sync_failed">Ошибка синхронизации: %1$s</string>
     <string name="tooldetail_todo_sync_group">Синхронизация приложения задач</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard считывает и записывает список через приложение задач на этом телефоне. Оно никогда не подключается к вашему серверу напрямую; это делает DAVx5 по собственному расписанию. Задачи, которые вы добавляете здесь, появляются в приложении задач, а задачи, добавленные там, появляются здесь. Отметки, правки и удаления синхронизируются в обе стороны. Шаги остаются шагами. В списке дел нет напоминаний, поэтому напоминание, установленное в приложении задач, остается там. jtx Board не поддерживается. Его провайдер отвечает только на адаптеры синхронизации, и изменения, записанные таким образом, никогда не доходят до сервера.</string>
+    <string name="tooldetail_todo_sync_info">Syntax считывает и записывает список через приложение задач на этом телефоне. Оно никогда не подключается к вашему серверу напрямую; это делает DAVx5 по собственному расписанию. Задачи, которые вы добавляете здесь, появляются в приложении задач, а задачи, добавленные там, появляются здесь. Отметки, правки и удаления синхронизируются в обе стороны. Шаги остаются шагами. В списке дел нет напоминаний, поэтому напоминание, установленное в приложении задач, остается там. jtx Board не поддерживается. Его провайдер отвечает только на адаптеры синхронизации, и изменения, записанные таким образом, никогда не доходят до сервера.</string>
     <string name="tooldetail_todo_sync_last">Последняя синхронизация %1$s</string>
     <string name="tooldetail_todo_sync_never">Еще не синхронизировано</string>
     <string name="tooldetail_todo_sync_no_list">Список задач исчез. Выберите другой.</string>
@@ -16133,7 +16133,7 @@
     <string name="tooldetail_wiki_source_title">Где искать</string>
     <string name="tooldetail_wmcalendar_backend_app">Календарь WM</string>
     <string name="tooldetail_wmcalendar_backend_device">Календарь телефона</string>
-    <string name="tooldetail_wmcalendar_backend_info">Календарь телефона — это все календари, которые ваши аккаунты синхронизируют с телефоном, и для него требуется доступ к календарю. WM Calendar здесь не требует доступа: клавиатура запрашивает приложение, которое отвечает только для реальной WM Keyboard. События из WM Calendar изменяются и удаляются в WM Calendar; пункт «Открыть в приложении» перенаправляет туда. Если WM Calendar удален, инструмент возвращается к календарю телефона.</string>
+    <string name="tooldetail_wmcalendar_backend_info">Календарь телефона — это все календари, которые ваши аккаунты синхронизируют с телефоном, и для него требуется доступ к календарю. WM Calendar здесь не требует доступа: клавиатура запрашивает приложение, которое отвечает только для реальной Syntax. События из WM Calendar изменяются и удаляются в WM Calendar; пункт «Открыть в приложении» перенаправляет туда. Если WM Calendar удален, инструмент возвращается к календарю телефона.</string>
     <string name="tooldetail_wmcalendar_backend_subtitle">Какой календарь инструмент показывает и в который добавляет новые события.</string>
     <string name="tooldetail_wmcalendar_backend_title">События из</string>
     <string name="tooldetail_wmcalendar_images_info">Изображение считывается на телефоне с помощью движка, который инструмент OCR использует для первого поддерживаемого языка вашей клавиатуры: ML Kit, PaddleOCR или пакета Tesseract. Онлайн-читатель никогда не запрашивается, и для него ничего не загружается: если на телефоне нет готового движка, WM Calendar получает сообщение о сбое чтения. Ответ дается только реальному WM Calendar и только для изображения, которым он делится из собственных файлов.</string>
@@ -17762,8 +17762,8 @@
     <string name="update_action_later">Не сейчас</string>
     <string name="update_action_notes">Что нового</string>
     <string name="update_action_update">Обновить сейчас</string>
-    <string name="update_card_available_body">В Play Store доступна новая версия WM Keyboard. Она загружается в фоновом режиме, и вы сами выбираете, когда ее установить.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s доступна в версии %2$s. Вы сами выбираете, когда ее загрузить и установить.</string>
+    <string name="update_card_available_body">В Play Store доступна новая версия Syntax. Она загружается в фоновом режиме, и вы сами выбираете, когда ее установить.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s доступна в версии %2$s. Вы сами выбираете, когда ее загрузить и установить.</string>
     <string name="update_card_available_title">Доступно обновление</string>
     <string name="update_card_downloading_title">Загрузка обновления</string>
     <string name="update_card_installing_body">Приложение скоро перезапустится.</string>
@@ -17860,7 +17860,7 @@
     <string name="video_gif_used_whole">Будет использовано все видео.</string>
     <string name="video_gif_working">Если вы скроете это, GIF все равно продолжит создаваться. Чтобы узнать состояние или отменить его, откройте экран автономных пакетов GIF.</string>
     <string name="video_gif_working_more">Следующее видео появится после этого.</string>
-    <string name="video_gif_working_shared">Это окно остается открытым до завершения создания GIF, так как WM Keyboard может использовать общее видео только пока оно открыто. Вы можете переключиться на другое приложение. Если Android закроет это окно первым, ничего не будет добавлено.</string>
+    <string name="video_gif_working_shared">Это окно остается открытым до завершения создания GIF, так как Syntax может использовать общее видео только пока оно открыто. Вы можете переключиться на другое приложение. Если Android закроет это окно первым, ничего не будет добавлено.</string>
     <string name="vocab_add_antonyms_label">Антонимы, через запятую</string>
     <string name="vocab_add_definition_label">Определение</string>
     <string name="vocab_add_example_label">Пример предложения</string>
@@ -17969,7 +17969,7 @@
     <string name="vocab_pack_translations_collapse_desc">Скрыть языки перевода</string>
     <string name="vocab_pack_translations_expand_desc">Показать языки перевода</string>
     <string name="vocab_pack_translations_summary">Переводы · %1$d из %2$d языков</string>
-    <string name="vocab_packs_available_info">Списки слов из репозитория данных WM Keyboard с определениями, произношением и примерами из Викисловаря и WordNet.</string>
+    <string name="vocab_packs_available_info">Списки слов из репозитория данных Syntax с определениями, произношением и примерами из Викисловаря и WordNet.</string>
     <string name="vocab_packs_available_title">Доступно для скачивания</string>
     <string name="vocab_packs_import_subtitle">Файл .wmvocab.json, так как приложение экспортирует список</string>
     <string name="vocab_packs_import_title">Импортировать файл набора</string>
@@ -18177,7 +18177,7 @@
     <string name="voice_input_error_no_speech">Ничего не услышал</string>
     <string name="voice_input_error_other">Не удалось распознать слова</string>
     <string name="voice_input_error_permission">Клавиатуре WM требуется разрешение на использование микрофона</string>
-    <string name="voice_input_label">Голосовой ввод WM Keyboard</string>
+    <string name="voice_input_label">Голосовой ввод Syntax</string>
     <string name="voice_input_listening">Слушаю…</string>
     <string name="voice_input_mic">Микрофон. Нажмите, чтобы завершить</string>
     <string name="voice_input_retry">Повторить попытку</string>
@@ -18354,9 +18354,9 @@
     <string name="voice_suppress_symbols_subtitle">Пропускать символы, записанные распознавателем, такие как @, $ и %</string>
     <string name="voice_suppress_symbols_title">Подавлять символы</string>
     <string name="voice_system_info">Распознавание использует системный распознаватель речи вашего устройства. На Android 12 и более поздних версиях оно работает на устройстве, если установлена языковая модель. Если нет, аудио отправляется в службу распознавания во время вашей речи. Нажмите и удерживайте микрофон, чтобы говорить в режиме рации. Запись остановится, когда вы отпустите кнопку.</string>
-    <string name="voice_system_input_info">Добавляет WM Keyboard в список приложений голосового ввода Android, чтобы микрофон в строке поиска браузера, приложении для заметок или лаунчере мог использовать движки, настроенные на этом экране, без открытия клавиатуры. Каждый язык использует свой движок, как и здесь. Включение этого параметра не меняет голосовой ввод телефона: выберите WM Keyboard в строке ниже. Если в качестве движка используется распознаватель телефона, запросы направляются на него. Отключите это, и WM Keyboard покинет список.</string>
+    <string name="voice_system_input_info">Добавляет Syntax в список приложений голосового ввода Android, чтобы микрофон в строке поиска браузера, приложении для заметок или лаунчере мог использовать движки, настроенные на этом экране, без открытия клавиатуры. Каждый язык использует свой движок, как и здесь. Включение этого параметра не меняет голосовой ввод телефона: выберите Syntax в строке ниже. Если в качестве движка используется распознаватель телефона, запросы направляются на него. Отключите это, и Syntax покинет список.</string>
     <string name="voice_system_input_pick_hint">Нажмите «Голосовой ввод» на этой странице и выберите клавиатуру WM</string>
-    <string name="voice_system_input_pick_subtitle">Открывает настройки Android, где можно выбрать WM Keyboard</string>
+    <string name="voice_system_input_pick_subtitle">Открывает настройки Android, где можно выбрать Syntax</string>
     <string name="voice_system_input_pick_title">Выберите голосовой ввод телефона</string>
     <string name="voice_system_input_subtitle">Использовать голосовые движки клавиатуры в качестве голосового ввода телефона</string>
     <string name="voice_system_input_title">Голосовой ввод для других приложений</string>

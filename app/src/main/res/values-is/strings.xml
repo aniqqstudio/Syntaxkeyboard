@@ -139,7 +139,7 @@
     <string name="about_bundled_zxingcpp_used">Les QR kóða og strikamerki á tækinu án Google þjónustu (innfætt bókasafn)</string>
     <string name="about_community_body">Telegram-hópurinn er fljótlegasti staðurinn til að spyrja spurninga, sjá hvað annað fólk hefur gert og heyra fyrst um útgáfu. Villur fara enn á GitHub, þar sem hægt er að fylgjast með þeim þar til þær eru lagaðar. Snertu og haltu inni reikningi til að afrita tengilinn hans.</string>
     <string name="about_community_title">Samfélag</string>
-    <string name="about_data_packs_body">Forritið sækir gagnapakka frá WM Keyboard gagnageymslunni þegar þú þarft á þeim að halda. Hver pakki heldur leyfi uppruna síns, hvort sem þú setur hann upp eða ekki.</string>
+    <string name="about_data_packs_body">Forritið sækir gagnapakka frá Syntax gagnageymslunni þegar þú þarft á þeim að halda. Hver pakki heldur leyfi uppruna síns, hvort sem þú setur hann upp eða ekki.</string>
     <string name="about_data_title">Gögn og greining</string>
     <string name="about_debug_info_subtitle">Það sem reiturinn fyrir framan bað lyklaborðið um, til að líma inn í villuskýrslu</string>
     <string name="about_debug_info_title">Villuleitarsupplýsingar</string>
@@ -153,9 +153,9 @@
     <string name="about_feedback_title">Endurgjöf</string>
     <string name="about_follow_subtitle">Ábendingar, nýir eiginleikar og stutt myndbönd</string>
     <string name="about_follow_title">Fylgdu WM lyklaborðinu</string>
-    <string name="about_free_software_body">WM Keyboard er frjáls hugbúnaður. Þú getur notað hann, breytt honum og gefið hann öðrum. Þú verður að halda höfundarréttartilkynningunni og leyfistextanum með honum.</string>
+    <string name="about_free_software_body">Syntax er frjáls hugbúnaður. Þú getur notað hann, breytt honum og gefið hann öðrum. Þú verður að halda höfundarréttartilkynningunni og leyfistextanum með honum.</string>
     <string name="about_launcher_name_info">Þetta breytir aðeins nafninu undir táknmyndinni, í forritaskúffunni og á heimaskjánum. Alls staðar annars staðar, svo sem í Android forritastillingum, lyklaborðslistanum og forritabúðunum, heldur forritið fullu nafni sínu. Ef þú opnaðir forritið frá táknmynd þess, opnast þessi skjár aftur þegar þú breytir nafninu. Ræsiforritið þitt gæti tekið nokkrar sekúndur að sýna nýja nafnið. Ef táknmyndin hverfur af heimaskjánum, bættu henni við aftur úr forritaskúffunni.</string>
-    <string name="about_launcher_name_subtitle">Sýna „WMK“ undir forritstákninu, ekki „WM Keyboard“</string>
+    <string name="about_launcher_name_subtitle">Sýna „WMK“ undir forritstákninu, ekki „Syntax“</string>
     <string name="about_launcher_name_title">Stutt nafn á forriti</string>
     <string name="about_launcher_shown_info">Slökktu á þessu til að fjarlægja táknmyndina. Lyklaborðið heldur áfram að virka og þessar stillingar eru enn aðeins einum smelli í burtu: stillingarlykillinn á lyklaborðinu, færslan fyrir lyklaborðið í Android-stillingum eða stillingatengill. Flýtileiðir með löngum ýtingum á táknmyndinni hverfa með henni. Á Android 10 og nýrri gæti Android sett aftur inn táknmynd sem opnar upplýsingasíðu forritsins, þar sem það gerir það fyrir öll uppsett forrit sem hafa ekki eigin táknmynd. Aðeins forrit sem fylgdu símanum sleppa við þetta. Til að stöðva þetta fyrir öll forrit, keyrðu adb shell settings put global show_hidden_icon_apps_enabled 0 úr tölvu.</string>
     <string name="about_launcher_shown_subtitle">Forritstáknið í forritaskúffunni og á heimaskjánum</string>
@@ -385,7 +385,7 @@
         <item quantity="one">Tungumál</item>
         <item quantity="other">Tungumál</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Þessi viðbót þarf nýrri útgáfu af WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Þessi viðbót þarf nýrri útgáfu af Syntax.</string>
     <string name="addon_detail_not_found">Forritið finnur ekki þessa viðbót. Hugsanlega hefur gagnageymslan breyst.</string>
     <string name="addon_detail_offline_body">Þessi skjár sýnir gögnin sem forritið vistaði við uppsetningu. Forritið getur ekki lesið gagnageymsluna núna, svo það getur ekki leitað að uppfærslum.</string>
     <string name="addon_detail_plugins_off_body">Viðbætur eru óvirkar. Kveiktu á „Leyfa viðbætur“ undir Verkfæri › Viðbætur. Settu síðan upp þessa viðbót. Viðbótaverkfærið á tækjastikunni er önnur stilling. Hún stýrir aðeins hvar spjaldið opnast.</string>
@@ -604,7 +604,7 @@
     <string name="animations_wobble_label">Vagga</string>
     <string name="animations_zoom_label">Aðdráttur</string>
     <string name="animations_zoom_pop_label">Aðdráttarsprettur</string>
-    <string name="app_name">WM lyklaborð</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Veldu tól og staðfestu síðan hvar ræsiforritið þitt setur það</string>
     <string name="app_shortcuts_home_add_title">Bæta tóli við heimaskjáinn</string>
     <string name="app_shortcuts_home_group">Heimaskjár</string>
@@ -1033,7 +1033,7 @@
     <string name="backup_android_shortcut_subtitle">Flýtileið %1$s · ýttu til að breyta henni í Android</string>
     <string name="backup_android_shortcuts_off">Lyklaborðið býður ekki upp á þetta á meðan slökkt er á Stækka flýtileiðir í persónulegu orðasafni Android</string>
     <string name="backup_android_shortcuts_title">Í persónulegu orðasafni Android</string>
-    <string name="backup_android_unavailable_body">Android deilir aðeins persónulegu orðabókinni sinni með því lyklaborði sem er í notkun. Gerðu WM Keyboard að núverandi lyklaborði og reyndu aftur.</string>
+    <string name="backup_android_unavailable_body">Android deilir aðeins persónulegu orðabókinni sinni með því lyklaborði sem er í notkun. Gerðu Syntax að núverandi lyklaborði og reyndu aftur.</string>
     <string name="backup_android_unavailable_title">Orðabók Android er ekki tiltæk</string>
     <string name="backup_auto_charging_info">Þetta er það sem appið gerði alltaf. Slökktu á þessu ef þú hleður tækið sjaldan nógu lengi, því afritun sem finnur aldrei hleðslutæki keyrir aldrei, og ekkert lætur þig vita að hún hafi ekki gert það. Verkið sjálft er nokkurra sekúndna afritun, svo það kostar litla rafhlöðu.</string>
     <string name="backup_auto_charging_subtitle">Bíddu þar til tækið þitt er í sambandi</string>
@@ -1549,7 +1549,7 @@
     <string name="backup_location_testing">Prófar…</string>
     <string name="backup_location_type_subtitle">Hvert eiga afritin að fara?</string>
     <string name="backup_location_type_title">Bæta við staðsetningu</string>
-    <string name="backup_locations_info">Hvert sjálfvirkt afrit fer á þá staði sem þú merkir við í Sjálfvirkt afrit. Samstilling notar staðina sem þú merkir við í Samstillingartæki. Ekkert fer á WM Keyboard netþjón.</string>
+    <string name="backup_locations_info">Hvert sjálfvirkt afrit fer á þá staði sem þú merkir við í Sjálfvirkt afrit. Samstilling notar staðina sem þú merkir við í Samstillingartæki. Ekkert fer á Syntax netþjón.</string>
     <string name="backup_locations_title">Staðsetningar</string>
     <string name="backup_mega_info">MEGA dulkóðar hverja skrá í þessum síma áður en hún er hlaðið upp, eins og MEGA appið gerir. Appið geymir innskráningarlotuna en ekki lykilorðið þitt. Til að ljúka henni skaltu loka lotunni í öryggisstillingum MEGA.</string>
     <string name="backup_move_word_desc">Færa %1$s yfir á tungumál</string>
@@ -1573,8 +1573,8 @@
     <string name="backup_nas_own_cert_info">Flestir NAS kassar á heimineti búa til sitt eigi öryggisskírteini sem engin yfirvöld hafa undirritað. Með þetta virkt samþykkir forritið það skírteini, man eftir því frá fyrstu tengingu og neitar öðru síðar. Hafðu þetta slökkt fyrir þjón sem er með undirritað skírteini.</string>
     <string name="backup_nas_own_cert_subtitle">Flestir NAS-kassar á heimilisneti nota skilríki sem þeir bjuggu til sjálfir. Appið muna skilríki fyrstu tengingarinnar og neitar öðrum skilríkjum síðar.</string>
     <string name="backup_nas_own_cert_title">Samþykkja skilríki NAS-miðlarans</string>
-    <string name="backup_nas_path_hint_qnap">Frá efsta hluta NAS, byrjað á deildri möppu, til dæmis /Public/WM Keyboard. Forritið býr til möppurnar undir deilingunni.</string>
-    <string name="backup_nas_path_hint_synology">Af efra í NAS. /home/Drive er Synology Drive-ið þitt, þannig að /home/Drive/WM Keyboard setur afrit þangað. Forritið býr til síðustu möppurnar ef þær eru ekki til.</string>
+    <string name="backup_nas_path_hint_qnap">Frá efsta hluta NAS, byrjað á deildri möppu, til dæmis /Public/Syntax. Forritið býr til möppurnar undir deilingunni.</string>
+    <string name="backup_nas_path_hint_synology">Af efra í NAS. /home/Drive er Synology Drive-ið þitt, þannig að /home/Drive/Syntax setur afrit þangað. Forritið býr til síðustu möppurnar ef þær eru ekki til.</string>
     <string name="backup_nas_server_hint_qnap">Til dæmis nas.local eða 192.168.1.20. Forritið notar HTTPS á gátt 443 ef þú slærð ekki inn gátt. myQNAPcloud tenglar virka ekki.</string>
     <string name="backup_nas_server_hint_synology">Til dæmis nas.local eða 192.168.1.20:5001. Forritið notar HTTPS í porti 5001 ef þú skrifar ekkert port. QuickConnect vistföng virka ekki.</string>
     <string name="backup_nas_server_label">Vistfang</string>
@@ -1591,8 +1591,8 @@
     <string name="backup_nfs_port_label">NFS-gátt</string>
     <string name="backup_nfs_ports_hint">0 biður þjóninn. Breyttu þessu aðeins ef þjónninn er án gáttakorts.</string>
     <string name="backup_nfs_uid_label">Notandakenni</string>
-    <string name="backup_not_a_backup">Sú skrá er ekki WM Keyboard öryggisafrit.</string>
-    <string name="backup_not_a_settings_backup">Sú skrá er ekki WM Keyboard stillingaafrit.</string>
+    <string name="backup_not_a_backup">Sú skrá er ekki Syntax öryggisafrit.</string>
+    <string name="backup_not_a_settings_backup">Sú skrá er ekki Syntax stillingaafrit.</string>
     <string name="backup_pause_day">1 dagur</string>
     <string name="backup_pause_dialog_title">Hlé í hversu langan tíma?</string>
     <string name="backup_pause_hour">1 klukkustund</string>
@@ -1626,11 +1626,11 @@
     <string name="backup_profile_copy_command">Afrita skipunina</string>
     <string name="backup_profile_intro">Bættu við öðru sniði í WM lyklaborðinu í einkarýminu þínu eða vinnusniði líka, og gefðu þeim sömu kóðann. Meðan bæði eru í gangi gefa þau hvort öðru samstillingarskrár sínar í þessum síma. Ekkert fer út úr símanum.</string>
     <string name="backup_profile_linked">Tengt hinum prófílnum núna.</string>
-    <string name="backup_profile_not_linked">Ekki tengt núna. Hinn prófíllinn er læstur, eða WM Keyboard þar samstillir sig ekki í gegnum Annan prófíl.</string>
+    <string name="backup_profile_not_linked">Ekki tengt núna. Hinn prófíllinn er læstur, eða Syntax þar samstillir sig ekki í gegnum Annan prófíl.</string>
     <string name="backup_profile_paste">Líma kóða</string>
     <string name="backup_profile_paste_failed">Klippiborðið er ekki með pörunarkóða.</string>
     <string name="backup_profile_separated">Android 17 og nýrri halda öplum í mismunandi sniðmátum aðskildum. Til að láta afritin tvö ná hvort öðru skaltu keyra þessa skipun einu sinni úr tölvu með adb. Hitt sniðmátið sýnir sína eigin skipun: keyrðu hana líka. Endurræstu síðan símann.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Hinn prófílinn svaraði ekki. Lásu hann upp, opnaðu WM Keyboard þar og gakktu úr skugga um að hann samstilli í gegnum Annan prófíl með sama kóða.</string>
+    <string name="backup_profile_test_failed">Hinn prófílinn svaraði ekki. Lásu hann upp, opnaðu Syntax þar og gakktu úr skugga um að hann samstilli í gegnum Annan prófíl með sama kóða.</string>
     <string name="backup_profile_test_ok">Virkar. Hitt sniðið svaraði.</string>
     <string name="backup_proton_captcha">Proton vill athuga hvort þú sért manneskja. Skráðu þig inn einu sinni á proton.me í vafra á þessu neti og reyndu svo aftur hér.</string>
     <string name="backup_proton_info">Proton Drive dulkóðar hverja skrá í þessum síma, eins og Proton smáforritin gera. Proton er ekki með opinbert viðmót fyrir smáforrit eins og þetta enn þá, þannig að Proton getur breytt því og afritun gæti þá stöðvast þar til smáforritið er uppfært. Smáforritið geymir innskráningarlotuna og lykilorðið þitt í vernduðu formi, ekki lykilorðið þitt.</string>
@@ -1823,7 +1823,7 @@
     <string name="backup_sync_enabled_subtitle">Deila breytingum með öðrum tækjum þínum</string>
     <string name="backup_sync_enabled_title">Samstilla þetta tæki</string>
     <string name="backup_sync_error_memory">Þetta tæki kláraði minnið við samstillingu. Taktu hakið af límmiðum eða þemum í því sem samstillist, og samstilltu aftur.</string>
-    <string name="backup_sync_error_newer">Annað tæki keyrir nýrri útgáfu af WM Keyboard og breytingar þess eru lokaðar á þann hátt að þessi útgáfa getur ekki opnað þær. Uppfærðu forritið í þessu tæki.</string>
+    <string name="backup_sync_error_newer">Annað tæki keyrir nýrri útgáfu af Syntax og breytingar þess eru lokaðar á þann hátt að þessi útgáfa getur ekki opnað þær. Uppfærðu forritið í þessu tæki.</string>
     <string name="backup_sync_error_passphrase">Annað tæki notar annað lykilorð. Notaðu sama lykilorð á öllum tækjum.</string>
     <string name="backup_sync_error_too_big">Of stórt til að samstilla við þetta tæki: %1$s. Allt annað var samstillt.</string>
     <string name="backup_sync_error_too_big_remote">Skrá frá öðru tæki er of stór til að þetta tæki geti lesið hana, þannig að breytingar hennar voru teknar út. Taktu hakið af límmiðum eða þemum á því tæki.</string>
@@ -1921,7 +1921,7 @@
     <string name="backup_word_weight_label">Vigt</string>
     <string name="bergamot_module_title">Firefox þýðingarvél</string>
     <string name="chewing_module_title">Chewing Zhuyin vél</string>
-    <string name="clink_community_file_body">Clink veitir samfélagshlutum sínum eingöngu aðgang að Clink-forritinu, þannig að WM Keyboard getur ekki hlaðið þessu niður. Flytjið það út úr Clink (eða biðjið þann sem deildi því um skrána) og flytjið síðan skrána inn hér.</string>
+    <string name="clink_community_file_body">Clink veitir samfélagshlutum sínum eingöngu aðgang að Clink-forritinu, þannig að Syntax getur ekki hlaðið þessu niður. Flytjið það út úr Clink (eða biðjið þann sem deildi því um skrána) og flytjið síðan skrána inn hér.</string>
     <string name="clink_community_file_group">Flytja inn</string>
     <string name="clink_community_import_subtitle">.clinktheme eða .clinklayout skrá, eða JSON frá Clink</string>
     <string name="clink_community_import_title">Flytja inn Clink-skrá</string>
@@ -1934,7 +1934,7 @@
     <string name="clink_community_kind_theme">Þema</string>
     <string name="clink_community_loading">Leita að hlutnum á samfélagssíðu Clink…</string>
     <string name="clink_community_not_found">Þessi hlutur er ekki lengur á samfélagssíðu Clink, eða hann er of langt niður á listanum til að finnast.</string>
-    <string name="clink_community_not_importable">WM Keyboard flytur inn Clink þemu og útlit. Þessi tegund af hlut hefur enga hliðstæðu hér, svo skráin hans verður ekki flutt inn.</string>
+    <string name="clink_community_not_importable">Syntax flytur inn Clink þemu og útlit. Þessi tegund af hlut hefur enga hliðstæðu hér, svo skráin hans verður ekki flutt inn.</string>
     <string name="clink_community_open_page">Opna samfélagssíðu Clink</string>
     <string name="clink_community_title">Frá Clink</string>
     <string name="clink_community_unknown_author">einhver</string>
@@ -2223,7 +2223,7 @@
     <string name="clipboard_sensitive_info">Android leyfir forriti að merkja það sem það setur á klemmuspjaldið sem viðkvæmt. Lykilorðastjóri gerir þetta þegar þú afritar innskráningu. Ekkert annað á tækinu þínu bregst við þeirri merkingu, svo lyklaborðið gerir það hér. Falinn bútur birtist sem punktar á spjaldinu. Lyklaborðið býður aldrei upp á það sem límingarflís og setur það aldrei í öryggisafrit af stillingum. Hann eyðir sér sjálfkrafa á stutta tímanum hér að neðan en ekki við fyrningu sögunnar. Ef þú festir bútinn á þá á ekkert af þessu við, því að festa þýðir „geymdu þetta“.</string>
     <string name="clipboard_sensitive_subtitle">Hvað á að gera við afritað lykilorð eða einnota kóða</string>
     <string name="clipboard_sensitive_title">Viðkvæm úrklippa</string>
-    <string name="clipboard_share_target_info">Deildur texti fer í klippiborðsferilinn, merktur sem Deildur, en ekki á kerfisklippiborðið. Kveiktu á því í WM Keyboard á vinnusniðinu þínu eða einkarými, og Sendu í annað snið á persónulega lyklaborðinu þínu býður upp á það á deilingarblaðsíðu þess sniðs: aðeins klippurnar sem þú sendir á þann hátt fara yfir, og þær berast jafnvel þegar lyklaborðið þar er ekki í gangi. Slökkt sjálfgefið, þannig að færslan haldist utan deilingarblaðsíðna annarra.</string>
+    <string name="clipboard_share_target_info">Deildur texti fer í klippiborðsferilinn, merktur sem Deildur, en ekki á kerfisklippiborðið. Kveiktu á því í Syntax á vinnusniðinu þínu eða einkarými, og Sendu í annað snið á persónulega lyklaborðinu þínu býður upp á það á deilingarblaðsíðu þess sniðs: aðeins klippurnar sem þú sendir á þann hátt fara yfir, og þær berast jafnvel þegar lyklaborðið þar er ekki í gangi. Slökkt sjálfgefið, þannig að færslan haldist utan deilingarblaðsíðna annarra.</string>
     <string name="clipboard_share_target_subtitle">Sýnir Bæta við í WM lyklaborðsklippiborð þegar þú deilir texta, þannig að valinn texti lendi í sögunni</string>
     <string name="clipboard_share_target_title">Bæta við klippiborðið úr deilingarvalmyndinni</string>
     <string name="clipboard_sources_group">Skjáskot og upprunaforrit</string>
@@ -3513,7 +3513,7 @@
     <string name="feedback_screenshot_info">Þegar þú tekur skjáskot af þessu forriti opnast endurgjöfareyðublaðið með því skjáskoti viðuhengu, tilbúið til sendingar. Ekkert er sent fyrr en þú ýtir á senda. Þessistilling er óvirk sjálfkrafa.</string>
     <string name="feedback_screenshot_needs_14">Krefst Android 14 eða nýrri, sem lætur forrit vita þegar það er á skjáskoti</string>
     <string name="feedback_screenshot_not_saved">Ekki var hægt að vista skjámyndina á þessari Android útgáfu. Taktu skjámynd til að hengja hana við sjálf(ur).</string>
-    <string name="feedback_screenshot_saved">Skjámyndin er vistuð í myndasafninu þínu, undir Myndir › WM Keyboard. Lástu hana við vandamálið þaðan.</string>
+    <string name="feedback_screenshot_saved">Skjámyndin er vistuð í myndasafninu þínu, undir Myndir › Syntax. Lástu hana við vandamálið þaðan.</string>
     <string name="feedback_screenshot_subtitle">Taka skjáskot af þessu forriti opnar athugasemdareyðublaðið með þeim skjá</string>
     <string name="feedback_screenshot_title">Skjámynd til að senda endurgjöf</string>
     <string name="feedback_send_email">Tölvupóstur</string>
@@ -3534,7 +3534,7 @@
     <string name="feedback_text_label">Hvað viltu segja okkur?</string>
     <string name="feedback_title">Senda endurgjöf</string>
     <string name="feedback_topic_copied">Skýrslan hefur verið afrituð. Límdu hana inn í umræðuna sem opnast.</string>
-    <string name="feedback_topic_copied_with_picture">Skýrslan þín hefur verið afrituð og myndin er í Myndir › WM Keyboard. Límdu textann inn í umræðuna sem opnast og thegðu við myndinni.</string>
+    <string name="feedback_topic_copied_with_picture">Skýrslan þín hefur verið afrituð og myndin er í Myndir › Syntax. Límdu textann inn í umræðuna sem opnast og thegðu við myndinni.</string>
     <string name="field_name_clipboard_entities">Afritaðir hlutar</string>
     <string name="field_name_clipboard_list">Ferill úrklippuspjalds</string>
     <string name="field_name_clipboard_search">Leit á klippiborði</string>
@@ -4576,7 +4576,7 @@
     <string name="import_encrypted_body">Aðgangsorð verndar þetta afrit. Forritið getur ekki sýnt þér hvað er inni í því fyrr en þú opnar það. Eftir að það opnast spyr forritið þig aftur áður en það breytir einhverju.</string>
     <string name="import_encrypted_failed">Forritið gat ekki opnað öryggisafritið. Aðgangsorðið er rangt eða skráin er skemmd. Ekkert breyttist á tækinu þínu.</string>
     <string name="import_encrypted_label">Aðgangsorð</string>
-    <string name="import_encrypted_newer">Þetta öryggisafrit var búið til af nýrri útgáfu af WM Keyboard, sem innsiglar það á þann hátt að þessi útgáfa getur ekki opnað það. Uppfærðu appið og flyttu það svo inn aftur. Ekkert breyttist í tækinu þínu.</string>
+    <string name="import_encrypted_newer">Þetta öryggisafrit var búið til af nýrri útgáfu af Syntax, sem innsiglar það á þann hátt að þessi útgáfa getur ekki opnað það. Uppfærðu appið og flyttu það svo inn aftur. Ekkert breyttist í tækinu þínu.</string>
     <string name="import_encrypted_title">Opna öryggisafrit?</string>
     <string name="import_espanso_body">Þetta er Espanso-skrá. Forritið bætir bútum hennar við þína, í möppu sem heitir %1$s, svo þú getir slökkt á þeim öllum í einu.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4740,23 +4740,23 @@
     <string name="import_language_model_done">Samhengislíkan fyrir %1$s flutt inn</string>
     <string name="import_language_model_error">Lykilborðið getur ekki lesið þetta líkan. Það gæti verið úr nýrri útgáfu lyklaborðsins eða skemmt.</string>
     <string name="import_layout_body">Forritið bætir lyklaborðinu við þín lyklaborð. Lyklaborðið er óvirkt. Til að skrifa með því, kveiktu á því í Tungumálum.</string>
-    <string name="import_link_archive_body">Þessi tengill er skjalasafn með fleiri en einni skrá sem WM Keyboard getur flutt inn.</string>
+    <string name="import_link_archive_body">Þessi tengill er skjalasafn með fleiri en einni skrá sem Syntax getur flutt inn.</string>
     <string name="import_link_archive_title">Veldu skrá úr safninu</string>
     <string name="import_link_confirm_artifact">Þessi hlekkur er smíðagripur.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub leyfir forriti ekki að hlaða niður skrá án reiknings, svo þetta fer í gegnum %1$s, þjónustu sem WM Keyboard rekur ekki. Til að nota GitHub beint, bættu við auðkenni á viðbótarskjánum.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard mun nota GitHub-auðkennið þitt til að sækja það.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub leyfir forriti ekki að hlaða niður skrá án reiknings, svo þetta fer í gegnum %1$s, þjónustu sem Syntax rekur ekki. Til að nota GitHub beint, bættu við auðkenni á viðbótarskjánum.</string>
+    <string name="import_link_confirm_artifact_token">Syntax mun nota GitHub-auðkennið þitt til að sækja það.</string>
     <string name="import_link_confirm_file">WM lyklaborðið mun hlaða niður %1$s frá %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard mun spyrja %1$s hvað þessi hlekkur inniheldur. Ekkert er flutt inn fyrr en þú staðfestir það.</string>
+    <string name="import_link_confirm_lookup">Syntax mun spyrja %1$s hvað þessi hlekkur inniheldur. Ekkert er flutt inn fyrr en þú staðfestir það.</string>
     <string name="import_link_confirm_signal">Þessi hlekkur er Signal límmiðapakki. WM lyklaborðið mun sækja pakkann frá %1$s og sýna þér hann. Ekkert er bætt við fyrr en þú staðfestir það.</string>
     <string name="import_link_confirm_telegram">Þessi hlekkur er Telegram límmiðasett. WM lyklaborðið mun sækja settið frá %1$s með vélmennatákninu þínu og sýna þér það. Ekkert er bætt við fyrr en þú staðfestir það.</string>
     <string name="import_link_error_download">Niðurhalinu lauk ekki.</string>
-    <string name="import_link_error_insecure">WM Keyboard flytur aðeins inn frá https-vistföngum.</string>
-    <string name="import_link_error_network">WM Keyboard nær ekki að tengjast þessum hlekk.</string>
+    <string name="import_link_error_insecure">Syntax flytur aðeins inn frá https-vistföngum.</string>
+    <string name="import_link_error_network">Syntax nær ekki að tengjast þessum hlekk.</string>
     <string name="import_link_error_not_a_link">Það er ekkert veffang í því sem þú deildir.</string>
-    <string name="import_link_error_nothing">Þessi hlekkur inniheldur ekkert sem WM Keyboard getur flutt inn.</string>
+    <string name="import_link_error_nothing">Þessi hlekkur inniheldur ekkert sem Syntax getur flutt inn.</string>
     <string name="import_link_field_label">Tengill</string>
     <string name="import_link_label">Flytja inn af hlekk</string>
-    <string name="import_link_pick_other_body">Ekkert af þessu er eitt af eigin sniðum WM Keyboard. Þú getur samt valið eitt, og WM Keyboard mun lesa það til að sjá hvað það er.</string>
+    <string name="import_link_pick_other_body">Ekkert af þessu er eitt af eigin sniðum Syntax. Þú getur samt valið eitt, og Syntax mun lesa það til að sjá hvað það er.</string>
     <string name="import_link_pick_title">Veldu skrá</string>
     <string name="import_link_progress_bytes">%1$s af %2$s</string>
     <string name="import_link_progress_title">Sæki skrána</string>
@@ -4766,7 +4766,7 @@
     <string name="import_link_row_subtitle">Límdu inn vefslóð á þema, lyklaborðsuppsetningu, pakka eða gagnasafn</string>
     <string name="import_link_row_title">Flytja inn frá hlekk</string>
     <string name="import_link_title">Flytja inn af hlekk?</string>
-    <string name="import_link_token_body">Auðkenni er valfrjálst. WM Keyboard þarf það aðeins fyrir smíðagripi og skrár í einkageymslum. Það er aðeins sent til GitHub, það er aldrei sett í öryggisafrit og þú getur fjarlægt það hér hvenær sem er.</string>
+    <string name="import_link_token_body">Auðkenni er valfrjálst. Syntax þarf það aðeins fyrir smíðagripi og skrár í einkageymslum. Það er aðeins sent til GitHub, það er aldrei sett í öryggisafrit og þú getur fjarlægt það hér hvenær sem er.</string>
     <string name="import_link_token_label">Auðkenni</string>
     <string name="import_link_token_set">Sett</string>
     <string name="import_link_token_title">GitHub auðkenni</string>
@@ -4793,7 +4793,7 @@
     <string name="import_name_title">Flytja inn %1$s?</string>
     <string name="import_not_a_backup">Skráin er ekki afrit af WM-lyklaborðinu.</string>
     <string name="import_not_a_plugin">Sú skrá er ekki WM lyklaborðs-viðbót.</string>
-    <string name="import_not_a_settings_backup">Sú skrá er ekki WM Keyboard stillingaafrit.</string>
+    <string name="import_not_a_settings_backup">Sú skrá er ekki Syntax stillingaafrit.</string>
     <string name="import_not_a_sticker_pack">Sú skrá er ekki WM lyklaborðs límmiðapakki.</string>
     <string name="import_offline_app_language_body">%1$s geymir texta forritsins á öðru tungumáli. Innflutningur setur hann upp svo forritið geti sýnt það tungumál.</string>
     <string name="import_offline_app_language_title">Setja upp viðmótstungumál?</string>
@@ -4870,7 +4870,7 @@
     <string name="import_signal_downloading">Sæki %1$d af %2$d</string>
     <string name="import_signal_error_bad_key">Lykillinn í þessum hlekk opnar ekki pakkann. Biddu um hlekkinn aftur.</string>
     <string name="import_signal_error_not_found">Signal finnur engan pakka með þessum hlekk. Pakkanum var eytt eða hlekkurinn er ófullkominn.</string>
-    <string name="import_signal_gallery_subtitle">Opnar samfélagsgalleríið í vafranum þínum. Ýttu á \"Add to Signal\" á pakka þar og veldu síðan WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Opnar samfélagsgalleríið í vafranum þínum. Ýttu á \"Add to Signal\" á pakka þar og veldu síðan Syntax.</string>
     <string name="import_signal_gallery_title">Finndu pakka á signalstickers.org</string>
     <string name="import_signal_link_body">Límdu inn hlekkinn á pakkann. Hlekkur á pakka byrjar á signal.art/addstickers. Forritið sýnir pakkann áður en það bætir honum við.</string>
     <string name="import_signal_link_error">Þetta er ekki hlekkur á Signal límmiðapakka.</string>
@@ -5138,7 +5138,7 @@
     <string name="import_telegram_bot_section_title">Vélmennið þitt</string>
     <string name="import_telegram_botfather_subtitle">Opnar @BotFather í Telegram eða í vafranum þínum</string>
     <string name="import_telegram_botfather_title">Búa til vélmenni með @BotFather</string>
-    <string name="import_telegram_caption">Telegram gefur límmiðasöfn sín til annarra forrita aðeins í gegnum vélmenni. Vélmenni er ókeypis Telegram-reikningur fyrir forrit, og þú býrð til einn á mínútu. WM Keyboard notar vélmennið þitt til að fá safn. Það notar ekki þinn eigin Telegram-reikning, og það gerir ekkert annað með vélmennið. Hreyfimynda- og myndbandslímmiðar verða að hreyfimyndalímmiðum sem þú getur sent í hverju forriti. Safn sem þú bætir við verður eitt af þínum eigin pökkum. Límmiðarnir eru áfram verk þess sem bjó þá til, svo bættu aðeins við söfnum sem þú mátt nota.</string>
+    <string name="import_telegram_caption">Telegram gefur límmiðasöfn sín til annarra forrita aðeins í gegnum vélmenni. Vélmenni er ókeypis Telegram-reikningur fyrir forrit, og þú býrð til einn á mínútu. Syntax notar vélmennið þitt til að fá safn. Það notar ekki þinn eigin Telegram-reikning, og það gerir ekkert annað með vélmennið. Hreyfimynda- og myndbandslímmiðar verða að hreyfimyndalímmiðum sem þú getur sent í hverju forriti. Safn sem þú bætir við verður eitt af þínum eigin pökkum. Límmiðarnir eru áfram verk þess sem bjó þá til, svo bættu aðeins við söfnum sem þú mátt nota.</string>
     <string name="import_telegram_chooser_label">Bæta límmiðum við WM lyklaborð</string>
     <string name="import_telegram_downloading">Sæki %1$d af %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram samþykkir ekki vélmennaauðkennið þitt. Afritaðu það aftur frá @BotFather.</string>
@@ -5387,7 +5387,7 @@
     <string name="kdeconnect_pipeline_info">Af: það sem tölvan sendir er slegið inn nákvæmlega. Á: latneskt lyklaborð á borðinu skrifar bengalska í gegnum Avro, og tillögur og sjálfvirk leiðrétting eiga við.</string>
     <string name="kdeconnect_pipeline_subtitle">Keyra lyklana í gegnum lyklaborðsskipulag þessa lyklaborðs, eins og vélbúnaðarlyklaborð</string>
     <string name="kdeconnect_pipeline_title">Nota tungumál lyklaborðsins</string>
-    <string name="kdeconnect_receive_files_info">Skrár sem pöruð tölva sendir eru vistaðar í Niðurhali, í WM Keyboard möppunni, og bætt við klippiborðssöguna. Þessi stilling er sjálfkrafa virk.</string>
+    <string name="kdeconnect_receive_files_info">Skrár sem pöruð tölva sendir eru vistaðar í Niðurhali, í Syntax möppunni, og bætt við klippiborðssöguna. Þessi stilling er sjálfkrafa virk.</string>
     <string name="kdeconnect_receive_files_subtitle">Vistað í niðurhal, í WM lyklaborði, og bætt við í klippispjaldsferil</string>
     <string name="kdeconnect_receive_files_title">Taka á móti skrám</string>
     <string name="kdeconnect_refresh">Endurnýja</string>
@@ -6079,7 +6079,7 @@
     <string name="langemoji_lang_keymaps_title">Lyklaborðsuppsetningar</string>
     <string name="langemoji_lang_metered_subtitle">Stillt í gagnavistun, ásamt öðru niðurhali</string>
     <string name="langemoji_lang_metered_title">Niðurhal í gegnum farsímagögn</string>
-    <string name="langemoji_lang_os_switcher_info">Lyklaborðið skráir hvert skipulag sem þú kveikir á sem undirtegund inntaksaðferðar fyrir Android. „Velja inntaksaðferð“ valmynd kerfisins sýnir þau síðan og þú getur skipt á milli þeirra þar. Slökktu á þessu til að halda tungumálaskiptum eingöngu innan lyklaborðsins, með 🌐 takkanum, stroku á bilslá eða valmyndinni. Lyklaborðið gefur kerfinu þá engar undirtegundir og valmyndin sýnir það sem „WM Keyboard“ í stað þess að sýna tungumálaheiti.\n\n      Að skrá tungumál og gera það skiptanlegt eru tveir ólíkir hlutir. Android sýnir aðeins þau tungumál sem eitthvað kveikir á. Fram að því velur Android þau sjálft úr tungumálum tækisins þíns og það velur venjulega eitt. Á Android 14 og nýrri kveikir lyklaborðið á þeim öllum fyrir þig. Á eldri útgáfum skaltu velja þau handvirkt í kerfisstillingunum með röðinni hér fyrir neðan.</string>
+    <string name="langemoji_lang_os_switcher_info">Lyklaborðið skráir hvert skipulag sem þú kveikir á sem undirtegund inntaksaðferðar fyrir Android. „Velja inntaksaðferð“ valmynd kerfisins sýnir þau síðan og þú getur skipt á milli þeirra þar. Slökktu á þessu til að halda tungumálaskiptum eingöngu innan lyklaborðsins, með 🌐 takkanum, stroku á bilslá eða valmyndinni. Lyklaborðið gefur kerfinu þá engar undirtegundir og valmyndin sýnir það sem „Syntax“ í stað þess að sýna tungumálaheiti.\n\n      Að skrá tungumál og gera það skiptanlegt eru tveir ólíkir hlutir. Android sýnir aðeins þau tungumál sem eitthvað kveikir á. Fram að því velur Android þau sjálft úr tungumálum tækisins þíns og það velur venjulega eitt. Á Android 14 og nýrri kveikir lyklaborðið á þeim öllum fyrir þig. Á eldri útgáfum skaltu velja þau handvirkt í kerfisstillingunum með röðinni hér fyrir neðan.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Bæta hverju tungumáli við inntaksaðferðaskipti kerfisins</string>
     <string name="langemoji_lang_os_switcher_title">Lista tungumál í Android-skiptinum</string>
     <string name="langemoji_lang_per_app_title">Tungumál fyrir hvert forrit</string>
@@ -6756,7 +6756,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Zawgyi-hnappur á búrmönskum lyklaborðum skrifar texta fyrir Zawgyi-leturgerðir</string>
     <string name="languages_zawgyi_allowed_title">Leyfa Zawgyi-úttak</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Sími sem er stilltur fyrir Zawgyi er með Zawgyi-leturgerð í stað Búrma-leturgerðar, og sú leturgerð sýnir Unicode-stafi í rangri röð. Lyklar og tillögur lyklaborðsins eru Unicode, svo í slíkum síma geta þau litið út fyrir að vera biluð. Með þessu kveikt teiknar lyklaborðið búrmönsku í sínu eigin afriti af Noto Sans Myanmar, Unicode-leturgerð, óháð því hvaða leturgerð síminn notar. Leturgerðin er hlaðin niður einu sinni úr gagnageymslu WM Keyboard (195 KB) í fyrsta skipti sem lyklarnir þurfa á henni að halda. Búrma-leturgerð sem þú valdir undir Útlit kemur samt fyrst.</string>
+    <string name="languages_zawgyi_key_font_info">Sími sem er stilltur fyrir Zawgyi er með Zawgyi-leturgerð í stað Búrma-leturgerðar, og sú leturgerð sýnir Unicode-stafi í rangri röð. Lyklar og tillögur lyklaborðsins eru Unicode, svo í slíkum síma geta þau litið út fyrir að vera biluð. Með þessu kveikt teiknar lyklaborðið búrmönsku í sínu eigin afriti af Noto Sans Myanmar, Unicode-leturgerð, óháð því hvaða leturgerð síminn notar. Leturgerðin er hlaðin niður einu sinni úr gagnageymslu Syntax (195 KB) í fyrsta skipti sem lyklarnir þurfa á henni að halda. Búrma-leturgerð sem þú valdir undir Útlit kemur samt fyrst.</string>
     <string name="languages_zawgyi_key_font_subtitle">Teikna búrmíska lykla í Noto Sans Myanmar, fyrir síma þar sem leturgerðin er Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Unicode-lyklafontur</string>
     <string name="launcherappicons_caption">Bankaðu á app til að velja annað tákn fyrir það úr hvaða uppsettu pakka sem er. Táknið sem pakkinn sjálfur gefur appinu kemur fyrst.</string>
@@ -7853,8 +7853,8 @@
     <string name="link_update_available_versioned">Útgáfa %1$s er á %2$s. Uppfærðu og opnaðu síðan hlekkinn aftur.</string>
     <string name="link_update_check_failed">Mistókst að leita að nýrri útgáfu.</string>
     <string name="link_update_checking">Leita að nýrri útgáfu…</string>
-    <string name="link_update_lead_row">Þessi hlekkur opnar stillingu sem WM Keyboard %1$s hefur ekki.</string>
-    <string name="link_update_lead_screen">Þessi hlekkur opnar skjá sem WM Keyboard %1$s hefur ekki.</string>
+    <string name="link_update_lead_row">Þessi hlekkur opnar stillingu sem Syntax %1$s hefur ekki.</string>
+    <string name="link_update_lead_screen">Þessi hlekkur opnar skjá sem Syntax %1$s hefur ekki.</string>
     <string name="link_update_missing_body">Hlekkurinn segir að útgáfa %1$s hafi þetta, svo uppfærsla hjálpar ekki. Hlekkurinn gæti verið rangur, eða stillingin hefur verið færð eða fjarlægð.</string>
     <string name="link_update_no_updater">Þetta eintak af forritinu getur ekki leitað að uppfærslum. Leitaðu að nýrri útgáfu þar sem þú fékkst forritið, eða í útgáfum á GitHub.</string>
     <string name="link_update_no_updater_versioned">Þetta eintak af forritinu getur ekki leitað að uppfærslum. Sæktu útgáfu %1$s eða nýrri þaðan sem þú fékkst forritið, eða frá útgáfum á GitHub.</string>
@@ -7968,7 +7968,7 @@
     <string name="lookup_settings_anki_info">Hvernig orð fer yfir í AnkiDroid sem minniskort. Beint á stokkinn bætir kortinu við án frekari skrefa og biður um leyfi AnkiDroid í fyrsta skipti. Ritill AnkiDroid opnast með útfylltu minnisblaði til að þú getir skoðað og vistað. Sjálfvirkt notar það fyrsta þegar AnkiDroid leyfir það, en ritilinn annars. Sjálfgefið er Sjálfvirkt.</string>
     <string name="lookup_settings_anki_subtitle">Hvernig orð fer yfir í AnkiDroid</string>
     <string name="lookup_settings_anki_title">Bæta við Anki</string>
-    <string name="lookup_settings_deck_hint">Búið til við fyrstu notkun. Athugasemdategund sem heitir WM Keyboard Look-up er einnig búin til.</string>
+    <string name="lookup_settings_deck_hint">Búið til við fyrstu notkun. Athugasemdategund sem heitir Syntax Look-up er einnig búin til.</string>
     <string name="lookup_settings_deck_title">AnkiDroid-stokkur</string>
     <string name="lookup_settings_forvo_hint">Valfrjálst. Fáðu lykil á api.forvo.com til að bæta við röddum frá Forvo. Hann er aldrei settur í öryggisafrit.</string>
     <string name="lookup_settings_forvo_title">Forvo API lykill</string>
@@ -8366,7 +8366,7 @@
     <string name="musicapps_off_body">Þessir valkostir gera ekkert fyrr en margmiðlunarverkfærið er virkt og stillt á að festast á meðan tónlist spilar.</string>
     <string name="musicapps_other_group">Önnur forrit</string>
     <string name="musicapps_players_group">Spilarar</string>
-    <string name="musicapps_reset_subtitle">Endurheimtir spilarana sem WM Keyboard merkir við nýja uppsetningu</string>
+    <string name="musicapps_reset_subtitle">Endurheimtir spilarana sem Syntax merkir við nýja uppsetningu</string>
     <string name="musicapps_reset_title">Endurheimta upphaflegan lista</string>
     <string name="musicapps_search_empty">Ekkert uppsett forrit passar við það.</string>
     <string name="musicapps_search_hint">Leita í uppsettum forritum</string>
@@ -8937,7 +8937,7 @@
         <item quantity="other">%1$d heimilisföng, sem listi</item>
     </plurals>
     <string name="offline_import_avro_done">Avro-orðabók fyrir borðtölvur, fyrir Bangla-valkostalistann</string>
-    <string name="offline_import_bergamot_browser_note">Þessir tenglar fara á eintak WM Keyboard af skrám Mozilla á GitHub, sem opnast í hvaða vafra sem er.</string>
+    <string name="offline_import_bergamot_browser_note">Þessir tenglar fara á eintak Syntax af skrám Mozilla á GitHub, sem opnast í hvaða vafra sem er.</string>
     <string name="offline_import_bergamot_subtitle">Þrjár eða fjórar skrár stefnu sóttar á öðru tæki, allar í einu</string>
     <string name="offline_import_bergamot_waiting">Geymt fyrir %1$s. Það vantar enn aðrar skrár eða Firefox Translations safnið</string>
     <string name="offline_import_busy">Niðurhal á sama hlut er í gangi. Reyndu aftur þegar því er lokið.</string>
@@ -9121,7 +9121,7 @@
     <string name="onboarding_persona_title">Gerðu það að þínu</string>
     <string name="onboarding_recommended_badge">Mælt með</string>
     <string name="onboarding_restore_action">Endurheimta afrit</string>
-    <string name="onboarding_restore_info">Ertu að flytja úr öðrum síma eða lyklaborði? Afrit úr WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys eða AnySoftKeyboard setur allt upp og forritið sleppir spurningunum.</string>
+    <string name="onboarding_restore_info">Ertu að flytja úr öðrum síma eða lyklaborði? Afrit úr Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys eða AnySoftKeyboard setur allt upp og forritið sleppir spurningunum.</string>
     <string name="onboarding_restored_info">Afritið þitt hefur verið endurheimt. Kveiktu á lyklaborðinu hér fyrir ofan og ýttu síðan á Ljúka.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Fljótleg stroka færir bendilinn. Ýttu á og haltu inni, strokaðu síðan til að breyta tungumáli</string>
     <string name="onboarding_spacebar_cursor_language_title">Bendill og tungumál</string>
@@ -9239,11 +9239,11 @@
     <string name="paperless_wifi_only_info">Skannanir eru eingöngu hlaðnar upp í gegnum Wi-Fi eða aðra tengingu sem telur ekki gögn. Í farsímagögnum bíða þær í símanum og hlaðast upp síðar.</string>
     <string name="paperless_wifi_only_subtitle">Skannanir bíða eftir neti sem er ekki mælt</string>
     <string name="paperless_wifi_only_title">Hlaða upp eingöngu í gegnum þráðlaust net (Wi-Fi)</string>
-    <string name="passthrough_service_label">WM Keyboard bendingar</string>
+    <string name="passthrough_service_label">Syntax bendingar</string>
     <string name="phone_sync_background_info">Án þessa hittast símarnir aðeins á meðan lyklaborðið er opið á báðum, eða á meðan KDE Connect heldur sér vakandi í bakgrunni á öðrum þeirra. Með þessu færir þessi sími KDE Connect tenginguna sína upp í um 45 sekúndur á 15 mínútna fresti á meðan hann er á þráðlausu neti. Allt sem bíður hinum megin, eða frá hinum símanum, fer á milli ef sá sími er líka að hlusta þá, svo kveiktu á þessu á báðum. Android ákveður hvenær athugunin fer raunverulega fram og teygir úr bilinu á meðan síminn er aðgerðarlaus, þannig að það gerir fund líklegri en ekki öruggan. Þetta kostar svolitla rafhlöðu. Slökkt sjálfkrafa.</string>
     <string name="phone_sync_background_subtitle">Um 45 sekúndur á 15 mínútna fresti á þráðlausu neti, þannig að símarnir geti hittast þegar lyklaborðið er lokað</string>
     <string name="phone_sync_background_title">Leita að þeim í bakgrunni</string>
-    <string name="phone_sync_info">Hakaðu við síma eða spjaldtölvu sem þú pörðuðir í gegnum KDE Connect, og þau senda hvor öðru samstillingarskrárnar sínar beint yfir þráðlausa netið, án þennis miðlara á milli. Breytingum er safnað saman samkvæmt sömu reglum og öðrum staðsetningum. Breyting bíður í hvorum síma sem er þar til hinn er innan seilingar og fer þá af stað. Báðir símar þurfa að vera tilbúnir á sama tíma: með lyklaborðið opið á báðum, eða með Leit að þeim í bakgrunni virkt. Ekkert er á milli sem geymir skrárnar á meðan annar þeirra er slökkt eða fjarri, þannig að hann fær allt næst þegar þau hittast. Ef þú þarft að breytingar berist í síma sem er aldrei á sama þráðlausa neti, skaltu bæta við staðsetningu sem þau ná bæði til, svo sem WebDAV möppu, eða tölvu með WM Keyboard pöruðu við bæði.</string>
+    <string name="phone_sync_info">Hakaðu við síma eða spjaldtölvu sem þú pörðuðir í gegnum KDE Connect, og þau senda hvor öðru samstillingarskrárnar sínar beint yfir þráðlausa netið, án þennis miðlara á milli. Breytingum er safnað saman samkvæmt sömu reglum og öðrum staðsetningum. Breyting bíður í hvorum síma sem er þar til hinn er innan seilingar og fer þá af stað. Báðir símar þurfa að vera tilbúnir á sama tíma: með lyklaborðið opið á báðum, eða með Leit að þeim í bakgrunni virkt. Ekkert er á milli sem geymir skrárnar á meðan annar þeirra er slökkt eða fjarri, þannig að hann fær allt næst þegar þau hittast. Ef þú þarft að breytingar berist í síma sem er aldrei á sama þráðlausa neti, skaltu bæta við staðsetningu sem þau ná bæði til, svo sem WebDAV möppu, eða tölvu með Syntax pöruðu við bæði.</string>
     <string name="phone_sync_kde_off">KDE Connect er óvirkt. Kveiktu á tólinu til að samstilla við síma</string>
     <string name="phone_sync_pair_title">Para síma</string>
     <string name="phone_sync_status_done">Nýjasta útgáfa, samstillt síðast %1$s</string>
@@ -9252,7 +9252,7 @@
     <string name="phone_sync_status_reachable">Náanlegur núna, uppfær\'ur</string>
     <string name="phone_sync_status_sent">Sent %1$s, waiting for it to confirm</string>
     <string name="phone_sync_status_waiting">Breytingar frá %1$s bíða eftir því</string>
-    <string name="phone_sync_subtitle">Samstilla beint við annan síma sem keyrir WM Keyboard, án miðlara á milli</string>
+    <string name="phone_sync_subtitle">Samstilla beint við annan síma sem keyrir Syntax, án miðlara á milli</string>
     <string name="phone_sync_title">Símar í gegnum KDE Connect</string>
     <string name="phoneformats_add_action">Bæta við sniði</string>
     <string name="phoneformats_add_body">Sláðu inn símanúmer sem þú afritar oft. Lyklaborðið býr til snið út frá því. Þú getur líka skrifað snið sjálfur: X er hvaða tölustafur sem er, og tölustafur sem þú slærð inn verður að passa við.</string>
@@ -9733,7 +9733,7 @@
         <item quantity="one">Forritið flutti inn %1$s með %2$d tákni.</item>
         <item quantity="other">Forritið flutti inn %1$s með %2$d táknum.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Þessi skrá er ekki WM Keyboard táknapakki.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Þessi skrá er ekki Syntax táknapakki.</string>
     <string name="plugins_icons_import_read_error">Forritið gat ekki lesið þá skrá.</string>
     <string name="plugins_icons_import_repairs_intro">Forritið breytti þessu við innflutning:</string>
     <string name="plugins_icons_import_subtitle">Opnar .wmicons-skrá sem einhver deildi</string>
@@ -10061,7 +10061,7 @@
     <string name="privacy_lock_use_pin">Nota PIN-númer</string>
     <string name="privacy_native_downloads_confirm_action">Kveikja á</string>
     <string name="privacy_native_downloads_confirm_title">Hlaða niður skrám sem F-Droid hefur ekki athugað?</string>
-    <string name="privacy_native_downloads_info">Þessi F-Droid útgáfa sleppir innfæddum söfnum á bak við suma eiginleika, svo sem raddinnslátt án nettengingar og málfræðileiðréttingu. Með þessa stillingu á, hleður lyklaborðið niður safni í fyrsta sinn sem eiginleikinn þarf á því að halda, frá WM Keyboard gagnageymslunni á GitHub. Með því að kveikja á þessu velurðu að fara framhjá athugunum F-Droid: F-Droid smíðaði eða yfirfór ekki þessar skrár. Áður en lyklaborðið notar skrá, ber það skrána saman við eftirlitssummu sem er innbyggð í þetta forrit. Þú getur líka flutt inn skrárnar sjálfur í Stillingar › Um › Geymsla.</string>
+    <string name="privacy_native_downloads_info">Þessi F-Droid útgáfa sleppir innfæddum söfnum á bak við suma eiginleika, svo sem raddinnslátt án nettengingar og málfræðileiðréttingu. Með þessa stillingu á, hleður lyklaborðið niður safni í fyrsta sinn sem eiginleikinn þarf á því að halda, frá Syntax gagnageymslunni á GitHub. Með því að kveikja á þessu velurðu að fara framhjá athugunum F-Droid: F-Droid smíðaði eða yfirfór ekki þessar skrár. Áður en lyklaborðið notar skrá, ber það skrána saman við eftirlitssummu sem er innbyggð í þetta forrit. Þú getur líka flutt inn skrárnar sjálfur í Stillingar › Um › Geymsla.</string>
     <string name="privacy_native_downloads_title">Sækja eiginleikasöfn</string>
     <string name="privacy_on_device_info">Innsláttur virkar að fullu á þessu tæki. Orðalistar, spár, sjálfvirk leiðrétting, umritun og emoji-leit eru hluti af appinu og ekkert af því þarf nettengingu. Appið safnar engu um þig og hefur engar eigin greiningar. Handskrift, textaskönnun og QR-skönnun eru byggð á ML Kit frá Google, sem sendir sínar eigin greiningar til Google á meðan þú notar þau. Aðeins verkfæri nota netið, og aðeins þegar þú ýtir á þau: þýðing, veður, vefleit, myndleit, GIF, límmiðar, orðabókaleit og gervigreindarverkfæri. Þú getur slökkt á hverju og einu þeirra á verkfæraskjánum.</string>
     <string name="privacy_other_apps_group_title">Önnur forrit</string>
@@ -10106,10 +10106,10 @@
     <string name="privacy_permissions_network_state_title">Staða nets</string>
     <string name="privacy_permissions_notifications_subtitle">Miðlastýringar á lyklaborðinu og einnota kóðar úr tilkynningunum þínum</string>
     <string name="privacy_permissions_notifications_title">Aðgangur að tilkynningum</string>
-    <string name="privacy_permissions_one_entry_info">Lyklaborðið er með fimm aðgengisþjónustur: bendingar skjálesara, gervigreindarskjálestur, skiptur skjár, kerfissoppar og snertimús. Hver um sig er aðskilin svo þú getir aðeins gefið henni það vald sem hún þarfnast. Með þetta virkt birtir Android eina WM Keyboard þjónustu í staðinn og kveikja á henni gefur lyklaborðinu öll fimm völdin í einu. Hver hluti virkar samt eingöngu þegar þú notar eiginleika hans.\n\n      Skiptingin felur gömlu færslurnar, svo kveikdu á þeirri nýju í aðgengisstillingum Android á eftir. Með Write secure settings veittum í gegnum Shizuku eða root gerir lyklaborðið það fyrir þig.</string>
+    <string name="privacy_permissions_one_entry_info">Lyklaborðið er með fimm aðgengisþjónustur: bendingar skjálesara, gervigreindarskjálestur, skiptur skjár, kerfissoppar og snertimús. Hver um sig er aðskilin svo þú getir aðeins gefið henni það vald sem hún þarfnast. Með þetta virkt birtir Android eina Syntax þjónustu í staðinn og kveikja á henni gefur lyklaborðinu öll fimm völdin í einu. Hver hluti virkar samt eingöngu þegar þú notar eiginleika hans.\n\n      Skiptingin felur gömlu færslurnar, svo kveikdu á þeirri nýju í aðgengisstillingum Android á eftir. Með Write secure settings veittum í gegnum Shizuku eða root gerir lyklaborðið það fyrir þig.</string>
     <string name="privacy_permissions_one_entry_subtitle">Skrá WM lyklaborð einu sinni í aðgengisstillingum Android, í staðinn fyrir einu sinni á bæn</string>
     <string name="privacy_permissions_one_entry_title">Ein aðgengisfærsla</string>
-    <string name="privacy_permissions_one_entry_turn_on">Kveiktu á WM Keyboard færslunni í aðgengisstillingum Android</string>
+    <string name="privacy_permissions_one_entry_turn_on">Kveiktu á Syntax færslunni í aðgengisstillingum Android</string>
     <string name="privacy_permissions_overlay_subtitle">Fljótandi hnappurinn sem opnar lyklaborðið án textareits</string>
     <string name="privacy_permissions_overlay_title">Birta yfir önnur forrit</string>
     <string name="privacy_permissions_runtime_group_title">Heimildir</string>
@@ -10133,7 +10133,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Snertiviðbragð þegar þú ýtir á takka</string>
     <string name="privacy_permissions_vibrate_title">Titringur</string>
     <string name="privacy_qualcomm_licence_accept">Samþykkja og hlaða niður</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Til að keyra gervigreind á NPU þarf lyklaborðið QNN-keyrsluumhverfi Qualcomm fyrir flögu símans þíns (um %1$s). Lyklaborðið sækir það frá eigin pakka Qualcomm á Maven Central, svo Qualcomm veitir þér þessar skrár undir AI Stack-leyfi sínu, ekki WM Keyboard. Leyfið segir að þú verðir að vera 18 ára eða eldri og að þú samþykkir skilmála þess.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Til að keyra gervigreind á NPU þarf lyklaborðið QNN-keyrsluumhverfi Qualcomm fyrir flögu símans þíns (um %1$s). Lyklaborðið sækir það frá eigin pakka Qualcomm á Maven Central, svo Qualcomm veitir þér þessar skrár undir AI Stack-leyfi sínu, ekki Syntax. Leyfið segir að þú verðir að vera 18 ára eða eldri og að þú samþykkir skilmála þess.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Leyfi Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU keyrsluumhverfi</string>
     <string name="privacy_qualcomm_licence_view">Skoða leyfi</string>
@@ -10425,7 +10425,7 @@
     <string name="py_diag_unknown_ui_argument">ui.%2$s hefur ekkert viðfang „%1$s“.</string>
     <string name="py_diag_unknown_value">„%1$s“ er ekki eitt af: %2$s.</string>
     <string name="py_diag_unreachable">Þessi kóði keyrir aldrei: hann kemur á eftir return, raise, break eða continue skipun.</string>
-    <string name="py_diag_unsupported">WM Keyboard viðbætur geta ekki notað %1$s.</string>
+    <string name="py_diag_unsupported">Syntax viðbætur geta ekki notað %1$s.</string>
     <string name="py_diag_unused_local">„%1$s“ er úthlutað en aldrei lesið.</string>
     <string name="py_diag_unused_parameter">Breytan „%1$s“ er aldrei lesin.</string>
     <string name="py_diag_use_instead">„%1$s“ er ekki til hér. Notaðu „%2$s“.</string>
@@ -12562,7 +12562,7 @@
     <string name="text_actions_group_language">Tungumál</string>
     <string name="text_actions_group_open">Opna í</string>
     <string name="text_actions_group_rewrite">Endurskrifa</string>
-    <string name="text_actions_menu_label">WM Keyboard</string>
+    <string name="text_actions_menu_label">Syntax</string>
     <string name="text_actions_metered_ask">Gagnasparnaður er virkur. Bankaðu aftur á aðgerðina til að senda þetta yfir farsímagögn.</string>
     <string name="text_actions_open_translate_action">Þýðingartól</string>
     <string name="text_actions_read_only_hint">Þetta forrit tekur ekki við breytingum á þessum texta. Afritaðu niðurstöðuna í staðinn.</string>
@@ -13773,17 +13773,17 @@
     <string name="tool_dashboard_use_title">Síðast notað</string>
     <string name="tool_dashboard_used_by">Notað af %1$s</string>
     <string name="tool_dashboard_uses">Notar %1$s</string>
-    <string name="tool_icon_menu_subtitle">Lína í valmynd sem ýtt er á og haldið inni á WM Keyboard tákninu opnar</string>
+    <string name="tool_icon_menu_subtitle">Lína í valmynd sem ýtt er á og haldið inni á Syntax tákninu opnar</string>
     <string name="tool_icon_menu_title">Í valmynd táknmyndar forritsins</string>
     <string name="tool_open_action">Opna</string>
     <string name="tool_open_box_subtitle">Yfir eigin textareit, með lyklaborðið uppi og tólið opið</string>
     <string name="tool_open_page_subtitle">Opnar sinn eigin skjá í þessu forriti</string>
     <string name="tool_open_screen_subtitle">Full skjár, eins og heimaskjástáknið opnar það</string>
     <string name="tool_open_title">Opna utan lyklaborðsins</string>
-    <string name="tool_screen_not_current">Þetta tól keyrir innan WM Keyboard. Gerðu WM Keyboard að lyklaborðinu þínu til að opna það hér.</string>
+    <string name="tool_screen_not_current">Þetta tól keyrir innan Syntax. Gerðu Syntax að lyklaborðinu þínu til að opna það hér.</string>
     <string name="tool_screen_starting">Ræsi WM lyklaborð…</string>
     <string name="tool_shortcut_field_hint">Textinn sem tólið skrifar lendir hér</string>
-    <string name="tool_shortcut_not_current">Verkfærið opnast í WM Keyboard, sem er ekki virka lyklaborðið</string>
+    <string name="tool_shortcut_not_current">Verkfærið opnast í Syntax, sem er ekki virka lyklaborðið</string>
     <string name="tool_shortcut_switch_action">Skipta um lyklaborð</string>
     <string name="toolai_ai_action_append_info">Niðurstöðunni er bætt við á eftir textanum þínum. Textinn þinn stendur óbreyttur. Með þetta slökkt kemur niðurstaðan í stað textans þíns.</string>
     <string name="toolai_ai_action_append_subtitle">Skipta út bætir niðurstöðunni við á eftir textanum þínum í stað þess að setja hana í staðinn fyrir hann</string>
@@ -13828,7 +13828,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Flytja inn frá WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Flytur inn aðgerðir WM Translate. Að flytja inn aftur uppfærir þær.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate er með engar aðgerðir til að deila.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate svaraði ekki. Uppfærðu það eða kveiktu á WM Keyboard tengingunni þess.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate svaraði ekki. Uppfærðu það eða kveiktu á Syntax tengingunni þess.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Flutti inn %1$d aðgerð frá WM Translate.</item>
         <item quantity="other">Flutti inn %1$d aðgerðir frá WM Translate.</item>
@@ -14087,9 +14087,9 @@
     <string name="toolai_ai_translate_to_hint">Til dæmis enska, bengalska, japanska</string>
     <string name="toolai_ai_translate_to_label">Marktungumál fyrir þýðingaraðgerðina</string>
     <string name="toolai_api_key_yours_hint">Forritið notar þinn lykil</string>
-    <string name="toolai_assistant_info">Skráir WM Keyboard á meðal stafrænna aðstoðarforrita Android. Þegar það er valið opnar langur þrýstingur á heimaskjáinn eða aflhnappinn, eða strípað upp úr neðra horni, stutta valmynd yfir appinu sem þú ert í: spyrja um skjáinn, útskýra hann, þýða hann, spyrja með rödd eða hefja spjall. Hvert um sig opnar gervigreindarspjallið með líkönum og tólum gervigreindartækisins og engu er sent fyrr en þú sendir það. Texti skjásins fylgir aðeins með þegar Nota texta af skjá er virkt í aðstoðarstillingum Android. Þótt WM Keyboard sé aðstoðarmaðurinn er hann einnig raddgreinir símans og notar vélarnar á skjá raddinnsláttar. Að kveikja á þessu breytir ekki aðstoðarmanninum: veldu WM Keyboard undir röðinni hér að neðan.</string>
+    <string name="toolai_assistant_info">Skráir Syntax á meðal stafrænna aðstoðarforrita Android. Þegar það er valið opnar langur þrýstingur á heimaskjáinn eða aflhnappinn, eða strípað upp úr neðra horni, stutta valmynd yfir appinu sem þú ert í: spyrja um skjáinn, útskýra hann, þýða hann, spyrja með rödd eða hefja spjall. Hvert um sig opnar gervigreindarspjallið með líkönum og tólum gervigreindartækisins og engu er sent fyrr en þú sendir það. Texti skjásins fylgir aðeins með þegar Nota texta af skjá er virkt í aðstoðarstillingum Android. Þótt Syntax sé aðstoðarmaðurinn er hann einnig raddgreinir símans og notar vélarnar á skjá raddinnsláttar. Að kveikja á þessu breytir ekki aðstoðarmanninum: veldu Syntax undir röðinni hér að neðan.</string>
     <string name="toolai_assistant_pick_hint">Pikkaðu á Stafrænn aðstoðarmaður app á þessari síðu og veldu WM Lyklaborð</string>
-    <string name="toolai_assistant_pick_subtitle">Opnarstillingar Android, þar sem hægt er að velja WM Keyboard</string>
+    <string name="toolai_assistant_pick_subtitle">Opnarstillingar Android, þar sem hægt er að velja Syntax</string>
     <string name="toolai_assistant_pick_title">Veldu aðstoðarmann símans</string>
     <string name="toolai_assistant_subtitle">Aðstoðarmannabendingin opnar valmynd með gervigreindarspjallaðgerðum</string>
     <string name="toolai_assistant_title">Nota sem aðstoðarmann símans</string>
@@ -14522,7 +14522,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Halda fullri 4:3 mynd í stað þess hluta sem sést í leitarglugganum</string>
     <string name="tooldetail_camera_fullframe_title">Senda alla myndina</string>
     <string name="tooldetail_camera_gallery_info">Þessi stilling er óvirk sjálfgefið, vegna þess að myndir sem þú tekur hér eru venjulega sendar einu sinni og ekki myndir til að geyma. Kveikt: lyklaborðið afritar hverja mynd í myndasafnið og sendir hana líka.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Geymdu líka myndir í Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Geymdu líka myndir í Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Vista í myndasafn</string>
     <string name="tooldetail_camera_haptics_title">Snertisvörun</string>
     <string name="tooldetail_camera_info">Lyklaborðið sker myndir niður að því sem leitarinn sýnir, vistar þær í einkageymslu forritsins og sendir þær í spjallið. Ekkert fer í myndasafnið þitt og myndavélin er aðeins í gangi á meðan tólið er opið. Kveiktu á „Senda alla myndina“ ef þú vilt fulla 4:3 mynd en ekki bara hlutann í leitaranum.</string>
@@ -14705,7 +14705,7 @@
     <string name="tooldetail_doc_scan_builtin_subtitle">Skannaðu með eigin skanna lyklaborðsins í stað þess frá Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Nota innbyggða skannann</string>
     <string name="tooldetail_doc_scan_gallery_info">Vistar einnig hverja skannaða síðu í Myndir/WM lyklaborð, þannig að þú geymir afrit eftir að henni er sent. Þessi Stilling er slökkt sjálfgefið.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Geyma einnig skannaðar síður í Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Geyma einnig skannaðar síður í Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Vista í myndasafn</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Innbyggði skanninn opnast á stað lyklanna, eins og textaskanninn, og forritið er áfram sýnilegt fyrir ofan hann. Þegar slökkt er á þessu opnast skanninn í fullum skjá. Þessistilling er sjálfkrafa virk.</string>
     <string name="tooldetail_doc_scan_in_keyboard_title">Skanna í lyklaborðinu</string>
@@ -15101,7 +15101,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Hvaða forrit teljast sem tónlist. %1$d valið</string>
     <string name="tooldetail_mediactl_apps_title">Tónlistarspilarar</string>
     <string name="tooldetail_mediactl_group">Miðlastýring</string>
-    <string name="tooldetail_mediactl_info">Android leyfir forriti aðeins að lesa spilun annarra forrita í gegnum tilkynningahlustara. WM Keyboard hlustarinn les engar tilkynningar. Hann er til staðar svo miðlunarverkfærið geti fundið lotuna sem það stýrir.</string>
+    <string name="tooldetail_mediactl_info">Android leyfir forriti aðeins að lesa spilun annarra forrita í gegnum tilkynningahlustara. Syntax hlustarinn les engar tilkynningar. Hann er til staðar svo miðlunarverkfærið geti fundið lotuna sem það stýrir.</string>
     <string name="tooldetail_mediactl_pin_info">Nælan er tímabundin. Hún fer á enda tækjastikunnar, hún færir aldrei verkfærin sem þú festir sjálfur, og hún hverfur þegar spilarinn gerir það. Ef þú hefur þegar fest fjölmiðlaverkfærið breytist ekkert.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Hafa miðlatólið eitt á tækjastikunni á meðan tónlistarforrit er í gangi</string>
     <string name="tooldetail_mediactl_pin_title">Festa á meðan tónlist spilar</string>
@@ -15421,8 +15421,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Lagfærir um 7% af skemmdum kóða. Geymir mestan texta</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Lagfærir um 15%. Gott fyrir kóða á skjá</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Lagfærir um það bil 25%. Gott fyrir kóða sem þú prentar</string>
-    <string name="tooldetail_qr_gen_gallery_info">Vistar einnig hvern kóða sem þú býrð til í Pictures/WM Keyboard. Þessistilling er óvirk sjálfgefið.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Geyma einnig myndaða kóða í Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Vistar einnig hvern kóða sem þú býrð til í Pictures/Syntax. Þessistilling er óvirk sjálfgefið.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Geyma einnig myndaða kóða í Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Vista í myndasafn</string>
     <string name="tooldetail_qr_gen_send_image_desc">Alltaf venjuleg mynd, sem öll forrit samþykkja</string>
     <string name="tooldetail_qr_gen_send_info">Sum spjallforrit teikna einfalda mynd sem berst án talbólu. Það getur litið út eins og límmiði, þótt það hafi verið sent sem mynd. Límmiðastillingin býður upp á WhatsApp-límmiðagerðina í staðinn, þar sem forritið styður það.</string>
@@ -15645,8 +15645,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Ekki var hægt að sækja listann. Sláðu inn vistfang netþjónsins undir Uppsetning í staðinn.</string>
     <string name="tooldetail_speed_run_group">Keyrslan</string>
     <string name="tooldetail_speed_run_info">Keyrsla pingar netþjóninn tíu sinnum, sækir síðan í þann tíma sem hér er stilltur, og sendir síðan upp í sama tíma. Aðaltölurnar sleppa fyrsta fimmtungnum af hverri flutningi, þar sem tengingarnar eru enn að opnast.</string>
-    <string name="tooldetail_speed_save_gallery_info">Afrit af hverju korti sem þú sendir er vistað í Pictures/WM Keyboard. Vista hnappurinn á spjaldinu vistar kort hvort sem kveikt er á þessu eða ekki. Sjálfgefið er slökkt á þessari stillingu.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Afrit af hverju korti sem þú sendir fer í Pictures/WM Keyboard. Vistunarhnappur spjaldsins vistar eitt eintak óháð því hvort þetta er virkt eða ekki.</string>
+    <string name="tooldetail_speed_save_gallery_info">Afrit af hverju korti sem þú sendir er vistað í Pictures/Syntax. Vista hnappurinn á spjaldinu vistar kort hvort sem kveikt er á þessu eða ekki. Sjálfgefið er slökkt á þessari stillingu.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Afrit af hverju korti sem þú sendir fer í Pictures/Syntax. Vistunarhnappur spjaldsins vistar eitt eintak óháð því hvort þetta er virkt eða ekki.</string>
     <string name="tooldetail_speed_save_gallery_title">Vista send kort í myndasafnið</string>
     <string name="tooldetail_speed_send_mode_image">Mynd</string>
     <string name="tooldetail_speed_send_mode_info">Hvernig límmiðakort er sent. Límmiði birtist stór með gegnsæjum bakgrunni í forritum sem styðja límmiða. Mynd virkar í öllum forritum. Kort í öðrum stærðum eru alltaf send sem myndir.</string>
@@ -15799,7 +15799,7 @@
     <string name="tooldetail_todo_sync_done">Samstillt. %1$d inn, %2$d út, %3$d fjarlægt.</string>
     <string name="tooldetail_todo_sync_failed">Samstilling mistókst: %1$s</string>
     <string name="tooldetail_todo_sync_group">Samstilling verkefnaforrits</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard les og skrifar listann í gegnum verkefnaforritið í þessum síma. Það tengist aldrei við þjóninn þinn sjálft; DAVx5 gerir það, samkvæmt eigin áætlun.\n\n      Verkefni sem þú bætir við hér birtast í verkefnaforritinu og verkefni sem þú bætir við þar birtast hér. Hakar, breytingar og eyðingar ganga í báðar áttir. Skref haldast sem skref. Verkefnalistinn hefur engar áminningar, svo áminning sem sett er í verkefnaforritinu helst þar.\n\n      jtx Board er ekki stutt. Veitan svarar aðeins samstillingar millistykki og breyting sem skrifuð er á þann hátt nær aldrei þjóninum.</string>
+    <string name="tooldetail_todo_sync_info">Syntax les og skrifar listann í gegnum verkefnaforritið í þessum síma. Það tengist aldrei við þjóninn þinn sjálft; DAVx5 gerir það, samkvæmt eigin áætlun.\n\n      Verkefni sem þú bætir við hér birtast í verkefnaforritinu og verkefni sem þú bætir við þar birtast hér. Hakar, breytingar og eyðingar ganga í báðar áttir. Skref haldast sem skref. Verkefnalistinn hefur engar áminningar, svo áminning sem sett er í verkefnaforritinu helst þar.\n\n      jtx Board er ekki stutt. Veitan svarar aðeins samstillingar millistykki og breyting sem skrifuð er á þann hátt nær aldrei þjóninum.</string>
     <string name="tooldetail_todo_sync_last">Síðast samstillt %1$s</string>
     <string name="tooldetail_todo_sync_never">Ekki samstillt ennþá</string>
     <string name="tooldetail_todo_sync_no_list">Verkefnalistinn er horfinn. Veldu annan.</string>
@@ -16093,7 +16093,7 @@
     <string name="tooldetail_wiki_source_title">Hvar á að leita</string>
     <string name="tooldetail_wmcalendar_backend_app">WM Dagatal</string>
     <string name="tooldetail_wmcalendar_backend_device">Tatal á símanum</string>
-    <string name="tooldetail_wmcalendar_backend_info">Dagatal símans er hvert það dagatal sem reikningarnir þínir samstilla við símann og þarfnast aðgangs að dagatali. WM Calendar þarf engan aðgang hér: lyklaborðið spyr appið, sem svarar aðeins hinu raunverulega WM Keyboard. Viðburðum úr WM Calendar er breytt og eytt í WM Calendar; Opna í appi fer þangað. Ef WM Calendar er fjarlægt fer tól aftur í dagatal símans.</string>
+    <string name="tooldetail_wmcalendar_backend_info">Dagatal símans er hvert það dagatal sem reikningarnir þínir samstilla við símann og þarfnast aðgangs að dagatali. WM Calendar þarf engan aðgang hér: lyklaborðið spyr appið, sem svarar aðeins hinu raunverulega Syntax. Viðburðum úr WM Calendar er breytt og eytt í WM Calendar; Opna í appi fer þangað. Ef WM Calendar er fjarlægt fer tól aftur í dagatal símans.</string>
     <string name="tooldetail_wmcalendar_backend_subtitle">Hvaða dagatal tókið sýnir og bætir nýjum viðburðum við.</string>
     <string name="tooldetail_wmcalendar_backend_title">Viðburðir frá</string>
     <string name="tooldetail_wmcalendar_images_info">Myndin er lesin í símanum af vélinni sem OCR-verkfærið myndi nota fyrir fyrsta lyklaborðstungumálið þitt sem hægt er að lesa: ML Kit, PaddleOCR eða Tesseract-pakka. Aldrei er leitað til netlesara og engu er hlaðið niður fyrir hann: án tilbúinnar vélar í símanum er WM Calendar tilkynnt að lestur hafi mistekist. Svarað er eingöngu hinum raunverulega WM Calendar og eingöngu fyrir mynd sem hann deilir úr eigin skrám.</string>
@@ -17255,7 +17255,7 @@
     <string name="typing_smart_chips_info">Þegar verkfæri getur svarað textanum sem þú slóst inn, býður uppástungustikan upp á svarið í stað orðavalkosta. Ýttu á svarið til að slá inn niðurstöðuna. Ýttu á hnappinn hægra megin við það til að opna verkfærið í heild sinni með sömu tölum í því. Lyklaborðið þekkir allt í tækinu þínu. Það hleður aðeins niður gengi gjaldmiðla, og aðeins eftir að þú slærð inn upphæð í gjaldmiðli.</string>
     <string name="typing_smart_chips_subtitle">Svaraðu dæmum, umbreytingum og verkfæralykilorðum í tillögustikunni</string>
     <string name="typing_smart_chips_title">Snjallflísar</string>
-    <string name="typing_smart_colours_info">Hex kóði með #, eða CSS litur eins og rgb() eða oklch(), skrifaður í lok þess sem þú skrifaðir, er sendur til WM Chroma, sem nefnir hann og skrifar hann á þeim sniðum sem þú valdir þar. Pikk skrifar þann fyrsta í stað kóðans, og þrýstingur og hald sýnir þann næsta. Hex sem samanstendur eingöngu af stöfum, eins og #bad eða #cafe, er lesið sem merki. Ekkert gerist án þess að WM Chroma sé uppsett og Work with WM Keyboard rofinn sé á.</string>
+    <string name="typing_smart_colours_info">Hex kóði með #, eða CSS litur eins og rgb() eða oklch(), skrifaður í lok þess sem þú skrifaðir, er sendur til WM Chroma, sem nefnir hann og skrifar hann á þeim sniðum sem þú valdir þar. Pikk skrifar þann fyrsta í stað kóðans, og þrýstingur og hald sýnir þann næsta. Hex sem samanstendur eingöngu af stöfum, eins og #bad eða #cafe, er lesið sem merki. Ekkert gerist án þess að WM Chroma sé uppsett og Work with Syntax rofinn sé á.</string>
     <string name="typing_smart_colours_subtitle">Skrifaðu #3b82f6 og ræman býður það upp á á öðru sniði, nefnt. Þarf WM Chroma</string>
     <string name="typing_smart_colours_title">Breyta litakóðum</string>
     <string name="typing_smart_contact_message_ask">Spyrja í hvert skipti</string>
@@ -17717,7 +17717,7 @@
     <string name="update_action_later">Ekki núna</string>
     <string name="update_action_notes">Hvað er nýtt</string>
     <string name="update_action_update">Uppfæra núna</string>
-    <string name="update_card_available_body">Nýrri útgáfa af WM Keyboard er á %1$s. Þú velur hvenær á að hlaða henni niður og hvenær á að setja hana upp.</string>
+    <string name="update_card_available_body">Nýrri útgáfa af Syntax er á %1$s. Þú velur hvenær á að hlaða henni niður og hvenær á að setja hana upp.</string>
     <string name="update_card_available_body_versioned">WM lyklaborð %1$s er í útgáfu %2$s. Þú velur hvenær á að hlaða því niður og hvenær á að setja það upp.</string>
     <string name="update_card_available_title">Uppfærsla í boði</string>
     <string name="update_card_downloading_title">Sækir uppfærsluna</string>
@@ -18129,7 +18129,7 @@
     <string name="voice_input_error_no_engine">Engin raddvél er tilbúin fyrir þetta tungumál. Sæktu líkan eða settu upp netþjón undir Raddritun.</string>
     <string name="voice_input_error_no_speech">Heyrði ekkert</string>
     <string name="voice_input_error_other">Gat ekki fundið út orðin</string>
-    <string name="voice_input_error_permission">WM Keyboard þarf heimild til að nota hljóðnemann</string>
+    <string name="voice_input_error_permission">Syntax þarf heimild til að nota hljóðnemann</string>
     <string name="voice_input_label">Raddinnlögn WM lyklaborðs</string>
     <string name="voice_input_listening">Hlustar…</string>
     <string name="voice_input_mic">Hljóðnemi. Pikkaðu til að klára</string>

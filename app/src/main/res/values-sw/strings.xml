@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Chaguo-msingi la mfumo (%1$s)</string>
     <string name="about_app_language_title">Lugha ya programu</string>
     <string name="about_app_title">Programu</string>
-    <string name="about_bug_report_email_subject">Ripoti ya hitilafu ya WM Keyboard</string>
+    <string name="about_bug_report_email_subject">Ripoti ya hitilafu ya Syntax</string>
     <string name="about_bundled_addis_scribe_used">Miundo ya Sherpa ya Nje ya Mtandao kwa ajili ya Kiamhari, Kitigrinya, Afaan Oromo na Kiswahili, iliyopakuliwa inapohitajika</string>
     <string name="about_bundled_aiowebostv_used">Usajili wa TV ya LG unaonyeshwa wakati kidhibiti cha mbali cha TV kinapooanishwa nayo</string>
     <string name="about_bundled_androidx_used">Zana ya kiolesura cha mtumiaji, urambazaji, DataStore, CameraX na ujazaji otomatiki</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Inasoma misimbo ya QR na misimbo pau kwenye kifaa bila huduma za Google (maktaba asilia)</string>
     <string name="about_community_body">Kikundi cha Telegram ndiyo sehemu ya haraka zaidi ya kuuliza swali, kuona kile ambacho watu wengine wametengeneza na kusikia kuhusu toleo jipya kwanza. Hitilafu bado hupelekwa GitHub, ambapo zinaweza kufuatiliwa hadi kurekebishwa. Gusa na ushikilie akaunti ili kunakili kiungo chake.</string>
     <string name="about_community_title">Jumuiya</string>
-    <string name="about_data_packs_body">Programu hupakua vifurushi vya data kutoka kwenye hazina ya data ya WM Keyboard unapovihitaji. Kila kifurushi huhifadhi leseni ya chanzo chake, iwe umekisakinisha au la.</string>
+    <string name="about_data_packs_body">Programu hupakua vifurushi vya data kutoka kwenye hazina ya data ya Syntax unapovihitaji. Kila kifurushi huhifadhi leseni ya chanzo chake, iwe umekisakinisha au la.</string>
     <string name="about_data_title">Data na uchunguzi</string>
     <string name="about_debug_info_subtitle">Kile ambacho uwanja ulio mbele uliomba kwenye kibodi, ili kubandika kwenye ripoti ya mdudu</string>
     <string name="about_debug_info_title">Taarifa za utatuzi</string>
@@ -157,9 +157,9 @@
     <string name="about_feedback_title">Maoni</string>
     <string name="about_follow_subtitle">Vidokezo, vipengele vipya na video fupi</string>
     <string name="about_follow_title">Fuata Kibodi ya WM</string>
-    <string name="about_free_software_body">WM Keyboard ni programu huru. Unaweza kuitumia, kuibadilisha na kuwapa watu wengine. Lazima uweke notisi ya hakimiliki na maandishi ya leseni pamoja nayo.</string>
+    <string name="about_free_software_body">Syntax ni programu huru. Unaweza kuitumia, kuibadilisha na kuwapa watu wengine. Lazima uweke notisi ya hakimiliki na maandishi ya leseni pamoja nayo.</string>
     <string name="about_launcher_name_info">Hii inabadilisha jina chini ya ikoni pekee, katika droo ya programu yako na kwenye skrini yako ya nyumbani. Kwingineko kote, kama vile mipangilio ya programu ya Android, orodha ya kibodi na maduka ya programu, programu huhifadhi jina lake kamili. Ikiwa ulifungua programu kutoka kwa ikoni yake, skrini hii inafunguka tena unapobadilisha jina. Kizindua chako kinaweza kuchukua sekunde chache kuonyesha jina jipya. Ikiwa ikoni itaondoka kwenye skrini yako ya nyumbani, iongeze tena kutoka kwa droo ya programu.</string>
-    <string name="about_launcher_name_subtitle">Onyesha \"WMK\" chini ya ikoni ya programu, si \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Onyesha \"WMK\" chini ya ikoni ya programu, si \"Syntax\"</string>
     <string name="about_launcher_name_title">Jina fupi la programu</string>
     <string name="about_launcher_shown_info">Zima hii ili kuondoa ikoni. Kibodi itaendelea kufanya kazi, na mipangilio hii bado itapatikana kwa kugusa tu: ufunguo wa mipangilio kwenye kibodi, ingizo la kibodi katika mipangilio ya kibodi ya Android, au kiungo cha mipangilio. Njia za mkato za kubonyeza kwa muda mrefu kwenye ikoni zitaondoka nayo. Kwenye Android 10 na matoleo mapya zaidi, Android inaweza kuweka ikoni nyingine inayofungua ukurasa wa maelezo ya Programu badala yake, kwa sababu hufanya hivyo kwa kila programu iliyosakinishwa bila ikoni yake yenyewe. Programu zilizokuja na simu pekee ndizo zinazoweza kuepuka hili. Ili kuizuia kwa kila programu, endesha adb shell settings put global show_hidden_icon_apps_enabled 0 kutoka kwenye kompyuta.</string>
     <string name="about_launcher_shown_subtitle">Ikoni ya programu kwenye droo ya programu yako na kwenye skrini yako ya nyumbani</string>
@@ -259,7 +259,7 @@
     <string name="about_setting_links_subtitle">Nakili kiungo cha wavuti kinachofungua mpangilio mmoja</string>
     <string name="about_setting_links_title">Viungo vya mipangilio</string>
     <string name="about_settings_app_title">Programu ya Mipangilio</string>
-    <string name="about_share_blurb">Jaribu WM Keyboard, programu nzuri sana ya kibodi!</string>
+    <string name="about_share_blurb">Jaribu Syntax, programu nzuri sana ya kibodi!</string>
     <string name="about_share_chooser_title">Shiriki Kibodi ya WM</string>
     <string name="about_share_fdroid_link">Shiriki kiungo cha F-Droid</string>
     <string name="about_share_github_link">Shiriki kiungo cha GitHub</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Lugha</item>
         <item quantity="other">Lugha</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Add-on hii inahitaji toleo jipya zaidi la WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Add-on hii inahitaji toleo jipya zaidi la Syntax.</string>
     <string name="addon_detail_not_found">Programu haiwezi kupata nyongeza hiyo. Huenda hazina imebadilika.</string>
     <string name="addon_detail_offline_body">Skrini hii inaonyesha data ambayo programu ilihifadhi wakati wa kusakinisha. Programu haiwezi kusoma hazina sasa, kwa hivyo haiwezi kuangalia masasisho.</string>
     <string name="addon_detail_plugins_off_body">Programu-jalizi zimezimwa. Washa “Ruhusu programu-jalizi” chini ya Zana › Programu-jalizi. Kisha sakinisha nyongeza hii.\n      Zana ya Programu-jalizi kwenye upau wa zana ni mpangilio tofauti. Inadhibiti tu mahali ambapo paneli inafunguka.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Tetemeka</string>
     <string name="animations_zoom_label">Kuza</string>
     <string name="animations_zoom_pop_label">Pop ya kukuza</string>
-    <string name="app_name">Kibodi ya WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Chagua zana, kisha uthibitishe mahali pa kuwekwa na kizindua chako</string>
     <string name="app_shortcuts_home_add_title">Ongeza zana kwenye skrini ya kwanza</string>
     <string name="app_shortcuts_home_group">Skrini ya kwanza</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Njia ya mkato %1$s · gusa ili uihariri katika Android</string>
     <string name="backup_android_shortcuts_off">Kinanda haitoi hizi wakati njia za mkato za kamusi ya Android Zilizopanuliwa zimezimwa</string>
     <string name="backup_android_shortcuts_title">Katika kamusi ya kibinafsi ya Android</string>
-    <string name="backup_android_unavailable_body">Android hushiriki kamusi yake ya kibinafsi na kibodi inayotumika pekee. Fanya WM Keyboard kuwa kibodi yako ya sasa, kisha ujaribu tena.</string>
+    <string name="backup_android_unavailable_body">Android hushiriki kamusi yake ya kibinafsi na kibodi inayotumika pekee. Fanya Syntax kuwa kibodi yako ya sasa, kisha ujaribu tena.</string>
     <string name="backup_android_unavailable_title">Kamusi ya Android haipatikani</string>
     <string name="backup_auto_charging_info">Hivi ndivyo programu ilivyofanya kila wakati. Iizime ikiwa mara chache huchaji kifaa chako kwa muda mrefu wa kutosha, kwa sababu nakala rudufu ambayo haipati chaja haifanyi kazi, na hakuna kinachokuambia kuwa haikufanya kazi. Kazi yenyewe ni sekunde chache za kunakili, kwa hivyo inatumia betri kidogo.</string>
     <string name="backup_auto_charging_subtitle">Subiri hadi kifaa chako kiunganishwe kwenye chaja</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Inajaribu…</string>
     <string name="backup_location_type_subtitle">Hifadhi nakala ziende wapi?</string>
     <string name="backup_location_type_title">Ongeza eneo</string>
-    <string name="backup_locations_info">Kila hifadhi nakala ya kiotomatiki huenda kwenye maeneo unayotia alama katika Hifadhi nakala ya kiotomatiki. Usawazishaji hutumia maeneo unayotia alama katika Sawazisha vifaa. Hakuna kinachoenda kwenye seva ya WM Keyboard.</string>
+    <string name="backup_locations_info">Kila hifadhi nakala ya kiotomatiki huenda kwenye maeneo unayotia alama katika Hifadhi nakala ya kiotomatiki. Usawazishaji hutumia maeneo unayotia alama katika Sawazisha vifaa. Hakuna kinachoenda kwenye seva ya Syntax.</string>
     <string name="backup_locations_title">Maeneo</string>
     <string name="backup_mega_info">MEGA husimba kwa njia fiche kila faili kwenye simu hii kabla ya kupakiwa, kama ambavyo programu ya MEGA hufanya. Programu huweka kipindi cha kuingia, sio nenosiri lako. Ili kukimaliza, funga kipindi katika mipangilio ya usalama ya MEGA.</string>
     <string name="backup_move_word_desc">Hamisha %1$s kwenda lugha</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Sanduku nyingi za NAS kwenye mtandao wa nyumbani hutengeneza cheti chao cha usalama, ambacho hakuna mamlaka iliyosaini. Hii ikiwa imewashwa, programu inakubali cheti hicho, inakumbuka ile ya muunganisho wa kwanza, na inakataa kingine baadaye. Acha hii ikiwa imezimwa kwa seva iliyo na cheti kilichosainiwa.</string>
     <string name="backup_nas_own_cert_subtitle">Sanduku nyingi za NAS kwenye mtandao wa nyumbani hutumia cheti ambacho zilitengeneza zenyewe. Programu hukumbuka cheti cha muunganisho wa kwanza na kukataa kingine tofauti baadaye.</string>
     <string name="backup_nas_own_cert_title">Kubali cheti cha NAS</string>
-    <string name="backup_nas_path_hint_qnap">Kutoka juu ya NAS, ikianza na folda inayoshirikiwa, kwa mfano /Public/WM Keyboard. Programu hutengeneza folda zilizo chini ya ushiriki huo.</string>
-    <string name="backup_nas_path_hint_synology">Kutoka juu ya NAS. /home/Drive ni Synology Drive yako, kwa hiyo /home/Drive/WM Keyboard inaweka nakala rudufu hapo. Programu hutengeneza folda za mwisho ikiwa hazipo.</string>
+    <string name="backup_nas_path_hint_qnap">Kutoka juu ya NAS, ikianza na folda inayoshirikiwa, kwa mfano /Public/Syntax. Programu hutengeneza folda zilizo chini ya ushiriki huo.</string>
+    <string name="backup_nas_path_hint_synology">Kutoka juu ya NAS. /home/Drive ni Synology Drive yako, kwa hiyo /home/Drive/Syntax inaweka nakala rudufu hapo. Programu hutengeneza folda za mwisho ikiwa hazipo.</string>
     <string name="backup_nas_server_hint_qnap">Kwa mfano, nas.local au 192.168.1.20. Programu hutumia HTTPS kwenye bandari 443 ukiandika hakuna bandari. Viungo vya myQNAPcloud havifanyi kazi.</string>
     <string name="backup_nas_server_hint_synology">Kwa mfano, nas.local au 192.168.1.20:5001. Programu hutumia HTTPS kwenye bandari 5001 ikiwa huandiki bandari yoyote. Anwani za QuickConnect hazifanyi kazi.</string>
     <string name="backup_nas_server_label">Anwani</string>
@@ -1597,7 +1597,7 @@
     <string name="backup_nfs_ports_hint">0 inaomba seva. Badilisha hili tu ikiwa seva haina portmapper.</string>
     <string name="backup_nfs_uid_label">Kitambulisho cha Mtumiaji</string>
     <string name="backup_not_a_backup">Faili hiyo si nakala rudufu ya Kibodi ya WM.</string>
-    <string name="backup_not_a_settings_backup">Faili hiyo si nakala rudufu ya mipangilio ya WM Keyboard.</string>
+    <string name="backup_not_a_settings_backup">Faili hiyo si nakala rudufu ya mipangilio ya Syntax.</string>
     <string name="backup_pause_day">Siku 1</string>
     <string name="backup_pause_dialog_title">Sitisha kwa muda gani?</string>
     <string name="backup_pause_hour">Saa 1</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Gusa picha</string>
     <string name="gh_change_button">Badilisha nyumbani</string>
     <string name="gh_choose_button">Chagua nyumba</string>
-    <string name="gh_revoke_note">Ili kurejesha ufikiaji upande wa Google, ondoa WM Keyboard chini ya programu za wahusika wengine kwenye akaunti yako ya Google, au katika programu ya Google Home iliyounganishwa na programu.</string>
+    <string name="gh_revoke_note">Ili kurejesha ufikiaji upande wa Google, ondoa Syntax chini ya programu za wahusika wengine kwenye akaunti yako ya Google, au katika programu ya Google Home iliyounganishwa na programu.</string>
     <string name="gh_unavailable">API za Google Home hazipo katika toleo hili, au huduma za Play hazipo kwenye simu hii.</string>
     <string name="grammar_module_title">Kikagua sarufi</string>
     <string name="ha_ai_tools_subtitle">Zana za gumzo zinajumuisha nyumba zako; kila moja huuliza kabla ya kutenda</string>
@@ -4489,9 +4489,9 @@
     <string name="home_screen_themes_title">Mandhari ya kibodi</string>
     <string name="home_search_desc">Tafuta mipangilio</string>
     <string name="home_setup_active_body">Kibodi ya WM ndiyo kibodi yako inayotumika.</string>
-    <string name="home_setup_disabled_body">Washa WM Keyboard katika mipangilio ya mfumo. Kisha ichague kama kibodi yako.</string>
+    <string name="home_setup_disabled_body">Washa Syntax katika mipangilio ya mfumo. Kisha ichague kama kibodi yako.</string>
     <string name="home_setup_enable_action">Washa kibodi</string>
-    <string name="home_setup_enabled_body">WM Keyboard imewashwa. Bonyeza kitufe hapa chini ili kubadilisha kwenda kwayo.</string>
+    <string name="home_setup_enabled_body">Syntax imewashwa. Bonyeza kitufe hapa chini ili kubadilisha kwenda kwayo.</string>
     <string name="home_setup_switch_action">Badilisha kibodi</string>
     <string name="home_setup_title">Usanidi</string>
     <string name="home_shortcut_add_action">Ongeza</string>
@@ -4745,23 +4745,23 @@
     <string name="import_language_model_done">Mfano wa muktadha wa %1$s umeingizwa</string>
     <string name="import_language_model_error">Kibodi haiwezi kusoma mtindo huu. Inaweza kuwa kutoka kwa toleo jipya zaidi la kibodi, au imeharibika.</string>
     <string name="import_layout_body">Programu inaongeza mpangilio kwenye mipangilio yako. Mpangilio unabaki umezimwa. Ili kuandika nao, uwashe katika Lugha.</string>
-    <string name="import_link_archive_body">Kiungo hiki ni kumbukumbu yenye zaidi ya faili moja ambayo WM Keyboard inaweza kuingiza.</string>
+    <string name="import_link_archive_body">Kiungo hiki ni kumbukumbu yenye zaidi ya faili moja ambayo Syntax inaweza kuingiza.</string>
     <string name="import_link_archive_title">Chagua faili kutoka kwenye kumbukumbu</string>
     <string name="import_link_confirm_artifact">Kiungo hiki ni kifaa cha ujenzi.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub hairuhusu programu kupakua kifaa bila akaunti, kwa hivyo hii inapitia %1$s, huduma ambayo WM Keyboard haiendeshi. Ili kutumia GitHub moja kwa moja, ongeza token kwenye skrini ya Addons.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard itatumia token yako ya GitHub kuipata.</string>
-    <string name="import_link_confirm_file">WM Keyboard itapakua %1$s kutoka %2$s.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub hairuhusu programu kupakua kifaa bila akaunti, kwa hivyo hii inapitia %1$s, huduma ambayo Syntax haiendeshi. Ili kutumia GitHub moja kwa moja, ongeza token kwenye skrini ya Addons.</string>
+    <string name="import_link_confirm_artifact_token">Syntax itatumia token yako ya GitHub kuipata.</string>
+    <string name="import_link_confirm_file">Syntax itapakua %1$s kutoka %2$s.</string>
     <string name="import_link_confirm_lookup">Kibodi ya WM itauliza %1$s kiungo hiki kina nini. Hakuna kinachoingizwa hadi utakapokithibitisha.</string>
     <string name="import_link_confirm_signal">Kiungo hiki ni kifurushi cha vibandiko vya Signal. Kibodi ya WM itapata kifurushi hicho kutoka %1$s na kukuonyesha. Hakuna kinachoongezwa hadi utakapokithibitisha.</string>
-    <string name="import_link_confirm_telegram">Kiungo hiki ni seti ya vibandiko vya Telegram. WM Keyboard itapata seti hiyo kutoka kwa %1$s ukitumia tokeni yako ya boti na kukuonyesha. Hakuna kinachoongezwa hadi utakapothibitisha.</string>
+    <string name="import_link_confirm_telegram">Kiungo hiki ni seti ya vibandiko vya Telegram. Syntax itapata seti hiyo kutoka kwa %1$s ukitumia tokeni yako ya boti na kukuonyesha. Hakuna kinachoongezwa hadi utakapothibitisha.</string>
     <string name="import_link_error_download">Upakuaji haukukamilika.</string>
     <string name="import_link_error_insecure">Kibodi ya WM huleta kutoka kwa anwani za https pekee.</string>
-    <string name="import_link_error_network">WM Keyboard haiwezi kufikia kiungo hiki.</string>
+    <string name="import_link_error_network">Syntax haiwezi kufikia kiungo hiki.</string>
     <string name="import_link_error_not_a_link">Hakuna anwani ya wavuti katika ulichoshiriki.</string>
     <string name="import_link_error_nothing">Kiungo hiki hakina chochote ambacho Kibodi ya WM inaweza kuingiza.</string>
     <string name="import_link_field_label">Kiungo</string>
     <string name="import_link_label">Ingiza kutoka kwa kiungo</string>
-    <string name="import_link_pick_other_body">Hakuna kati ya hizi ni mojawapo ya miundo ya WM Keyboard yenyewe. Bado unaweza kuchagua moja, na WM Keyboard itaisoma ili kuona ni nini.</string>
+    <string name="import_link_pick_other_body">Hakuna kati ya hizi ni mojawapo ya miundo ya Syntax yenyewe. Bado unaweza kuchagua moja, na Syntax itaisoma ili kuona ni nini.</string>
     <string name="import_link_pick_title">Chagua faili</string>
     <string name="import_link_progress_bytes">%1$s kati ya %2$s</string>
     <string name="import_link_progress_title">Inapata faili</string>
@@ -4796,10 +4796,10 @@
     <string name="import_multiling_title">Kutoka kwa Kibodi ya Multiling O</string>
     <string name="import_name_label">Jina</string>
     <string name="import_name_title">Kuleta %1$s?</string>
-    <string name="import_not_a_backup">Faili hiyo si nakala rudufu ya WM Keyboard.</string>
-    <string name="import_not_a_plugin">Faili hilo si programu jalizi ya WM Keyboard.</string>
+    <string name="import_not_a_backup">Faili hiyo si nakala rudufu ya Syntax.</string>
+    <string name="import_not_a_plugin">Faili hilo si programu jalizi ya Syntax.</string>
     <string name="import_not_a_settings_backup">Faili hiyo si nakala rudufu ya mipangilio ya Kibodi ya WM.</string>
-    <string name="import_not_a_sticker_pack">Faili hiyo si kifurushi cha vibandiko vya WM Keyboard.</string>
+    <string name="import_not_a_sticker_pack">Faili hiyo si kifurushi cha vibandiko vya Syntax.</string>
     <string name="import_offline_app_language_body">%1$s inashikilia maandishi ya programu katika lugha nyingine. Leta inaisakinisha, ili programu iweze kuonyesha lugha hiyo.</string>
     <string name="import_offline_app_language_title">Sakinisha lugha ya kiolesura?</string>
     <string name="import_offline_body">%1$s inashikilia faili ambazo kibodi hupakua kawaida, kama vile orodha za maneno, jozi za maneno au majina ya emoji. Leta huzisakinisha.</string>
@@ -5309,7 +5309,7 @@
     <string name="kdeconnect_clipboard_send_info">Nenosiri na misimbo haitumwi kamwe peke yake. Hakuna kinachotumwa kutoka sehemu ya nenosiri, au wakati hali ya faragha inaposimamisha ubao wa kunakili. Kichupo cha Kutuma bado kinaweza kutuma ubao wa kunakili unapoomba.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Matini yaliyokopiwa hapa yako tayari kubandikwa kule</string>
     <string name="kdeconnect_clipboard_send_title">Tuma ubao wa kunakili wa simu hii</string>
-    <string name="kdeconnect_codes_info">Msimbo unapofika kwenye arifa, simu hutuma msimbo pekee kwa kompyuta iliyooanishwa, kamwe si ujumbe uliokuja nao. WM Keyboard kwenye kompyuta huutoa juu ya kishale, na kompyuta ya mezani ya KDE Connect huonyesha kama arifa. Kila kitu kinabaki kwenye mtandao wako wa ndani. Hii inahitaji Misimbo kutoka kwa arifa iwe imewashwa, chini ya Kuandika, kwa sababu ndiyo inayosoma arifa.</string>
+    <string name="kdeconnect_codes_info">Msimbo unapofika kwenye arifa, simu hutuma msimbo pekee kwa kompyuta iliyooanishwa, kamwe si ujumbe uliokuja nao. Syntax kwenye kompyuta huutoa juu ya kishale, na kompyuta ya mezani ya KDE Connect huonyesha kama arifa. Kila kitu kinabaki kwenye mtandao wako wa ndani. Hii inahitaji Misimbo kutoka kwa arifa iwe imewashwa, chini ya Kuandika, kwa sababu ndiyo inayosoma arifa.</string>
     <string name="kdeconnect_codes_subtitle">Nambari ya uthibitishaji inayofika hapa inatolewa kwenye kompyuta pia</string>
     <string name="kdeconnect_codes_title">Tuma misimbo ya mara moja</string>
     <string name="kdeconnect_device_battery">Ripoti ya betri</string>
@@ -5325,7 +5325,7 @@
     <string name="kdeconnect_devices_nearby">Karibu</string>
     <string name="kdeconnect_devices_nearby_empty">Inatafuta... Fungua KDE Connect kwenye kompyuta</string>
     <string name="kdeconnect_devices_off">Washa KDE Connect ili kutafuta kompyuta</string>
-    <string name="kdeconnect_devices_pair_code_info">Kompyuta iliyo na WMK Desktop inaonyesha msimbo wa kuoanisha chini ya Hifadhi nakala na urejeshe › Sawazisha vifaa › Oanisha simu. Elekeza kamera ya simu hii kwenye msimbo huo na ufungue kiungo: WM Keyboard inafunguka hapa na kuoanisha, bila msimbo wa kulinganisha.</string>
+    <string name="kdeconnect_devices_pair_code_info">Kompyuta iliyo na WMK Desktop inaonyesha msimbo wa kuoanisha chini ya Hifadhi nakala na urejeshe › Sawazisha vifaa › Oanisha simu. Elekeza kamera ya simu hii kwenye msimbo huo na ufungue kiungo: Syntax inafunguka hapa na kuoanisha, bila msimbo wa kulinganisha.</string>
     <string name="kdeconnect_devices_paired">Imeoanishwa</string>
     <string name="kdeconnect_devices_screen_subtitle">Kompyuta zilizooanishwa, na zile zilizo karibu</string>
     <string name="kdeconnect_devices_subtitle">%1$d vimeunganishwa</string>
@@ -5396,7 +5396,7 @@
     <string name="kdeconnect_pipeline_info">Zima: kile kompyuta inachotuma huandikwa kama kilivyo. Washa: kibodi ya Kilatini kwenye meza huandika Kibengali kupitia Avro, na mapendekezo pamoja na kusahihisha kiotomatiki hutumika.</string>
     <string name="kdeconnect_pipeline_subtitle">Endesha funguo zake kupitia mpangilio wa kibodi hii, kama kibodi ya maunzi</string>
     <string name="kdeconnect_pipeline_title">Tumia lugha ya kibodi</string>
-    <string name="kdeconnect_receive_files_info">Faili ambazo kompyuta iliyooanishwa inatuma zinahifadhiwa kwenye Vipakuliwa, kwenye folda ya WM Keyboard, na zinaongezwa kwenye historia ya ubao klipu. Mpangilio huu umewashwa kwa chaguomsingi.</string>
+    <string name="kdeconnect_receive_files_info">Faili ambazo kompyuta iliyooanishwa inatuma zinahifadhiwa kwenye Vipakuliwa, kwenye folda ya Syntax, na zinaongezwa kwenye historia ya ubao klipu. Mpangilio huu umewashwa kwa chaguomsingi.</string>
     <string name="kdeconnect_receive_files_subtitle">Imehifadhiwa kwenye Vipakuliwa, katika Kibodi ya WM, na kuongezwa kwenye historia ya ubao wa kunakili</string>
     <string name="kdeconnect_receive_files_title">Pokea faili</string>
     <string name="kdeconnect_refresh">Onyesha upya</string>
@@ -6059,7 +6059,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Ongeza lugha</string>
     <string name="langemoji_lang_app_name_first_info">Hii inaweka jina la programu mbele ya lugha kwenye lebo ya kibadilishaji. Android huamua jinsi inavyopanga lebo na jina la programu, kama vile lipi liwe zito au la kijivu. Mpangilio huu hubadilisha maandishi ya lebo pekee, si mtindo huo.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Lebo inasomeka \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Lebo inasomeka \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Onyesha jina la programu kwanza</string>
     <string name="langemoji_lang_app_rule_add">Weka lugha kwa ajili ya programu</string>
     <string name="langemoji_lang_app_rule_info">Chagua programu na lugha ambayo inapaswa kufunguka nayo, au Kumbuka ya mwisho. Sheria inashinda Kumbuka lugha kwa kila programu kwa programu hiyo. Bado unaweza kubadilisha lugha unapoandika huko, na sheria inatumika tena wakati ujao utakaporerjea kutoka kwa programu nyingine.</string>
@@ -6765,7 +6765,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Kitufe cha Zawgyi kwenye mipangilio ya Kiburma huandika maandishi kwa fonti za Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Ruhusu matokeo ya Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Simu iliyosanidiwa kwa Zawgyi ina fonti ya Zawgyi badala ya fonti yake ya Myanmar, na fonti hiyo huonyesha herufi za Unicode kwa mpangilio usio sahihi. Vifunguo na mapendekezo ya kibodi ni ya Unicode, kwa hivyo kwenye simu kama hiyo yanaweza kuonekana yameharibika. Hii ikiwa imewashwa, kibodi huchora Kiburma katika nakala yake ya Noto Sans Myanmar, fonti ya Unicode, bila kujali fonti inayotumiwa na simu. Fonti hupakuliwa mara moja kutoka kwa hazina ya data ya WM Keyboard (195 KB) mara ya kwanza vifunguo vinapohitaji. Fonti ya Myanmar uliyochagua chini ya Mwonekano bado inakuja kwanza.</string>
+    <string name="languages_zawgyi_key_font_info">Simu iliyosanidiwa kwa Zawgyi ina fonti ya Zawgyi badala ya fonti yake ya Myanmar, na fonti hiyo huonyesha herufi za Unicode kwa mpangilio usio sahihi. Vifunguo na mapendekezo ya kibodi ni ya Unicode, kwa hivyo kwenye simu kama hiyo yanaweza kuonekana yameharibika. Hii ikiwa imewashwa, kibodi huchora Kiburma katika nakala yake ya Noto Sans Myanmar, fonti ya Unicode, bila kujali fonti inayotumiwa na simu. Fonti hupakuliwa mara moja kutoka kwa hazina ya data ya Syntax (195 KB) mara ya kwanza vifunguo vinapohitaji. Fonti ya Myanmar uliyochagua chini ya Mwonekano bado inakuja kwanza.</string>
     <string name="languages_zawgyi_key_font_subtitle">Chora funguo za Kiburma katika Noto Sans Myanmar, kwa ajili ya simu ambayo fonti yake yenyewe ni Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Fonti ya ufunguo wa Unicode</string>
     <string name="launcherappicons_caption">Gonga programu ili uchague aikoni nyingine kwa ajili yake kutoka kwa pakiti yoyote iliyosakinishwa. Aikoni ambazo pakiti yenyewe huipa programu huja kwanza.</string>
@@ -7866,8 +7866,8 @@
     <string name="link_update_available_versioned">Toleo la %1$s liko kwenye %2$s. Sasisha, kisha ufungue kiungo tena.</string>
     <string name="link_update_check_failed">Ukaguzi wa toleo jipya umeshindwa.</string>
     <string name="link_update_checking">Inatafuta toleo jipya zaidi…</string>
-    <string name="link_update_lead_row">Kiungo hiki kinafungua mpangilio ambao WM Keyboard %1$s haina.</string>
-    <string name="link_update_lead_screen">Kiungo hiki kinafungua skrini ambayo WM Keyboard %1$s haina.</string>
+    <string name="link_update_lead_row">Kiungo hiki kinafungua mpangilio ambao Syntax %1$s haina.</string>
+    <string name="link_update_lead_screen">Kiungo hiki kinafungua skrini ambayo Syntax %1$s haina.</string>
     <string name="link_update_missing_body">Kiungo kinasema kuwa toleo la %1$s linayo, kwa hivyo sasisho halisaidii. Kiungo kinaweza kuwa na makosa, au mipangilio ilihamishwa au kuondolewa.</string>
     <string name="link_update_no_updater">Nakala hii ya programu haiwezi kuangalia masasisho. Tafuta toleo jipya zaidi mahali ulipopata programu hii, au katika matoleo kwenye GitHub.</string>
     <string name="link_update_no_updater_versioned">Nakala hii ya programu haiwezi kuangalia sasisho. Pata toleo la %1$s au jipya zaidi mahali ulipopata programu hii, au kutoka kwa matoleo kwenye GitHub.</string>
@@ -7973,7 +7973,7 @@
     <string name="lookup_screen_off">Washa usomaji wa skrini ili kutafuta maneno kwenye skrini</string>
     <string name="lookup_selection">Tafuta \"%1$s\"</string>
     <string name="lookup_settings_anki_auto">Otomatiki</string>
-    <string name="lookup_settings_anki_auto_desc">Moja kwa moja kwenye sitaha wakati AnkiDroid inaruhusu WM Keyboard kuongeza kwenye hiyo, vinginevyo kihariri cha AnkiDroid, kilichojazwa</string>
+    <string name="lookup_settings_anki_auto_desc">Moja kwa moja kwenye sitaha wakati AnkiDroid inaruhusu Syntax kuongeza kwenye hiyo, vinginevyo kihariri cha AnkiDroid, kilichojazwa</string>
     <string name="lookup_settings_anki_direct">Moja kwa moja kwenye staha</string>
     <string name="lookup_settings_anki_direct_desc">Moja kwa moja kwenye sitaha. Mara ya kwanza, Kibodi ya WM inaomba ruhusa ya AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Kihariri cha AnkiDroid</string>
@@ -7981,7 +7981,7 @@
     <string name="lookup_settings_anki_info">Jinsi neno linavyoenda AnkiDroid kama kadi ya kumbukumbu. Moja kwa moja hadi kwenye staha huongeza kadi bila hatua nyingine, na inaomba ruhusa ya AnkiDroid mara ya kwanza. Mhariri wa AnkiDroid hufungua dokezo likiwa limejazwa, ili uweze kukagua na kuhifadhi. Otomatiki hutumia ya kwanza wakati AnkiDroid inaruhusu, na mhariri vinginevyo. Chaguo-msingi ni Otomatiki.</string>
     <string name="lookup_settings_anki_subtitle">Jinsi neno linavyokwenda kwenye AnkiDroid</string>
     <string name="lookup_settings_anki_title">Ongeza kwenye Anki</string>
-    <string name="lookup_settings_deck_hint">Imeundwa wakati wa matumizi ya kwanza. Aina ya dokezo inayoitwa WM Keyboard Look-up imeundwa pia.</string>
+    <string name="lookup_settings_deck_hint">Imeundwa wakati wa matumizi ya kwanza. Aina ya dokezo inayoitwa Syntax Look-up imeundwa pia.</string>
     <string name="lookup_settings_deck_title">Sitaha ya AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Si lazima. Pata ufunguo katika api.forvo.com ili kuongeza sauti za Forvo. Haiwekwi kamwe kwenye nakala rudufu.</string>
     <string name="lookup_settings_forvo_title">Ufunguo wa API ya Forvo</string>
@@ -9173,7 +9173,7 @@
     <string name="onboarding_welcome_offline_info">Uandikaji unafanya kazi nje ya mtandao. Sitalazimika kupakua au kuweka mipangilio ya kitu chochote kwanza. Zana za AI, mifano ya sauti na funguo za API ni za hiari, na unaweza kuziongeza baadaye.</string>
     <string name="onboarding_welcome_required">Bonyeza Ruka juu ili kufanya hivi baadaye.</string>
     <string name="onboarding_welcome_subtitle">Hatua mbili na unaandika.</string>
-    <string name="onboarding_welcome_title">Karibu kwenye WM Keyboard</string>
+    <string name="onboarding_welcome_title">Karibu kwenye Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Minyoo ya kupakia sauti</string>
     <string name="panel_layout_editor_caption">Bonyeza seli ili kuibadilisha. Seli za vipengele hushikilia sehemu hai za paneli. Safu zenye kipengele hushiriki kimo ambacho safu kuu huiacha.</string>
@@ -9257,7 +9257,7 @@
     <string name="phone_sync_background_info">Bila hii, simu hukutana tu wakati kibodi iko wazi kwenye zote mbili, au wakati KDE Connect inakaa juu nyuma kwenye moja yao. Ikiwa nayo, simu hii huleta kiungo chake cha KDE Connect kwa takriban sekunde 45 kila baada ya dakika 15 ikiwa kwenye Wi-Fi. Kitu chochote kinachosubiri simu nyingine, au kutoka kwake, huvuka ikiwa simu hiyo inasikiliza wakati huo pia, kwa hiyo iwashe kwenye zote mbili. Android huamua wakati ukaguzi unafanyika kweli na hupanua pengo wakati simu haifanyi kazi, kwa hiyo inafanya mkutano uwezekano mkubwa badala ya kuwa hakika. Inagharimu betri kidogo. Imewashwa kwa chaguo-msingi.</string>
     <string name="phone_sync_background_subtitle">Takriban sekunde 45 kila baada ya dakika 15 kwenye Wi-Fi, ili simu ziweze kuwasiliana kibodi ikiwa imefungwa</string>
     <string name="phone_sync_background_title">Tafuta chinichini</string>
-    <string name="phone_sync_info">Weka alama kwenye simu au kompyuta kibao uliyooanisha kupitia KDE Connect, na hizo mbili hutumiana faili zao za kusawazisha moja kwa moja kupitia Wi-Fi yako, bila seva katikati. Mabadiliko yanaunganishwa kwa sheria zile zile kama eneo lingine lolote. Mabadiliko yanasubiri kwenye kila simu hadi nyingine ifikike, kisha yanaenda. Simu zote mbili lazima ziwe zinasikiliza kwa wakati mmoja: zikiwa na kibodi wazi kwenye zote mbili, au zikiwa na Tafuta katika mandharinyuma zimewashwa. Hakuna kitu katikati kinachoshikilia faili wakati mojawapo imezimwa au haipo, kwa hiyo inapata kila kitu wakati ujao zinapokutana. Iwapo unahitaji mabadiliko yafikie simu ambayo haiwahi kuwa kwenye Wi-Fi hiyo hiyo, ongeza eneo ambalo zote mbili zinaweza kufikia pia, kama vile folda ya WebDAV, au kompyuta yenye WM Keyboard iliyooanishwa na zote mbili.</string>
+    <string name="phone_sync_info">Weka alama kwenye simu au kompyuta kibao uliyooanisha kupitia KDE Connect, na hizo mbili hutumiana faili zao za kusawazisha moja kwa moja kupitia Wi-Fi yako, bila seva katikati. Mabadiliko yanaunganishwa kwa sheria zile zile kama eneo lingine lolote. Mabadiliko yanasubiri kwenye kila simu hadi nyingine ifikike, kisha yanaenda. Simu zote mbili lazima ziwe zinasikiliza kwa wakati mmoja: zikiwa na kibodi wazi kwenye zote mbili, au zikiwa na Tafuta katika mandharinyuma zimewashwa. Hakuna kitu katikati kinachoshikilia faili wakati mojawapo imezimwa au haipo, kwa hiyo inapata kila kitu wakati ujao zinapokutana. Iwapo unahitaji mabadiliko yafikie simu ambayo haiwahi kuwa kwenye Wi-Fi hiyo hiyo, ongeza eneo ambalo zote mbili zinaweza kufikia pia, kama vile folda ya WebDAV, au kompyuta yenye Syntax iliyooanishwa na zote mbili.</string>
     <string name="phone_sync_kde_off">KDE Connect imezimwa. Washa zana ili kusawazisha na simu</string>
     <string name="phone_sync_pair_title">Oanisha simu</string>
     <string name="phone_sync_status_done">Imesasishwa, ililandanishwa mwisho %1$s</string>
@@ -9748,7 +9748,7 @@
         <item quantity="one">Programu imeleta %1$s ikiwa na ikoni %2$d.</item>
         <item quantity="other">Programu imeleta %1$s ikiwa na ikoni %2$d.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Faili hiyo si kifurushi cha ikoni cha WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Faili hiyo si kifurushi cha ikoni cha Syntax.</string>
     <string name="plugins_icons_import_read_error">Programu haikuweza kusoma faili hiyo.</string>
     <string name="plugins_icons_import_repairs_intro">Programu imebadilisha hili wakati wa kuingiza:</string>
     <string name="plugins_icons_import_subtitle">Hufungua faili ya .wmicons ambayo mtu alishiriki</string>
@@ -10121,7 +10121,7 @@
     <string name="privacy_permissions_network_state_title">Hali ya mtandao</string>
     <string name="privacy_permissions_notifications_subtitle">Vidhibiti vya midia kwenye kibodi, na misimbo ya mara moja kutoka kwa arifa zako</string>
     <string name="privacy_permissions_notifications_title">Ufikiaji wa arifa</string>
-    <string name="privacy_permissions_one_entry_info">Kibodi ina huduma tano za upatikanaji: ishara za kisoma skrini, kusoma skrini kwa AI, skrini iliyogawanyika, vitufe vya mfumo na kipanya cha kugusa. Kila moja ni tofauti ili uweze kuipa tu nguvu inayohitaji. Ikiwa hii imewashwa, Android inaorodhesha huduma moja ya WM Keyboard badala yake, na kuiwasha kunapa kibodi nguvu zote tano kwa wakati mmoja. Kila sehemu bado inatenda kazi tu unapotumia kipengele chake.\n\n      Kugeuza huficha maingizo ya zamani, kwa hiyo washa jipya katika mipangilio ya upatikanaji ya Android baadaye. Ikiwa na mipangilio salama ya Kuandika iliyotolewa kupitia Shizuku au mizizi (root), kibodi hufanya hivyo kwa ajili yako.</string>
+    <string name="privacy_permissions_one_entry_info">Kibodi ina huduma tano za upatikanaji: ishara za kisoma skrini, kusoma skrini kwa AI, skrini iliyogawanyika, vitufe vya mfumo na kipanya cha kugusa. Kila moja ni tofauti ili uweze kuipa tu nguvu inayohitaji. Ikiwa hii imewashwa, Android inaorodhesha huduma moja ya Syntax badala yake, na kuiwasha kunapa kibodi nguvu zote tano kwa wakati mmoja. Kila sehemu bado inatenda kazi tu unapotumia kipengele chake.\n\n      Kugeuza huficha maingizo ya zamani, kwa hiyo washa jipya katika mipangilio ya upatikanaji ya Android baadaye. Ikiwa na mipangilio salama ya Kuandika iliyotolewa kupitia Shizuku au mizizi (root), kibodi hufanya hivyo kwa ajili yako.</string>
     <string name="privacy_permissions_one_entry_subtitle">Orodhesha Kibodi ya WM mara moja katika mipangilio ya ufikivu ya Android, badala ya mara moja kwa kila kipengele</string>
     <string name="privacy_permissions_one_entry_title">Ingizo moja la ufikivu</string>
     <string name="privacy_permissions_one_entry_turn_on">Washa ingizo la Kibodi ya WM katika mipangilio ya ufikivu ya Android</string>
@@ -10148,7 +10148,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Mtetemo wa maoni unapobonyeza kitufe</string>
     <string name="privacy_permissions_vibrate_title">Mtetemo</string>
     <string name="privacy_qualcomm_licence_accept">Kubali na upakue</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Ili kuendesha AI kwenye NPU, kibodi inahitaji QNN runtime ya Qualcomm kwa ajili ya chip ya simu yako (karibu %1$s). Kibodi inapakua faili hizi kutoka kwenye kifurushi cha Qualcomm kwenye Maven Central, kwa hivyo Qualcomm inakupa faili hizi chini ya AI Stack License yake, si WM Keyboard. Leseni inasema lazima uwe na umri wa miaka 18 au zaidi na kwamba unakubali masharti yake.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Ili kuendesha AI kwenye NPU, kibodi inahitaji QNN runtime ya Qualcomm kwa ajili ya chip ya simu yako (karibu %1$s). Kibodi inapakua faili hizi kutoka kwenye kifurushi cha Qualcomm kwenye Maven Central, kwa hivyo Qualcomm inakupa faili hizi chini ya AI Stack License yake, si Syntax. Leseni inasema lazima uwe na umri wa miaka 18 au zaidi na kwamba unakubali masharti yake.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Leseni ya Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU runtime</string>
     <string name="privacy_qualcomm_licence_view">Tazama leseni</string>
@@ -12553,7 +12553,7 @@
     </plurals>
     <string name="supporters_hero_none">Kuwa wa kwanza kuchangia</string>
     <string name="supporters_hero_tagline">Bure, bila matangazo na bila malipo, kwa sababu ya watu kama hawa.</string>
-    <string name="supporters_intro">WM Keyboard ni bure, haina matangazo na haina kiwango cha kulipia. Watu hawa waliisapoti hata hivyo. Jina ambalo kila mmoja alitoa ndilo linaonyeshwa hapa. Orodha kwenye tovuti pia inaonyesha kile kila mmoja alichotoa.</string>
+    <string name="supporters_intro">Syntax ni bure, haina matangazo na haina kiwango cha kulipia. Watu hawa waliisapoti hata hivyo. Jina ambalo kila mmoja alitoa ndilo linaonyeshwa hapa. Orodha kwenye tovuti pia inaonyesha kile kila mmoja alichotoa.</string>
     <string name="supporters_just_now">Sasa hivi</string>
     <string name="supporters_kind_member">Mwanachama</string>
     <string name="supporters_kind_tip">Zawadi</string>
@@ -12706,7 +12706,7 @@
     <string name="theme_assets_readme_on_screen">Kwenye skrini: %1$d × %2$d px</string>
     <string name="theme_assets_readme_screen">Skrini: %1$s, msongamano %2$.2f</string>
     <string name="theme_assets_readme_template">Chora kwa: %1$d × %2$d px</string>
-    <string name="theme_assets_readme_title">Violezo vya mandhari ya WM Keyboard</string>
+    <string name="theme_assets_readme_title">Violezo vya mandhari ya Syntax</string>
     <string name="theme_assets_save_board">Hifadhi picha ya ubao</string>
     <string name="theme_assets_save_failed">Imeshindwa kuhifadhi violezo</string>
     <string name="theme_assets_save_pack">Hifadhi violezo vyote</string>
@@ -14267,7 +14267,7 @@
     <string name="toolai_strip_suggest_chars_info">Herufi ngapi kabla ya kielekezi huenda kwa mfano kwa kila ombi. Maandishi mengi huipa mfano kazi nzuri zaidi na hutoa mapendekezo bora. Maandishi machache ni ya haraka zaidi, na sehemu ndogo ya kile unachoandika hutumwa.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Ni herufi ngapi kabla ya kishale kila ombi linatuma</string>
     <string name="toolai_strip_suggest_chars_title">Maandishi ya kutuma</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Pia hutuma ujumbe wa mwisho kwenye skrini, ili mapendekezo yalingane na mazungumzo na sanduku tupu la ujumbe lipate mwanzo wa jibu. Inahitaji huduma ya kusoma skrini ya WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Pia hutuma ujumbe wa mwisho kwenye skrini, ili mapendekezo yalingane na mazungumzo na sanduku tupu la ujumbe lipate mwanzo wa jibu. Inahitaji huduma ya kusoma skrini ya Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Tumia gumzo kwenye skrini</string>
     <string name="toolai_strip_suggest_composing_delay_title">Subiri kabla ya kuuliza katikati ya neno</string>
     <string name="toolai_strip_suggest_composing_info">Kinanda pia huuliza modeli ukiwa katikati ya neno, na kwa ajili ya ubadilishaji wa usomaji wa Kichina au Kijapani. Hii hutuma maombi mengi zaidi, ambayo hugharimu zaidi kwa mtoa huduma anayelipishwa. Modeli inayotafakari kabla ya kujibu ni polepole sana kwa hili na inarukwa.</string>
@@ -14550,7 +14550,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Weka picha kamili ya 4:3 badala ya sehemu iliyo kwenye kitazamaji</string>
     <string name="tooldetail_camera_fullframe_title">Tuma picha nzima</string>
     <string name="tooldetail_camera_gallery_info">Mpangilio huu umezimwa kwa chaguomsingi, kwa sababu picha unazopiga hapa kwa kawaida ni za kutumwa mara moja na si picha za kuhifadhi. Imewashwa: kibodi hunakili kila picha kwenye ghala na pia kuituma.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Pia hifadhi picha kwenye Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Pia hifadhi picha kwenye Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Hifadhi kwenye ghala</string>
     <string name="tooldetail_camera_haptics_title">Haptiki</string>
     <string name="tooldetail_camera_info">Kibodi hukata picha kulingana na kile kinachoonekana kwenye kitafuta-mwonekano, huzihifadhi kwenye hifadhi ya faragha ya programu na kuzituma kwenye gumzo. Hakuna kinachoingia kwenye ghala yako, na kamera hufanya kazi tu wakati zana imefunguliwa.\n\n      Washa “Tuma picha nzima” ikiwa unataka picha kamili ya 4:3 na si sehemu tu iliyo kwenye kitafuta-mwonekano.</string>
@@ -15130,7 +15130,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Programu zipi zinahesabika kama muziki. %1$d zimechaguliwa</string>
     <string name="tooldetail_mediactl_apps_title">Vicheza muziki</string>
     <string name="tooldetail_mediactl_group">Kidhibiti cha midia</string>
-    <string name="tooldetail_mediactl_info">Android inaruhusu programu kusoma uchezaji wa programu nyingine kupitia msikilizaji wa arifa pekee. Msikilizaji anayesajiliwa na WM Keyboard hasomi arifa zozote. Upo ili zana ya midia iweze kupata kipindi inachokiongoza.</string>
+    <string name="tooldetail_mediactl_info">Android inaruhusu programu kusoma uchezaji wa programu nyingine kupitia msikilizaji wa arifa pekee. Msikilizaji anayesajiliwa na Syntax hasomi arifa zozote. Upo ili zana ya midia iweze kupata kipindi inachokiongoza.</string>
     <string name="tooldetail_mediactl_pin_info">Pini ni ya muda. Inaenda mwishoni mwa upau wa zana, haisogezi kamwe zana ulizojiwekea pini, na hupotea kichezaji kinapofungwa. Ikiwa tayari umeweka pini ya zana ya midia, hakuna kinachobadilika.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Weka zana ya midia kwenye upau wa vidhibiti peke yake wakati programu ya muziki inacheza</string>
     <string name="tooldetail_mediactl_pin_title">Bandika muziki unapocheza</string>
@@ -15451,7 +15451,7 @@
     <string name="tooldetail_qr_gen_ecc_m_desc">Hurekebisha takriban 15%. Inafaa kwa msimbo kwenye skrini</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Hurekebisha takriban 25%. Inafaa kwa msimbo unaochapisha</string>
     <string name="tooldetail_qr_gen_gallery_info">Pia huhifadhi kila msimbo unaotengeneza kwenye Picha/Kibodi ya WM. Mpangilio huu umezimwa kwa chaguo-msingi.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Pia hifadhi misimbo iliyotengenezwa kwenye Picha/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Pia hifadhi misimbo iliyotengenezwa kwenye Picha/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Hifadhi kwenye ghala</string>
     <string name="tooldetail_qr_gen_send_image_desc">Daima ni picha ya kawaida, ambayo kila programu inakubali</string>
     <string name="tooldetail_qr_gen_send_info">Baadhi ya programu za gumzo huonyesha picha zinazoingia bila kiputo. Hilo linaweza kuonekana kama kibandiko, ingawa lilitumwa kama picha. Hali ya vibandiko inatoa aina ya vibandiko vya WhatsApp badala yake, mahali ambapo programu inaiunga mkono.</string>
@@ -15675,7 +15675,7 @@
     <string name="tooldetail_speed_run_group">Mbio</string>
     <string name="tooldetail_speed_run_info">Mbio hupinga seva mara kumi, kisha kupakua kwa muda uliowekwa hapa, na kisha kupakia kwa muda huohuo. Nambari kuu hazijumuishi sehemu ya kwanza ya tano ya kila uhamishaji, ambapo miunganisho bado inafunguka.</string>
     <string name="tooldetail_speed_save_gallery_info">Nakala ya kila kadi unayotuma imehifadhiwa kwenye Picha/WM Kinanda. Kitufe cha Hifadhi kwenye jopo kinahifadhi kadi iwe hii imewashwa au la. Mpangilio huu umezimwa kwa chaguo-msingi.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Nakala ya kila kadi unayotuma inaenda kwenye Pictures/WM Keyboard. Kitufe cha Hifadhi cha kidirisha huhifadhi kimoja iwe hii imewashwa au la.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Nakala ya kila kadi unayotuma inaenda kwenye Pictures/Syntax. Kitufe cha Hifadhi cha kidirisha huhifadhi kimoja iwe hii imewashwa au la.</string>
     <string name="tooldetail_speed_save_gallery_title">Hifadhi kadi zilizotumwa kwenye ghala</string>
     <string name="tooldetail_speed_send_mode_image">Picha</string>
     <string name="tooldetail_speed_send_mode_info">Jinsi kadi ya ukubwa wa Stika inavyotumwa. Stika huonekana kubwa yenye mandharinyuma safi, katika programu zinazokubali stika. Picha hufanya kazi katika kila programu. Kadi za ukubwa mwingine hutumwa kila wakati kama picha.</string>
@@ -17750,7 +17750,7 @@
     <string name="update_action_later">Si sasa</string>
     <string name="update_action_notes">Ni nini kipya</string>
     <string name="update_action_update">Sasisha sasa</string>
-    <string name="update_card_available_body">Toleo jipya la WM Keyboard linapatikana kwenye %1$s. Unachagua wakati wa kulipakua na wakati wa kuliweka.</string>
+    <string name="update_card_available_body">Toleo jipya la Syntax linapatikana kwenye %1$s. Unachagua wakati wa kulipakua na wakati wa kuliweka.</string>
     <string name="update_card_available_body_versioned">Kibodi ya WM %1$s iko kwenye %2$s. Unachagua wakati wa kuipakua na wakati wa kuisakinisha.</string>
     <string name="update_card_available_title">Sasisho linapatikana</string>
     <string name="update_card_downloading_title">Inapakua sasisho</string>

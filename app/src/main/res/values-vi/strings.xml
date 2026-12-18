@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Đọc mã QR và mã vạch trên thiết bị mà không cần dịch vụ của Google (thư viện gốc)</string>
     <string name="about_community_body">Nhóm Telegram là nơi nhanh nhất để đặt câu hỏi, xem những gì người khác đã làm và biết thông tin về bản phát hành đầu tiên. Các lỗi vẫn được gửi tới GitHub, nơi chúng có thể được theo dõi cho đến khi được sửa. Chạm và giữ vào một tài khoản để sao chép liên kết của nó.</string>
     <string name="about_community_title">Cộng đồng</string>
-    <string name="about_data_packs_body">Ứng dụng tải xuống các gói dữ liệu từ kho lưu trữ dữ liệu WM Keyboard khi bạn cần. Mỗi gói giữ nguyên giấy phép của nguồn gốc, bất kể bạn có cài đặt nó hay không.</string>
+    <string name="about_data_packs_body">Ứng dụng tải xuống các gói dữ liệu từ kho lưu trữ dữ liệu Syntax khi bạn cần. Mỗi gói giữ nguyên giấy phép của nguồn gốc, bất kể bạn có cài đặt nó hay không.</string>
     <string name="about_data_title">Dữ liệu và chẩn đoán</string>
     <string name="about_debug_info_subtitle">Trường ở phía trước đã yêu cầu bàn phím những gì để dán vào báo cáo lỗi</string>
     <string name="about_debug_info_title">Thông tin gỡ lỗi</string>
@@ -157,9 +157,9 @@
     <string name="about_feedback_title">Phản hồi</string>
     <string name="about_follow_subtitle">Mẹo, tính năng mới và video ngắn</string>
     <string name="about_follow_title">Theo dõi Bàn phím WM</string>
-    <string name="about_free_software_body">WM Keyboard là phần mềm miễn phí. Bạn có thể sử dụng, thay đổi và chia sẻ nó cho người khác. Bạn phải giữ nguyên thông báo bản quyền và văn bản giấy phép đi kèm với nó.</string>
+    <string name="about_free_software_body">Syntax là phần mềm miễn phí. Bạn có thể sử dụng, thay đổi và chia sẻ nó cho người khác. Bạn phải giữ nguyên thông báo bản quyền và văn bản giấy phép đi kèm với nó.</string>
     <string name="about_launcher_name_info">Thao tác này chỉ thay đổi tên bên dưới biểu tượng, trong ngăn kéo ứng dụng và trên màn hình chính của bạn. Ở mọi nơi khác, chẳng hạn như cài đặt ứng dụng Android, danh sách bàn phím và cửa hàng ứng dụng, ứng dụng vẫn giữ nguyên tên đầy đủ. Nếu bạn đã mở ứng dụng từ biểu tượng của nó, màn hình này sẽ mở lại khi bạn thay đổi tên. Trình khởi chạy của bạn có thể mất vài giây để hiển thị tên mới. Nếu biểu tượng biến mất khỏi màn hình chính, hãy thêm lại từ ngăn kéo ứng dụng.</string>
-    <string name="about_launcher_name_subtitle">Hiển thị \"WMK\" dưới biểu tượng ứng dụng, thay vì \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Hiển thị \"WMK\" dưới biểu tượng ứng dụng, thay vì \"Syntax\"</string>
     <string name="about_launcher_name_title">Tên ứng dụng ngắn</string>
     <string name="about_launcher_shown_info">Tắt tùy chọn này để xóa biểu tượng. Bàn phím vẫn hoạt động bình thường và bạn vẫn có thể truy cập các cài đặt này bằng một lần nhấn: phím cài đặt trên bàn phím, mục nhập bàn phím trong cài đặt bàn phím của Android hoặc liên kết cài đặt. Các phím tắt nhấn giữ trên biểu tượng sẽ bị xóa cùng với nó. Trên Android 10 trở lên, Android có thể hiển thị lại biểu tượng mở trang thông tin ứng dụng, vì hệ điều hành tự động thực hiện điều đó cho mọi ứng dụng đã cài đặt không có biểu tượng riêng. Chỉ những ứng dụng đi kèm với điện thoại mới thoát khỏi điều này. Để chặn việc này cho mọi ứng dụng, hãy chạy lệnh \'adb shell settings put global show_hidden_icon_apps_enabled 0\' từ máy tính.</string>
     <string name="about_launcher_shown_subtitle">Biểu tượng ứng dụng trong ngăn kéo ứng dụng và trên màn hình chính của bạn</string>
@@ -259,7 +259,7 @@
     <string name="about_setting_links_subtitle">Sao chép một liên kết web mở một cài đặt</string>
     <string name="about_setting_links_title">Liên kết cài đặt</string>
     <string name="about_settings_app_title">Ứng dụng Cài đặt</string>
-    <string name="about_share_blurb">Hãy thử WM Keyboard, một ứng dụng bàn phím rất tốt!</string>
+    <string name="about_share_blurb">Hãy thử Syntax, một ứng dụng bàn phím rất tốt!</string>
     <string name="about_share_chooser_title">Chia sẻ Bàn phím WM</string>
     <string name="about_share_fdroid_link">Chia sẻ liên kết F-Droid</string>
     <string name="about_share_github_link">Chia sẻ liên kết GitHub</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Ngôn ngữ</item>
         <item quantity="other">Ngôn ngữ</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Tiện ích bổ sung này cần phiên bản WM Keyboard mới hơn.</string>
+    <string name="addon_detail_needs_newer_app">Tiện ích bổ sung này cần phiên bản Syntax mới hơn.</string>
     <string name="addon_detail_not_found">Ứng dụng không thể tìm thấy tiện ích bổ sung đó. Kho lưu trữ có thể đã thay đổi.</string>
     <string name="addon_detail_offline_body">Màn hình này hiển thị dữ liệu mà ứng dụng đã lưu tại thời điểm cài đặt. Ứng dụng hiện không thể đọc kho lưu trữ nên không thể kiểm tra các bản cập nhật.</string>
     <string name="addon_detail_plugins_off_body">Plugin đang tắt. Hãy bật “Cho phép plugin” trong Công cụ › Plugin. Sau đó cài đặt tiện ích bổ sung này.\n      Công cụ Plugin trên thanh công cụ là một cài đặt khác. Nó chỉ kiểm soát nơi bảng điều khiển mở ra.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Dao động</string>
     <string name="animations_zoom_label">Thu phóng</string>
     <string name="animations_zoom_pop_label">Phóng to bật lên</string>
-    <string name="app_name">Bàn phím WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Chọn một công cụ, sau đó xác nhận nơi trình khởi chạy của bạn đặt công cụ đó</string>
     <string name="app_shortcuts_home_add_title">Thêm công cụ vào màn hình chính</string>
     <string name="app_shortcuts_home_group">Màn hình chính</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Lối tắt %1$s · nhấn để chỉnh sửa trong Android</string>
     <string name="backup_android_shortcuts_off">Bàn phím không cung cấp các mục này khi tắt tính năng Mở rộng phím tắt từ điển Android</string>
     <string name="backup_android_shortcuts_title">Trong từ điển cá nhân của Android</string>
-    <string name="backup_android_unavailable_body">Android chỉ chia sẻ từ điển cá nhân với bàn phím đang được sử dụng. Hãy đặt WM Keyboard làm bàn phím hiện tại của bạn, sau đó thử lại.</string>
+    <string name="backup_android_unavailable_body">Android chỉ chia sẻ từ điển cá nhân với bàn phím đang được sử dụng. Hãy đặt Syntax làm bàn phím hiện tại của bạn, sau đó thử lại.</string>
     <string name="backup_android_unavailable_title">Từ điển của Android không khả dụng</string>
     <string name="backup_auto_charging_info">Đây là hành vi mặc định của ứng dụng. Hãy tắt nếu bạn hiếm khi sạc thiết bị đủ lâu, vì bản sao lưu sẽ không bao giờ chạy nếu không tìm thấy bộ sạc và bạn sẽ không nhận được thông báo nếu nó không thực hiện được. Quá trình này chỉ mất vài giây để sao chép nên tiêu tốn rất ít pin.</string>
     <string name="backup_auto_charging_subtitle">Đợi cho đến khi thiết bị của bạn được cắm sạc</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">Một thư mục trong tài khoản email của bạn. Nó cần máy chủ IMAP và mật khẩu</string>
     <string name="backup_auto_dest_mega_desc">Một thư mục trong MEGA của bạn, được mã hóa trên điện thoại này. Đăng nhập bằng email và mật khẩu của bạn</string>
     <string name="backup_auto_dest_nearby">Thiết bị lân cận</string>
-    <string name="backup_auto_dest_nearby_desc">Một máy tính có cài đặt WM Keyboard, kết nối qua KDE Connect trên cùng một mạng. Được tạo khi bạn thực hiện ghép nối</string>
+    <string name="backup_auto_dest_nearby_desc">Một máy tính có cài đặt Syntax, kết nối qua KDE Connect trên cùng một mạng. Được tạo khi bạn thực hiện ghép nối</string>
     <string name="backup_auto_dest_nfs_desc">Một thư mục trong bản xuất NFS trên mạng của bạn. Cần máy chủ và đường dẫn xuất</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Tài khoản Microsoft của bạn, trong thư mục ứng dụng</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Đang kiểm tra...</string>
     <string name="backup_location_type_subtitle">Các bản sao lưu nên được lưu ở đâu?</string>
     <string name="backup_location_type_title">Thêm vị trí</string>
-    <string name="backup_locations_info">Mỗi bản sao lưu tự động sẽ được gửi đến các vị trí mà bạn chọn trong mục Sao lưu tự động. Đồng bộ hóa sử dụng các vị trí mà bạn chọn trong Thiết bị đồng bộ hóa. Dữ liệu sẽ không được gửi tới máy chủ WM Keyboard.</string>
+    <string name="backup_locations_info">Mỗi bản sao lưu tự động sẽ được gửi đến các vị trí mà bạn chọn trong mục Sao lưu tự động. Đồng bộ hóa sử dụng các vị trí mà bạn chọn trong Thiết bị đồng bộ hóa. Dữ liệu sẽ không được gửi tới máy chủ Syntax.</string>
     <string name="backup_locations_title">Vị trí</string>
     <string name="backup_mega_info">MEGA mã hóa mọi tệp trên điện thoại này trước khi tải lên, giống như cách ứng dụng MEGA thực hiện. Ứng dụng giữ phiên đăng nhập chứ không giữ mật khẩu của bạn. Để kết thúc, hãy đóng phiên trong cài đặt bảo mật của MEGA.</string>
     <string name="backup_move_word_desc">Di chuyển %1$s sang một ngôn ngữ</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Hầu hết các hộp NAS trên mạng gia đình đều tạo chứng chỉ bảo mật của riêng chúng, không có cơ quan nào ký tên. Khi bật tính năng này, ứng dụng sẽ chấp nhận chứng chỉ đó, ghi nhớ chứng chỉ từ kết nối đầu tiên và từ chối chứng chỉ khác sau đó. Hãy tắt tính năng này đối với máy chủ có chứng chỉ đã ký.</string>
     <string name="backup_nas_own_cert_subtitle">Hầu hết các hộp NAS trên mạng gia đình sử dụng chứng chỉ do chính họ tạo ra. Ứng dụng ghi nhớ chứng chỉ của kết nối đầu tiên và từ chối chứng chỉ khác sau đó.</string>
     <string name="backup_nas_own_cert_title">Chấp nhận chứng chỉ của NAS</string>
-    <string name="backup_nas_path_hint_qnap">Từ gốc của NAS, bắt đầu bằng một thư mục chia sẻ, ví dụ /Public/WM Keyboard. Ứng dụng sẽ tạo các thư mục bên dưới thư mục chia sẻ.</string>
-    <string name="backup_nas_path_hint_synology">Từ gốc của NAS. /home/Drive là thư mục Synology Drive của bạn, vì vậy /home/Drive/WM Keyboard sẽ lưu trữ các bản sao lưu ở đó. Ứng dụng sẽ tự động tạo các thư mục cuối nếu chúng chưa tồn tại.</string>
+    <string name="backup_nas_path_hint_qnap">Từ gốc của NAS, bắt đầu bằng một thư mục chia sẻ, ví dụ /Public/Syntax. Ứng dụng sẽ tạo các thư mục bên dưới thư mục chia sẻ.</string>
+    <string name="backup_nas_path_hint_synology">Từ gốc của NAS. /home/Drive là thư mục Synology Drive của bạn, vì vậy /home/Drive/Syntax sẽ lưu trữ các bản sao lưu ở đó. Ứng dụng sẽ tự động tạo các thư mục cuối nếu chúng chưa tồn tại.</string>
     <string name="backup_nas_server_hint_qnap">Ví dụ: nas.local hoặc 192.168.1.20. Ứng dụng sử dụng HTTPS trên cổng 443 nếu bạn không nhập cổng. Các liên kết myQNAPcloud không hoạt động.</string>
     <string name="backup_nas_server_hint_synology">Ví dụ: nas.local hoặc 192.168.1.20:5001. Ứng dụng sử dụng HTTPS trên cổng 5001 nếu bạn không nhập cổng. Địa chỉ QuickConnect không hoạt động.</string>
     <string name="backup_nas_server_label">Địa chỉ</string>
@@ -1596,8 +1596,8 @@
     <string name="backup_nfs_port_label">Cổng NFS</string>
     <string name="backup_nfs_ports_hint">0 hỏi máy chủ. Chỉ thay đổi điều này nếu máy chủ không có portmapper.</string>
     <string name="backup_nfs_uid_label">ID người dùng</string>
-    <string name="backup_not_a_backup">Tệp đó không phải là bản sao lưu của WM Keyboard.</string>
-    <string name="backup_not_a_settings_backup">Tệp đó không phải là bản sao lưu cài đặt WM Keyboard.</string>
+    <string name="backup_not_a_backup">Tệp đó không phải là bản sao lưu của Syntax.</string>
+    <string name="backup_not_a_settings_backup">Tệp đó không phải là bản sao lưu cài đặt Syntax.</string>
     <string name="backup_pause_day">1 ngày</string>
     <string name="backup_pause_dialog_title">Tạm dừng trong bao lâu?</string>
     <string name="backup_pause_hour">1 giờ</string>
@@ -1629,13 +1629,13 @@
     <string name="backup_profile_code_label">Mã ghép nối</string>
     <string name="backup_profile_copy">Sao chép mã</string>
     <string name="backup_profile_copy_command">Sao chép lệnh</string>
-    <string name="backup_profile_intro">Thêm hồ sơ khác vào WM Keyboard trong không gian riêng tư hoặc hồ sơ công việc của bạn, và cấp cho cả hai cùng một mã. Khi cả hai đang chạy, chúng sẽ cung cấp cho nhau các tệp đồng bộ hóa của chúng trên điện thoại này. Không có gì rời khỏi điện thoại.</string>
+    <string name="backup_profile_intro">Thêm hồ sơ khác vào Syntax trong không gian riêng tư hoặc hồ sơ công việc của bạn, và cấp cho cả hai cùng một mã. Khi cả hai đang chạy, chúng sẽ cung cấp cho nhau các tệp đồng bộ hóa của chúng trên điện thoại này. Không có gì rời khỏi điện thoại.</string>
     <string name="backup_profile_linked">Đã liên kết với hồ sơ khác ngay bây giờ.</string>
-    <string name="backup_profile_not_linked">Chưa liên kết. Hồ sơ khác đang bị khóa hoặc WM Keyboard ở đó không đồng bộ qua Hồ sơ khác.</string>
+    <string name="backup_profile_not_linked">Chưa liên kết. Hồ sơ khác đang bị khóa hoặc Syntax ở đó không đồng bộ qua Hồ sơ khác.</string>
     <string name="backup_profile_paste">Dán mã</string>
     <string name="backup_profile_paste_failed">Bộ nhớ tạm không chứa mã ghép đôi.</string>
     <string name="backup_profile_separated">Android 17 trở lên giữ các ứng dụng trong các hồ sơ khác nhau tách biệt nhau. Để cho phép hai bản sao tiếp cận nhau, hãy chạy lệnh này một lần từ máy tính có adb. Hồ sơ kia hiển thị lệnh của riêng nó: hãy chạy lệnh đó nữa. Sau đó khởi động lại điện thoại.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Hồ sơ kia không phản hồi. Hãy mở khóa, mở WM Keyboard ở đó, và đảm bảo rằng nó đồng bộ qua hồ sơ Khác bằng cùng một mã.</string>
+    <string name="backup_profile_test_failed">Hồ sơ kia không phản hồi. Hãy mở khóa, mở Syntax ở đó, và đảm bảo rằng nó đồng bộ qua hồ sơ Khác bằng cùng một mã.</string>
     <string name="backup_profile_test_ok">Thành công. Hồ sơ kia đã phản hồi.</string>
     <string name="backup_proton_captcha">Proton muốn xác minh bạn là con người. Hãy đăng nhập một lần trên proton.me bằng trình duyệt trên mạng này, sau đó thử lại ở đây.</string>
     <string name="backup_proton_info">Proton Drive mã hóa mọi tệp trên điện thoại này, giống như các ứng dụng Proton. Proton chưa có giao diện công khai cho các ứng dụng như ứng dụng này, vì vậy Proton có thể thay đổi và quá trình sao lưu có thể bị dừng cho đến khi ứng dụng được cập nhật. Ứng dụng lưu trữ phiên đăng nhập và mật khẩu khóa của bạn ở dạng được bảo vệ, chứ không lưu mật khẩu của bạn.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Chia sẻ các thay đổi với các thiết bị khác của bạn</string>
     <string name="backup_sync_enabled_title">Đồng bộ hóa thiết bị này</string>
     <string name="backup_sync_error_memory">Thiết bị này đã cạn bộ nhớ trong khi đồng bộ hóa. Hãy bỏ chọn nhãn dán hoặc chủ đề trong phần đồng bộ, sau đó đồng bộ lại.</string>
-    <string name="backup_sync_error_newer">Một thiết bị khác đang chạy phiên bản WM Keyboard mới hơn và các thay đổi của thiết bị đó được niêm phong theo cách mà phiên bản này không thể mở được. Hãy cập nhật ứng dụng trên thiết bị này.</string>
+    <string name="backup_sync_error_newer">Một thiết bị khác đang chạy phiên bản Syntax mới hơn và các thay đổi của thiết bị đó được niêm phong theo cách mà phiên bản này không thể mở được. Hãy cập nhật ứng dụng trên thiết bị này.</string>
     <string name="backup_sync_error_passphrase">Một thiết bị khác đang sử dụng cụm mật khẩu khác. Hãy sử dụng cùng một cụm mật khẩu trên mọi thiết bị.</string>
     <string name="backup_sync_error_too_big">Quá lớn để đồng bộ hóa trên thiết bị này: %1$s. Mọi thứ khác đã được đồng bộ hóa.</string>
     <string name="backup_sync_error_too_big_remote">Tệp từ thiết bị khác quá lớn để thiết bị này đọc, vì vậy các thay đổi của tệp đã bị bỏ qua. Bỏ chọn nhãn dán hoặc chủ đề trên thiết bị đó.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Giữ bàn phím của bạn đồng nhất trên tất cả các thiết bị</string>
     <string name="backup_sync_needs_target">Chọn một vị trí trong Sync through.</string>
     <string name="backup_sync_paired_info">Máy tính được ghép nối sẽ trở thành một vị trí ở đây, Thiết bị lân cận, và được chọn. Đồng bộ hóa thiết bị này được bật với nó. Hai thiết bị gửi các tệp đồng bộ cho nhau khi cả hai cùng trên một mạng và bàn phím đang mở.</string>
-    <string name="backup_sync_paired_subtitle">Một máy tính có WM Keyboard mà bạn ghép nối qua KDE Connect sẽ đồng bộ hóa với điện thoại này</string>
+    <string name="backup_sync_paired_subtitle">Một máy tính có Syntax mà bạn ghép nối qua KDE Connect sẽ đồng bộ hóa với điện thoại này</string>
     <string name="backup_sync_paired_title">Đồng bộ hóa với các thiết bị đã ghép nối</string>
     <string name="backup_sync_screen_subtitle">Đồng bộ thiết bị của bạn</string>
     <string name="backup_sync_secrets_info">Cũng đồng bộ hóa khóa API và mật khẩu dịch vụ của bạn để bạn không phải nhập lại trên từng thiết bị. Chúng được mã hóa bằng mật khẩu trước khi rời khỏi điện thoại. Cài đặt này mặc định là tắt.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Trọng số</string>
     <string name="bergamot_module_title">Công cụ dịch Firefox</string>
     <string name="chewing_module_title">Công cụ Zhuyin Chewing</string>
-    <string name="clink_community_file_body">Clink chỉ chuyển các mục cộng đồng của mình cho ứng dụng Clink, vì vậy WM Keyboard không thể tải xuống mục này. Hãy xuất nó từ Clink (hoặc hỏi người đã chia sẻ tệp), sau đó nhập tệp đó vào đây.</string>
+    <string name="clink_community_file_body">Clink chỉ chuyển các mục cộng đồng của mình cho ứng dụng Clink, vì vậy Syntax không thể tải xuống mục này. Hãy xuất nó từ Clink (hoặc hỏi người đã chia sẻ tệp), sau đó nhập tệp đó vào đây.</string>
     <string name="clink_community_file_group">Mang vào</string>
     <string name="clink_community_import_subtitle">Tệp .clinktheme hoặc .clinklayout, hoặc JSON của Clink</string>
     <string name="clink_community_import_title">Nhập tệp Clink</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Khi bạn chụp ảnh màn hình của ứng dụng này, biểu mẫu phản hồi sẽ mở ra với ảnh chụp màn hình đó được đính kèm, sẵn sàng để gửi. Không có gì được gửi đi cho đến khi bạn nhấn gửi. Tính năng này được tắt theo mặc định.</string>
     <string name="feedback_screenshot_needs_14">Yêu cầu Android 14 trở lên để thông báo cho ứng dụng khi ứng dụng đó nằm trong ảnh chụp màn hình</string>
     <string name="feedback_screenshot_not_saved">Không thể lưu màn hình trên phiên bản Android này. Hãy chụp ảnh màn hình để tự đính kèm.</string>
-    <string name="feedback_screenshot_saved">Ảnh chụp màn hình đã được lưu vào thư viện của bạn, trong mục Pictures › WM Keyboard. Hãy đính kèm ảnh đó vào vấn đề từ đó.</string>
+    <string name="feedback_screenshot_saved">Ảnh chụp màn hình đã được lưu vào thư viện của bạn, trong mục Pictures › Syntax. Hãy đính kèm ảnh đó vào vấn đề từ đó.</string>
     <string name="feedback_screenshot_subtitle">Chụp màn hình ứng dụng này sẽ mở biểu mẫu phản hồi với màn hình đó</string>
     <string name="feedback_screenshot_title">Ảnh chụp màn hình để gửi phản hồi</string>
     <string name="feedback_send_email">Email</string>
@@ -4487,7 +4487,7 @@
     <string name="home_screen_theme_edit_title">Chỉnh sửa chủ đề</string>
     <string name="home_screen_themes_title">Chủ đề bàn phím</string>
     <string name="home_search_desc">Cài đặt tìm kiếm</string>
-    <string name="home_setup_active_body">WM Keyboard là bàn phím đang hoạt động của bạn.</string>
+    <string name="home_setup_active_body">Syntax là bàn phím đang hoạt động của bạn.</string>
     <string name="home_setup_disabled_body">Bật Bàn phím WM trong cài đặt hệ thống. Sau đó chọn nó làm bàn phím của bạn.</string>
     <string name="home_setup_enable_action">Bật bàn phím</string>
     <string name="home_setup_enabled_body">Bàn phím WM đã được bật. Nhấn nút bên dưới để chuyển sang bàn phím đó.</string>
@@ -4500,7 +4500,7 @@
     <string name="home_shortcut_no_answer">Không có biểu tượng nào được thêm. Kiểm tra quyền tạo lối tắt màn hình chính của ứng dụng này</string>
     <string name="home_shortcut_notes_label">Ghi chú</string>
     <string name="home_shortcut_picker_pages">Trang cài đặt</string>
-    <string name="home_shortcut_picker_title">Công cụ WM Keyboard</string>
+    <string name="home_shortcut_picker_title">Công cụ Syntax</string>
     <string name="home_shortcut_todo_label">Danh sách việc cần làm</string>
     <string name="home_shortcut_tool_screen_subtitle">Đặt %1$s trên màn hình chính của bạn. Ứng dụng sẽ mở toàn màn hình, không có hộp văn bản để nhập trước</string>
     <string name="home_shortcut_tool_subtitle">Đặt %1$s trên màn hình chính của bạn. Thao tác này mở bàn phím với công cụ trên đó, bên trên hộp văn bản của riêng nó</string>
@@ -4580,7 +4580,7 @@
     <string name="import_encrypted_body">Một cụm mật khẩu bảo vệ bản sao lưu này. Ứng dụng không thể hiển thị nội dung bên trong cho đến khi bạn mở nó. Sau khi mở, ứng dụng sẽ hỏi lại bạn trước khi thực hiện bất kỳ thay đổi nào.</string>
     <string name="import_encrypted_failed">Ứng dụng không thể mở bản sao lưu. Cụm mật khẩu không đúng hoặc tệp bị hỏng. Không có gì trên thiết bị của bạn bị thay đổi.</string>
     <string name="import_encrypted_label">Cụm mật khẩu</string>
-    <string name="import_encrypted_newer">Bản sao lưu này được tạo bởi một phiên bản WM Keyboard mới hơn, cách mã hóa của nó không thể được mở bởi phiên bản này. Hãy cập nhật ứng dụng rồi nhập lại. Không có gì trên thiết bị của bạn bị thay đổi.</string>
+    <string name="import_encrypted_newer">Bản sao lưu này được tạo bởi một phiên bản Syntax mới hơn, cách mã hóa của nó không thể được mở bởi phiên bản này. Hãy cập nhật ứng dụng rồi nhập lại. Không có gì trên thiết bị của bạn bị thay đổi.</string>
     <string name="import_encrypted_title">Mở bản sao lưu?</string>
     <string name="import_espanso_body">Đây là tệp Espanso. Ứng dụng thêm các đoạn mã của nó vào của bạn, trong một thư mục có tên %1$s, để bạn có thể tắt tất cả chúng cùng một lúc.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4747,17 +4747,17 @@
     <string name="import_link_archive_body">Liên kết này là một tệp lưu trữ chứa nhiều hơn một tệp mà Bàn phím WM có thể nhập.</string>
     <string name="import_link_archive_title">Chọn một tệp từ kho lưu trữ</string>
     <string name="import_link_confirm_artifact">Liên kết này là một tệp bản dựng.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub không cho phép ứng dụng tải xuống tệp tạo tác mà không có tài khoản, vì vậy việc này được thực hiện thông qua %1$s, một dịch vụ mà WM Keyboard không vận hành. Để sử dụng GitHub trực tiếp, hãy thêm mã thông báo trên màn hình Tiện ích bổ sung.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard sẽ sử dụng mã thông báo GitHub của bạn để lấy nó.</string>
-    <string name="import_link_confirm_file">WM Keyboard sẽ tải xuống %1$s từ %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard sẽ hỏi %1$s nội dung của liên kết này. Không có gì được nhập cho đến khi bạn xác nhận.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub không cho phép ứng dụng tải xuống tệp tạo tác mà không có tài khoản, vì vậy việc này được thực hiện thông qua %1$s, một dịch vụ mà Syntax không vận hành. Để sử dụng GitHub trực tiếp, hãy thêm mã thông báo trên màn hình Tiện ích bổ sung.</string>
+    <string name="import_link_confirm_artifact_token">Syntax sẽ sử dụng mã thông báo GitHub của bạn để lấy nó.</string>
+    <string name="import_link_confirm_file">Syntax sẽ tải xuống %1$s từ %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax sẽ hỏi %1$s nội dung của liên kết này. Không có gì được nhập cho đến khi bạn xác nhận.</string>
     <string name="import_link_confirm_signal">Liên kết này là một gói nhãn dán Signal. Bàn phím WM sẽ lấy gói từ %1$s và hiển thị cho bạn. Không có gì được thêm vào cho đến khi bạn xác nhận.</string>
-    <string name="import_link_confirm_telegram">Liên kết này là một bộ nhãn dán Telegram. WM Keyboard sẽ lấy bộ nhãn dán từ %1$s bằng mã thông báo bot của bạn và hiển thị cho bạn. Không có gì được thêm vào cho đến khi bạn xác nhận.</string>
+    <string name="import_link_confirm_telegram">Liên kết này là một bộ nhãn dán Telegram. Syntax sẽ lấy bộ nhãn dán từ %1$s bằng mã thông báo bot của bạn và hiển thị cho bạn. Không có gì được thêm vào cho đến khi bạn xác nhận.</string>
     <string name="import_link_error_download">Quá trình tải xuống không hoàn tất.</string>
     <string name="import_link_error_insecure">Bàn phím WM chỉ nhập từ các địa chỉ https.</string>
-    <string name="import_link_error_network">WM Keyboard không thể truy cập liên kết này.</string>
+    <string name="import_link_error_network">Syntax không thể truy cập liên kết này.</string>
     <string name="import_link_error_not_a_link">Không có địa chỉ web nào trong nội dung bạn đã chia sẻ.</string>
-    <string name="import_link_error_nothing">Liên kết này không chứa nội dung nào mà WM Keyboard có thể nhập.</string>
+    <string name="import_link_error_nothing">Liên kết này không chứa nội dung nào mà Syntax có thể nhập.</string>
     <string name="import_link_field_label">Liên kết</string>
     <string name="import_link_label">Nhập từ liên kết</string>
     <string name="import_link_pick_other_body">Không có mục nào trong số này là định dạng riêng của Bàn phím WM. Bạn vẫn có thể chọn một mục, và Bàn phím WM sẽ đọc nó để xem đó là gì.</string>
@@ -4770,7 +4770,7 @@
     <string name="import_link_row_subtitle">Dán địa chỉ của một chủ đề, bố cục, gói hoặc kho lưu trữ</string>
     <string name="import_link_row_title">Nhập từ liên kết</string>
     <string name="import_link_title">Nhập từ liên kết?</string>
-    <string name="import_link_token_body">Mã thông báo là tùy chọn. WM Keyboard chỉ cần mã này cho các tệp bản dựng và các tệp trong kho lưu trữ riêng tư. Nó chỉ được gửi đến GitHub, không bao giờ được đưa vào bản sao lưu và bạn có thể xóa nó tại đây bất cứ lúc nào.</string>
+    <string name="import_link_token_body">Mã thông báo là tùy chọn. Syntax chỉ cần mã này cho các tệp bản dựng và các tệp trong kho lưu trữ riêng tư. Nó chỉ được gửi đến GitHub, không bao giờ được đưa vào bản sao lưu và bạn có thể xóa nó tại đây bất cứ lúc nào.</string>
     <string name="import_link_token_label">Mã thông báo</string>
     <string name="import_link_token_set">Đặt</string>
     <string name="import_link_token_title">Mã thông báo GitHub</string>
@@ -4795,10 +4795,10 @@
     <string name="import_multiling_title">Từ bàn phím Multiling O</string>
     <string name="import_name_label">Tên</string>
     <string name="import_name_title">Nhập %1$s?</string>
-    <string name="import_not_a_backup">Tệp đó không phải là bản sao lưu của WM Keyboard.</string>
+    <string name="import_not_a_backup">Tệp đó không phải là bản sao lưu của Syntax.</string>
     <string name="import_not_a_plugin">Tệp đó không phải là plugin bàn phím WM.</string>
-    <string name="import_not_a_settings_backup">Tệp đó không phải là bản sao lưu cài đặt của WM Keyboard.</string>
-    <string name="import_not_a_sticker_pack">Tệp đó không phải là gói nhãn dán của WM Keyboard.</string>
+    <string name="import_not_a_settings_backup">Tệp đó không phải là bản sao lưu cài đặt của Syntax.</string>
+    <string name="import_not_a_sticker_pack">Tệp đó không phải là gói nhãn dán của Syntax.</string>
     <string name="import_offline_app_language_body">%1$s chứa văn bản của ứng dụng bằng ngôn ngữ khác. Nhập tệp sẽ cài đặt ngôn ngữ đó để ứng dụng có thể hiển thị.</string>
     <string name="import_offline_app_language_title">Cài đặt ngôn ngữ giao diện?</string>
     <string name="import_offline_body">%1$s chứa các tệp mà bàn phím thường tải xuống, chẳng hạn như danh sách từ, cặp từ hoặc tên biểu tượng cảm xúc. Nhập để cài đặt chúng.</string>
@@ -4874,7 +4874,7 @@
     <string name="import_signal_downloading">Đang tải xuống %1$d trên %2$d</string>
     <string name="import_signal_error_bad_key">Khóa trong liên kết này không mở được gói. Vui lòng yêu cầu lại liên kết.</string>
     <string name="import_signal_error_not_found">Signal không có gói nào với liên kết này. Gói đã bị xóa hoặc liên kết không đầy đủ.</string>
-    <string name="import_signal_gallery_subtitle">Mở thư viện cộng đồng trong trình duyệt của bạn. Nhấn \"Thêm vào Signal\" trên một gói ở đó, sau đó chọn WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Mở thư viện cộng đồng trong trình duyệt của bạn. Nhấn \"Thêm vào Signal\" trên một gói ở đó, sau đó chọn Syntax.</string>
     <string name="import_signal_gallery_title">Tìm các gói trên signalstickers.org</string>
     <string name="import_signal_link_body">Dán liên kết của gói nhãn dán. Liên kết gói bắt đầu bằng signal.art/addstickers. Ứng dụng sẽ hiển thị gói trước khi thêm vào.</string>
     <string name="import_signal_link_error">Đó không phải là liên kết của gói nhãn dán Signal.</string>
@@ -5146,7 +5146,7 @@
     <string name="import_telegram_bot_section_title">Bot của bạn</string>
     <string name="import_telegram_botfather_subtitle">Mở @BotFather trong Telegram hoặc trong trình duyệt của bạn</string>
     <string name="import_telegram_botfather_title">Tạo bot với @BotFather</string>
-    <string name="import_telegram_caption">Telegram chỉ cung cấp các bộ nhãn dán của mình cho các ứng dụng khác thông qua một bot. Bot là một tài khoản Telegram miễn phí dành cho các chương trình và bạn có thể tạo một tài khoản trong một phút. WM Keyboard sử dụng bot của bạn để lấy một bộ nhãn dán. Nó không sử dụng tài khoản Telegram cá nhân của bạn và không thực hiện bất kỳ thao tác nào khác với bot đó. Các nhãn dán động và video sẽ trở thành nhãn dán động mà bạn có thể gửi trong mọi ứng dụng. Một bộ nhãn dán bạn thêm vào sẽ trở thành một trong những gói của riêng bạn. Các nhãn dán vẫn là tác phẩm của người tạo ra chúng, vì vậy chỉ thêm những bộ nhãn dán mà bạn có thể sử dụng.</string>
+    <string name="import_telegram_caption">Telegram chỉ cung cấp các bộ nhãn dán của mình cho các ứng dụng khác thông qua một bot. Bot là một tài khoản Telegram miễn phí dành cho các chương trình và bạn có thể tạo một tài khoản trong một phút. Syntax sử dụng bot của bạn để lấy một bộ nhãn dán. Nó không sử dụng tài khoản Telegram cá nhân của bạn và không thực hiện bất kỳ thao tác nào khác với bot đó. Các nhãn dán động và video sẽ trở thành nhãn dán động mà bạn có thể gửi trong mọi ứng dụng. Một bộ nhãn dán bạn thêm vào sẽ trở thành một trong những gói của riêng bạn. Các nhãn dán vẫn là tác phẩm của người tạo ra chúng, vì vậy chỉ thêm những bộ nhãn dán mà bạn có thể sử dụng.</string>
     <string name="import_telegram_chooser_label">Thêm nhãn dán vào Bàn phím WM</string>
     <string name="import_telegram_downloading">Đang tải xuống %1$d trên %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram không chấp nhận mã thông báo bot của bạn. Hãy sao chép lại từ @BotFather.</string>
@@ -5324,7 +5324,7 @@
     <string name="kdeconnect_devices_nearby">Gần đây</string>
     <string name="kdeconnect_devices_nearby_empty">Đang tìm kiếm… Mở KDE Connect trên máy tính</string>
     <string name="kdeconnect_devices_off">Bật KDE Connect để tìm kiếm máy tính</string>
-    <string name="kdeconnect_devices_pair_code_info">Một máy tính chạy WMK Desktop hiển thị mã ghép nối trong mục Sao lưu và khôi phục › Đồng bộ thiết bị › Ghép nối điện thoại. Hướng máy ảnh của điện thoại này vào đó và mở liên kết: WM Keyboard sẽ mở tại đây và tiến hành ghép nối, không cần so sánh mã.</string>
+    <string name="kdeconnect_devices_pair_code_info">Một máy tính chạy WMK Desktop hiển thị mã ghép nối trong mục Sao lưu và khôi phục › Đồng bộ thiết bị › Ghép nối điện thoại. Hướng máy ảnh của điện thoại này vào đó và mở liên kết: Syntax sẽ mở tại đây và tiến hành ghép nối, không cần so sánh mã.</string>
     <string name="kdeconnect_devices_paired">Đã ghép nối</string>
     <string name="kdeconnect_devices_screen_subtitle">Các máy tính đã ghép nối và các máy tính ở gần</string>
     <string name="kdeconnect_devices_subtitle">%1$d đã ghép nối</string>
@@ -5396,7 +5396,7 @@
     <string name="kdeconnect_pipeline_subtitle">Chạy các phím của nó thông qua bố cục của bàn phím này, giống như bàn phím phần cứng</string>
     <string name="kdeconnect_pipeline_title">Sử dụng ngôn ngữ bàn phím</string>
     <string name="kdeconnect_receive_files_info">Các tệp do máy tính đã ghép nối gửi sẽ được lưu vào mục Tải xuống, trong thư mục Bàn phím WM, và được thêm vào lịch sử bộ nhớ tạm. Cài đặt này được bật theo mặc định.</string>
-    <string name="kdeconnect_receive_files_subtitle">Đã lưu vào mục Tải xuống, trong WM Keyboard và thêm vào lịch sử khay nhớ tạm</string>
+    <string name="kdeconnect_receive_files_subtitle">Đã lưu vào mục Tải xuống, trong Syntax và thêm vào lịch sử khay nhớ tạm</string>
     <string name="kdeconnect_receive_files_title">Nhận tệp</string>
     <string name="kdeconnect_refresh">Làm mới</string>
     <string name="kdeconnect_remote_typing_info">Cho phép bàn phím của máy tính được ghép nối nhập văn bản vào trường văn bản trên điện thoại này. Tính năng này hoạt động khi bàn phím này hiển thị và sau khi bạn ẩn nó, miễn là trường bạn mở nó vẫn được chọn, vì vậy thiết bị đầu cuối có thể sử dụng toàn bộ màn hình. Việc mở một ứng dụng hoặc trường khác sẽ kết thúc tính năng này cho đến khi bàn phím hiển thị trở lại. Nó không bao giờ hoạt động khi điện thoại bị khóa.</string>
@@ -5409,7 +5409,7 @@
     <string name="kdeconnect_share_connecting">Đang tìm máy tính của bạn…</string>
     <string name="kdeconnect_share_label">Gửi đến máy tính</string>
     <string name="kdeconnect_share_none">Không thể kết nối với máy tính đã ghép nối</string>
-    <string name="kdeconnect_share_off">KDE Connect đang tắt trong WM Keyboard</string>
+    <string name="kdeconnect_share_off">KDE Connect đang tắt trong Syntax</string>
     <string name="kdeconnect_share_sending">Đang gửi đến %1$s…</string>
     <string name="kdeconnect_share_sent">Đã gửi đến %1$s</string>
     <string name="kdeconnect_share_sheet_info">Thêm máy tính đã ghép nối của bạn vào menu chia sẻ của các ứng dụng khác, để bạn có thể gửi tệp hoặc liên kết đến máy tính đó từ bất kỳ ứng dụng nào. Tính năng này chỉ hiển thị sau khi máy tính được ghép nối. Cài đặt này bật theo mặc định.</string>
@@ -5753,7 +5753,7 @@
     <string name="langemoji_emoji_added_import_none">Không có gì để thêm. Bàn phím đã có tất cả các biểu tượng cảm xúc trong tệp này.</string>
     <string name="langemoji_emoji_added_import_subtitle">Thêm mọi biểu tượng cảm xúc mà bàn phím chưa có, từ danh sách tại unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Nhập emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Mỗi bản phát hành Unicode đều thêm biểu tượng cảm xúc mới. Cho đến khi bản cập nhật của WM Keyboard bao gồm chúng, bạn có thể thêm chúng tại đây. Biểu tượng cảm xúc đã thêm sẽ hiển thị ở cuối tab của nó trong bảng biểu tượng cảm xúc. Bạn có thể tìm kiếm nó theo tên và từ khóa, đặt làm mục yêu thích và nó sẽ hiển thị trong phần Gần đây. Khi bản cập nhật bao gồm biểu tượng cảm xúc đó, hàng của nó ở đây sẽ thông báo và bạn có thể xóa nó. Biểu tượng cảm xúc đã thêm sẽ được đưa vào bản sao lưu và đồng bộ với cài đặt của bạn.</string>
+    <string name="langemoji_emoji_added_info">Mỗi bản phát hành Unicode đều thêm biểu tượng cảm xúc mới. Cho đến khi bản cập nhật của Syntax bao gồm chúng, bạn có thể thêm chúng tại đây. Biểu tượng cảm xúc đã thêm sẽ hiển thị ở cuối tab của nó trong bảng biểu tượng cảm xúc. Bạn có thể tìm kiếm nó theo tên và từ khóa, đặt làm mục yêu thích và nó sẽ hiển thị trong phần Gần đây. Khi bản cập nhật bao gồm biểu tượng cảm xúc đó, hàng của nó ở đây sẽ thông báo và bạn có thể xóa nó. Biểu tượng cảm xúc đã thêm sẽ được đưa vào bản sao lưu và đồng bộ với cài đặt của bạn.</string>
     <string name="langemoji_emoji_added_keywords_hint">Phân tách chúng bằng dấu phẩy. Tìm kiếm sẽ tìm thấy biểu tượng cảm xúc theo tên của nó và theo các từ này.</string>
     <string name="langemoji_emoji_added_keywords_label">Từ khóa</string>
     <string name="langemoji_emoji_added_list_title">Emoji bạn đã thêm</string>
@@ -5865,7 +5865,7 @@
     <string name="langemoji_emoji_grid_size_info">Bảng biểu tượng cảm xúc vừa với số cột mà chiều rộng của nó cho phép, và mỗi ô có chiều rộng ít nhất là bằng kích thước này. Kích thước nhỏ hơn sẽ chứa nhiều biểu tượng cảm xúc hơn trên một màn hình. Kích thước lớn hơn sẽ dàn trải chúng ra và mỗi biểu tượng dễ nhấn hơn. Khi kích thước biểu tượng cảm xúc bên dưới cần nhiều không gian hơn mức này, các ô sẽ tự mở rộng để vừa với nó.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Độ rộng tối thiểu của mỗi ô trong lưới biểu tượng cảm xúc. Kích thước nhỏ hơn sẽ chứa được nhiều cột hơn</string>
     <string name="langemoji_emoji_grid_size_title">Kích thước lưới</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Các thiết bị cũ và một số thương hiệu có phông chữ biểu tượng cảm xúc cũ hơn biểu tượng cảm xúc mới nhất. Những biểu tượng đó sau đó hiển thị dưới dạng ô \"tofu\" trống. Cài đặt này ẩn mọi biểu tượng cảm xúc mà phông chữ trên thiết bị của bạn không thể hiển thị. Để xem tất cả, hãy đặt phông chữ biểu tượng cảm xúc ở trên thành \"Google\" (Noto Color Emoji). Bạn cũng có thể cài đặt phông chữ biểu tượng cảm xúc đầy đủ từ Addons, chẳng hạn như Twemoji hoặc OpenMoji. WM Keyboard không có phông chữ biểu tượng cảm xúc riêng. Nó sử dụng phông chữ bạn chọn tại đây.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Các thiết bị cũ và một số thương hiệu có phông chữ biểu tượng cảm xúc cũ hơn biểu tượng cảm xúc mới nhất. Những biểu tượng đó sau đó hiển thị dưới dạng ô \"tofu\" trống. Cài đặt này ẩn mọi biểu tượng cảm xúc mà phông chữ trên thiết bị của bạn không thể hiển thị. Để xem tất cả, hãy đặt phông chữ biểu tượng cảm xúc ở trên thành \"Google\" (Noto Color Emoji). Bạn cũng có thể cài đặt phông chữ biểu tượng cảm xúc đầy đủ từ Addons, chẳng hạn như Twemoji hoặc OpenMoji. Syntax không có phông chữ biểu tượng cảm xúc riêng. Nó sử dụng phông chữ bạn chọn tại đây.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Phông chữ bạn đã chọn ở trên chỉ bao gồm các biểu tượng cảm xúc được tích hợp sẵn trong đó. Thông thường, chỉ bản phát hành mới nhất mới có các biểu tượng cảm xúc mới nhất. Bàn phím không ẩn các biểu tượng cảm xúc đó. Nó vẽ từng biểu tượng bằng phông chữ biểu tượng cảm xúc của thiết bị, vì vậy bạn vẫn thấy chúng nhưng ở một kiểu khác.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Bỏ qua các biểu tượng cảm xúc hiển thị dưới dạng ô trống trong bảng, tìm kiếm và gợi ý</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Ẩn các biểu tượng cảm xúc mà thiết bị của bạn không thể hiển thị</string>
@@ -6087,7 +6087,7 @@
     <string name="langemoji_lang_keymaps_title">Bố cục phím</string>
     <string name="langemoji_lang_metered_subtitle">Xác nhận tải xuống ngôn ngữ khi bạn không sử dụng Wi-Fi</string>
     <string name="langemoji_lang_metered_title">Hỏi trước khi tải xuống qua dữ liệu di động</string>
-    <string name="langemoji_lang_os_switcher_info">Bàn phím đăng ký mọi bố cục bạn bật dưới dạng một kiểu phụ của phương thức nhập Android. Sau đó, trang \"Chọn phương thức nhập\" của hệ thống sẽ liệt kê chúng và bạn có thể thay đổi giữa chúng ở đó. Tắt tùy chọn này để chỉ giữ việc chuyển đổi ngôn ngữ bên trong bàn phím, bằng phím 🌐, vuốt phím cách hoặc bộ chọn. Khi đó, bàn phím không cung cấp kiểu phụ nào cho hệ thống và trang này liệt kê nó là \"WM Keyboard\" thay vì tên một ngôn ngữ.\n\n      Việc đăng ký một ngôn ngữ và làm cho nó có thể chuyển đổi là hai việc khác nhau. Android chỉ liệt kê các ngôn ngữ mà một thứ gì đó bật lên. Cho đến lúc đó, Android tự chọn chúng từ các ngôn ngữ trên thiết bị của bạn và thường chọn một ngôn ngữ. Trên Android 14 trở lên, bàn phím sẽ tự động bật tất cả cho bạn. Trên các phiên bản cũ hơn, hãy chọn chúng theo cách thủ công trong cài đặt hệ thống với hàng bên dưới.</string>
+    <string name="langemoji_lang_os_switcher_info">Bàn phím đăng ký mọi bố cục bạn bật dưới dạng một kiểu phụ của phương thức nhập Android. Sau đó, trang \"Chọn phương thức nhập\" của hệ thống sẽ liệt kê chúng và bạn có thể thay đổi giữa chúng ở đó. Tắt tùy chọn này để chỉ giữ việc chuyển đổi ngôn ngữ bên trong bàn phím, bằng phím 🌐, vuốt phím cách hoặc bộ chọn. Khi đó, bàn phím không cung cấp kiểu phụ nào cho hệ thống và trang này liệt kê nó là \"Syntax\" thay vì tên một ngôn ngữ.\n\n      Việc đăng ký một ngôn ngữ và làm cho nó có thể chuyển đổi là hai việc khác nhau. Android chỉ liệt kê các ngôn ngữ mà một thứ gì đó bật lên. Cho đến lúc đó, Android tự chọn chúng từ các ngôn ngữ trên thiết bị của bạn và thường chọn một ngôn ngữ. Trên Android 14 trở lên, bàn phím sẽ tự động bật tất cả cho bạn. Trên các phiên bản cũ hơn, hãy chọn chúng theo cách thủ công trong cài đặt hệ thống với hàng bên dưới.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Thêm từng ngôn ngữ vào bộ chuyển đổi phương thức nhập của hệ thống</string>
     <string name="langemoji_lang_os_switcher_title">Liệt kê ngôn ngữ trong bộ chuyển đổi Android</string>
     <string name="langemoji_lang_per_app_title">Ngôn ngữ theo ứng dụng</string>
@@ -6764,7 +6764,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Nút Zawgyi trên các bố cục tiếng Miến Điện viết văn bản cho phông chữ Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Cho phép đầu ra Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Điện thoại được cài đặt cho Zawgyi sử dụng phông chữ Zawgyi thay vì phông chữ Myanmar và phông chữ đó hiển thị các chữ cái Unicode theo thứ tự sai. Các phím và gợi ý của bàn phím là Unicode, vì vậy trên điện thoại như vậy chúng có thể trông bị lỗi. Khi bật tùy chọn này, bàn phím sẽ vẽ tiếng Miến Điện bằng bản sao Noto Sans Myanmar của riêng nó, một phông chữ Unicode, bất kể điện thoại đang sử dụng phông chữ nào. Phông chữ sẽ được tải xuống một lần từ kho dữ liệu của WM Keyboard (195 KB) vào lần đầu tiên bàn phím cần dùng đến. Phông chữ Myanmar mà bạn đã chọn trong phần Giao diện vẫn được ưu tiên hiển thị trước.</string>
+    <string name="languages_zawgyi_key_font_info">Điện thoại được cài đặt cho Zawgyi sử dụng phông chữ Zawgyi thay vì phông chữ Myanmar và phông chữ đó hiển thị các chữ cái Unicode theo thứ tự sai. Các phím và gợi ý của bàn phím là Unicode, vì vậy trên điện thoại như vậy chúng có thể trông bị lỗi. Khi bật tùy chọn này, bàn phím sẽ vẽ tiếng Miến Điện bằng bản sao Noto Sans Myanmar của riêng nó, một phông chữ Unicode, bất kể điện thoại đang sử dụng phông chữ nào. Phông chữ sẽ được tải xuống một lần từ kho dữ liệu của Syntax (195 KB) vào lần đầu tiên bàn phím cần dùng đến. Phông chữ Myanmar mà bạn đã chọn trong phần Giao diện vẫn được ưu tiên hiển thị trước.</string>
     <string name="languages_zawgyi_key_font_subtitle">Vẽ các phím tiếng Miến Điện bằng Noto Sans Myanmar, dành cho điện thoại có phông chữ mặc định là Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Phông chữ chính Unicode</string>
     <string name="launcherappicons_caption">Nhấn vào một ứng dụng để chọn biểu tượng khác cho ứng dụng đó từ bất kỳ gói nào đã cài đặt. Các biểu tượng do chính gói đó cung cấp cho ứng dụng sẽ xuất hiện trước.</string>
@@ -7865,7 +7865,7 @@
     <string name="link_update_available_versioned">Phiên bản %1$s có trên %2$s. Hãy cập nhật, sau đó mở lại liên kết.</string>
     <string name="link_update_check_failed">Kiểm tra phiên bản mới hơn không thành công.</string>
     <string name="link_update_checking">Đang tìm phiên bản mới hơn…</string>
-    <string name="link_update_lead_row">Liên kết này mở một cài đặt mà WM Keyboard %1$s không có.</string>
+    <string name="link_update_lead_row">Liên kết này mở một cài đặt mà Syntax %1$s không có.</string>
     <string name="link_update_lead_screen">Liên kết này mở một màn hình mà Bàn phím WM %1$s không có.</string>
     <string name="link_update_missing_body">Liên kết cho biết phiên bản %1$s đã có tính năng này, vì vậy cập nhật cũng không giúp ích gì. Liên kết có thể bị sai, hoặc cài đặt đã bị di chuyển hoặc xóa bỏ.</string>
     <string name="link_update_no_updater">Bản sao ứng dụng này không thể kiểm tra cập nhật. Hãy tìm phiên bản mới hơn tại nơi bạn đã tải ứng dụng hoặc trong các bản phát hành trên GitHub.</string>
@@ -7972,7 +7972,7 @@
     <string name="lookup_screen_off">Bật tính năng đọc màn hình để tra từ trên màn hình</string>
     <string name="lookup_selection">Tra cứu “%1$s”</string>
     <string name="lookup_settings_anki_auto">Tự động</string>
-    <string name="lookup_settings_anki_auto_desc">Thêm trực tiếp vào bộ thẻ khi AnkiDroid cho phép WM Keyboard thêm vào, nếu không sẽ dùng trình chỉnh sửa của AnkiDroid với nội dung đã được điền sẵn</string>
+    <string name="lookup_settings_anki_auto_desc">Thêm trực tiếp vào bộ thẻ khi AnkiDroid cho phép Syntax thêm vào, nếu không sẽ dùng trình chỉnh sửa của AnkiDroid với nội dung đã được điền sẵn</string>
     <string name="lookup_settings_anki_direct">Trực tiếp đến bộ thẻ</string>
     <string name="lookup_settings_anki_direct_desc">Thẳng đến bộ thẻ. Lần đầu tiên, Bàn phím WM sẽ yêu cầu quyền của AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Trình chỉnh sửa của AnkiDroid</string>
@@ -7980,7 +7980,7 @@
     <string name="lookup_settings_anki_info">Cách một từ được chuyển đến AnkiDroid dưới dạng thẻ ghi nhớ. Thêm thẳng vào bộ thẻ sẽ thêm thẻ mà không cần bước tiếp theo, và yêu cầu quyền của AnkiDroid trong lần đầu tiên. Trình soạn thảo của AnkiDroid mở ra với ghi chú đã được điền sẵn để bạn kiểm tra và lưu. Chế độ Tự động sử dụng cách đầu tiên khi AnkiDroid cho phép, và sử dụng trình soạn thảo trong các trường hợp khác. Mặc định là Tự động.</string>
     <string name="lookup_settings_anki_subtitle">Cách một từ được gửi đến AnkiDroid</string>
     <string name="lookup_settings_anki_title">Thêm vào Anki</string>
-    <string name="lookup_settings_deck_hint">Được tạo trong lần sử dụng đầu tiên. Một loại ghi chú có tên WM Keyboard Look-up cũng được tạo.</string>
+    <string name="lookup_settings_deck_hint">Được tạo trong lần sử dụng đầu tiên. Một loại ghi chú có tên Syntax Look-up cũng được tạo.</string>
     <string name="lookup_settings_deck_title">Bộ thẻ AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Tùy chọn. Lấy khóa tại api.forvo.com để thêm giọng đọc của Forvo. Khóa này không bao giờ được đưa vào bản sao lưu.</string>
     <string name="lookup_settings_forvo_title">Khóa API Forvo</string>
@@ -8002,7 +8002,7 @@
     <string name="lookup_settings_tap_title">Chạm vào một từ trên màn hình</string>
     <string name="lookup_translations">Bản dịch</string>
     <string name="lookup_voice_forvo">Forvo: %1$s</string>
-    <string name="media_listener_label">Điều khiển phương tiện WM Keyboard</string>
+    <string name="media_listener_label">Điều khiển phương tiện Syntax</string>
     <string name="models_cancel_download_desc">Hủy tải xuống</string>
     <string name="models_catalog_hide_desc">Ẩn danh sách các mô hình</string>
     <string name="models_catalog_show_desc">Hiển thị danh sách các mô hình</string>
@@ -8379,7 +8379,7 @@
     <string name="musicapps_off_body">Những dấu tích này không có tác dụng cho đến khi công cụ phương tiện được bật và được thiết lập để tự ghim khi nhạc đang phát.</string>
     <string name="musicapps_other_group">Các ứng dụng khác</string>
     <string name="musicapps_players_group">Trình phát</string>
-    <string name="musicapps_reset_subtitle">Khôi phục các dấu phím WM Keyboard của trình phát sau khi cài đặt mới</string>
+    <string name="musicapps_reset_subtitle">Khôi phục các dấu phím Syntax của trình phát sau khi cài đặt mới</string>
     <string name="musicapps_reset_title">Đặt lại về danh sách mặc định</string>
     <string name="musicapps_search_empty">Không có ứng dụng đã cài đặt nào khớp với tìm kiếm đó.</string>
     <string name="musicapps_search_hint">Tìm kiếm ứng dụng đã cài đặt</string>
@@ -8950,7 +8950,7 @@
         <item quantity="other">%1$d địa chỉ, dạng danh sách</item>
     </plurals>
     <string name="offline_import_avro_done">Từ điển Avro trên máy tính, dành cho danh sách gợi ý tiếng Bengal</string>
-    <string name="offline_import_bergamot_browser_note">Các liên kết này dẫn đến bản sao tệp của Mozilla trên GitHub của WM Keyboard, có thể mở bằng bất kỳ trình duyệt nào.</string>
+    <string name="offline_import_bergamot_browser_note">Các liên kết này dẫn đến bản sao tệp của Mozilla trên GitHub của Syntax, có thể mở bằng bất kỳ trình duyệt nào.</string>
     <string name="offline_import_bergamot_subtitle">Ba hoặc bốn tệp của một hướng được lấy trên thiết bị khác, tất cả cùng một lúc</string>
     <string name="offline_import_bergamot_waiting">Đã giữ cho %1$s. Vẫn cần các tệp khác, hoặc thư viện Dịch Firefox</string>
     <string name="offline_import_busy">Quá trình tải xuống cùng một mục đang diễn ra. Hãy thử lại sau khi hoàn tất.</string>
@@ -9134,7 +9134,7 @@
     <string name="onboarding_persona_title">Cá nhân hóa trải nghiệm</string>
     <string name="onboarding_recommended_badge">Được đề xuất</string>
     <string name="onboarding_restore_action">Khôi phục bản sao lưu</string>
-    <string name="onboarding_restore_info">Chuyển từ điện thoại hoặc bàn phím khác? Bản sao lưu từ WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys hoặc AnySoftKeyboard sẽ thiết lập mọi thứ và ứng dụng sẽ bỏ qua các câu hỏi.</string>
+    <string name="onboarding_restore_info">Chuyển từ điện thoại hoặc bàn phím khác? Bản sao lưu từ Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys hoặc AnySoftKeyboard sẽ thiết lập mọi thứ và ứng dụng sẽ bỏ qua các câu hỏi.</string>
     <string name="onboarding_restored_info">Bản sao lưu của bạn đã được khôi phục. Hãy bật bàn phím ở trên, sau đó nhấn Hoàn tất.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Vuốt nhanh để di chuyển con trỏ. Nhấn và giữ, sau đó vuốt để thay đổi ngôn ngữ</string>
     <string name="onboarding_spacebar_cursor_language_title">Con trỏ và ngôn ngữ</string>
@@ -9172,7 +9172,7 @@
     <string name="onboarding_welcome_offline_info">Tính năng nhập văn bản hoạt động ngoại tuyến. Bạn không cần tải xuống hoặc thiết lập bất cứ thứ gì trước. Các công cụ AI, mô hình giọng nói và khóa API là tùy chọn, bạn có thể thêm chúng sau.</string>
     <string name="onboarding_welcome_required">Bật Bàn phím WM và chọn nó để tiếp tục. Nhấn Bỏ qua ở đầu màn hình để thiết lập sau.</string>
     <string name="onboarding_welcome_subtitle">Chỉ hai bước là bạn có thể bắt đầu gõ.</string>
-    <string name="onboarding_welcome_title">Chào mừng bạn đến với WM Keyboard</string>
+    <string name="onboarding_welcome_title">Chào mừng bạn đến với Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Nén tải lên giọng nói</string>
     <string name="panel_layout_editor_caption">Nhấn vào một ô để thay đổi nó. Các ô thành phần chứa các phần trực tiếp của bảng điều khiển. Các hàng có thành phần sẽ chia sẻ chiều cao mà các hàng phím để lại.</string>
@@ -9265,7 +9265,7 @@
     <string name="phone_sync_status_reachable">Đang kết nối được, đã cập nhật</string>
     <string name="phone_sync_status_sent">Đã gửi %1$s, đang đợi xác nhận</string>
     <string name="phone_sync_status_waiting">Các thay đổi từ %1$s đang chờ được đồng bộ</string>
-    <string name="phone_sync_subtitle">Đồng bộ hóa trực tiếp với điện thoại khác chạy WM Keyboard, không qua máy chủ trung gian</string>
+    <string name="phone_sync_subtitle">Đồng bộ hóa trực tiếp với điện thoại khác chạy Syntax, không qua máy chủ trung gian</string>
     <string name="phone_sync_title">Điện thoại qua KDE Connect</string>
     <string name="phoneformats_add_action">Thêm định dạng</string>
     <string name="phoneformats_add_body">Nhập số điện thoại mà bạn thường sao chép. Bàn phím sẽ tạo định dạng từ đó. Bạn cũng có thể tự viết định dạng: X là bất kỳ chữ số nào và chữ số bạn nhập phải khớp.</string>
@@ -9747,7 +9747,7 @@
         <item quantity="one">Ứng dụng đã nhập %1$s với %2$d biểu tượng.</item>
         <item quantity="other">Ứng dụng đã nhập %1$s với %2$d biểu tượng.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Tệp đó không phải là gói biểu tượng WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Tệp đó không phải là gói biểu tượng Syntax.</string>
     <string name="plugins_icons_import_read_error">Ứng dụng không thể đọc tệp đó.</string>
     <string name="plugins_icons_import_repairs_intro">Ứng dụng đã thay đổi điều này trong quá trình nhập:</string>
     <string name="plugins_icons_import_subtitle">Mở tệp .wmicons mà ai đó đã chia sẻ</string>
@@ -9837,7 +9837,7 @@
     <string name="plugins_install_actions_intro">Thao tác này thêm các mục sau vào thanh phía trên văn bản bạn chọn:</string>
     <string name="plugins_install_checking_title">Đang kiểm tra trình bổ trợ…</string>
     <string name="plugins_install_confirm_title">Cài đặt “%1$s”?</string>
-    <string name="plugins_install_default_description">Một plugin của WM Keyboard.</string>
+    <string name="plugins_install_default_description">Một plugin của Syntax.</string>
     <string name="plugins_install_done_message">Ứng dụng đã cài đặt %1$s.</string>
     <string name="plugins_install_failed_error">Ứng dụng không thể cài đặt plugin đó.</string>
     <string name="plugins_install_file_subtitle">Chọn một tệp .wmplugin</string>
@@ -9854,7 +9854,7 @@
     <string name="plugins_log_title">Nhật ký</string>
     <string name="plugins_module_title">Plugin</string>
     <string name="plugins_new_since_update">Bản cập nhật gần đây nhất đã thêm: %1$s. Chúng đang tắt cho đến khi bạn bật lên.</string>
-    <string name="plugins_not_a_plugin_error">Tệp đó không phải là plugin của WM Keyboard.</string>
+    <string name="plugins_not_a_plugin_error">Tệp đó không phải là plugin của Syntax.</string>
     <string name="plugins_parked_delete">Xóa dữ liệu mà %1$s đã lưu giữ</string>
     <string name="plugins_parked_delete_confirm_body">Hành động này không thể hoàn tác. Việc cài đặt lại plugin sẽ bắt đầu với trạng thái trống.</string>
     <string name="plugins_parked_delete_confirm_title">Xóa dữ liệu mà %1$s đã lưu giữ?</string>
@@ -10075,7 +10075,7 @@
     <string name="privacy_lock_use_pin">Sử dụng mã PIN</string>
     <string name="privacy_native_downloads_confirm_action">Bật</string>
     <string name="privacy_native_downloads_confirm_title">Tải xuống các tệp mà F-Droid chưa kiểm tra?</string>
-    <string name="privacy_native_downloads_info">Bản dựng F-Droid này bỏ qua các thư viện gốc hỗ trợ một số tính năng, chẳng hạn như nhập liệu bằng giọng nói ngoại tuyến và kiểm tra ngữ pháp. Khi bật cài đặt này, bàn phím sẽ tải xuống thư viện vào lần đầu tiên tính năng cần dùng, từ kho lưu trữ dữ liệu WM Keyboard trên GitHub. Bằng cách bật tính năng này, bạn chọn bỏ qua các bước kiểm tra của F-Droid: F-Droid không xây dựng hoặc xem xét các tệp này. Trước khi bàn phím sử dụng tệp, nó sẽ so sánh tệp đó với tổng kiểm tra được tích hợp trong ứng dụng này. Bạn cũng có thể tự nhập tệp từ Cài đặt › Giới thiệu › Bộ nhớ.</string>
+    <string name="privacy_native_downloads_info">Bản dựng F-Droid này bỏ qua các thư viện gốc hỗ trợ một số tính năng, chẳng hạn như nhập liệu bằng giọng nói ngoại tuyến và kiểm tra ngữ pháp. Khi bật cài đặt này, bàn phím sẽ tải xuống thư viện vào lần đầu tiên tính năng cần dùng, từ kho lưu trữ dữ liệu Syntax trên GitHub. Bằng cách bật tính năng này, bạn chọn bỏ qua các bước kiểm tra của F-Droid: F-Droid không xây dựng hoặc xem xét các tệp này. Trước khi bàn phím sử dụng tệp, nó sẽ so sánh tệp đó với tổng kiểm tra được tích hợp trong ứng dụng này. Bạn cũng có thể tự nhập tệp từ Cài đặt › Giới thiệu › Bộ nhớ.</string>
     <string name="privacy_native_downloads_title">Tải xuống các thư viện tính năng</string>
     <string name="privacy_on_device_info">Việc nhập liệu hoạt động hoàn toàn trên thiết bị này. Danh sách từ, dự đoán, tự động sửa lỗi, chuyển tự và tìm kiếm biểu tượng cảm xúc là một phần của ứng dụng và không cần kết nối mạng. Ứng dụng không có đo lường từ xa và không có phân tích. Chỉ có công cụ mới sử dụng mạng và chỉ tại thời điểm bạn nhấn vào nó: dịch, thời tiết, tìm kiếm web, tìm kiếm hình ảnh, ảnh GIF, nhãn dán, tra cứu từ điển và các công cụ AI. Bạn có thể tắt từng công cụ trên màn hình Công cụ.</string>
     <string name="privacy_other_apps_group_title">Ứng dụng khác</string>
@@ -10147,7 +10147,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Phản hồi rung khi bạn nhấn phím</string>
     <string name="privacy_permissions_vibrate_title">Rung</string>
     <string name="privacy_qualcomm_licence_accept">Chấp nhận và tải xuống</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Để chạy AI trên NPU, bàn phím cần thời gian chạy QNN của Qualcomm cho chip điện thoại của bạn (khoảng %1$s). Bàn phím tải xuống từ gói của chính Qualcomm trên Maven Central, vì vậy Qualcomm cung cấp cho bạn các tệp này theo Giấy phép AI Stack của họ, không phải WM Keyboard. Giấy phép quy định rằng bạn phải từ 18 tuổi trở lên và bạn chấp nhận các điều khoản của nó.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Để chạy AI trên NPU, bàn phím cần thời gian chạy QNN của Qualcomm cho chip điện thoại của bạn (khoảng %1$s). Bàn phím tải xuống từ gói của chính Qualcomm trên Maven Central, vì vậy Qualcomm cung cấp cho bạn các tệp này theo Giấy phép AI Stack của họ, không phải Syntax. Giấy phép quy định rằng bạn phải từ 18 tuổi trở lên và bạn chấp nhận các điều khoản của nó.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Giấy phép của Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Thời gian chạy Qualcomm NPU</string>
     <string name="privacy_qualcomm_licence_view">Xem giấy phép</string>
@@ -11575,7 +11575,7 @@
     <string name="send_share_sheet_info">Thêm tính năng Gửi bằng Bàn phím WM vào bảng chia sẻ của các ứng dụng khác, nằm bên cạnh các ứng dụng bạn chia sẻ tới. Cài đặt này được bật theo mặc định.</string>
     <string name="send_share_sheet_subtitle">Gửi bằng Bàn phím WM, bên cạnh các ứng dụng bạn chia sẻ đến.</string>
     <string name="send_share_sheet_title">Hiển thị trong bảng chia sẻ của các ứng dụng khác</string>
-    <string name="send_share_title">Gửi bằng WM Keyboard</string>
+    <string name="send_share_title">Gửi bằng Syntax</string>
     <string name="send_share_to">Đến %1$s</string>
     <string name="send_share_unreadable">Không thể đọc các tệp đó.</string>
     <string name="send_share_upload">Tải lên</string>
@@ -12552,7 +12552,7 @@
     </plurals>
     <string name="supporters_hero_none">Hãy là người đầu tiên đóng góp</string>
     <string name="supporters_hero_tagline">Miễn phí, không quảng cáo và không tính phí, nhờ có những người như thế này.</string>
-    <string name="supporters_intro">WM Keyboard miễn phí, không quảng cáo và không có gói trả phí. Những người này vẫn ủng hộ nó. Chỉ tên mà mỗi người cung cấp mới được hiển thị ở đây. Danh sách trên trang web cũng hiển thị những gì mỗi người đã đóng góp.</string>
+    <string name="supporters_intro">Syntax miễn phí, không quảng cáo và không có gói trả phí. Những người này vẫn ủng hộ nó. Chỉ tên mà mỗi người cung cấp mới được hiển thị ở đây. Danh sách trên trang web cũng hiển thị những gì mỗi người đã đóng góp.</string>
     <string name="supporters_just_now">Vừa xong</string>
     <string name="supporters_kind_member">Thành viên</string>
     <string name="supporters_kind_tip">Tiền boa</string>
@@ -13197,7 +13197,7 @@
     <string name="theme_import_row_title">Nhập một chủ đề</string>
     <string name="theme_import_screenshot_subtitle">Màu sắc, hình dạng phím và nền được đọc từ ảnh chụp bàn phím</string>
     <string name="theme_import_unreadable_error">Ứng dụng không thể đọc tệp đó. Tệp có thể lớn hơn 64 MB hoặc không còn tồn tại.</string>
-    <string name="theme_import_wrong_file_error">Tệp đó không phải là chủ đề của WM Keyboard.</string>
+    <string name="theme_import_wrong_file_error">Tệp đó không phải là chủ đề của Syntax.</string>
     <string name="theme_key_background_title">Nền phím</string>
     <string name="theme_key_border_title">Viền phím</string>
     <string name="theme_key_caps_art_section_body">Hình ảnh hiển thị trực tiếp trên các phím thay vì ở phía sau. Hình ảnh trên các phím cắt hình nền của chủ đề thành các mảnh, mỗi mảnh trên một phím và một mảnh động tiếp tục phát ở đó. Thanh trượt làm mờ hình ảnh trong phần Bảng cũng làm mờ các mảnh này.\n\n      Hình ảnh chủ đề là hình ảnh giống như Hình nền trong phần Bảng. Nếu bạn thay đổi hoặc xóa nó ở một nơi, nó sẽ thay đổi ở cả hai nơi. Khi bạn chọn một hình ở đây, nó sẽ nằm trên các phím và bảng chỉ hiển thị màu sắc hoặc dải màu của nó ở giữa các phím. Hình nền phong cảnh, nếu bạn đã đặt, sẽ thay thế nó trên các phím ở chế độ ngang.</string>
@@ -13631,7 +13631,7 @@
     <string name="theme_skin_remove_action">Xóa hình ảnh chủ đạo</string>
     <string name="theme_skin_section_body">Các phím vẽ tay từ tệp: mỗi loại phím được vẽ thành các lớp hình dạng vectơ, được tô màu theo bảng màu của chủ đề. Bố cục tệp khớp với tài liệu giao diện của bàn phím Kyng. Nghệ thuật phím thay thế màu sắc, chất liệu và viền của phím.</string>
     <string name="theme_skin_section_title">Hình ảnh chủ đạo</string>
-    <string name="theme_skin_unreadable">Tệp này không có nghệ thuật phím nào mà WM Keyboard có thể đọc.</string>
+    <string name="theme_skin_unreadable">Tệp này không có nghệ thuật phím nào mà Syntax có thể đọc.</string>
     <string name="theme_sound_title">Âm thanh phím</string>
     <string name="theme_strip_sheet_title">Thanh gợi ý</string>
     <string name="theme_suggestion_bar_body">Màu sắc phía sau các thanh ở trên và dưới các phím. Đây là dải gợi ý, hàng thanh công cụ, hàng biểu tượng cảm xúc, hàng ký hiệu, thanh từ điển, thanh văn bản kiểu cách và các macro lựa chọn. Ở chế độ Tự động, các thanh sẽ hiển thị màu của bàn phím, hoặc hình ảnh hoặc dải màu của bàn phím. Các từ trên dải gợi ý giữ nguyên màu sắc từ bàn phím. Nếu bạn muốn màu này khác biệt đáng kể so với bàn phím, hãy thiết lập thêm Văn bản gợi ý trong nhóm Bảng điều khiển và gợi ý.</string>
@@ -13806,7 +13806,7 @@
     <string name="tool_screen_not_current">Công cụ này chạy bên trong Bàn phím WM. Hãy đặt Bàn phím WM làm bàn phím của bạn để mở công cụ này ở đây.</string>
     <string name="tool_screen_starting">Đang khởi động Bàn phím WM…</string>
     <string name="tool_shortcut_field_hint">Văn bản mà công cụ gõ sẽ xuất hiện ở đây</string>
-    <string name="tool_shortcut_not_current">Công cụ mở trong WM Keyboard, đây không phải là bàn phím đang được sử dụng</string>
+    <string name="tool_shortcut_not_current">Công cụ mở trong Syntax, đây không phải là bàn phím đang được sử dụng</string>
     <string name="tool_shortcut_switch_action">Chuyển bàn phím</string>
     <string name="toolai_ai_action_append_info">Kết quả được thêm vào sau văn bản của bạn. Văn bản của bạn vẫn giữ nguyên. Khi tắt, kết quả sẽ thay thế vị trí văn bản của bạn.</string>
     <string name="toolai_ai_action_append_subtitle">Thay thế sẽ thêm kết quả vào sau văn bản của bạn thay vì thay thế nó</string>
@@ -13851,7 +13851,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Nhập từ WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Nhập các thao tác của WM Translate. Nhập lại sẽ cập nhật chúng.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate không có hành động nào để chia sẻ.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate không phản hồi. Hãy cập nhật hoặc bật kết nối WM Keyboard.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate không phản hồi. Hãy cập nhật hoặc bật kết nối Syntax.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Đã nhập %1$d thao tác từ WM Translate.</item>
         <item quantity="other">Đã nhập %1$d thao tác từ WM Translate.</item>
@@ -14549,7 +14549,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Giữ nguyên toàn bộ ảnh 4:3 thay vì phần hiển thị trong khung ngắm</string>
     <string name="tooldetail_camera_fullframe_title">Gửi toàn bộ ảnh</string>
     <string name="tooldetail_camera_gallery_info">Cài đặt này bị tắt theo mặc định vì ảnh bạn chụp ở đây thường là ảnh gửi một lần chứ không phải ảnh để lưu. Bật: bàn phím sẽ sao chép mọi ảnh vào thư viện và cũng gửi ảnh đó.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Đồng thời giữ ảnh trong Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Đồng thời giữ ảnh trong Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Lưu vào thư viện</string>
     <string name="tooldetail_camera_haptics_title">Phản hồi rung</string>
     <string name="tooldetail_camera_info">Bàn phím cắt ảnh theo những gì kính ngắm hiển thị, lưu chúng vào bộ nhớ riêng của ứng dụng và gửi chúng vào cuộc trò chuyện. Không có gì đi vào thư viện của bạn và máy ảnh chỉ chạy khi công cụ đang mở.\n\n      Bật “Gửi toàn bộ ảnh” nếu bạn muốn ảnh 4:3 đầy đủ chứ không chỉ phần trong kính ngắm.</string>
@@ -14731,8 +14731,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Tùy chọn này mở trình quét tài liệu riêng của bàn phím. Nó tìm trang trong ảnh camera hoặc ảnh chụp, cho phép bạn di chuyển các góc, làm phẳng trang và có thể làm sạch thành giấy trắng với màu sắc, xám hoặc đen trắng. Các trang đã quét sẽ trả về dưới dạng hình ảnh. Bàn phím sẽ đưa chúng vào cuộc trò chuyện giống như ảnh chụp từ camera khi nó mở lại. Mọi thứ đều chạy trên thiết bị của bạn mà không cần dịch vụ Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Quét bằng trình quét riêng của bàn phím thay vì của Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Sử dụng máy quét tích hợp</string>
-    <string name="tooldetail_doc_scan_gallery_info">Cũng lưu mỗi trang đã quét vào Thư mục Pictures/WM Keyboard, để bạn giữ lại một bản sao sau khi gửi. Cài đặt này được tắt theo mặc định.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Đồng thời giữ các trang đã quét trong Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Cũng lưu mỗi trang đã quét vào Thư mục Pictures/Syntax, để bạn giữ lại một bản sao sau khi gửi. Cài đặt này được tắt theo mặc định.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Đồng thời giữ các trang đã quét trong Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Lưu vào thư viện</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Trình quét tích hợp mở ra ở vị trí của các phím, giống như trình quét văn bản và ứng dụng vẫn hiển thị ở phía trên. Khi tắt tính năng này, trình quét sẽ mở ở chế độ toàn màn hình. Cài đặt này bật theo mặc định.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Trình quét tích hợp mở ra thay vì các phím, giống như trình quét văn bản. Tắt: toàn màn hình</string>
@@ -15029,7 +15029,7 @@
     <string name="tooldetail_launcher_route_untested">chưa kiểm tra</string>
     <string name="tooldetail_launcher_route_vivo">Cửa sổ nhỏ vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Cửa sổ nhỏ Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">Đang chạy. Nhấn để cho phép WM Keyboard</string>
+    <string name="tooldetail_launcher_shizuku_allow">Đang chạy. Nhấn để cho phép Syntax</string>
     <string name="tooldetail_launcher_shizuku_denied">Shizuku đã bị từ chối hỏng lại. Cho phép Bàn phím WM trong danh sách ứng dụng của Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Cho phép ứng dụng mở dạng nổi hoặc chia đôi trên các điện thoại từ chối tính năng này. Nhấn để tải Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Đã cho phép. Cửa sổ nổi và chia đôi màn hình có thể sử dụng khi không có gì khác hoạt động</string>
@@ -15449,8 +15449,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Khôi phục khoảng 7% mã bị hỏng. Chứa được nhiều văn bản nhất</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Khôi phục khoảng 15%. Tốt cho mã trên màn hình</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Khôi phục khoảng 25%. Tốt cho mã mà bạn in ra</string>
-    <string name="tooldetail_qr_gen_gallery_info">Cũng lưu mọi mã bạn tạo vào Thư mục Pictures/WM Keyboard. Cài đặt này bị tắt theo mặc định.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Đồng thời giữ các mã đã tạo trong Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Cũng lưu mọi mã bạn tạo vào Thư mục Pictures/Syntax. Cài đặt này bị tắt theo mặc định.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Đồng thời giữ các mã đã tạo trong Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Lưu vào thư viện</string>
     <string name="tooldetail_qr_gen_send_image_desc">Luôn là hình ảnh đơn giản mà mọi ứng dụng đều chấp nhận</string>
     <string name="tooldetail_qr_gen_send_info">Một số ứng dụng trò chuyện hiển thị hình ảnh gửi đến dưới dạng ảnh thường không có khung bong bóng. Điều đó có thể trông giống như một nhãn dán, mặc dù nó được gửi dưới dạng hình ảnh. Chế độ nhãn dán cung cấp loại nhãn dán WhatsApp thay thế, nơi ứng dụng hỗ trợ nó.</string>
@@ -15528,7 +15528,7 @@
     <string name="tooldetail_remote_pair_code_field">Mã trên TV</string>
     <string name="tooldetail_remote_pair_connecting">Đang kết nối…</string>
     <string name="tooldetail_remote_pair_done">Đã ghép nối. Điều khiển từ xa nằm trong bảng Điều khiển từ xa của bàn phím.</string>
-    <string name="tooldetail_remote_pair_lg">Nhìn vào TV: TV hỏi có chấp nhận WM Keyboard không. Hãy chọn Chấp nhận bằng điều khiển từ xa của TV.</string>
+    <string name="tooldetail_remote_pair_lg">Nhìn vào TV: TV hỏi có chấp nhận Syntax không. Hãy chọn Chấp nhận bằng điều khiển từ xa của TV.</string>
     <string name="tooldetail_remote_pair_refused">TV đã từ chối. Hãy thử lại và chấp nhận trên TV.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Thiết bị Roku đang từ chối các điều khiển từ xa. Trên Roku, hãy mở Cài đặt, Hệ thống, Cài đặt hệ thống nâng cao, Điều khiển bằng ứng dụng trên thiết bị di động, và cho phép truy cập mạng.</string>
     <string name="tooldetail_remote_pair_samsung">Nhìn vào TV: TV sẽ hỏi có cho phép Bàn phím WM hay không. Hãy chọn Cho phép bằng điều khiển của TV.</string>
@@ -15673,8 +15673,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Không thể truy xuất danh sách. Vui lòng nhập địa chỉ máy chủ trong phần Cài đặt thay thế.</string>
     <string name="tooldetail_speed_run_group">Lần chạy</string>
     <string name="tooldetail_speed_run_info">Một lần chạy sẽ gửi tín hiệu đến máy chủ mười lần, sau đó tải xuống trong khoảng thời gian đã đặt ở đây, rồi tải lên trong cùng khoảng thời gian đó. Các con số tiêu đề không tính một phần năm đầu tiên của mỗi lần truyền, khi các kết nối vẫn đang trong quá trình thiết lập.</string>
-    <string name="tooldetail_speed_save_gallery_info">Bản sao của mọi thẻ bạn gửi được lưu vào Pictures/WM Keyboard. Nút Lưu trên bảng điều khiển sẽ lưu thẻ bất kể tính năng này có được bật hay không. Cài đặt này mặc định là tắt.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Một bản sao của mỗi thẻ bạn gửi sẽ đi vào mục Ảnh/WM Keyboard. Nút Lưu của bảng sẽ lưu một bản bất kể tính năng này đang bật hay tắt.</string>
+    <string name="tooldetail_speed_save_gallery_info">Bản sao của mọi thẻ bạn gửi được lưu vào Pictures/Syntax. Nút Lưu trên bảng điều khiển sẽ lưu thẻ bất kể tính năng này có được bật hay không. Cài đặt này mặc định là tắt.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Một bản sao của mỗi thẻ bạn gửi sẽ đi vào mục Ảnh/Syntax. Nút Lưu của bảng sẽ lưu một bản bất kể tính năng này đang bật hay tắt.</string>
     <string name="tooldetail_speed_save_gallery_title">Lưu thẻ đã gửi vào thư viện</string>
     <string name="tooldetail_speed_send_mode_image">Ảnh</string>
     <string name="tooldetail_speed_send_mode_info">Cách gửi một thẻ có kích thước Nhãn dán. Nhãn dán hiển thị lớn với nền trong suốt, trong các ứng dụng hỗ trợ nhãn dán. Hình ảnh hoạt động trong mọi ứng dụng. Các thẻ có kích thước khác luôn được gửi dưới dạng hình ảnh.</string>
@@ -16121,7 +16121,7 @@
     <string name="tooldetail_wiki_source_title">Nơi tìm kiếm</string>
     <string name="tooldetail_wmcalendar_backend_app">Lịch WM</string>
     <string name="tooldetail_wmcalendar_backend_device">Lịch của điện thoại</string>
-    <string name="tooldetail_wmcalendar_backend_info">Lịch của điện thoại là mọi lịch mà tài khoản của bạn đồng bộ với điện thoại và cần quyền truy cập lịch. WM Calendar không cần quyền truy cập ở đây: bàn phím hỏi ứng dụng, ứng dụng chỉ trả lời WM Keyboard thực tế. Các sự kiện từ WM Calendar được thay đổi và xóa trong WM Calendar; Mở trong ứng dụng sẽ đưa bạn đến đó. Nếu WM Calendar bị xóa, công cụ sẽ quay lại lịch của điện thoại.</string>
+    <string name="tooldetail_wmcalendar_backend_info">Lịch của điện thoại là mọi lịch mà tài khoản của bạn đồng bộ với điện thoại và cần quyền truy cập lịch. WM Calendar không cần quyền truy cập ở đây: bàn phím hỏi ứng dụng, ứng dụng chỉ trả lời Syntax thực tế. Các sự kiện từ WM Calendar được thay đổi và xóa trong WM Calendar; Mở trong ứng dụng sẽ đưa bạn đến đó. Nếu WM Calendar bị xóa, công cụ sẽ quay lại lịch của điện thoại.</string>
     <string name="tooldetail_wmcalendar_backend_subtitle">Công cụ hiển thị lịch nào và thêm sự kiện mới vào lịch đó.</string>
     <string name="tooldetail_wmcalendar_backend_title">Sự kiện từ</string>
     <string name="tooldetail_wmcalendar_images_info">Hình ảnh được đọc trên điện thoại bởi công cụ mà công cụ OCR sẽ sử dụng cho ngôn ngữ bàn phím đầu tiên của bạn mà hệ thống có thể đọc: ML Kit, PaddleOCR hoặc gói Tesseract. Trình đọc trực tuyến không bao giờ được gọi và không có gì được tải xuống cho việc này: nếu không có công cụ nào sẵn sàng trên điện thoại, Lịch WM sẽ nhận thông báo đọc thất bại. Chỉ Lịch WM thực tế mới được phản hồi và chỉ đối với hình ảnh mà ứng dụng này chia sẻ từ các tệp của chính nó.</string>
@@ -17750,7 +17750,7 @@
     <string name="update_action_later">Để sau</string>
     <string name="update_action_notes">Có gì mới</string>
     <string name="update_action_update">Cập nhật ngay</string>
-    <string name="update_card_available_body">Một phiên bản mới hơn của WM Keyboard đã có trên Play Store. Nó sẽ tải xuống trong nền và bạn có thể chọn thời điểm cài đặt.</string>
+    <string name="update_card_available_body">Một phiên bản mới hơn của Syntax đã có trên Play Store. Nó sẽ tải xuống trong nền và bạn có thể chọn thời điểm cài đặt.</string>
     <string name="update_card_available_body_versioned">Bàn phím WM %1$s đang ở phiên bản %2$s. Bạn có thể chọn thời điểm tải xuống và cài đặt.</string>
     <string name="update_card_available_title">Đã có bản cập nhật</string>
     <string name="update_card_downloading_title">Đang tải xuống bản cập nhật</string>

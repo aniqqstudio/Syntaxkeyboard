@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Sistem varsayılanı (%1$s)</string>
     <string name="about_app_language_title">Uygulama dili</string>
     <string name="about_app_title">Uygulama</string>
-    <string name="about_bug_report_email_subject">WM Keyboard hata raporu</string>
+    <string name="about_bug_report_email_subject">Syntax hata raporu</string>
     <string name="about_bundled_addis_scribe_used">Amharca, Tigrinya, Afaan Oromo ve Svahili için çevrimdışı Sherpa modelleri, istek üzerine indirilir</string>
     <string name="about_bundled_aiowebostv_used">TV uzaktan kumandası ile eşleştiğinde bir LG TV\'nin kaydı gösterilir</string>
     <string name="about_bundled_androidx_used">Kullanıcı arayüzü araç seti, gezinme, DataStore, CameraX ve otomatik doldurma</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Google hizmetleri olmadan cihaz üzerinde QR kodlarını ve barkodları okur (yerel kütüphane)</string>
     <string name="about_community_body">Telegram grubu soru sormak, diğer insanların neler yaptığını görmek ve bir sürümden ilk haberdar olmak için en hızlı yerdir. Hatalar hala düzeltilmek üzere takip edilebilecekleri GitHub\'a gönderilmelidir. Bağlantısını kopyalamak için bir hesaba dokunup basılı tutun.</string>
     <string name="about_community_title">Topluluk</string>
-    <string name="about_data_packs_body">Uygulama, ihtiyaç duyduğunuzda veri paketlerini WM Keyboard veri deposundan indirir. Her paket, yükleseniz de yüklemeseniz de kaynağının lisansını korur.</string>
+    <string name="about_data_packs_body">Uygulama, ihtiyaç duyduğunuzda veri paketlerini Syntax veri deposundan indirir. Her paket, yükleseniz de yüklemeseniz de kaynağının lisansını korur.</string>
     <string name="about_data_title">Veri ve tanılama</string>
     <string name="about_debug_info_subtitle">Bir hata raporuna yapıştırmak için klavyeden öndeki alanın ne istediğeri</string>
     <string name="about_debug_info_title">Hata ayıklama bilgisi</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Bir sorun bildirmek için en iyi seçenek bir sorun kaydı oluşturmaktır. Başka bir kullanıcı da aynı sorunu yaşıyor olabilir. Raporunuz gizliyse e-posta da iyi bir seçenektir. Her iki durumda da, raporunuzla birlikte yukarıdaki Tanılama metnini gönderin. Bu metin hangi sürümün ve hangi cihazın kullanıldığını belirtir ve asla yazdığınız metni içermez.</string>
     <string name="about_feedback_title">Geri bildirim</string>
     <string name="about_follow_subtitle">İpuçları, yeni özellikler ve kısa videolar</string>
-    <string name="about_follow_title">WM Keyboard\'u Takip Et</string>
-    <string name="about_free_software_body">WM Keyboard özgür bir yazılımdır. Onu kullanabilir, değiştirebilir ve başkalarına verebilirsiniz. Telif hakkı bildirimini ve lisans metnini onunla birlikte saklamanız gerekir.</string>
+    <string name="about_follow_title">Syntax\'u Takip Et</string>
+    <string name="about_free_software_body">Syntax özgür bir yazılımdır. Onu kullanabilir, değiştirebilir ve başkalarına verebilirsiniz. Telif hakkı bildirimini ve lisans metnini onunla birlikte saklamanız gerekir.</string>
     <string name="about_launcher_name_info">Bu, yalnızca uygulama çekmecenizde ve ana ekranınızda simgenin altındaki adı değiştirir. Android uygulama ayarları, klavye listesi ve uygulama mağazaları gibi diğer her yerde uygulama tam adını korur. Uygulamayı simgesinden açtıysanız, adı değiştirdiğinizde bu ekran tekrar açılır. Başlatıcınızın yeni adı göstermesi birkaç saniye sürebilir. Simge ana ekranınızdan kaybolursa, uygulama çekmecesinden tekrar ekleyin.</string>
-    <string name="about_launcher_name_subtitle">Uygulama simgesinin altında \"WM Keyboard\" yerine \"WMK\" göster</string>
+    <string name="about_launcher_name_subtitle">Uygulama simgesinin altında \"Syntax\" yerine \"WMK\" göster</string>
     <string name="about_launcher_name_title">Kısa uygulama adı</string>
     <string name="about_launcher_shown_info">Simgesini kaldırmak için bunu kapatın. Klavye çalışmaya devam eder ve bu ayarlara yine bir dokunuşla ulaşılabilir: klavyedeki ayarlar tuşu, Android\'in klavye ayarlarındaki klavye girişi veya bir ayarlar bağlantısı. Simge üzerindeki uzun basma kısayolları da onunla birlikte gider. Android 10 ve daha yeni sürümlerde, Android kendi simgesi olmayan her yüklü uygulama için yaptığı gibi, bunun yerine Uygulama bilgileri sayfasını açan bir simge koyabilir. Sadece telefonla birlikte gelen uygulamalar bundan kaçar. Bunu her uygulama için durdurmak istiyorsanız, bir bilgisayardan adb shell settings put global show_hidden_icon_apps_enabled 0 komutunu çalıştırın.</string>
     <string name="about_launcher_shown_subtitle">Uygulama çekmecenizdeki ve ana ekranınızdaki uygulama simgesi</string>
@@ -259,7 +259,7 @@
     <string name="about_setting_links_subtitle">Bir ayarı açan web bağlantısını kopyalayın</string>
     <string name="about_setting_links_title">Ayar bağlantıları</string>
     <string name="about_settings_app_title">Ayarlar uygulaması</string>
-    <string name="about_share_blurb">Çok iyi bir klavye uygulaması olan WM Keyboard\'u deneyin!</string>
+    <string name="about_share_blurb">Çok iyi bir klavye uygulaması olan Syntax\'u deneyin!</string>
     <string name="about_share_chooser_title">WM Klavye\'yi paylaş</string>
     <string name="about_share_fdroid_link">F-Droid bağlantısını paylaş</string>
     <string name="about_share_github_link">GitHub bağlantısını paylaş</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Dil</item>
         <item quantity="other">Diller</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Bu eklenti, WM Keyboard\'un daha yeni bir sürümünü gerektirir.</string>
+    <string name="addon_detail_needs_newer_app">Bu eklenti, Syntax\'un daha yeni bir sürümünü gerektirir.</string>
     <string name="addon_detail_not_found">Uygulama bu eklentiyi bulamıyor. Depo muhtemelen değişmiş olabilir.</string>
     <string name="addon_detail_offline_body">Bu ekran, uygulamanın yükleme sırasında kaydettiği verileri gösterir. Uygulama şu anda depoyu okuyamadığı için güncellemeleri kontrol edemez.</string>
     <string name="addon_detail_plugins_off_body">Eklentiler kapalı. Araçlar › Eklentiler altından “Eklentilere izin ver” seçeneğini açın. Ardından bu eklentiyi yükleyin.\n      Araç çubuğundaki Eklentiler aracı farklı bir ayardır. Sadece panelin nerede açılacağını kontrol eder.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Sallantı</string>
     <string name="animations_zoom_label">Yakınlaştır</string>
     <string name="animations_zoom_pop_label">Yakınlaştırıp belirme</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Bir araç seçin, ardından başlatıcınızın onu nereye yerleştireceğini onaylayın</string>
     <string name="app_shortcuts_home_add_title">Ana ekrana bir araç ekle</string>
     <string name="app_shortcuts_home_group">Ana ekran</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">E-posta hesabınızdaki bir klasör. IMAP sunucusu ve şifre gerektirir</string>
     <string name="backup_auto_dest_mega_desc">MEGA\'nızda, bu telefonda şifrelenmiş bir klasör. E-postanız ve şifrenizle giriş yapın</string>
     <string name="backup_auto_dest_nearby">Yakındaki cihaz</string>
-    <string name="backup_auto_dest_nearby_desc">Aynı ağ üzerinde KDE Connect aracılığıyla WM Keyboard yüklü bir bilgisayar. Eşleştirme yapıldığında oluşturulur</string>
+    <string name="backup_auto_dest_nearby_desc">Aynı ağ üzerinde KDE Connect aracılığıyla Syntax yüklü bir bilgisayar. Eşleştirme yapıldığında oluşturulur</string>
     <string name="backup_auto_dest_nfs_desc">Ağınızdaki bir NFS dışa aktarımında bulunan bir klasör. Sunucu ve dışa aktarım yolu gereklidir</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Microsoft hesabınız, uygulama klasöründe</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Test ediliyor...</string>
     <string name="backup_location_type_subtitle">Yedeklemeler nereye gitmeli?</string>
     <string name="backup_location_type_title">Bir konum ekle</string>
-    <string name="backup_locations_info">Her otomatik yedekleme, Otomatik yedekleme kısmında işaretlediğiniz konumlara gider. Eşitleme, Eşitleme cihazları kısmında işaretlediğiniz konumları kullanır. WM Keyboard sunucusuna hiçbir şey gitmez.</string>
+    <string name="backup_locations_info">Her otomatik yedekleme, Otomatik yedekleme kısmında işaretlediğiniz konumlara gider. Eşitleme, Eşitleme cihazları kısmında işaretlediğiniz konumları kullanır. Syntax sunucusuna hiçbir şey gitmez.</string>
     <string name="backup_locations_title">Konumlar</string>
     <string name="backup_mega_info">MEGA uygulamasının yaptığı gibi, MEGA da bu telefondaki her dosyayı yüklenmeden önce şifreler. Uygulama şifrenizi değil, oturum açma oturumunu saklar. Kapatmak için MEGA güvenlik ayarlarındaki oturumu sonlandırın.</string>
     <string name="backup_move_word_desc">%1$s öğesini bir dile taşı</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Ev ağındaki çoğu NAS cihazı, hiçbir yetkili tarafından imzalanmamış kendi güvenlik sertifikasını oluşturur. Bu özellik açık olduğunda, uygulama bu sertifikayı kabul eder, ilk bağlantıdakini hatırlar ve daha sonra farklı bir sertifikayı reddeder. İmzalı bir sertifikaya sahip bir sunucu için bunu kapalı tutun.</string>
     <string name="backup_nas_own_cert_subtitle">Ev ağındaki NAS kutularının çoğu kendi oluşturdukları bir sertifikayı kullanır. Uygulama ilk bağlantının sertifikasını hatırlar ve daha sonra farklı bir tanesini reddeder.</string>
     <string name="backup_nas_own_cert_title">NAS sertifikasını kabul et</string>
-    <string name="backup_nas_path_hint_qnap">Paylaşılan bir klasörden başlayarak NAS\'ın en üstünden, örneğin /Public/WM Keyboard. Uygulama, paylaşımın altındaki klasörleri oluşturur.</string>
-    <string name="backup_nas_path_hint_synology">NAS\'ın kökünden. /home/Drive Synology Drive\'ınızdır, dolayısıyla /home/Drive/WM Keyboard yedeklemeleri oraya kaydeder. Uygulama, son klasörler yoksa onları oluşturur.</string>
+    <string name="backup_nas_path_hint_qnap">Paylaşılan bir klasörden başlayarak NAS\'ın en üstünden, örneğin /Public/Syntax. Uygulama, paylaşımın altındaki klasörleri oluşturur.</string>
+    <string name="backup_nas_path_hint_synology">NAS\'ın kökünden. /home/Drive Synology Drive\'ınızdır, dolayısıyla /home/Drive/Syntax yedeklemeleri oraya kaydeder. Uygulama, son klasörler yoksa onları oluşturur.</string>
     <string name="backup_nas_server_hint_qnap">Örneğin, nas.local veya 192.168.1.20. Hiçbir bağlantı noktası yazmazsanız uygulama 443 numaralı bağlantı noktasında HTTPS kullanır. myQNAPcloud bağlantıları çalışmaz.</string>
     <string name="backup_nas_server_hint_synology">Örneğin, nas.local veya 192.168.1.20:5001. Bağlantı noktası girmezseniz uygulama 5001 numaralı bağlantı noktasında HTTPS kullanır. QuickConnect adresleri çalışmaz.</string>
     <string name="backup_nas_server_label">Adres</string>
@@ -1622,7 +1622,7 @@
     </plurals>
     <string name="backup_pick_words_title">Kelimeleri sil</string>
     <string name="backup_pick_words_unlisted">Yalnızca hiçbir listede yer almayan kelimeler</string>
-    <string name="backup_profile_clips_subtitle">İkisi bağlı olduğu sürece, burada kopyaladığınız her metin hemen diğer profildeki WM Keyboard panosuna gider. Parolalar ve diğer gizli panolar asla gitmez. Bu olmadan, panolar Ne senkronize edilsin altında Pano işaretlendiğinde sonraki senkronizasyonla gider.</string>
+    <string name="backup_profile_clips_subtitle">İkisi bağlı olduğu sürece, burada kopyaladığınız her metin hemen diğer profildeki Syntax panosuna gider. Parolalar ve diğer gizli panolar asla gitmez. Bu olmadan, panolar Ne senkronize edilsin altında Pano işaretlendiğinde sonraki senkronizasyonla gider.</string>
     <string name="backup_profile_clips_title">Her kopyayı hemen gönder</string>
     <string name="backup_profile_code_hint">Her iki profilde de aynı kodu kullanın. Bunu diğer profile kopyalayın veya kodu buradan yapıştırın.</string>
     <string name="backup_profile_code_invalid">Bir kod 20 harf ve rakamdan oluşur. Diğer profilden kopyalayıp buraya yapıştırın.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Değişiklikleri diğer cihazlarınızla paylaşın</string>
     <string name="backup_sync_enabled_title">Bu cihazı senkronize et</string>
     <string name="backup_sync_error_memory">Eşitleme sırasında bu cihazın belleği tükendi. Eşitlenenler arasından çıkartmaları veya temaları kaldırın ve ardından yeniden eşitleyin.</string>
-    <string name="backup_sync_error_newer">Başka bir cihazda WM Keyboard\'un daha yeni bir sürümü çalışıyor ve bu sürümün açamayacağı şekilde değişiklikleri mühürlenmiş. Bu cihazdaki uygulamayı güncelleyin.</string>
+    <string name="backup_sync_error_newer">Başka bir cihazda Syntax\'un daha yeni bir sürümü çalışıyor ve bu sürümün açamayacağı şekilde değişiklikleri mühürlenmiş. Bu cihazdaki uygulamayı güncelleyin.</string>
     <string name="backup_sync_error_passphrase">Başka bir cihaz farklı bir parola kullanıyor. Her cihazda aynı parolayı kullanın.</string>
     <string name="backup_sync_error_too_big">Bu cihazın senkronize etmesi için çok büyük: %1$s. Diğer her şey senkronize edildi.</string>
     <string name="backup_sync_error_too_big_remote">Başka bir cihazdaki dosya, bu cihazın okuyamayacağı kadar büyük, bu nedenle değişiklikleri dışarıda bırakıldı. O cihazdaki çıkartmaları veya temaları devre dışı bırakın.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Klavyenizi tüm cihazlarınızda aynı tutun</string>
     <string name="backup_sync_needs_target">Eşitleme içinden bir konum işaretleyin.</string>
     <string name="backup_sync_paired_info">Eşleştirilmiş bir bilgisayar burada bir konum, Yakındaki cihaz haline gelir ve işaretlenir. Bu cihazla senkronizasyon açıktır. Her ikisi de aynı ağdayken ve klavye açıkken, birbirlerine senkronizasyon dosyalarını gönderirler.</string>
-    <string name="backup_sync_paired_subtitle">KDE Connect üzerinden eşleştirdiğiniz WM Keyboard yüklü bir bilgisayar bu telefonla senkronize olur</string>
+    <string name="backup_sync_paired_subtitle">KDE Connect üzerinden eşleştirdiğiniz Syntax yüklü bir bilgisayar bu telefonla senkronize olur</string>
     <string name="backup_sync_paired_title">Eşleştirilmiş cihazlarla senkronize et</string>
     <string name="backup_sync_screen_subtitle">Cihazlarınızı aynı tutun</string>
     <string name="backup_sync_secrets_info">API anahtarlarınızı ve servis şifrelerinizi de senkronize eder, böylece her cihazda bunları tekrar yazmak zorunda kalmazsınız. Telefonunuzdan ayrılmadan önce bir şifre ile şifrelenirler. Bu ayar varsayılan olarak kapalıdır.</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">Klavye, Kullanım Erişimi aracılığıyla kopyalama yaptığınız anda ön plandaki uygulamayı okur. Bazı kopyaların kaynak uygulaması yoktur; örneğin arka plan senkronizasyonundan gelen bir kopya. Uygulama kullanımınızla ilgili hiçbir bilgi cihazınızdan dışarı çıkmaz.</string>
     <string name="clipboard_track_source_subtitle">Bir klibin hangi uygulamadan geldiğini kaydedin. Görmek için bir klibe basılı tutun. Bu, Kullanım Erişimi izni gerektirir</string>
     <string name="clipboard_track_source_title">Kaynak uygulamayı göster</string>
-    <string name="clipboard_trim_copies_info">Pano geçmişi, kopyaladığınız metnin etrafındaki boşlukları ve satır sonlarını hariç tutar ancak sistem panosu bunları korur; bu nedenle bir uygulamanın kendi menüsünden yapılan yapıştırma işlemi bunları geri getirebilir. Bu ayar açık olduğunda, \"Sistem panosunu da değiştir\" ayarı ne olursa olsun, sistem panosundaki düz metinlerden de kaldırılırlar. Birden fazla satıra sahip metinler yalnızca önceki boş satırları kaybeder ve kopyalanan kodun hizasında kalabilmesi için ilk satırından önceki boşlukları korur. Tek satır olarak kopyalanan kod girintisini kaybeder. Metnin içinde hiçbir şey değişmez ve yalnızca boşluklardan oluşan bir kopyalama olduğu gibi kalır. Biçimlendirmesini kaybedecek olan biçimlendirilmiş metinler, resimler, dosyalar, bir uygulamanın düz metin olarak kopyalamadığı bağlantılar, şifre olarak işaretlenen veya şifre gibi görünen kopyalar, bir şifre alanında yapılan kopyalar ve klavyenin gizli tuttuğu kopyalar da aynı kalır. Bu özellik, yalnızca WM Keyboard klavyeniz olduğunda ve pano geçmişi açık olduğunda çalışır; gizli mod duraklattığında veya telefon kilitliyken çalışmaz. Android 13 ve sonraki sürümlerde, telefonun kopyalama önizlemesi kırpılmış metinle güncellenebilir veya tekrar görünebilir. Android 12\'den itibaren kırpılmış metin WM Keyboard\'dan kopyalanmış sayılır, bu nedenle onu geldiği uygulamaya geri yapıştırmak, Android\'in uygulamanın panonuzdan yapıştırdığına dair mesajını gösterebilir. Bu ayar varsayılan olarak kapalıdır.</string>
+    <string name="clipboard_trim_copies_info">Pano geçmişi, kopyaladığınız metnin etrafındaki boşlukları ve satır sonlarını hariç tutar ancak sistem panosu bunları korur; bu nedenle bir uygulamanın kendi menüsünden yapılan yapıştırma işlemi bunları geri getirebilir. Bu ayar açık olduğunda, \"Sistem panosunu da değiştir\" ayarı ne olursa olsun, sistem panosundaki düz metinlerden de kaldırılırlar. Birden fazla satıra sahip metinler yalnızca önceki boş satırları kaybeder ve kopyalanan kodun hizasında kalabilmesi için ilk satırından önceki boşlukları korur. Tek satır olarak kopyalanan kod girintisini kaybeder. Metnin içinde hiçbir şey değişmez ve yalnızca boşluklardan oluşan bir kopyalama olduğu gibi kalır. Biçimlendirmesini kaybedecek olan biçimlendirilmiş metinler, resimler, dosyalar, bir uygulamanın düz metin olarak kopyalamadığı bağlantılar, şifre olarak işaretlenen veya şifre gibi görünen kopyalar, bir şifre alanında yapılan kopyalar ve klavyenin gizli tuttuğu kopyalar da aynı kalır. Bu özellik, yalnızca Syntax klavyeniz olduğunda ve pano geçmişi açık olduğunda çalışır; gizli mod duraklattığında veya telefon kilitliyken çalışmaz. Android 13 ve sonraki sürümlerde, telefonun kopyalama önizlemesi kırpılmış metinle güncellenebilir veya tekrar görünebilir. Android 12\'den itibaren kırpılmış metin Syntax\'dan kopyalanmış sayılır, bu nedenle onu geldiği uygulamaya geri yapıştırmak, Android\'in uygulamanın panonuzdan yapıştırdığına dair mesajını gösterebilir. Bu ayar varsayılan olarak kapalıdır.</string>
     <string name="clipboard_trim_copies_subtitle">Düz metnin etrafındaki boşluklar ve satır sonları sistem panosundan da kaldırılır</string>
     <string name="clipboard_trim_copies_title">Kopyalanan metni kırp</string>
     <string name="clipboard_tuck_after_expired">Süresi dolduğunda</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Bu uygulamanın ekran görüntüsünü aldığınızda, geri bildirim formu bu ekran görüntüsü eklenmiş olarak, gönderilmeye hazır şekilde açılır. Siz gönder tuşuna basana kadar hiçbir şey gönderilmez. Bu ayar varsayılan olarak kapalıdır.</string>
     <string name="feedback_screenshot_needs_14">Bir uygulamanın ne zaman ekran görüntüsü alındığını bilmesini sağlayan Android 14 veya sonraki bir sürümü gerekir</string>
     <string name="feedback_screenshot_not_saved">Ekran bu Android sürümünde kaydedilemedi. Kendiniz eklemek için bir ekran görüntüsü alın.</string>
-    <string name="feedback_screenshot_saved">Ekran görüntüsü galerinize, Resimler › WM Keyboard klasörüne kaydedildi. Soruna oradan ekleyin.</string>
+    <string name="feedback_screenshot_saved">Ekran görüntüsü galerinize, Resimler › Syntax klasörüne kaydedildi. Soruna oradan ekleyin.</string>
     <string name="feedback_screenshot_subtitle">Bu uygulamanın ekran görüntüsünü almak, geri bildirim formunu o ekranla açar</string>
     <string name="feedback_screenshot_title">Geri bildirim göndermek için ekran görüntüsü</string>
     <string name="feedback_send_email">E-posta</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Otomatik yedeklemeler de buraya gider</string>
     <string name="files_servers_files_only">Yalnızca dosyalar, otomatik yedekleme yok</string>
     <string name="files_servers_group">Sunucular ve bulutlar</string>
-    <string name="files_servers_info">Dosyalar aracı bunları Yerler altında listeler; burada üzerlerindeki dosyaları açabilir, ekleyebilir, yeniden adlandırabilir ve taşıyabilirsiniz. Bunlar, Yedekleme\'deki konumlarla tek bir listeyi paylaşır: yedeklemeler için ayarladığınız bir konum burada görünür ve burada eklediğiniz bir konum yalnızca Otomatik yedekleme seçeneğini işaretlediğinizde otomatik yedekleme alır. Hiçbir şey WM Keyboard sunucusuna gitmez.</string>
+    <string name="files_servers_info">Dosyalar aracı bunları Yerler altında listeler; burada üzerlerindeki dosyaları açabilir, ekleyebilir, yeniden adlandırabilir ve taşıyabilirsiniz. Bunlar, Yedekleme\'deki konumlarla tek bir listeyi paylaşır: yedeklemeler için ayarladığınız bir konum burada görünür ve burada eklediğiniz bir konum yalnızca Otomatik yedekleme seçeneğini işaretlediğinizde otomatik yedekleme alır. Hiçbir şey Syntax sunucusuna gitmez.</string>
     <string name="files_servers_remove_body">Uygulama burada oturum açmayı unutur ve dosyalar ile yedeklemeler için burayı kullanmayı bırakır. Sunucudaki hiçbir şey silinmez.</string>
     <string name="files_servers_subtitle">Dosyalar aracındaki Yerler altında kendi sunucularınız ve bulut hesaplarınız</string>
     <string name="files_servers_title">Sunucular ve bulutlar</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">Kayan düğmenin boyutu. Daha büyük bir düğmeye basmak daha kolaydır ve altındaki uygulamanın daha büyük bir kısmını kaplar.</string>
     <string name="floating_button_size_subtitle">Düğmenin boyutu</string>
     <string name="floating_button_size_title">Boyut</string>
-    <string name="floating_button_stay_away_info">Başka bir klavye seçtiğinizde Android, WM Keyboard\'u durdurur ve düğme de onunla birlikte kaybolur. Bu özellik açık olduğunda, bunun yerine sistem düğmeleri hizmeti düğmeyi çizer. Klavyeyi veya ondan bir aracı açmak önce WM Keyboard\'a geri geçer, ardından bastığınız şeyi yapar. Sistem düğmeleri ve bir uygulamayı açmak geçiş yapmadan çalışır.</string>
+    <string name="floating_button_stay_away_info">Başka bir klavye seçtiğinizde Android, Syntax\'u durdurur ve düğme de onunla birlikte kaybolur. Bu özellik açık olduğunda, bunun yerine sistem düğmeleri hizmeti düğmeyi çizer. Klavyeyi veya ondan bir aracı açmak önce Syntax\'a geri geçer, ardından bastığınız şeyi yapar. Sistem düğmeleri ve bir uygulamayı açmak geçiş yapmadan çalışır.</string>
     <string name="floating_button_stay_away_subtitle">Başka bir klavyeye geçtikten sonra düğmeyi ekranda tut</string>
     <string name="floating_button_stay_away_subtitle_service">Android\'in erişilebilirlik ayarlarında sistem düğmeleri hizmetinin açık olması gerekir</string>
     <string name="floating_button_stay_away_title">Diğer klavyelerle birlikte kalın</string>
@@ -4488,7 +4488,7 @@
     <string name="home_screen_themes_title">Klavye temaları</string>
     <string name="home_search_desc">Ayarları ara</string>
     <string name="home_setup_active_body">WM Klavye aktif klavyenizdir.</string>
-    <string name="home_setup_disabled_body">Sistem ayarlarından WM Keyboard\'u açın. Ardından klavyeniz olarak seçin.</string>
+    <string name="home_setup_disabled_body">Sistem ayarlarından Syntax\'u açın. Ardından klavyeniz olarak seçin.</string>
     <string name="home_setup_enable_action">Klavyeyi aç</string>
     <string name="home_setup_enabled_body">WM Klavye açık. Ona geçmek için aşağıdaki düğmeye basın.</string>
     <string name="home_setup_switch_action">Klavyeyi değiştir</string>
@@ -4744,15 +4744,15 @@
     <string name="import_language_model_done">%1$s için bağlam modeli içe aktarıldı</string>
     <string name="import_language_model_error">Klavye bu modeli okuyamıyor. Klavyenin daha yeni bir sürümünden kalmış veya hasar görmüş olabilir.</string>
     <string name="import_layout_body">Uygulama, düzeni düzenlerinize ekler. Düzen kapalı kalır. Onunla yazmak için Diller kısmından açın.</string>
-    <string name="import_link_archive_body">Bu bağlantı, WM Keyboard\'un içe aktarabileceği birden fazla dosya içeren bir arşivdir.</string>
+    <string name="import_link_archive_body">Bu bağlantı, Syntax\'un içe aktarabileceği birden fazla dosya içeren bir arşivdir.</string>
     <string name="import_link_archive_title">Arşivden bir dosya seçin</string>
     <string name="import_link_confirm_artifact">Bu bağlantı bir derleme yapısıdır.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub, bir uygulamanın hesap olmadan çıktı indirmesine izin vermediğinden, bu işlem WM Keyboard\'un işletmediği bir hizmet olan %1$s üzerinden gerçekleşir. GitHub\'ı doğrudan kullanmak için Eklentiler ekranından bir belirteç ekleyin.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub, bir uygulamanın hesap olmadan çıktı indirmesine izin vermediğinden, bu işlem Syntax\'un işletmediği bir hizmet olan %1$s üzerinden gerçekleşir. GitHub\'ı doğrudan kullanmak için Eklentiler ekranından bir belirteç ekleyin.</string>
     <string name="import_link_confirm_artifact_token">WM Klavye, onu almak için GitHub jetonunuzu kullanacaktır.</string>
     <string name="import_link_confirm_file">WM Klavye, %2$s adresinden %1$s dosyasını indirecek.</string>
     <string name="import_link_confirm_lookup">WM Klavye, %1$s adresine bu bağlantının ne içerdiğini soracak. Siz onaylayana kadar hiçbir şey içe aktarılmaz.</string>
     <string name="import_link_confirm_signal">Bu bağlantı bir Signal çıkartma paketidir. WM Klavye, paketi %1$s adresinden alacak ve size gösterecektir. Siz onaylayana kadar hiçbir şey eklenmez.</string>
-    <string name="import_link_confirm_telegram">Bu bağlantı bir Telegram çıkartma setidir. WM Keyboard, bot token\'ınız ile %1$s üzerinden seti alacak ve size gösterecektir. Siz onaylayana kadar hiçbir şey eklenmez.</string>
+    <string name="import_link_confirm_telegram">Bu bağlantı bir Telegram çıkartma setidir. Syntax, bot token\'ınız ile %1$s üzerinden seti alacak ve size gösterecektir. Siz onaylayana kadar hiçbir şey eklenmez.</string>
     <string name="import_link_error_download">İndirme tamamlanmadı.</string>
     <string name="import_link_error_insecure">WM Klavye yalnızca https adreslerinden içe aktarma yapar.</string>
     <string name="import_link_error_network">WM Klavye bu bağlantıya ulaşamıyor.</string>
@@ -4760,7 +4760,7 @@
     <string name="import_link_error_nothing">Bu bağlantı, WM Klavye\'nin içe aktarabileceği hiçbir şey içermiyor.</string>
     <string name="import_link_field_label">Bağlantı</string>
     <string name="import_link_label">Bir bağlantıdan içe aktar</string>
-    <string name="import_link_pick_other_body">Bunların hiçbiri WM Keyboard\'un kendi formatlarından biri değil. Yine de birini seçebilirsiniz; WM Keyboard ne olduğunu anlamak için onu okuyacaktır.</string>
+    <string name="import_link_pick_other_body">Bunların hiçbiri Syntax\'un kendi formatlarından biri değil. Yine de birini seçebilirsiniz; Syntax ne olduğunu anlamak için onu okuyacaktır.</string>
     <string name="import_link_pick_title">Bir dosya seçin</string>
     <string name="import_link_progress_bytes">%2$s üzerinden %1$s</string>
     <string name="import_link_progress_title">Dosya alınıyor</string>
@@ -4770,7 +4770,7 @@
     <string name="import_link_row_subtitle">Bir temanın, düzenin, paketin veya deponun adresini yapıştırın</string>
     <string name="import_link_row_title">Bir bağlantıdan içe aktar</string>
     <string name="import_link_title">Bağlantıdan içe aktarılsın mı?</string>
-    <string name="import_link_token_body">Bir belirteç (token) isteğe bağlıdır. WM Keyboard buna yalnızca yapı çıktıları ve özel depolardaki dosyalar için ihtiyaç duyar. Yalnızca GitHub\'a gönderilir, hiçbir zaman yedeğe alınmaz ve buradan istediğiniz zaman kaldırabilirsiniz.</string>
+    <string name="import_link_token_body">Bir belirteç (token) isteğe bağlıdır. Syntax buna yalnızca yapı çıktıları ve özel depolardaki dosyalar için ihtiyaç duyar. Yalnızca GitHub\'a gönderilir, hiçbir zaman yedeğe alınmaz ve buradan istediğiniz zaman kaldırabilirsiniz.</string>
     <string name="import_link_token_label">Belirteç</string>
     <string name="import_link_token_set">Ayarla</string>
     <string name="import_link_token_title">GitHub belirteci</string>
@@ -4874,7 +4874,7 @@
     <string name="import_signal_downloading">%2$d taneden %1$d tanesi indiriliyor</string>
     <string name="import_signal_error_bad_key">Bu bağlantıdaki anahtar paketi açmıyor. Bağlantıyı tekrar isteyin.</string>
     <string name="import_signal_error_not_found">Signal\'de bu bağlantıya sahip bir paket yok. Paket kaldırılmış olabilir veya bağlantı eksik.</string>
-    <string name="import_signal_gallery_subtitle">Topluluk galerisini tarayıcınızda açar. Oradaki bir pakette \"Add to Signal\" düğmesine basın, ardından WM Keyboard\'u seçin.</string>
+    <string name="import_signal_gallery_subtitle">Topluluk galerisini tarayıcınızda açar. Oradaki bir pakette \"Add to Signal\" düğmesine basın, ardından Syntax\'u seçin.</string>
     <string name="import_signal_gallery_title">signalstickers.org adresinde paketleri bul</string>
     <string name="import_signal_link_body">Paketin bağlantısını yapıştırın. Bir paket bağlantısı signal.art/addstickers ile başlar. Uygulama, paketi eklemeden önce size gösterir.</string>
     <string name="import_signal_link_error">Bu bir Signal çıkartma paketinin bağlantısı değil.</string>
@@ -5146,7 +5146,7 @@
     <string name="import_telegram_bot_section_title">Botunuz</string>
     <string name="import_telegram_botfather_subtitle">Telegram\'da veya tarayıcınızda @BotFather\'ı açar</string>
     <string name="import_telegram_botfather_title">\@BotFather ile bir bot oluşturun</string>
-    <string name="import_telegram_caption">Telegram, çıkartma setlerini diğer uygulamalara yalnızca bir bot aracılığıyla verir. Bot, programlar için ücretsiz bir Telegram hesabıdır ve bir dakikada bir tane oluşturabilirsiniz. WM Keyboard, bir set almak için botunuzu kullanır. Kendi Telegram hesabınızı kullanmaz ve botla başka hiçbir şey yapmaz. Hareketli ve video çıkartmalar, her uygulamada gönderebileceğiniz hareketli çıkartmalara dönüşür. Eklediğiniz bir set, kendi paketlerinizden biri haline gelir. Çıkartmalar onları yapan kişinin eseri olarak kalır, bu yüzden yalnızca kullanabileceğiniz setleri ekleyin.</string>
+    <string name="import_telegram_caption">Telegram, çıkartma setlerini diğer uygulamalara yalnızca bir bot aracılığıyla verir. Bot, programlar için ücretsiz bir Telegram hesabıdır ve bir dakikada bir tane oluşturabilirsiniz. Syntax, bir set almak için botunuzu kullanır. Kendi Telegram hesabınızı kullanmaz ve botla başka hiçbir şey yapmaz. Hareketli ve video çıkartmalar, her uygulamada gönderebileceğiniz hareketli çıkartmalara dönüşür. Eklediğiniz bir set, kendi paketlerinizden biri haline gelir. Çıkartmalar onları yapan kişinin eseri olarak kalır, bu yüzden yalnızca kullanabileceğiniz setleri ekleyin.</string>
     <string name="import_telegram_chooser_label">WM Klavye\'ye çıkartma ekle</string>
     <string name="import_telegram_downloading">%2$d üzerinden %1$d indiriliyor</string>
     <string name="import_telegram_error_bad_token">Telegram bot jetonunuzu kabul etmiyor. @BotFather üzerinden tekrar kopyalayın.</string>
@@ -5865,7 +5865,7 @@
     <string name="langemoji_emoji_grid_size_info">Emoji paneli, genişliğinin izin verdiği kadar sütun sığdırır ve her hücre en az bu kadar geniştir. Daha küçük bir boyut, tek bir ekrana daha fazla emoji sığdırır. Daha büyük bir boyut ise onları yayar ve her birine basmak daha kolay olur. Aşağıdaki emoji boyutu bundan daha fazla alana ihtiyaç duyduğunda, hücreler buna uyacak şekilde büyür.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Emoji ızgarasındaki her bir hücrenin en az ne kadar geniş olacağı. Daha küçük bir boyut daha fazla sütun sığdırır</string>
     <string name="langemoji_emoji_grid_size_title">Izgara boyutu</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Eski cihazlar ve bazı markalar, en yeni emojilerden daha eski bir emoji yazı tipine sahiptir. Bu emojiler daha sonra boş bir \"tofu\" kutusu olarak görünür. Bu ayar, cihazınızın emoji yazı tipinin çizemediği her emojiyi gizler. Hepsini görmek için yukarıdaki emoji yazı tipini \"Google\" (Noto Color Emoji) olarak ayarlayın. Ayrıca Twemoji veya OpenMoji gibi Eklentilerden tam bir emoji yazı tipi yükleyebilirsiniz. WM Keyboard\'un kendi emoji yazı tipi yoktur. Burada seçtiğiniz yazı tipini kullanır.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Eski cihazlar ve bazı markalar, en yeni emojilerden daha eski bir emoji yazı tipine sahiptir. Bu emojiler daha sonra boş bir \"tofu\" kutusu olarak görünür. Bu ayar, cihazınızın emoji yazı tipinin çizemediği her emojiyi gizler. Hepsini görmek için yukarıdaki emoji yazı tipini \"Google\" (Noto Color Emoji) olarak ayarlayın. Ayrıca Twemoji veya OpenMoji gibi Eklentilerden tam bir emoji yazı tipi yükleyebilirsiniz. Syntax\'un kendi emoji yazı tipi yoktur. Burada seçtiğiniz yazı tipini kullanır.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Yukarıda seçtiğiniz yazı tipi yalnızca oluşturulduğu emojileri kapsar. Genellikle yalnızca en yeni sürüm en yeni emojilere sahiptir. Klavye bu emojileri gizlemez. Her birini cihazınızın emoji yazı tipinde çizer, böylece yine de görürsünüz ancak farklı bir stilde olur.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Panelde, aramada ve önerilerde boş kutu olarak görünen emojileri atla</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Cihazınızın gösteremediği emojileri gizle</string>
@@ -6058,7 +6058,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Dil ekle</string>
     <string name="langemoji_lang_app_name_first_info">Bu, değiştirici etiketinde uygulama adını dilin önüne koyar. Android, etiketi ve uygulama adını nasıl biçimlendireceğine, hangisinin kalın veya gri olacağına karar verir. Bu ayar yalnızca etiket metnini değiştirir, bu biçimlendirmeyi değil.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Etikette \"WM Keyboard · &lt;dil&gt;\" yazıyor</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Etikette \"Syntax · &lt;dil&gt;\" yazıyor</string>
     <string name="langemoji_lang_app_name_first_title">Uygulama adını önce göster</string>
     <string name="langemoji_lang_app_rule_add">Bir uygulama için dili ayarla</string>
     <string name="langemoji_lang_app_rule_info">Bir uygulama ve açılacağı dili seçin veya sonuncuyu hatırla deyin. Bir kural, ilgili uygulama için uygulamaya göre dili hatırla özelliğini geçersiz kılar. Orada yazarken dili yine de değiştirebilirsiniz ve başka bir uygulamadan bir sonraki dönüşünüzde kural tekrar uygulanır.</string>
@@ -6764,7 +6764,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Birmanca düzenlerindeki bir Zawgyi düğmesi, Zawgyi yazı tipleri için metin yazar</string>
     <string name="languages_zawgyi_allowed_title">Zawgyi çıktısına izin ver</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Zawgyi için ayarlanmış bir telefon, Myanmar yazı tipi yerine bir Zawgyi yazı tipine sahiptir ve bu yazı tipi Unicode harflerini yanlış sırada gösterir. Klavyenin tuşları ve önerileri Unicode\'dur, bu nedenle böyle bir telefonda bozuk görünebilirler. Bu özellik açıkken, klavye Birmanca\'yı telefonun kullandığı yazı tipi ne olursa olsun, bir Unicode yazı tipi olan kendi Noto Sans Myanmar kopyasıyla çizer. Yazı tipi, tuşların ona ihtiyaç duyduğu ilk seferde WM Keyboard\'un veri deposundan (195 KB) bir kez indirilir. Görünüm altında seçtiğiniz bir Myanmar yazı tipi yine de önceliklidir.</string>
+    <string name="languages_zawgyi_key_font_info">Zawgyi için ayarlanmış bir telefon, Myanmar yazı tipi yerine bir Zawgyi yazı tipine sahiptir ve bu yazı tipi Unicode harflerini yanlış sırada gösterir. Klavyenin tuşları ve önerileri Unicode\'dur, bu nedenle böyle bir telefonda bozuk görünebilirler. Bu özellik açıkken, klavye Birmanca\'yı telefonun kullandığı yazı tipi ne olursa olsun, bir Unicode yazı tipi olan kendi Noto Sans Myanmar kopyasıyla çizer. Yazı tipi, tuşların ona ihtiyaç duyduğu ilk seferde Syntax\'un veri deposundan (195 KB) bir kez indirilir. Görünüm altında seçtiğiniz bir Myanmar yazı tipi yine de önceliklidir.</string>
     <string name="languages_zawgyi_key_font_subtitle">Kendi yazı tipi Zawgyi olan bir telefon için Birmanca tuşlarını Noto Sans Myanmar ile çizin</string>
     <string name="languages_zawgyi_key_font_title">Unicode anahtar yazı tipi</string>
     <string name="launcherappicons_caption">Yüklü herhangi bir paketten başka bir simge seçmek için bir uygulamaya dokunun. Paketin uygulamaya kendi verdiği simgeler önce gelir.</string>
@@ -7865,8 +7865,8 @@
     <string name="link_update_available_versioned">%2$s üzerinde %1$s sürümü mevcut. Güncelleyin ve bağlantıyı tekrar açın.</string>
     <string name="link_update_check_failed">Daha yeni bir sürüm için yapılan kontrol başarısız oldu.</string>
     <string name="link_update_checking">Daha yeni bir sürüm aranıyor…</string>
-    <string name="link_update_lead_row">Bu bağlantı, WM Keyboard %1$s sürümünde bulunmayan bir ayarı açar.</string>
-    <string name="link_update_lead_screen">Bu bağlantı, WM Keyboard %1$s sürümünde bulunmayan bir ekranı açar.</string>
+    <string name="link_update_lead_row">Bu bağlantı, Syntax %1$s sürümünde bulunmayan bir ayarı açar.</string>
+    <string name="link_update_lead_screen">Bu bağlantı, Syntax %1$s sürümünde bulunmayan bir ekranı açar.</string>
     <string name="link_update_missing_body">Bağlantı, %1$s sürümünün buna sahip olduğunu söylüyor, bu yüzden güncelleme yardımcı olmaz. Bağlantıda bir hata olabilir veya ayar taşınmış ya da kaldırılmış olabilir.</string>
     <string name="link_update_no_updater">Uygulamanın bu kopyası güncellemeleri kontrol edemiyor. Uygulamayı nereden indirdiyseniz oradan veya GitHub sürümlerinden daha yeni bir sürüm olup olmadığını kontrol edin.</string>
     <string name="link_update_no_updater_versioned">Uygulamanın bu kopyası güncellemeleri kontrol edemiyor. Uygulamayı nereden indirdiyseniz oradan veya GitHub sürümlerinden %1$s veya daha yeni bir sürümü edinin.</string>
@@ -7974,7 +7974,7 @@
     <string name="lookup_settings_anki_auto">Otomatik</string>
     <string name="lookup_settings_anki_auto_desc">AnkiDroid, WM Klavye\'nin ekleme yapmasına izin verdiğinde doğrudan desteye, aksi takdirde AnkiDroid\'in düzenleyicisine doldurulmuş olarak gider</string>
     <string name="lookup_settings_anki_direct">Doğrudan desteye</string>
-    <string name="lookup_settings_anki_direct_desc">Doğrudan desteye. İlk seferde, WM Keyboard AnkiDroid\'in iznini ister.</string>
+    <string name="lookup_settings_anki_direct_desc">Doğrudan desteye. İlk seferde, Syntax AnkiDroid\'in iznini ister.</string>
     <string name="lookup_settings_anki_editor">AnkiDroid düzenleyicisi</string>
     <string name="lookup_settings_anki_editor_desc">AnkiDroid\'in not düzenleyicisi dolu bir şekilde açılır ve notu orada kaydedersiniz. İzin gerektirmez.</string>
     <string name="lookup_settings_anki_info">Bir kelimenin bilgi kartı olarak AnkiDroid\'e nasıl gideceği. Doğrudan desteye, kartı başka bir adım atma ekler ve ilk seferde AnkiDroid\'in iznini ister. AnkiDroid\'in düzenleyicisi, kontrol edip kaydetmeniz için notu doldurulmuş olarak açar. Otomatik, AnkiDroid izin verdiğinde ilkini, aksi takdirde düzenleyiciyi kullanır. Varsayılan Otomatik\'tir.</string>
@@ -8950,7 +8950,7 @@
         <item quantity="other">liste olarak %1$d adres</item>
     </plurals>
     <string name="offline_import_avro_done">Bangla aday listesi için masaüstü Avro sözlüğü</string>
-    <string name="offline_import_bergamot_browser_note">Bu bağlantılar, WM Keyboard\'un Mozilla\'nın GitHub üzerindeki dosyalarının kopyasına gider ve herhangi bir tarayıcıda açılır.</string>
+    <string name="offline_import_bergamot_browser_note">Bu bağlantılar, Syntax\'un Mozilla\'nın GitHub üzerindeki dosyalarının kopyasına gider ve herhangi bir tarayıcıda açılır.</string>
     <string name="offline_import_bergamot_subtitle">Başka bir cihazdan aynı anda getirilen üç veya dört dosya yönü</string>
     <string name="offline_import_bergamot_waiting">%1$s için tutuluyor. Diğer dosyalarına veya Firefox Çevirileri kitaplığına hâlâ ihtiyacı var</string>
     <string name="offline_import_busy">Aynı şeyin bir indirmesi devam ediyor. Bittiğinde tekrar deneyin.</string>
@@ -9134,7 +9134,7 @@
     <string name="onboarding_persona_title">Onu kendinize özel kılın</string>
     <string name="onboarding_recommended_badge">Önerilen</string>
     <string name="onboarding_restore_action">Yedeklemeyi geri yükle</string>
-    <string name="onboarding_restore_info">Başka bir telefondan veya klavyeden mi geçiyorsunuz? WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys veya AnySoftKeyboard\'dan alınan bir yedekleme her şeyi ayarlar ve uygulama soruları atlar.</string>
+    <string name="onboarding_restore_info">Başka bir telefondan veya klavyeden mi geçiyorsunuz? Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys veya AnySoftKeyboard\'dan alınan bir yedekleme her şeyi ayarlar ve uygulama soruları atlar.</string>
     <string name="onboarding_restored_info">Yedeğiniz geri yüklendi. Yukarıdan klavyeyi açın ve ardından Bitir\'e basın.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Hızlı bir kaydırma imleci hareket ettirir. Basılı tutun ve ardından dili değiştirmek için kaydırın</string>
     <string name="onboarding_spacebar_cursor_language_title">İmleç ve dil</string>
@@ -9172,7 +9172,7 @@
     <string name="onboarding_welcome_offline_info">Yazma işlemi çevrimdışı çalışır. Önce herhangi bir şey indirmeniz veya kurmanız gerekmez. Yapay zeka araçları, ses modelleri ve API anahtarları isteğe bağlıdır, bunları daha sonra ekleyebilirsiniz.</string>
     <string name="onboarding_welcome_required">Devam etmek için WM Klavye\'yi açın ve seçin. Daha sonra ayarlamak için ekranın üst kısmındaki Atla düğmesine basın.</string>
     <string name="onboarding_welcome_subtitle">İki adımda yazmaya hazırsınız.</string>
-    <string name="onboarding_welcome_title">WM Keyboard\'a hoş geldiniz</string>
+    <string name="onboarding_welcome_title">Syntax\'a hoş geldiniz</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Ses yükleme sıkıştırması</string>
     <string name="panel_layout_editor_caption">Değiştirmek için bir hücreye basın. Bileşen hücreleri panelin canlı kısımlarını tutar. Bir bileşene sahip satırlar, tuş satırlarının bıraktığı yüksekliği paylaşır.</string>
@@ -9265,7 +9265,7 @@
     <string name="phone_sync_status_reachable">Şu an erişilebilir, güncel</string>
     <string name="phone_sync_status_sent">%1$s gönderildi, onay bekleniyor</string>
     <string name="phone_sync_status_waiting">%1$s kaynağından gelen değişiklikler bekleniyor</string>
-    <string name="phone_sync_subtitle">Arada sunucu olmadan, WM Keyboard çalıştıran başka bir telefonla doğrudan senkronize edin</string>
+    <string name="phone_sync_subtitle">Arada sunucu olmadan, Syntax çalıştıran başka bir telefonla doğrudan senkronize edin</string>
     <string name="phone_sync_title">KDE Connect üzerinden telefonlar</string>
     <string name="phoneformats_add_action">Bir biçim ekle</string>
     <string name="phoneformats_add_body">Sık kopyaladığınız bir telefon numarasını yazın. Klavye bundan bir biçim oluşturur. Ayrıca kendiniz de bir biçim yazabilirsiniz: X herhangi bir rakamdır ve yazdığınız bir rakam eşleşmelidir.</string>
@@ -10121,7 +10121,7 @@
     <string name="privacy_permissions_notifications_subtitle">Klavyedeki medya kontrolleri ve bildirimlerinizden gelen tek seferlik kodlar</string>
     <string name="privacy_permissions_notifications_title">Bildirim erişimi</string>
     <string name="privacy_permissions_one_entry_info">Klavyenin beş erişilebilirlik hizmeti vardır: ekran okuyucu hareketleri, yapay zeka ekran okuma, bölünmüş ekran, sistem düğmeleri ve dokunmatik fare. Her biri ayrıdır, böylece ona yalnızca ihtiyaç duyduğu yetkiyi verebilirsiniz. Bu özellik açık olduğunda, Android bunun yerine tek bir WM Klavyesi hizmeti listeler ve bunu açmak klavyeye beş yetkiyi de aynı anda verir. Her parça yine de yalnızca siz onun özelliğini kullandığınızda çalışır.\n\n      Geçiş yapmak eski girdileri gizler, bu nedenle daha sonra Android\'in erişilebilirlik ayarlarından yenisini açın. Shizuku veya root aracılığıyla verilen Güvenli ayarları yazma izniyle, klavye bunu sizin için yapar.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Özellik başına bir kez yerine, Android erişilebilirlik ayarlarında WM Keyboard\'u bir kez listeleyin</string>
+    <string name="privacy_permissions_one_entry_subtitle">Özellik başına bir kez yerine, Android erişilebilirlik ayarlarında Syntax\'u bir kez listeleyin</string>
     <string name="privacy_permissions_one_entry_title">Bir erişilebilirlik girdisi</string>
     <string name="privacy_permissions_one_entry_turn_on">Android\'in erişilebilirlik ayarlarından WM Klavye girişini açın</string>
     <string name="privacy_permissions_overlay_subtitle">Klavyeyi metin alanı olmadan açan kayan düğme</string>
@@ -10147,7 +10147,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Bir tuşa bastığınızda dokunsal geri bildirim</string>
     <string name="privacy_permissions_vibrate_title">Titreşim</string>
     <string name="privacy_qualcomm_licence_accept">Kabul et ve indir</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Yapay zekayı NPU üzerinde çalıştırmak için klavyenin, telefonunuzun çipine uygun Qualcomm QNN çalışma zamanına (yaklaşık %1$s) ihtiyacı vardır. Klavye bunu Maven Central üzerindeki Qualcomm\'un kendi paketinden indirir, bu nedenle Qualcomm bu dosyaları WM Keyboard altında değil, kendi AI Stack Lisansı altında size sunar. Lisans, 18 yaş veya üzerinde olmanız ve şartlarını kabul etmeniz gerektiğini belirtir.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Yapay zekayı NPU üzerinde çalıştırmak için klavyenin, telefonunuzun çipine uygun Qualcomm QNN çalışma zamanına (yaklaşık %1$s) ihtiyacı vardır. Klavye bunu Maven Central üzerindeki Qualcomm\'un kendi paketinden indirir, bu nedenle Qualcomm bu dosyaları Syntax altında değil, kendi AI Stack Lisansı altında size sunar. Lisans, 18 yaş veya üzerinde olmanız ve şartlarını kabul etmeniz gerektiğini belirtir.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcomm\'un lisansı</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU çalışma zamanı</string>
     <string name="privacy_qualcomm_licence_view">Lisansı görüntüle</string>
@@ -12550,7 +12550,7 @@
     </plurals>
     <string name="supporters_hero_none">Katkıda bulunan ilk kişi siz olun</string>
     <string name="supporters_hero_tagline">Ücretsiz, reklamsız ve ücretli katman olmadan, sizin gibi insanlar sayesinde.</string>
-    <string name="supporters_intro">WM Keyboard ücretsizdir, reklam içermez ve ücretli bir sürümü yoktur. Yine de bu kişiler destek oldu. Burada sadece verdikleri isim gösterilmektedir. Web sitesindeki listede her birinin ne kadar destek olduğu da gösterilmektedir.</string>
+    <string name="supporters_intro">Syntax ücretsizdir, reklam içermez ve ücretli bir sürümü yoktur. Yine de bu kişiler destek oldu. Burada sadece verdikleri isim gösterilmektedir. Web sitesindeki listede her birinin ne kadar destek olduğu da gösterilmektedir.</string>
     <string name="supporters_just_now">Az önce</string>
     <string name="supporters_kind_member">Üye</string>
     <string name="supporters_kind_tip">Bahşiş</string>
@@ -12589,7 +12589,7 @@
     <string name="text_actions_settings_show_ask_ai">Sayfada YZ\'ye sor</string>
     <string name="text_actions_settings_show_look_up">Sayfada ara</string>
     <string name="text_actions_settings_show_note">Sayfada not olarak kaydet</string>
-    <string name="text_actions_settings_show_subtitle">Bu düğmeyi, WM Keyboard\'un seçim menüsünden açtığı sayfada göster</string>
+    <string name="text_actions_settings_show_subtitle">Bu düğmeyi, Syntax\'un seçim menüsünden açtığı sayfada göster</string>
     <string name="text_actions_settings_show_translate">Sayfada çevir</string>
     <string name="text_actions_settings_translate_info">Diğer uygulamaların seçilen metin için gösterdiği menüye WM Çeviri\'yi ekler. Dokunmak, seçimin çevirisini doğrudan açar. Çeviri aracının açılmış olması gerekir. Bu ayar varsayılan olarak kapalıdır.</string>
     <string name="text_actions_settings_translate_subtitle">Doğrudan çeviri ekranını açan bir giriş. Çeviri aracını gerektirir</string>
@@ -14547,7 +14547,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Vizördeki kısım yerine tam 4:3 resmi koruyun</string>
     <string name="tooldetail_camera_fullframe_title">Fotoğrafın tamamını gönder</string>
     <string name="tooldetail_camera_gallery_info">Bu ayar varsayılan olarak kapalıdır, çünkü burada çektiğiniz fotoğraflar normalde tek seferlik gönderimlerdir ve saklanacak fotoğraflar değildir. Açık: klavye her fotoğrafı galeriye kopyalar ve ayrıca gönderir.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Ayrıca fotoğrafları Pictures/WM Keyboard klasöründe tut</string>
+    <string name="tooldetail_camera_gallery_subtitle">Ayrıca fotoğrafları Pictures/Syntax klasöründe tut</string>
     <string name="tooldetail_camera_gallery_title">Galeriye kaydet</string>
     <string name="tooldetail_camera_haptics_title">Dokunsal geri bildirim</string>
     <string name="tooldetail_camera_info">Klavye, fotoğrafları vizörde görünen kısımla kırpar, uygulamanın özel depolama alanına kaydeder ve sohbete gönderir. Galerinizde hiçbir şey saklanmaz ve kamera yalnızca araç açıkken çalışır.\n\n      Vizördeki kısım yerine 4:3 oranındaki fotoğrafın tamamını istiyorsanız “Fotoğrafın tamamını gönder” seçeneğini açın.</string>
@@ -14730,7 +14730,7 @@
     <string name="tooldetail_doc_scan_builtin_subtitle">Google yerine klavyenin kendi tarayıcısıyla tarayın</string>
     <string name="tooldetail_doc_scan_builtin_title">Yerleşik tarayıcıyı kullan</string>
     <string name="tooldetail_doc_scan_gallery_info">Ayrıca taranan her sayfayı Resimler/WM Klavye altına kaydeder, böylece gönderildikten sonra bir kopyasını saklamış olursunuz. Bu ayar varsayılan olarak kapalıdır.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Taranmış sayfaları Pictures/WM Keyboard klasöründe de tut</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Taranmış sayfaları Pictures/Syntax klasöründe de tut</string>
     <string name="tooldetail_doc_scan_gallery_title">Galeriye kaydet</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Yerleşik tarayıcı, metin tarayıcı gibi tuşların yerinde açılır ve uygulama bunun üzerinde görünür kalır. Bu kapalıyken tarayıcı tam ekranda açılır. Bu ayar varsayılan olarak açıktır.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Dahili tarayıcı, metin tarayıcı gibi tuşların yerine açılır. Kapalı: tam ekran</string>
@@ -15027,8 +15027,8 @@
     <string name="tooldetail_launcher_route_untested">kontrol edilmedi</string>
     <string name="tooldetail_launcher_route_vivo">vivo küçük pencere</string>
     <string name="tooldetail_launcher_route_xiaomi">Xiaomi küçük pencere</string>
-    <string name="tooldetail_launcher_shizuku_allow">Çalışıyor. WM Keyboard\'a izin vermek için dokunun</string>
-    <string name="tooldetail_launcher_shizuku_denied">Shizuku\'ya tekrar sormaması söylendi. Shizuku\'nun uygulama listesinde WM Keyboard\'a izin verin.</string>
+    <string name="tooldetail_launcher_shizuku_allow">Çalışıyor. Syntax\'a izin vermek için dokunun</string>
+    <string name="tooldetail_launcher_shizuku_denied">Shizuku\'ya tekrar sormaması söylendi. Shizuku\'nun uygulama listesinde Syntax\'a izin verin.</string>
     <string name="tooldetail_launcher_shizuku_get">Buna izin vermeyen telefonlarda uygulamaların kayan veya bölünmüş ekran olarak açılmasını sağlar. Shizuku\'yu edinmek için dokunun</string>
     <string name="tooldetail_launcher_shizuku_on">İzin verildi. Kayan pencereler ve bölünmüş ekran, başka hiçbir şeyin çalışmadığı yerlerde bunu kullanabilir</string>
     <string name="tooldetail_launcher_shizuku_start">Yüklendi, çalışmıyor. Açmak ve başlatmak için dokunun</string>
@@ -15127,7 +15127,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Hangi uygulamaların müzik olarak sayılacağı. %1$d seçildi</string>
     <string name="tooldetail_mediactl_apps_title">Müzik çalarlar</string>
     <string name="tooldetail_mediactl_group">Medya kontrolü</string>
-    <string name="tooldetail_mediactl_info">Android, bir uygulamanın diğer uygulamaların oynatmasını yalnızca bildirim dinleyicisi aracılığıyla okumasına izin verir. WM Keyboard\'un kaydettiği dinleyici hiçbir bildirim okumaz. Medya aracının yönlendirdiği oturumu bulabilmesi için mevcuttur.</string>
+    <string name="tooldetail_mediactl_info">Android, bir uygulamanın diğer uygulamaların oynatmasını yalnızca bildirim dinleyicisi aracılığıyla okumasına izin verir. Syntax\'un kaydettiği dinleyici hiçbir bildirim okumaz. Medya aracının yönlendirdiği oturumu bulabilmesi için mevcuttur.</string>
     <string name="tooldetail_mediactl_pin_info">Sabitleme geçicidir. Araç çubuğunun sonuna yerleşir, kendi sabitlediğiniz araçları asla hareket ettirmez ve oynatıcı kapandığında kaybolur. Medya aracını zaten sabitlediyseniz hiçbir şey değişmez.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Bir müzik uygulaması çalarken medya aracını araç çubuğuna tek başına koyun</string>
     <string name="tooldetail_mediactl_pin_title">Müzik çalarken sabitle</string>
@@ -15447,8 +15447,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Hasarlı bir kodun yaklaşık %7\'sini onarır. En fazla metni tutar</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Yaklaşık %15 onarım sağlar. Ekrandaki bir kod için uygundur</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Yaklaşık %25 onarım sağlar. Yazdırdığınız bir kod için iyidir</string>
-    <string name="tooldetail_qr_gen_gallery_info">Ayrıca oluşturduğunuz her kodu Pictures/WM Keyboard klasörüne kaydeder. Bu ayar varsayılan olarak kapalıdır.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Ayrıca oluşturulan kodları Pictures/WM Keyboard klasöründe tut</string>
+    <string name="tooldetail_qr_gen_gallery_info">Ayrıca oluşturduğunuz her kodu Pictures/Syntax klasörüne kaydeder. Bu ayar varsayılan olarak kapalıdır.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Ayrıca oluşturulan kodları Pictures/Syntax klasöründe tut</string>
     <string name="tooldetail_qr_gen_gallery_title">Galeriye kaydet</string>
     <string name="tooldetail_qr_gen_send_image_desc">Her zaman her uygulamanın kabul ettiği düz bir resim</string>
     <string name="tooldetail_qr_gen_send_info">Bazı sohbet uygulamaları, gelen düz bir resmi baloncuğu olmadan çizer. Bu, resim olarak gönderilmiş olsa bile çıkartma gibi görünebilir. Çıkartma modu, uygulamanın desteklediği yerlerde WhatsApp çıkartma türünü sunar.</string>
@@ -15529,7 +15529,7 @@
     <string name="tooldetail_remote_pair_lg">Televizyona bakın: WM Klavyenin kabul edilip edilmeyeceğini soruyor. TV\'nin kendi uzaktan kumandasıyla Kabul Et\'i seçin.</string>
     <string name="tooldetail_remote_pair_refused">TV reddetti. Tekrar deneyin ve TV\'den kabul edin.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Roku uzaktan kumandaları reddediyor. Roku\'da Ayarlar, Sistem, Gelişmiş sistem ayarları, Mobil uygulamalarla kontrol bölümünü açın ve ağ erişimine izin verin.</string>
-    <string name="tooldetail_remote_pair_samsung">TV\'ye bakın: WM Keyboard\'a izin verilip verilmeyeceğini soruyor. TV\'nin kendi uzaktan kumandasıyla İzin Ver\'i seçin.</string>
+    <string name="tooldetail_remote_pair_samsung">TV\'ye bakın: Syntax\'a izin verilip verilmeyeceğini soruyor. TV\'nin kendi uzaktan kumandasıyla İzin Ver\'i seçin.</string>
     <string name="tooldetail_remote_pair_timed_out">TV\'de kimse zamanında yanıt vermedi. Tekrar deneyin ve istemi kabul edin.</string>
     <string name="tooldetail_remote_pair_title">%1$s eşleştir</string>
     <string name="tooldetail_remote_pair_unreachable">Bu adresten yanıt alınamadı. TV\'nin açık olduğunu ve bu telefonla aynı Wi-Fi ağında bulunduğunu kontrol edin.</string>
@@ -15671,7 +15671,7 @@
     <string name="tooldetail_speed_librespeed_unavailable">Liste getirilemedi. Bunun yerine Kurulum altında sunucunun adresini yazın.</string>
     <string name="tooldetail_speed_run_group">Çalıştırma</string>
     <string name="tooldetail_speed_run_info">Bir çalışma sunucuya on kez ping atar, ardından burada ayarlanan süre boyunca indirir ve aynı süre boyunca yükler. Başlık sayıları, bağlantıların hala açılmakta olduğu her aktarımın ilk beşini dışarıda bırakır.</string>
-    <string name="tooldetail_speed_save_gallery_info">Gönderdiğiniz her kartın bir kopyası Pictures/WM Keyboard klasörüne kaydedilir. Paneldeki Kaydet düğmesi, bu ayar açık olsun veya olmasın bir kartı kaydeder. Bu ayar varsayılan olarak kapalıdır.</string>
+    <string name="tooldetail_speed_save_gallery_info">Gönderdiğiniz her kartın bir kopyası Pictures/Syntax klasörüne kaydedilir. Paneldeki Kaydet düğmesi, bu ayar açık olsun veya olmasın bir kartı kaydeder. Bu ayar varsayılan olarak kapalıdır.</string>
     <string name="tooldetail_speed_save_gallery_subtitle">Gönderdiğiniz her kartın bir kopyası Resimler/WM Klavyeye gider. Panelin Kaydet düğmesi bu açık olsun veya olmasın bir tane kaydeder.</string>
     <string name="tooldetail_speed_save_gallery_title">Gönderilen kartları galeriye kaydet</string>
     <string name="tooldetail_speed_send_mode_image">Resim</string>
@@ -17748,7 +17748,7 @@
     <string name="update_action_later">Şimdi değil</string>
     <string name="update_action_notes">Yenilikler</string>
     <string name="update_action_update">Şimdi güncelle</string>
-    <string name="update_card_available_body">WM Keyboard\'un daha yeni bir sürümü Play Store\'da mevcut. Arka planda indirilir ve ne zaman yükleyeceğinizi siz seçersiniz.</string>
+    <string name="update_card_available_body">Syntax\'un daha yeni bir sürümü Play Store\'da mevcut. Arka planda indirilir ve ne zaman yükleyeceğinizi siz seçersiniz.</string>
     <string name="update_card_available_body_versioned">WM Klavye %1$s, %2$s sürümünde. Ne zaman indireceğinizi ve ne zaman yükleyeceğinizi siz seçersiniz.</string>
     <string name="update_card_available_title">Güncelleme mevcut</string>
     <string name="update_card_downloading_title">Güncelleme indiriliyor</string>

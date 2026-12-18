@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Systeemstandaard (%1$s)</string>
     <string name="about_app_language_title">App-taal</string>
     <string name="about_app_title">App</string>
-    <string name="about_bug_report_email_subject">WM Keyboard bugrapport</string>
+    <string name="about_bug_report_email_subject">Syntax bugrapport</string>
     <string name="about_bundled_addis_scribe_used">Offline Sherpa-modellen voor Amhaars, Tigrinya, Afaan Oromo en Swahili, gedownload op aanvraag</string>
     <string name="about_bundled_aiowebostv_used">De registratie van een LG-tv wordt weergegeven wanneer de tv-afstandsbediening hiermee koppelt</string>
     <string name="about_bundled_androidx_used">De gebruikersinterface-toolkit, navigatie, DataStore, CameraX en automatisch aanvullen</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Leest QR-codes en barcodes op het apparaat zonder Google-services (native bibliotheek)</string>
     <string name="about_community_body">De Telegram-groep is de snelste plek om een vraag te stellen, te zien wat anderen hebben gemaakt en als eerste over een release te horen. Bugs gaan nog steeds naar GitHub, waar ze kunnen worden gevolgd tot een oplossing. Houd een account ingedrukt om de link te kopiëren.</string>
     <string name="about_community_title">Gemeenschap</string>
-    <string name="about_data_packs_body">De app downloadt de datapakketten uit de WM Keyboard-datarepository wanneer u ze nodig heeft. Elk pakket behoudt de licentie van de bron, of u het nu installeert of niet.</string>
+    <string name="about_data_packs_body">De app downloadt de datapakketten uit de Syntax-datarepository wanneer u ze nodig heeft. Elk pakket behoudt de licentie van de bron, of u het nu installeert of niet.</string>
     <string name="about_data_title">Gegevens en diagnostiek</string>
     <string name="about_debug_info_subtitle">Wat het veld ervoor aan het toetsenbord vroeg om te plakken in een bugrapport</string>
     <string name="about_debug_info_title">Foutopsporingsinformatie</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Een probleem melden is de betere eerste keuze. Iemand anders kan hetzelfde probleem hebben. E-mail is ook goed als je melding privé is. Stuur in beide gevallen de diagnostische tekst hierboven mee met je melding. Hierin staat welke build en welk apparaat dit is, en het bevat nooit de tekst die je hebt getypt.</string>
     <string name="about_feedback_title">Feedback</string>
     <string name="about_follow_subtitle">Tips, nieuwe functies en korte video\'s</string>
-    <string name="about_follow_title">Volg WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard is vrije software. Je mag het gebruiken, wijzigen en aan anderen geven. Je moet de auteursrechtvermelding en de licentietekst erbij bewaren.</string>
+    <string name="about_follow_title">Volg Syntax</string>
+    <string name="about_free_software_body">Syntax is vrije software. Je mag het gebruiken, wijzigen en aan anderen geven. Je moet de auteursrechtvermelding en de licentietekst erbij bewaren.</string>
     <string name="about_launcher_name_info">Dit verandert alleen de naam onder het icoon, in je app-overzicht en op je startscherm. Overal elders, zoals in de Android-appinstellingen, de toetsenbordlijst en in de app-winkels, behoudt de app zijn volledige naam. Als je de app via het icoon hebt geopend, wordt dit scherm opnieuw geopend wanneer je de naam wijzigt. Het kan een paar seconden duren voordat je launcher de nieuwe naam toont. Als het icoon van je startscherm verdwijnt, voeg het dan opnieuw toe vanuit het app-overzicht.</string>
-    <string name="about_launcher_name_subtitle">Toon \"WMK\" onder het app-icoon, niet \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Toon \"WMK\" onder het app-icoon, niet \"Syntax\"</string>
     <string name="about_launcher_name_title">Korte app-naam</string>
     <string name="about_launcher_shown_info">Schakel dit uit om het icoon te verwijderen. Het toetsenbord blijft werken en deze instellingen zijn nog steeds met één tik bereikbaar: de instellingentoets op het toetsenbord, het item van het toetsenbord in de Android-toetsenbordinstellingen, of een instellingenlink. De snelkoppelingen voor lang indrukken op het icoon verdwijnen ook. Op Android 10 en nieuwer kan Android een icoon terugplaatsen dat de app-infopagina opent, omdat het dat doet voor elke geïnstalleerde app zonder eigen icoon. Alleen apps die bij de telefoon werden geleverd, ontsnappen hieraan. Om dit voor elke app te stoppen, voer je adb shell settings put global show_hidden_icon_apps_enabled 0 uit vanaf een computer.</string>
     <string name="about_launcher_shown_subtitle">Het app-icoon in je app-overzicht en op je startscherm</string>
@@ -259,12 +259,12 @@
     <string name="about_setting_links_subtitle">Kopieer een weblink die één instelling opent</string>
     <string name="about_setting_links_title">Instellingslinks</string>
     <string name="about_settings_app_title">Instellingen-app</string>
-    <string name="about_share_blurb">Probeer WM Keyboard, een erg goede toetsenbord-app!</string>
+    <string name="about_share_blurb">Probeer Syntax, een erg goede toetsenbord-app!</string>
     <string name="about_share_chooser_title">WM-toetsenbord delen</string>
     <string name="about_share_fdroid_link">Deel de F-Droid-link</string>
     <string name="about_share_github_link">De GitHub-link delen</string>
     <string name="about_share_play_link">Deel de Play Store-link</string>
-    <string name="about_social_cd">WM Keyboard op %1$s, %2$s</string>
+    <string name="about_social_cd">Syntax op %1$s, %2$s</string>
     <string name="about_source_title">Broncode</string>
     <string name="about_storage_subtitle">Bekijk wat de app op je apparaat bewaart en verwijder het</string>
     <string name="about_storage_title">Opslag</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Taal</item>
         <item quantity="other">Talen</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Deze add-on heeft een nieuwere versie van WM Keyboard nodig.</string>
+    <string name="addon_detail_needs_newer_app">Deze add-on heeft een nieuwere versie van Syntax nodig.</string>
     <string name="addon_detail_not_found">De app kan die add-on niet vinden. De repository is mogelijk gewijzigd.</string>
     <string name="addon_detail_offline_body">Dit scherm toont de gegevens die de app tijdens de installatie heeft opgeslagen. De app kan de repository nu niet lezen, dus kan deze niet controleren op updates.</string>
     <string name="addon_detail_plugins_off_body">Plugins zijn uitgeschakeld. Schakel “Plugins toestaan” in onder Tools › Plugins. Installeer daarna deze add-on.\n      De Plugins-tool op de werkbalk is een andere instelling. Deze bepaalt alleen waar het paneel opent.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Waggelen</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Inzoompop</string>
-    <string name="app_name">WM-toetsenbord</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Kies een hulpmiddel en bevestig waar je opstartprogramma dit plaatst</string>
     <string name="app_shortcuts_home_add_title">Voeg een hulpmiddel toe aan het startscherm</string>
     <string name="app_shortcuts_home_group">Startscherm</string>
@@ -623,7 +623,7 @@
     <string name="app_shortcuts_menu_add_title">Toevoegen aan het menu</string>
     <string name="app_shortcuts_menu_empty">Het menu is leeg. Als je het pictogram ingedrukt houdt, wordt alleen weergegeven wat je launcher zelf toevoegt.</string>
     <string name="app_shortcuts_menu_group">App-pictogrammenmenu</string>
-    <string name="app_shortcuts_menu_info">Wat een druk en vasthouden op het WM Keyboard-pictogram toont, bovenste regel eerst. Android houdt tot %1$d hier bij en de meeste launchers tekenen er vier of vijf van.</string>
+    <string name="app_shortcuts_menu_info">Wat een druk en vasthouden op het Syntax-pictogram toont, bovenste regel eerst. Android houdt tot %1$d hier bij en de meeste launchers tekenen er vier of vijf van.</string>
     <string name="app_shortcuts_menu_reset_action">Resetten</string>
     <string name="app_shortcuts_menu_reset_subtitle">Toetsenbordthema\'s, Chatten met de AI, Talen en Toetsenbordtools, zoals bij een nieuwe installatie</string>
     <string name="app_shortcuts_menu_reset_title">Terug naar het standaardmenu</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Snelkoppeling %1$s · tik om deze te bewerken in Android</string>
     <string name="backup_android_shortcuts_off">Het toetsenbord biedt deze niet aan zolang Android-woordenboeksnelskoppelingen uitvouwen is uitgeschakeld</string>
     <string name="backup_android_shortcuts_title">In het persoonlijke woordenboek van Android</string>
-    <string name="backup_android_unavailable_body">Android deelt zijn persoonlijke woordenboek alleen met het toetsenbord dat in gebruik is. Maak van WM Keyboard je huidige toetsenbord en probeer het opnieuw.</string>
+    <string name="backup_android_unavailable_body">Android deelt zijn persoonlijke woordenboek alleen met het toetsenbord dat in gebruik is. Maak van Syntax je huidige toetsenbord en probeer het opnieuw.</string>
     <string name="backup_android_unavailable_title">Het woordenboek van Android is niet beschikbaar</string>
     <string name="backup_auto_charging_info">Dit is wat de app altijd deed. Schakel het uit als je je apparaat zelden lang genoeg oplaadt, omdat een back-up die nooit een oplader vindt nooit wordt uitgevoerd, en niets je vertelt dat dit niet is gebeurd. Het werk zelf is een paar seconden kopiëren, dus het kost weinig batterij.</string>
     <string name="backup_auto_charging_subtitle">Wacht tot je apparaat is aangesloten op de lader</string>
@@ -1059,13 +1059,13 @@
     <string name="backup_auto_dest_imap_desc">Een map in je e-mailaccount. Dit vereist de IMAP-server en een wachtwoord.</string>
     <string name="backup_auto_dest_mega_desc">Een map in je MEGA, versleuteld op deze telefoon. Log in met je e-mailadres en wachtwoord</string>
     <string name="backup_auto_dest_nearby">Apparaat in de buurt</string>
-    <string name="backup_auto_dest_nearby_desc">Een computer met WM Keyboard, via KDE Connect op hetzelfde netwerk. Aangemaakt bij het koppelen.</string>
+    <string name="backup_auto_dest_nearby_desc">Een computer met Syntax, via KDE Connect op hetzelfde netwerk. Aangemaakt bij het koppelen.</string>
     <string name="backup_auto_dest_nfs_desc">Een map in een NFS-export op je netwerk. Vereist de server en het exportpad</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Je Microsoft-account, in de app-map</string>
     <string name="backup_auto_dest_pcloud_desc">Een map in je pCloud. Log in met je e-mailadres en wachtwoord</string>
     <string name="backup_auto_dest_profile">Ander profiel</string>
-    <string name="backup_auto_dest_profile_desc">WM Keyboard in je privéruimte of werkprofiel op deze telefoon. Alleen voor synchronisatie</string>
+    <string name="backup_auto_dest_profile_desc">Syntax in je privéruimte of werkprofiel op deze telefoon. Alleen voor synchronisatie</string>
     <string name="backup_auto_dest_proton_desc">Een map in je Proton Drive, versleuteld op deze telefoon. Log in met je Proton-account</string>
     <string name="backup_auto_dest_qnap_desc">Een gedeelde map op je QNAP NAS. Vereist het adres en je QTS-account</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Bezig met testen…</string>
     <string name="backup_location_type_subtitle">Waar moeten de back-ups naartoe?</string>
     <string name="backup_location_type_title">Een locatie toevoegen</string>
-    <string name="backup_locations_info">Elke automatische back-up gaat naar de locaties die je aanvinkt bij Automatische back-up. Synchronisatie gebruikt de locaties die je aanvinkt bij Synchronisatieapparaten. Er gaat niets naar een WM Keyboard-server.</string>
+    <string name="backup_locations_info">Elke automatische back-up gaat naar de locaties die je aanvinkt bij Automatische back-up. Synchronisatie gebruikt de locaties die je aanvinkt bij Synchronisatieapparaten. Er gaat niets naar een Syntax-server.</string>
     <string name="backup_locations_title">Locaties</string>
     <string name="backup_mega_info">MEGA versleutelt elk bestand op deze telefoon voordat het wordt geüpload, net zoals de MEGA-app doet. De app bewaart de inlogsessie, niet je wachtwoord. Om deze te beëindigen, sluit je de sessie in de beveiligingsinstellingen van MEGA.</string>
     <string name="backup_move_word_desc">Verplaats %1$s naar een taal</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">De meeste NAS-apparaten op een thuisnetwerk maken hun eigen beveiligingscertificaat aan, dat door geen enkele autoriteit is ondertekend. Als dit is ingeschakeld, accepteert de app dat certificaat, onthoudt het certificaat van de eerste verbinding en weigert een latere, afwijkende versie. Laat dit uitgeschakeld voor een server met een ondertekend certificaat.</string>
     <string name="backup_nas_own_cert_subtitle">De meeste NAS-apparaten op een thuisnetwerk gebruiken een zelfgemaakt certificaat. De app onthoudt het certificaat van de eerste verbinding en weigert later een ander certificaat.</string>
     <string name="backup_nas_own_cert_title">Accepteer het certificaat van de NAS</string>
-    <string name="backup_nas_path_hint_qnap">Vanaf de bovenkant van de NAS, te beginnen met een gedeelde map, bijvoorbeeld /Public/WM Keyboard. De app maakt de mappen aan onder de gedeelde map.</string>
-    <string name="backup_nas_path_hint_synology">Vanaf de bovenkant van de NAS. /home/Drive is je Synology Drive, dus /home/Drive/WM Keyboard plaatst back-ups daar. De app maakt de laatste mappen aan als deze er niet zijn.</string>
+    <string name="backup_nas_path_hint_qnap">Vanaf de bovenkant van de NAS, te beginnen met een gedeelde map, bijvoorbeeld /Public/Syntax. De app maakt de mappen aan onder de gedeelde map.</string>
+    <string name="backup_nas_path_hint_synology">Vanaf de bovenkant van de NAS. /home/Drive is je Synology Drive, dus /home/Drive/Syntax plaatst back-ups daar. De app maakt de laatste mappen aan als deze er niet zijn.</string>
     <string name="backup_nas_server_hint_qnap">Bijvoorbeeld nas.local of 192.168.1.20. De app gebruikt HTTPS op poort 443 als je geen poort opgeeft. myQNAPcloud-links werken niet.</string>
     <string name="backup_nas_server_hint_synology">Bijvoorbeeld nas.local of 192.168.1.20:5001. De app gebruikt HTTPS op poort 5001 als je geen poort typt. QuickConnect-adressen werken niet.</string>
     <string name="backup_nas_server_label">Adres</string>
@@ -1596,8 +1596,8 @@
     <string name="backup_nfs_port_label">NFS-poort</string>
     <string name="backup_nfs_ports_hint">0 vraagt het aan de server. Wijzig dit alleen als de server geen portmapper heeft.</string>
     <string name="backup_nfs_uid_label">Gebruikers-ID</string>
-    <string name="backup_not_a_backup">Dat bestand is geen WM Keyboard-back-up.</string>
-    <string name="backup_not_a_settings_backup">Dat bestand is geen WM Keyboard-instellingenback-up.</string>
+    <string name="backup_not_a_backup">Dat bestand is geen Syntax-back-up.</string>
+    <string name="backup_not_a_settings_backup">Dat bestand is geen Syntax-instellingenback-up.</string>
     <string name="backup_pause_day">1 dag</string>
     <string name="backup_pause_dialog_title">Hoe lang pauzeren?</string>
     <string name="backup_pause_hour">1 uur</string>
@@ -1622,20 +1622,20 @@
     </plurals>
     <string name="backup_pick_words_title">Woorden verwijderen</string>
     <string name="backup_pick_words_unlisted">Alleen woorden die geen enkele lijst heeft</string>
-    <string name="backup_profile_clips_subtitle">Elke tekst die je hier kopieert, gaat meteen naar het klembord van WM Keyboard in het andere profiel zolang de twee zijn gekoppeld. Wachtwoorden en andere verborgen knipsels gaan nooit mee. Zonder dit gaan knipsels mee met de volgende synchronisatie, wanneer Klembord is aangevinkt onder Wat wordt gesynchroniseerd.</string>
+    <string name="backup_profile_clips_subtitle">Elke tekst die je hier kopieert, gaat meteen naar het klembord van Syntax in het andere profiel zolang de twee zijn gekoppeld. Wachtwoorden en andere verborgen knipsels gaan nooit mee. Zonder dit gaan knipsels mee met de volgende synchronisatie, wanneer Klembord is aangevinkt onder Wat wordt gesynchroniseerd.</string>
     <string name="backup_profile_clips_title">Elke kopie tegelijk verzenden</string>
     <string name="backup_profile_code_hint">Gebruik dezelfde code in beide profielen. Kopieer deze naar het andere profiel of plak de code vanaf daar.</string>
     <string name="backup_profile_code_invalid">Een code bestaat uit 20 letters en cijfers. Kopieer deze vanuit het andere profiel en plak hem hier.</string>
     <string name="backup_profile_code_label">Koppelingscode</string>
     <string name="backup_profile_copy">Code kopiëren</string>
     <string name="backup_profile_copy_command">Kopieer de opdracht</string>
-    <string name="backup_profile_intro">Voeg een ander profiel toe in WM Keyboard in je privéruimte of werkprofiel en geef beide dezelfde code. Terwijl beide actief zijn, geven ze elkaar hun synchronisatiebestanden op deze telefoon. Er verlaat niets de telefoon.</string>
+    <string name="backup_profile_intro">Voeg een ander profiel toe in Syntax in je privéruimte of werkprofiel en geef beide dezelfde code. Terwijl beide actief zijn, geven ze elkaar hun synchronisatiebestanden op deze telefoon. Er verlaat niets de telefoon.</string>
     <string name="backup_profile_linked">Nu gekoppeld aan het andere profiel.</string>
-    <string name="backup_profile_not_linked">Nu niet gekoppeld. Het andere profiel is vergrendeld, of WM Keyboard synchroniseert daar niet via het andere profiel.</string>
+    <string name="backup_profile_not_linked">Nu niet gekoppeld. Het andere profiel is vergrendeld, of Syntax synchroniseert daar niet via het andere profiel.</string>
     <string name="backup_profile_paste">Plak een code</string>
     <string name="backup_profile_paste_failed">Het klembord bevat geen koppelcode.</string>
     <string name="backup_profile_separated">Android 17 en hoger houden apps in verschillende profielen gescheiden. Voer deze opdracht eenmalig uit vanaf een computer met adb zodat de twee kopieën elkaar kunnen bereiken. Het andere profiel toont zijn eigen opdracht: voer die ook uit. Start daarna de telefoon opnieuw op.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Het andere profiel antwoordde niet. Ontgrendel het, open WM Keyboard daar en zorg ervoor dat het synchroniseert via Ander profiel met dezelfde code.</string>
+    <string name="backup_profile_test_failed">Het andere profiel antwoordde niet. Ontgrendel het, open Syntax daar en zorg ervoor dat het synchroniseert via Ander profiel met dezelfde code.</string>
     <string name="backup_profile_test_ok">Het werkt. Het andere profiel antwoordde.</string>
     <string name="backup_proton_captcha">Proton wil controleren of je een mens bent. Log eenmalig in op proton.me in een browser op dit netwerk en probeer het hierna opnieuw.</string>
     <string name="backup_proton_info">Proton Drive versleutelt elk bestand op deze telefoon, net zoals de Proton-apps doen. Proton heeft nog geen openbare interface voor apps zoals deze, dus Proton kan dit wijzigen en back-ups kunnen dan stoppen totdat de app is bijgewerkt. De app bewaart de inlogssessie en je sleutelwachtwoord in een beveiligde vorm, niet je wachtwoord.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Wijzigingen delen met je andere apparaten</string>
     <string name="backup_sync_enabled_title">Dit apparaat synchroniseren</string>
     <string name="backup_sync_error_memory">Dit apparaat had geen geheugen meer tijdens het synchroniseren. Vink stickers of thema\'s uit in de synchronisatie en probeer het opnieuw.</string>
-    <string name="backup_sync_error_newer">Een ander apparaat gebruikt een nieuwere versie van WM Keyboard en de wijzigingen zijn versleuteld op een manier die deze versie niet kan openen. Werk de app op dit apparaat bij.</string>
+    <string name="backup_sync_error_newer">Een ander apparaat gebruikt een nieuwere versie van Syntax en de wijzigingen zijn versleuteld op een manier die deze versie niet kan openen. Werk de app op dit apparaat bij.</string>
     <string name="backup_sync_error_passphrase">Een ander apparaat gebruikt een andere wachtwoordzin. Gebruik op elk apparaat dezelfde wachtwoordzin.</string>
     <string name="backup_sync_error_too_big">Te groot voor dit apparaat om te synchroniseren: %1$s. Al het andere is gesynchroniseerd.</string>
     <string name="backup_sync_error_too_big_remote">Een bestand van een ander apparaat is te groot om door dit apparaat te worden gelezen, dus de wijzigingen zijn achterwege gelaten. Vink stickers of thema\'s op dat apparaat uit.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Houd je toetsenbord hetzelfde op al je apparaten</string>
     <string name="backup_sync_needs_target">Selecteer een locatie in Synchroniseren via.</string>
     <string name="backup_sync_paired_info">Een gekoppelde computer wordt hier een locatie, Apparaat in de buurt, en is aangevinkt. Synchronisatie van dit apparaat is ermee ingeschakeld. De twee sturen elkaars synchronisatiebestanden naar elkaar zolang ze op hetzelfde netwerk zitten en het toetsenbord geopend is.</string>
-    <string name="backup_sync_paired_subtitle">Een computer met WM Keyboard die je koppelt via KDE Connect synchroniseert met deze telefoon</string>
+    <string name="backup_sync_paired_subtitle">Een computer met Syntax die je koppelt via KDE Connect synchroniseert met deze telefoon</string>
     <string name="backup_sync_paired_title">Synchroniseren met gekoppelde apparaten</string>
     <string name="backup_sync_screen_subtitle">Houd je apparaten gelijk</string>
     <string name="backup_sync_secrets_info">Synchroniseert ook uw API-sleutels en wachtwoorden voor services, zodat u deze niet op elk apparaat opnieuw hoeft te typen. Ze worden versleuteld met een wachtzin voordat ze de telefoon verlaten. Deze instelling staat standaard uit.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Gewicht</string>
     <string name="bergamot_module_title">Firefox Translations-engine</string>
     <string name="chewing_module_title">Chewing Zhuyin-engine</string>
-    <string name="clink_community_file_body">Clink geeft zijn community-items alleen door aan de Clink-app, dus WM Keyboard kan deze niet downloaden. Exporteer het vanuit Clink (of vraag degene die het heeft gedeeld om het bestand) en importeer dat bestand hier.</string>
+    <string name="clink_community_file_body">Clink geeft zijn community-items alleen door aan de Clink-app, dus Syntax kan deze niet downloaden. Exporteer het vanuit Clink (of vraag degene die het heeft gedeeld om het bestand) en importeer dat bestand hier.</string>
     <string name="clink_community_file_group">Importeren</string>
     <string name="clink_community_import_subtitle">Een .clinktheme- of .clinklayout-bestand, of Clink\'s JSON</string>
     <string name="clink_community_import_title">Importeer een Clink-bestand</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Thema</string>
     <string name="clink_community_loading">Item opzoeken op de communitypagina van Clink…</string>
     <string name="clink_community_not_found">Dit item staat niet langer op de communitypagina van Clink, of staat te ver naar beneden in de lijst om te vinden.</string>
-    <string name="clink_community_not_importable">WM Keyboard importeert Clink-thema\'s en -lay-outs. Dit type item heeft hier geen tegenhanger, dus het bestand wordt niet geïmporteerd.</string>
+    <string name="clink_community_not_importable">Syntax importeert Clink-thema\'s en -lay-outs. Dit type item heeft hier geen tegenhanger, dus het bestand wordt niet geïmporteerd.</string>
     <string name="clink_community_open_page">Open Clink\'s communitypagina</string>
     <string name="clink_community_title">Van Clink</string>
     <string name="clink_community_unknown_author">iemand</string>
@@ -2228,7 +2228,7 @@
     <string name="clipboard_sensitive_info">Android staat een app toe om wat deze op het klembord plaatst als gevoelig te markeren. Een wachtwoordbeheerder doet dit wanneer je een inloggegeven kopieert. Niets anders op je apparaat reageert op die markering, dus het toetsenbord doet dat hier wel. Een verborgen fragment wordt weergegeven als stippen in het paneel. Het toetsenbord biedt het nooit aan als plak-chip en plaatst het nooit in een instellingenback-up. Het verwijdert zichzelf na de korte timer hieronder en niet op basis van het verlopen van de geschiedenis. Als je het fragment vastzet, is niets van dit alles van toepassing, omdat vastzetten betekent \"bewaar dit\".</string>
     <string name="clipboard_sensitive_subtitle">Wat te doen met een gekopieerd wachtwoord of eenmalige code</string>
     <string name="clipboard_sensitive_title">Gevoelige clips</string>
-    <string name="clipboard_share_target_info">Gedeelde tekst komt in de klembordgeschiedenis terecht, gemarkeerd als Gedeeld, en niet op het systeemklembord. Schakel dit in bij WM Keyboard in je werkprofiel of privéruimte, en met de optie \'Stuur naar ander profiel\' van een clip op je persoonlijke toetsenbord is deze beschikbaar op het tabblad van het deelscherm van dat profiel: alleen clips die je op die manier verzendt, komen daar en ze komen zelfs aan als het toetsenbord daar niet actief is. Standaard uitgeschakeld, zodat het item niet in het deelscherm van iemand anders verschijnt.</string>
+    <string name="clipboard_share_target_info">Gedeelde tekst komt in de klembordgeschiedenis terecht, gemarkeerd als Gedeeld, en niet op het systeemklembord. Schakel dit in bij Syntax in je werkprofiel of privéruimte, en met de optie \'Stuur naar ander profiel\' van een clip op je persoonlijke toetsenbord is deze beschikbaar op het tabblad van het deelscherm van dat profiel: alleen clips die je op die manier verzendt, komen daar en ze komen zelfs aan als het toetsenbord daar niet actief is. Standaard uitgeschakeld, zodat het item niet in het deelscherm van iemand anders verschijnt.</string>
     <string name="clipboard_share_target_subtitle">Toont \'Toevoegen aan WM Toetsenbord-klembord\' wanneer je tekst deelt, zodat een gekozen tekst in de geschiedenis terechtkomt</string>
     <string name="clipboard_share_target_title">Toevoegen aan klembord vanuit het deelmenu</string>
     <string name="clipboard_sources_group">Screenshots en de bron-app</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">Het toetsenbord leest de app op de voorgrond op het moment dat je kopieert, via Toegang tot gebruik. Sommige kopieën hebben geen bron-app, bijvoorbeeld een kopie van een achtergrondsynchronisatie. Niets over je app-gebruik verlaat je apparaat.</string>
     <string name="clipboard_track_source_subtitle">Registreer uit welke app een clip afkomstig is. Houd een clip ingedrukt om dit te zien. Hiervoor is de machtiging Gebruikstoegang vereist</string>
     <string name="clipboard_track_source_title">Toon de bron-app</string>
-    <string name="clipboard_trim_copies_info">De klembordgeschiedenis laat de spaties en regeleinden rond gekopieerde tekst weg, maar het systeemklembord behoudt deze, zodat plakken vanuit het menu van een app ze kan herstellen. Als deze instelling is ingeschakeld, worden ze ook van platte tekst op het systeemklembord verwijderd, ongeacht wat \'Ook systeemklembord wijzigen\' zegt. Tekst met meer dan één regel verliest alleen de lege regels ervoor en behoudt de spaties vóór de eerste regel, zodat gekopieerde code uitgelijnd blijft. Code die als één regel wordt gekopieerd, verliest de inspringing. Er verandert niets in de tekst en een kopie met alleen spaties blijft zoals die is. Dit geldt ook voor opgemaakte tekst (die de opmaak zou verliezen), foto\'s, bestanden, links die een app niet als platte tekst kopieert, kopieën die zijn gemarkeerd als wachtwoord of er zo uitzien, kopieën die zijn gemaakt in een wachtwoordveld en kopieën die het toetsenbord privé houdt. Dit werkt alleen zolang WM Keyboard je toetsenbord is en de klembordgeschiedenis is ingeschakeld, en niet terwijl incognito deze pauzeert of de telefoon is vergrendeld. Vanaf Android 13 kan de kopieervoorveroudering van de telefoon worden bijgewerkt of opnieuw verschijnen met de bijgesneden tekst. Vanaf Android 12 telt de bijgesneden tekst als gekopieerd van WM Keyboard, dus als je deze terugplakt in de app waar deze vandaan kwam, kan het bericht van Android verschijnen dat de app heeft geplakt vanaf je klembord. Deze instelling is standaard uitgeschakeld.</string>
+    <string name="clipboard_trim_copies_info">De klembordgeschiedenis laat de spaties en regeleinden rond gekopieerde tekst weg, maar het systeemklembord behoudt deze, zodat plakken vanuit het menu van een app ze kan herstellen. Als deze instelling is ingeschakeld, worden ze ook van platte tekst op het systeemklembord verwijderd, ongeacht wat \'Ook systeemklembord wijzigen\' zegt. Tekst met meer dan één regel verliest alleen de lege regels ervoor en behoudt de spaties vóór de eerste regel, zodat gekopieerde code uitgelijnd blijft. Code die als één regel wordt gekopieerd, verliest de inspringing. Er verandert niets in de tekst en een kopie met alleen spaties blijft zoals die is. Dit geldt ook voor opgemaakte tekst (die de opmaak zou verliezen), foto\'s, bestanden, links die een app niet als platte tekst kopieert, kopieën die zijn gemarkeerd als wachtwoord of er zo uitzien, kopieën die zijn gemaakt in een wachtwoordveld en kopieën die het toetsenbord privé houdt. Dit werkt alleen zolang Syntax je toetsenbord is en de klembordgeschiedenis is ingeschakeld, en niet terwijl incognito deze pauzeert of de telefoon is vergrendeld. Vanaf Android 13 kan de kopieervoorveroudering van de telefoon worden bijgewerkt of opnieuw verschijnen met de bijgesneden tekst. Vanaf Android 12 telt de bijgesneden tekst als gekopieerd van Syntax, dus als je deze terugplakt in de app waar deze vandaan kwam, kan het bericht van Android verschijnen dat de app heeft geplakt vanaf je klembord. Deze instelling is standaard uitgeschakeld.</string>
     <string name="clipboard_trim_copies_subtitle">Spaties en regeleinden rond platte tekst worden ook van het klembord van het systeem gehaald</string>
     <string name="clipboard_trim_copies_title">Gekopieerde tekst inkorten</string>
     <string name="clipboard_tuck_after_expired">Wanneer de tijd om is</string>
@@ -3170,7 +3170,7 @@
     <string name="emojimix_send_title">Verzenden als</string>
     <string name="emojimix_sources_address_info">Met Bron toevoegen plakt u een adres. Dit kan een lijst van mixes zijn, wat de twee emoji\'s en het afbeeldingsadres van elk daarvan oplevert. Dit kan het adres van één mix-afbeelding zijn: het toetsenbord berekent de andere adressen daaraf, en heeft ook een lijst nodig om te weten welke mixes bestaan. Dit kan ook een mixer zijn, die elke twee emoji\'s beantwoordt met hun mix: plak één voorbeeld, of schrijf {left} en {right} waar de emoji\'s komen. Bestand importeren accepteert ook een lijst die u op deze telefoon heeft opgeslagen. Het toetsenbord maakt alleen verbinding met de adressen in de bronnen die u toevoegt.</string>
     <string name="emojimix_sources_empty">Voeg een bron toe om dit te gebruiken.</string>
-    <string name="emojimix_sources_info">WM Keyboard bevat geen mixes. Een bron is waar het deze vandaan haalt en je voegt je eigen bronnen toe. Je kunt afbeeldingen van mixes importeren als zip-bestand of map. Noem elke afbeelding naar de twee emoji\'s, zoals 1f603_1f601.png of 😃_😁.png. Geïmporteerde afbeeldingen worden gekopieerd naar deze telefoon en werken zonder verbinding.</string>
+    <string name="emojimix_sources_info">Syntax bevat geen mixes. Een bron is waar het deze vandaan haalt en je voegt je eigen bronnen toe. Je kunt afbeeldingen van mixes importeren als zip-bestand of map. Noem elke afbeelding naar de twee emoji\'s, zoals 1f603_1f601.png of 😃_😁.png. Geïmporteerde afbeeldingen worden gekopieerd naar deze telefoon en werken zonder verbinding.</string>
     <string name="emojimix_sources_title">Bronnen</string>
     <string name="emojimix_style_chip_label">Eén chip</string>
     <string name="emojimix_style_info">Hoe de suggestiestrip emojimixes aanbiedt. Miniaturen toont kleine afbeeldingen van de mixes op de strip zelf. Één knop toont een enkele knop die de mixes opent. Een rij erboven voegt een aparte rij met mixes toe boven de strip. De standaardinstelling is Miniaturen.</string>
@@ -3314,7 +3314,7 @@
     <string name="expander_source_espanso_body">Een .yml match-bestand of een pakket .zip van de Espanso Hub.</string>
     <string name="expander_source_gboard">Gboard-woordenboek</string>
     <string name="expander_source_gboard_body">De PersonalDictionary.zip die Gboard exporteert. De snelkoppelingen worden fragmenten.</string>
-    <string name="expander_source_native">Een WM Keyboard-bestand</string>
+    <string name="expander_source_native">Een Syntax-bestand</string>
     <string name="expander_source_native_body">Een .wmsnippets.json-bestand geëxporteerd vanuit deze app.</string>
     <string name="expander_source_text">Een tekstbestand</string>
     <string name="expander_source_text_body">Een .txt-bestand van === trigger === blokken, zoals Bewerken als tekst dit wegschrijft.</string>
@@ -3324,7 +3324,7 @@
     <string name="expander_target_community_body">Stuur een map hiervan naar de community-add-on-opslagplaats op GitHub, zodat iedereen het kan installeren.</string>
     <string name="expander_target_espanso">Een Espanso-matchbestand</string>
     <string name="expander_target_espanso_body">Een .yml-bestand om in de match-map van Espanso op een computer te plaatsen.</string>
-    <string name="expander_target_native">Een WM Keyboard-bestand</string>
+    <string name="expander_target_native">Een Syntax-bestand</string>
     <string name="expander_target_native_body">Behoudt alles, inclusief mappen en welke fragmenten eerst vragen.</string>
     <string name="expander_target_package">Een Espanso-pakket</string>
     <string name="expander_target_package_body">Een .zip-bestand dat je op een computer kunt installeren of met anderen kunt delen.</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Wanneer je een schermafbeelding van deze app maakt, wordt het feedbackformulier geopend met die schermafbeelding als bijlage, klaar om te verzenden. Er wordt niets verzonden totdat je op verzenden drukt. Deze instelling staat standaard uit.</string>
     <string name="feedback_screenshot_needs_14">Vereist Android 14 of hoger, wat een app laat weten wanneer deze op een schermafbeelding staat</string>
     <string name="feedback_screenshot_not_saved">Het scherm kon niet worden opgeslagen op deze Android-versie. Maak een screenshot om deze zelf toe te voegen.</string>
-    <string name="feedback_screenshot_saved">Het scherm is opgeslagen in je galerij, onder Afbeeldingen › WM Keyboard. Voeg het vanaf daar toe aan het probleem.</string>
+    <string name="feedback_screenshot_saved">Het scherm is opgeslagen in je galerij, onder Afbeeldingen › Syntax. Voeg het vanaf daar toe aan het probleem.</string>
     <string name="feedback_screenshot_subtitle">Het maken van een screenshot van deze app opent het feedbackformulier met dat scherm</string>
     <string name="feedback_screenshot_title">Schermafbeelding om feedback te verzenden</string>
     <string name="feedback_send_email">E-mail</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Automatische back-ups gaan hier ook naartoe</string>
     <string name="files_servers_files_only">Alleen bestanden, geen automatische back-ups</string>
     <string name="files_servers_group">Servers en clouds</string>
-    <string name="files_servers_info">De Bestanden-tool vermeldt deze onder Locaties, waar je bestanden kunt openen, toevoegen, hernoemen en verplaatsen. Ze delen één lijst met de locaties op Back-up: een locatie die je instelt voor back-ups wordt hier weergegeven, en een locatie die je hier toevoegt krijgt alleen automatische back-ups als je deze aanvinkt bij Automatische back-up. Er gaat niets naar een WM Keyboard-server.</string>
+    <string name="files_servers_info">De Bestanden-tool vermeldt deze onder Locaties, waar je bestanden kunt openen, toevoegen, hernoemen en verplaatsen. Ze delen één lijst met de locaties op Back-up: een locatie die je instelt voor back-ups wordt hier weergegeven, en een locatie die je hier toevoegt krijgt alleen automatische back-ups als je deze aanvinkt bij Automatische back-up. Er gaat niets naar een Syntax-server.</string>
     <string name="files_servers_remove_body">De app vergeet hoe hij moet inloggen en stopt met het gebruik ervan, voor bestanden en back-ups. Er wordt niets op de server verwijderd.</string>
     <string name="files_servers_subtitle">Je eigen servers en cloudaccounts, onder Plaatsen in het hulpmiddel Bestanden</string>
     <string name="files_servers_title">Servers en clouds</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">De grootte van de zwevende knop. Een grotere knop is makkelijker te raken en bedekt meer van de app eronder.</string>
     <string name="floating_button_size_subtitle">Hoe groot de knop is</string>
     <string name="floating_button_size_title">Grootte</string>
-    <string name="floating_button_stay_away_info">Android stopt WM Keyboard wanneer u een ander toetsenbord kiest, en de knop gaat mee. Als dit is ingeschakeld, tekent de systeemknoppenservice de knop in plaats daarvan. Het openen van het toetsenbord of een tool daarvan schakelt eerst terug naar WM Keyboard en voert dan uit wat u indrukte. De systeemknoppen en het openen van een app werken zonder te schakelen.</string>
+    <string name="floating_button_stay_away_info">Android stopt Syntax wanneer u een ander toetsenbord kiest, en de knop gaat mee. Als dit is ingeschakeld, tekent de systeemknoppenservice de knop in plaats daarvan. Het openen van het toetsenbord of een tool daarvan schakelt eerst terug naar Syntax en voert dan uit wat u indrukte. De systeemknoppen en het openen van een app werken zonder te schakelen.</string>
     <string name="floating_button_stay_away_subtitle">Houd de knop op het scherm nadat je overschakelt naar een ander toetsenbord</string>
     <string name="floating_button_stay_away_subtitle_service">Hiervoor moet de service voor systeemknoppen ingeschakeld zijn in de toegankelijkheidsinstellingen van Android</string>
     <string name="floating_button_stay_away_title">Bij andere toetsenborden blijven</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Tik op een foto</string>
     <string name="gh_change_button">Huis wijzigen</string>
     <string name="gh_choose_button">Kies een huis</string>
-    <string name="gh_revoke_note">Om de toegang aan de kant van Google in te trekken, verwijder je WM Keyboard bij de apps van derden onder je Google-account, of in de gekoppelde apps van de Google Home-app.</string>
+    <string name="gh_revoke_note">Om de toegang aan de kant van Google in te trekken, verwijder je Syntax bij de apps van derden onder je Google-account, of in de gekoppelde apps van de Google Home-app.</string>
     <string name="gh_unavailable">De Google Home-API\'s zitten niet in deze build, of Play-services ontbreekt op deze telefoon.</string>
     <string name="grammar_module_title">Grammaticacontrole</string>
     <string name="ha_ai_tools_subtitle">De tools van de chat bevatten je woningen; elke tool vraagt om bevestiging voordat deze actie onderneemt</string>
@@ -4488,10 +4488,10 @@
     <string name="home_screen_theme_edit_title">Thema bewerken</string>
     <string name="home_screen_themes_title">Toetsenbordthema\'s</string>
     <string name="home_search_desc">Instellingen doorzoeken</string>
-    <string name="home_setup_active_body">WM Keyboard is je actieve toetsenbord.</string>
-    <string name="home_setup_disabled_body">Schakel WM Keyboard in via de systeeminstellingen. Selecteer het daarna als je toetsenbord.</string>
+    <string name="home_setup_active_body">Syntax is je actieve toetsenbord.</string>
+    <string name="home_setup_disabled_body">Schakel Syntax in via de systeeminstellingen. Selecteer het daarna als je toetsenbord.</string>
     <string name="home_setup_enable_action">Toetsenbord inschakelen</string>
-    <string name="home_setup_enabled_body">WM Keyboard is ingeschakeld. Druk op de onderstaande knop om ernaar over te schakelen.</string>
+    <string name="home_setup_enabled_body">Syntax is ingeschakeld. Druk op de onderstaande knop om ernaar over te schakelen.</string>
     <string name="home_setup_switch_action">Toetsenbord wisselen</string>
     <string name="home_setup_title">Instellen</string>
     <string name="home_shortcut_add_action">Toevoegen</string>
@@ -4501,7 +4501,7 @@
     <string name="home_shortcut_no_answer">Er is geen pictogram toegevoegd. Controleer de machtiging voor het startscherm van deze app</string>
     <string name="home_shortcut_notes_label">Notities</string>
     <string name="home_shortcut_picker_pages">Instellingenpagina\'s</string>
-    <string name="home_shortcut_picker_title">WM Keyboard-tool</string>
+    <string name="home_shortcut_picker_title">Syntax-tool</string>
     <string name="home_shortcut_todo_label">Takenlijst</string>
     <string name="home_shortcut_tool_screen_subtitle">Plaats %1$s op je startscherm. Het opent op volledig scherm, zonder tekstvak om eerst in te typen</string>
     <string name="home_shortcut_tool_subtitle">Plaats %1$s op je startscherm. Hiermee wordt het toetsenbord met de tool erop geopend, boven een eigen tekstvak</string>
@@ -4554,7 +4554,7 @@
     <string name="import_choose_another">Kies een ander bestand</string>
     <string name="import_clink_done">De app heeft %1$s opgeslagen. Open Thema\'s om deze te bekijken.</string>
     <string name="import_clink_file_body">Dit is een thema van Clink. De app slaat dit op als een van je thema\'s en schakelt er niet automatisch naar over.</string>
-    <string name="import_clink_protected_body">Dit is een ingepakte Clink-export. Clink versleutelt deze zodat alleen Clink ze kan openen, en WM Keyboard doorbreekt dat niet. Thema\'s uit de themabewaarplaatsen van Clink op GitHub zijn platte bestanden en worden geïmporteerd zoals ze zijn: voeg er een toe als add-onbewaarplaats of download het .clinktheme-bestand.</string>
+    <string name="import_clink_protected_body">Dit is een ingepakte Clink-export. Clink versleutelt deze zodat alleen Clink ze kan openen, en Syntax doorbreekt dat niet. Thema\'s uit de themabewaarplaatsen van Clink op GitHub zijn platte bestanden en worden geïmporteerd zoals ze zijn: voeg er een toe als add-onbewaarplaats of download het .clinktheme-bestand.</string>
     <string name="import_clink_unreadable_body">De app kan dit niet lezen als een Clink-thema. Open in Clink het themamenu en kies Exporteren, selecteer vervolgens het .clinktheme-bestand dat wordt opgeslagen.</string>
     <string name="import_csv_body">Dit is een tabel met fragmenten. De app voegt ze toe aan die van jou, in een map genaamd %1$s, zodat je ze allemaal tegelijk kunt uitschakelen.</string>
     <string name="import_csv_folder_fallback">Geïmporteerd</string>
@@ -4581,7 +4581,7 @@
     <string name="import_encrypted_body">Een wachtwoordzin beschermt deze back-up. De app kan je niet laten zien wat erin staat totdat je deze opent. Nadat deze is geopend, vraagt de app je opnieuw voordat er iets wordt gewijzigd.</string>
     <string name="import_encrypted_failed">De app kon de back-up niet openen. De wachtwoordzin is onjuist of het bestand is beschadigd. Er is niets op je apparaat gewijzigd.</string>
     <string name="import_encrypted_label">Wachtwoordzin</string>
-    <string name="import_encrypted_newer">Deze back-up is gemaakt met een nieuwere versie van WM Keyboard, die is beveiligd op een manier die deze versie niet kan openen. Update de app en importeer de back-up opnieuw. Er is niets op uw apparaat gewijzigd.</string>
+    <string name="import_encrypted_newer">Deze back-up is gemaakt met een nieuwere versie van Syntax, die is beveiligd op een manier die deze versie niet kan openen. Update de app en importeer de back-up opnieuw. Er is niets op uw apparaat gewijzigd.</string>
     <string name="import_encrypted_title">Back-up openen?</string>
     <string name="import_espanso_body">Dit is een Espanso-bestand. De app voegt de snippets toe aan die van jou, in een map genaamd %1$s, zodat je ze allemaal tegelijk kunt uitschakelen.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4745,23 +4745,23 @@
     <string name="import_language_model_done">Contextmodel voor %1$s geïmporteerd</string>
     <string name="import_language_model_error">Het toetsenbord kan dit model niet lezen. Het is mogelijk afkomstig van een nieuwere versie van het toetsenbord of is beschadigd.</string>
     <string name="import_layout_body">De app voegt de lay-out toe aan je lay-outs. De lay-out blijft uitgeschakeld. Om ermee te typen, schakel je deze in bij Talen.</string>
-    <string name="import_link_archive_body">Deze link is een archief met meer dan één bestand dat WM Keyboard kan importeren.</string>
+    <string name="import_link_archive_body">Deze link is een archief met meer dan één bestand dat Syntax kan importeren.</string>
     <string name="import_link_archive_title">Kies een bestand uit het archief</string>
     <string name="import_link_confirm_artifact">Deze link is een build-artifact.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub staat niet toe dat een app een artifact downloadt zonder account, dus dit verloopt via %1$s, een dienst die WM Keyboard niet beheert. Om GitHub direct te gebruiken, voeg een token toe op het Addons-scherm.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard gebruikt je GitHub-token om het op te halen.</string>
-    <string name="import_link_confirm_file">WM Keyboard zal %1$s downloaden van %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard zal %1$s vragen wat deze link bevat. Er wordt niets geïmporteerd totdat je dit bevestigt.</string>
-    <string name="import_link_confirm_signal">Deze link is een Signal-stickerpakket. WM Keyboard haalt het pakket op van %1$s en toont het aan u. Er wordt niets toegevoegd totdat u dit bevestigt.</string>
-    <string name="import_link_confirm_telegram">Deze link is een Telegram-stickerpakket. WM Keyboard haalt het pakket op van %1$s met jouw bot-token en laat het aan je zien. Er wordt niets toegevoegd totdat je het bevestigt.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub staat niet toe dat een app een artifact downloadt zonder account, dus dit verloopt via %1$s, een dienst die Syntax niet beheert. Om GitHub direct te gebruiken, voeg een token toe op het Addons-scherm.</string>
+    <string name="import_link_confirm_artifact_token">Syntax gebruikt je GitHub-token om het op te halen.</string>
+    <string name="import_link_confirm_file">Syntax zal %1$s downloaden van %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax zal %1$s vragen wat deze link bevat. Er wordt niets geïmporteerd totdat je dit bevestigt.</string>
+    <string name="import_link_confirm_signal">Deze link is een Signal-stickerpakket. Syntax haalt het pakket op van %1$s en toont het aan u. Er wordt niets toegevoegd totdat u dit bevestigt.</string>
+    <string name="import_link_confirm_telegram">Deze link is een Telegram-stickerpakket. Syntax haalt het pakket op van %1$s met jouw bot-token en laat het aan je zien. Er wordt niets toegevoegd totdat je het bevestigt.</string>
     <string name="import_link_error_download">De download is niet voltooid.</string>
-    <string name="import_link_error_insecure">WM Keyboard importeert alleen van https-adressen.</string>
-    <string name="import_link_error_network">WM Keyboard kan deze link niet bereiken.</string>
+    <string name="import_link_error_insecure">Syntax importeert alleen van https-adressen.</string>
+    <string name="import_link_error_network">Syntax kan deze link niet bereiken.</string>
     <string name="import_link_error_not_a_link">Er staat geen webadres in wat je hebt gedeeld.</string>
-    <string name="import_link_error_nothing">Deze link bevat niets dat WM Keyboard kan importeren.</string>
+    <string name="import_link_error_nothing">Deze link bevat niets dat Syntax kan importeren.</string>
     <string name="import_link_field_label">Link</string>
     <string name="import_link_label">Importeren via een link</string>
-    <string name="import_link_pick_other_body">Geen van deze is een eigen formaat van WM Keyboard. Je kunt er nog steeds een kiezen en WM Keyboard zal deze lezen om te zien wat het is.</string>
+    <string name="import_link_pick_other_body">Geen van deze is een eigen formaat van Syntax. Je kunt er nog steeds een kiezen en Syntax zal deze lezen om te zien wat het is.</string>
     <string name="import_link_pick_title">Kies een bestand</string>
     <string name="import_link_progress_bytes">%1$s van %2$s</string>
     <string name="import_link_progress_title">Bestand ophalen</string>
@@ -4771,7 +4771,7 @@
     <string name="import_link_row_subtitle">Plak het adres van een thema, een lay-out, een pakket of een repository</string>
     <string name="import_link_row_title">Importeren via een link</string>
     <string name="import_link_title">Importeren via een link?</string>
-    <string name="import_link_token_body">Een token is optioneel. WM Keyboard heeft er alleen een nodig voor build-artefacten en voor bestanden in een privé-repository. Het wordt alleen naar GitHub verzonden, wordt nooit in een back-up geplaatst en je kunt het hier op elk gewenst moment verwijderen.</string>
+    <string name="import_link_token_body">Een token is optioneel. Syntax heeft er alleen een nodig voor build-artefacten en voor bestanden in een privé-repository. Het wordt alleen naar GitHub verzonden, wordt nooit in een back-up geplaatst en je kunt het hier op elk gewenst moment verwijderen.</string>
     <string name="import_link_token_label">Token</string>
     <string name="import_link_token_set">Instellen</string>
     <string name="import_link_token_title">GitHub-token</string>
@@ -4796,10 +4796,10 @@
     <string name="import_multiling_title">Van Multiling O Keyboard</string>
     <string name="import_name_label">Naam</string>
     <string name="import_name_title">%1$s importeren?</string>
-    <string name="import_not_a_backup">Dat bestand is geen WM Keyboard-back-up.</string>
-    <string name="import_not_a_plugin">Dat bestand is geen WM Keyboard-plugin.</string>
-    <string name="import_not_a_settings_backup">Dat bestand is geen WM Keyboard-instellingenback-up.</string>
-    <string name="import_not_a_sticker_pack">Dat bestand is geen WM Keyboard-stickerpakket.</string>
+    <string name="import_not_a_backup">Dat bestand is geen Syntax-back-up.</string>
+    <string name="import_not_a_plugin">Dat bestand is geen Syntax-plugin.</string>
+    <string name="import_not_a_settings_backup">Dat bestand is geen Syntax-instellingenback-up.</string>
+    <string name="import_not_a_sticker_pack">Dat bestand is geen Syntax-stickerpakket.</string>
     <string name="import_offline_app_language_body">%1$s bevat de tekst van de app in een andere taal. Importeer installeert het, zodat de app die taal kan tonen.</string>
     <string name="import_offline_app_language_title">Een interfacetaal installeren?</string>
     <string name="import_offline_body">%1$s bevat bestanden die het toetsenbord normaal gesproken downloadt, zoals woordenlijsten, woordparen of emoji-namen. Importeren installeert ze.</string>
@@ -4875,7 +4875,7 @@
     <string name="import_signal_downloading">Bezig met downloaden %1$d van %2$d</string>
     <string name="import_signal_error_bad_key">De sleutel in deze link opent het pakket niet. Vraag opnieuw om de link.</string>
     <string name="import_signal_error_not_found">Signal heeft geen pakket met deze link. Het pakket is verwijderd of de link is niet volledig.</string>
-    <string name="import_signal_gallery_subtitle">Opent de community-galerij in uw browser. Druk op \"Toevoegen aan Signal\" bij een pakket daar en selecteer vervolgens WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Opent de community-galerij in uw browser. Druk op \"Toevoegen aan Signal\" bij een pakket daar en selecteer vervolgens Syntax.</string>
     <string name="import_signal_gallery_title">Zoek pakketten op signalstickers.org</string>
     <string name="import_signal_link_body">Plak de link van het pakket. Een pakketlink begint met signal.art/addstickers. De app toont het pakket voordat het pakket wordt toegevoegd.</string>
     <string name="import_signal_link_error">Dat is geen link van een Signal-stickerpakket.</string>
@@ -5147,7 +5147,7 @@
     <string name="import_telegram_bot_section_title">Jouw bot</string>
     <string name="import_telegram_botfather_subtitle">Opent @BotFather in Telegram of in je browser</string>
     <string name="import_telegram_botfather_title">Maak een bot met @BotFather</string>
-    <string name="import_telegram_caption">Telegram geeft zijn stickerpakketten alleen via een bot aan andere apps. Een bot is een gratis Telegram-account voor programma\'s, en je maakt er in een minuut een aan. WM Keyboard gebruikt je bot om een set te krijgen. Het gebruikt niet je eigen Telegram-account en doet niets anders met de bot. Geanimeerde en videostickers worden geanimeerde stickers die je in elke app kunt verzenden. Een set die je toevoegt wordt een van je eigen pakketten. De stickers blijven het werk van de persoon die ze heeft gemaakt, dus voeg alleen sets toe die je mag gebruiken.</string>
+    <string name="import_telegram_caption">Telegram geeft zijn stickerpakketten alleen via een bot aan andere apps. Een bot is een gratis Telegram-account voor programma\'s, en je maakt er in een minuut een aan. Syntax gebruikt je bot om een set te krijgen. Het gebruikt niet je eigen Telegram-account en doet niets anders met de bot. Geanimeerde en videostickers worden geanimeerde stickers die je in elke app kunt verzenden. Een set die je toevoegt wordt een van je eigen pakketten. De stickers blijven het werk van de persoon die ze heeft gemaakt, dus voeg alleen sets toe die je mag gebruiken.</string>
     <string name="import_telegram_chooser_label">Stickers toevoegen aan WM-toetsenbord</string>
     <string name="import_telegram_downloading">Bezig met downloaden %1$d van %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram accepteert je bot-token niet. Kopieer deze opnieuw vanuit @BotFather.</string>
@@ -5181,7 +5181,7 @@
     <string name="import_unreadable_body">Het bestand is niet beschikbaar. Iets heeft het verplaatst of verwijderd, of de app die het deelde heeft de toegang ertoe stopgezet.</string>
     <string name="import_unreadable_title">De app kan dat bestand niet openen</string>
     <string name="import_unrecognized_body">Het toetsenbord kan dat bestand niet lezen. Het is geen thema, lay-out, fragmentpakket, stickerpakket, iconenpakket, plug-in of back-up.</string>
-    <string name="import_unrecognized_title">Geen WM Keyboard-bestand</string>
+    <string name="import_unrecognized_title">Geen Syntax-bestand</string>
     <string name="import_vocab_body">“%1$s” is toegevoegd aan je vocabulairepakketten. De woorden krijgen kaarten, nudges en flashcards.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">%d woord geïmporteerd.</item>
@@ -5309,7 +5309,7 @@
     <string name="kdeconnect_clipboard_send_info">Wachtwoorden en codes worden nooit uit zichzelf verzonden. Er wordt niets verzonden vanuit een wachtwoordveld, of terwijl de incognitomodus het klembord pauzeert. Het tabblad Verzenden kan het klembord nog steeds verzenden wanneer u daarom vraagt.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Tekst die hier is gekopieerd, is klaar om daar te worden geplakt</string>
     <string name="kdeconnect_clipboard_send_title">Klembord van deze telefoon verzenden</string>
-    <string name="kdeconnect_codes_info">Wanneer een code in een melding aankomt, stuurt de telefoon alleen de code naar de gekoppelde computer, nooit het bericht waarin deze stond. WM Keyboard op de computer biedt deze boven de cursor aan en een KDE Connect-desktop toont deze als een melding. Alles blijft op je lokale netwerk. Dit vereist dat Codes uit meldingen is ingeschakeld onder Typen, omdat dat de instelling is die de meldingen leest.</string>
+    <string name="kdeconnect_codes_info">Wanneer een code in een melding aankomt, stuurt de telefoon alleen de code naar de gekoppelde computer, nooit het bericht waarin deze stond. Syntax op de computer biedt deze boven de cursor aan en een KDE Connect-desktop toont deze als een melding. Alles blijft op je lokale netwerk. Dit vereist dat Codes uit meldingen is ingeschakeld onder Typen, omdat dat de instelling is die de meldingen leest.</string>
     <string name="kdeconnect_codes_subtitle">Een verificatiecode die hier aankomt wordt ook op de computer aangeboden</string>
     <string name="kdeconnect_codes_title">Eenmalige codes verzenden</string>
     <string name="kdeconnect_device_battery">Batterijrapport</string>
@@ -5325,7 +5325,7 @@
     <string name="kdeconnect_devices_nearby">In de buurt</string>
     <string name="kdeconnect_devices_nearby_empty">Zoeken… Open KDE Connect op de computer</string>
     <string name="kdeconnect_devices_off">Schakel KDE Connect in om naar computers te zoeken</string>
-    <string name="kdeconnect_devices_pair_code_info">Een computer met WMK Desktop toont een koppelcode onder Reservekopie en herstel › Apparaten synchroniseren › Een telefoon koppelen. Richt de camera van deze telefoon op de code en open de link: WM Keyboard opent hier en koppelt, zonder dat er een code vergeleken hoeft te worden.</string>
+    <string name="kdeconnect_devices_pair_code_info">Een computer met WMK Desktop toont een koppelcode onder Reservekopie en herstel › Apparaten synchroniseren › Een telefoon koppelen. Richt de camera van deze telefoon op de code en open de link: Syntax opent hier en koppelt, zonder dat er een code vergeleken hoeft te worden.</string>
     <string name="kdeconnect_devices_paired">Gekoppeld</string>
     <string name="kdeconnect_devices_screen_subtitle">Gekoppelde computers en computers in de buurt</string>
     <string name="kdeconnect_devices_subtitle">%1$d gekoppeld</string>
@@ -5396,8 +5396,8 @@
     <string name="kdeconnect_pipeline_info">Uit: wat de computer verstuurt wordt exact getypt. Aan: een Latijns toetsenbord op het bureau schrijft Bengaals via Avro, en suggesties en autocorrectie worden toegepast.</string>
     <string name="kdeconnect_pipeline_subtitle">Voer de toetsen uit via de lay-out van dit toetsenbord, zoals een hardwaretoetsenbord</string>
     <string name="kdeconnect_pipeline_title">Gebruik de toetsenbordtaal</string>
-    <string name="kdeconnect_receive_files_info">Bestanden die een gekoppelde computer verzendt, worden opgeslagen in Downloads, in de WM Keyboard-map, en toegevoegd aan de klembordgeschiedenis. Deze instelling staat standaard aan.</string>
-    <string name="kdeconnect_receive_files_subtitle">Opgeslagen in Downloads, in WM Keyboard, en toegevoegd aan de klembordgeschiedenis</string>
+    <string name="kdeconnect_receive_files_info">Bestanden die een gekoppelde computer verzendt, worden opgeslagen in Downloads, in de Syntax-map, en toegevoegd aan de klembordgeschiedenis. Deze instelling staat standaard aan.</string>
+    <string name="kdeconnect_receive_files_subtitle">Opgeslagen in Downloads, in Syntax, en toegevoegd aan de klembordgeschiedenis</string>
     <string name="kdeconnect_receive_files_title">Bestanden ontvangen</string>
     <string name="kdeconnect_refresh">Vernieuwen</string>
     <string name="kdeconnect_remote_typing_info">Hiermee kan het toetsenbord van een gekoppelde computer typen in het tekstveld op deze telefoon. Dit werkt terwijl dit toetsenbord wordt weergegeven, en nadat je het hebt verborgen, zolang het veld waarin je het hebt geopend geselecteerd blijft, zodat een terminal het hele scherm kan gebruiken. Het openen van een andere app of veld beëindigt dit totdat het toetsenbord weer wordt weergegeven. Het werkt nooit wanneer de telefoon is vergrendeld.</string>
@@ -5410,7 +5410,7 @@
     <string name="kdeconnect_share_connecting">Zoeken naar je computer…</string>
     <string name="kdeconnect_share_label">Naar computer verzenden</string>
     <string name="kdeconnect_share_none">Geen gekoppelde computer is bereikbaar</string>
-    <string name="kdeconnect_share_off">KDE Connect is uitgeschakeld in WM Keyboard</string>
+    <string name="kdeconnect_share_off">KDE Connect is uitgeschakeld in Syntax</string>
     <string name="kdeconnect_share_sending">Bezig met verzenden naar %1$s…</string>
     <string name="kdeconnect_share_sent">Verzonden naar %1$s</string>
     <string name="kdeconnect_share_sheet_info">Voegt je gekoppelde computer toe aan het deeelmenu van andere apps, zodat je vanuit elke app een bestand of link ernaar kunt sturen. Dit wordt pas weergegeven nadat een computer is gekoppeld. Deze instelling staat standaard aan.</string>
@@ -5866,7 +5866,7 @@
     <string name="langemoji_emoji_grid_size_info">Het emoji-paneel past zoveel kolommen als de breedte toelaat, en elke cel is ten minste zo breed. Een kleiner formaat bevat meer emoji op één scherm. Een groter formaat spreidt ze uit, waardoor ze makkelijker aan te tikken zijn. Wanneer de emoji-grootte hieronder meer ruimte nodig heeft dan dit, worden de cellen groter om erin te passen.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Hoe breed elke cel van het emoji-raster minimaal is. Een kleiner formaat biedt ruimte voor meer kolommen</string>
     <string name="langemoji_emoji_grid_size_title">Rastergrootte</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Oudere apparaten en sommige merken hebben een emoji-lettertype dat ouder is dan de nieuwste emoji. Die emoji worden dan weergegeven als een leeg \'tofu\'-vakje. Deze instelling verbergt elke emoji die het emoji-lettertype van je apparaat niet kan tekenen. Om ze allemaal te zien, stel je het emoji-lettertype hierboven in op \'Google\' (Noto Color Emoji). Je kunt ook een compleet emoji-lettertype installeren vanuit Add-ons, zoals Twemoji of OpenMoji. WM Keyboard heeft geen eigen emoji-lettertype. Het gebruikt het lettertype dat je hier selecteert.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Oudere apparaten en sommige merken hebben een emoji-lettertype dat ouder is dan de nieuwste emoji. Die emoji worden dan weergegeven als een leeg \'tofu\'-vakje. Deze instelling verbergt elke emoji die het emoji-lettertype van je apparaat niet kan tekenen. Om ze allemaal te zien, stel je het emoji-lettertype hierboven in op \'Google\' (Noto Color Emoji). Je kunt ook een compleet emoji-lettertype installeren vanuit Add-ons, zoals Twemoji of OpenMoji. Syntax heeft geen eigen emoji-lettertype. Het gebruikt het lettertype dat je hier selecteert.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Het lettertype dat je hierboven hebt geselecteerd, bevat alleen de emoji\'s waarmee het is gemaakt. Meestal bevat alleen de nieuwste versie de nieuwste emoji\'s. Het toetsenbord verbergt die emoji\'s niet. Het tekent ze elk in het emoji-lettertype van je apparaat, zodat je ze nog steeds ziet, maar in een andere stijl.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Sla emoji over die als een leeg vakje worden weergegeven in het paneel, de zoekopdracht en de suggesties</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Verberg emoji die je apparaat niet kan weergeven</string>
@@ -6059,7 +6059,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Taal toevoegen</string>
     <string name="langemoji_lang_app_name_first_info">Dit plaatst de app-naam vóór de taal in het label van de schakelaar. Android bepaalt hoe het label en de app-naam worden gestyled, zoals welke vetgedrukt of grijs is. Deze instelling wijzigt alleen de labeltekst, niet die styling.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Het label leest \"WM Keyboard · &lt;taal&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Het label leest \"Syntax · &lt;taal&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">App-naam eerst tonen</string>
     <string name="langemoji_lang_app_rule_add">Stel de taal in voor een app</string>
     <string name="langemoji_lang_app_rule_info">Kies een app en de taal waarin deze moet worden geopend, of Onthoud laatste. Een regel heeft voorrang op \'Taal per app onthouden\' voor die app. Je kunt de taal nog steeds wijzigen terwijl je daar typt, en de regel wordt de volgende keer dat je terugkomt vanuit een andere app weer toegepast.</string>
@@ -6088,7 +6088,7 @@
     <string name="langemoji_lang_keymaps_title">Toetsenbordindelingen</string>
     <string name="langemoji_lang_metered_subtitle">Instellen in Databesparing, samen met de andere downloads</string>
     <string name="langemoji_lang_metered_title">Downloads via mobiele data</string>
-    <string name="langemoji_lang_os_switcher_info">Het toetsenbord registreert elke lay-out die je inschakelt als een Android-invoermethode-subtype. Het systeemmenu \"Invoermethode kiezen\" toont deze vervolgens, en je kunt daar tussen wisselen. Schakel dit uit om het wisselen van taal alleen binnen het toetsenbord te houden, met de 🌐-toets, een veeg over de spatiebalk of de kiezer. Het toetsenbord geeft dan geen subtypen door aan het systeem, en het menu toont het als \"WM Keyboard\" in plaats van als een taalnaam.\n\n      Een taal registreren en deze schakelbaar maken zijn twee verschillende dingen. Android toont alleen de talen die door iets worden ingeschakeld. Tot die tijd selecteert Android ze zelf uit de talen van je apparaat, en meestal selecteert het er één. Op Android 14 en nieuwer schakelt het toetsenbord ze allemaal voor je in. Selecteer ze op oudere versies handmatig in de systeeminstellingen met de rij hieronder.</string>
+    <string name="langemoji_lang_os_switcher_info">Het toetsenbord registreert elke lay-out die je inschakelt als een Android-invoermethode-subtype. Het systeemmenu \"Invoermethode kiezen\" toont deze vervolgens, en je kunt daar tussen wisselen. Schakel dit uit om het wisselen van taal alleen binnen het toetsenbord te houden, met de 🌐-toets, een veeg over de spatiebalk of de kiezer. Het toetsenbord geeft dan geen subtypen door aan het systeem, en het menu toont het als \"Syntax\" in plaats van als een taalnaam.\n\n      Een taal registreren en deze schakelbaar maken zijn twee verschillende dingen. Android toont alleen de talen die door iets worden ingeschakeld. Tot die tijd selecteert Android ze zelf uit de talen van je apparaat, en meestal selecteert het er één. Op Android 14 en nieuwer schakelt het toetsenbord ze allemaal voor je in. Selecteer ze op oudere versies handmatig in de systeeminstellingen met de rij hieronder.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Voeg elke taal toe aan de invoermethode-wisselaar van het systeem</string>
     <string name="langemoji_lang_os_switcher_title">Toon talen in de Android-wisselaar</string>
     <string name="langemoji_lang_per_app_title">Taal per app</string>
@@ -6551,7 +6551,7 @@
     <string name="languages_phonetic_english_switch_title">Inschakelen op de suggestiebalk</string>
     <string name="languages_phonetic_english_title">Typ Engelse woorden als Engels</string>
     <string name="languages_phonetic_guide_action">Gids openen</string>
-    <string name="languages_phonetic_guide_subtitle">Elke regel met voorbeelden, op de WM Keyboard-website</string>
+    <string name="languages_phonetic_guide_subtitle">Elke regel met voorbeelden, op de Syntax-website</string>
     <string name="languages_phonetic_guide_title">Volledige gids</string>
     <string name="languages_phonetic_siblings_info">Geromaniseerd typen is losjes, dus wanneer je op de spatiebalk drukt, kan het toetsenbord wat je hebt getypt vervangen door een woordenboekwoord dat hetzelfde klinkt. asi wordt আছি, het woord dat mensen meestal bedoelen. Dit gebeurt zelfs als autocorrectie uit staat, omdat het deel uitmaakt van hoe %1$s wordt getypt. Schakel dit uit om altijd precies te krijgen wat de typeregels spellen. De woordenboekwoorden verschijnen nog steeds in de suggestiebalk, zodat je er een kunt aantikken. Bekende spellingen hebben hun eigen instelling hierboven.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Typ \'asi\' om \'আছি\' te krijgen in plaats van \'আসি\'</string>
@@ -6765,7 +6765,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Een Zawgyi-knop op de Birmese lay-outs schrijft tekst voor Zawgyi-lettertypen</string>
     <string name="languages_zawgyi_allowed_title">Zawgyi-uitvoer toestaan</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Een telefoon die is ingesteld op Zawgyi heeft een Zawgyi-lettertype in plaats van het Myanmar-lettertype, en dat lettertype toont Unicode-letters in de verkeerde volgorde. De toetsen en suggesties van het toetsenbord zijn Unicode, dus op zo\'n telefoon kunnen ze er kapot uitzien. Als dit is ingeschakeld, tekent het toetsenbord Birmees in zijn eigen kopie van Noto Sans Myanmar, een Unicode-lettertype, ongeacht welk lettertype de telefoon gebruikt. Het lettertype wordt de eerste keer dat de toetsen het nodig hebben één keer gedownload vanuit de gegevensopslagplaats van WM Keyboard (195 KB). Een Myanmar-lettertype dat je onder Uiterlijk hebt gekozen, komt nog steeds op de eerste plaats.</string>
+    <string name="languages_zawgyi_key_font_info">Een telefoon die is ingesteld op Zawgyi heeft een Zawgyi-lettertype in plaats van het Myanmar-lettertype, en dat lettertype toont Unicode-letters in de verkeerde volgorde. De toetsen en suggesties van het toetsenbord zijn Unicode, dus op zo\'n telefoon kunnen ze er kapot uitzien. Als dit is ingeschakeld, tekent het toetsenbord Birmees in zijn eigen kopie van Noto Sans Myanmar, een Unicode-lettertype, ongeacht welk lettertype de telefoon gebruikt. Het lettertype wordt de eerste keer dat de toetsen het nodig hebben één keer gedownload vanuit de gegevensopslagplaats van Syntax (195 KB). Een Myanmar-lettertype dat je onder Uiterlijk hebt gekozen, komt nog steeds op de eerste plaats.</string>
     <string name="languages_zawgyi_key_font_subtitle">Teken de Birmese toetsen in Noto Sans Myanmar, voor een telefoon waarvan het eigen lettertype Zawgyi is</string>
     <string name="languages_zawgyi_key_font_title">Unicode-toetsenbordlettertype</string>
     <string name="launcherappicons_caption">Tik op een app om er een ander icoon voor te kiezen uit een geïnstalleerd pakket. De iconen die het pakket zelf aan de app geeft, komen eerst.</string>
@@ -7262,7 +7262,7 @@
     <string name="layout_editor_import_done_on_message">De app heeft %1$s geïmporteerd en ingeschakeld. Veeg over de spatiebalk of houd de wereldboltoets ingedrukt om ernaar over te schakelen.</string>
     <string name="layout_editor_import_subtitle">Opent een .wmlayout.json-bestand dat iemand heeft gedeeld</string>
     <string name="layout_editor_import_title">Een lay-out importeren</string>
-    <string name="layout_editor_import_wrong_file_error">Dat bestand is geen WM Keyboard-indeling.</string>
+    <string name="layout_editor_import_wrong_file_error">Dat bestand is geen Syntax-indeling.</string>
     <string name="layout_editor_inherited_layer_caption">Dit is het ingebouwde raster voor de %1$s-laag. Als je hier iets wijzigt, krijgt deze lay-out een eigen kopie ervan.</string>
     <string name="layout_editor_insert_key_action">Toets toevoegen na</string>
     <string name="layout_editor_json_applied_title">Toegepast, met wijzigingen</string>
@@ -7866,8 +7866,8 @@
     <string name="link_update_available_versioned">Versie %1$s staat op %2$s. Update en open de link daarna opnieuw.</string>
     <string name="link_update_check_failed">De controle op een nieuwere versie is mislukt.</string>
     <string name="link_update_checking">Zoeken naar een nieuwere versie…</string>
-    <string name="link_update_lead_row">Deze link opent een instelling die WM Keyboard %1$s niet heeft.</string>
-    <string name="link_update_lead_screen">Deze link opent een scherm dat WM Keyboard %1$s niet heeft.</string>
+    <string name="link_update_lead_row">Deze link opent een instelling die Syntax %1$s niet heeft.</string>
+    <string name="link_update_lead_screen">Deze link opent een scherm dat Syntax %1$s niet heeft.</string>
     <string name="link_update_missing_body">De link zegt dat versie %1$s het heeft, dus een update helpt niet. De link kan een fout bevatten, of de instelling is verplaatst of verwijderd.</string>
     <string name="link_update_no_updater">Deze kopie van de app kan niet controleren op updates. Zoek naar een nieuwere versie op de plek waar u de app heeft gedownload, of bij de releases op GitHub.</string>
     <string name="link_update_no_updater_versioned">Dit exemplaar van de app kan niet controleren op updates. Verkrijg versie %1$s of nieuwer via de bron waar je de app hebt gedownload, of via de releases op GitHub.</string>
@@ -7918,7 +7918,7 @@
     <string name="location_lookup_address_info">Het toetsenbord verstuurt het punt, met de door jou gekozen precisie, één keer per deelactie naar de adres-server. De standaardserver is Nominatim van OpenStreetMap. Indien uitgeschakeld, verlaat er niets over je positie het toestel totdat je de tekst zelf verstuurt.</string>
     <string name="location_lookup_address_subtitle">Toon een straat en een stad, niet alleen cijfers</string>
     <string name="location_lookup_address_title">Adres opzoeken</string>
-    <string name="location_map_link_card">Een WM Keyboard-pagina met een knop voor elke kaart</string>
+    <string name="location_map_link_card">Een Syntax-pagina met een knop voor elke kaart</string>
     <string name="location_map_link_geo">geo: link, opent de eigen kaarten-app van de lezer</string>
     <string name="location_map_link_info">De kaartdienst die een gedeelde locatiekoppeling opent. De standaard is Google Maps.</string>
     <string name="location_map_link_subtitle">De kaart die een gedeelde link opent</string>
@@ -7973,15 +7973,15 @@
     <string name="lookup_screen_off">Schakel schermlezen in om woorden op het scherm op te zoeken</string>
     <string name="lookup_selection">Zoek \"%1$s\" op</string>
     <string name="lookup_settings_anki_auto">Automatisch</string>
-    <string name="lookup_settings_anki_auto_desc">Direct naar het deck wanneer AnkiDroid WM Keyboard toestaat om eraan toe te voegen, anders de editor van AnkiDroid, ingevuld</string>
+    <string name="lookup_settings_anki_auto_desc">Direct naar het deck wanneer AnkiDroid Syntax toestaat om eraan toe te voegen, anders de editor van AnkiDroid, ingevuld</string>
     <string name="lookup_settings_anki_direct">Direct naar het deck</string>
-    <string name="lookup_settings_anki_direct_desc">Direct naar het deck. De eerste keer vraagt WM Keyboard om toestemming voor AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Direct naar het deck. De eerste keer vraagt Syntax om toestemming voor AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">AnkiDroid-editor</string>
     <string name="lookup_settings_anki_editor_desc">De notitie-editor van AnkiDroid opent, ingevuld, en je slaat de notitie daar op. Vereist geen toestemming.</string>
     <string name="lookup_settings_anki_info">Hoe een woord naar AnkiDroid gaat als flitskaart. Direct naar het deck voegt de kaart toe zonder verdere stappen en vraagt de eerste keer om toestemming van AnkiDroid. De editor van AnkiDroid opent de ingevulde notitie zodat je deze kunt controleren en opslaan. Automatisch gebruikt de eerste optie wanneer AnkiDroid dit toestaat, en anders de editor. De standaardwaarde is Automatisch.</string>
     <string name="lookup_settings_anki_subtitle">Hoe een woord naar AnkiDroid gaat</string>
     <string name="lookup_settings_anki_title">Toevoegen aan Anki</string>
-    <string name="lookup_settings_deck_hint">Gemaakt bij eerste gebruik. Er wordt ook een notitietype genaamd WM Keyboard Look-up aangemaakt.</string>
+    <string name="lookup_settings_deck_hint">Gemaakt bij eerste gebruik. Er wordt ook een notitietype genaamd Syntax Look-up aangemaakt.</string>
     <string name="lookup_settings_deck_title">AnkiDroid-deck</string>
     <string name="lookup_settings_forvo_hint">Optioneel. Vraag een sleutel aan op api.forvo.com om de stemmen van Forvo toe te voegen. Deze wordt nooit in een back-up geplaatst.</string>
     <string name="lookup_settings_forvo_title">Forvo API-sleutel</string>
@@ -8380,7 +8380,7 @@
     <string name="musicapps_off_body">Deze vinkjes doen niets totdat de mediatool is ingeschakeld en is ingesteld om zichzelf vast te pinnen terwijl er muziek speelt.</string>
     <string name="musicapps_other_group">Andere apps</string>
     <string name="musicapps_players_group">Spelers</string>
-    <string name="musicapps_reset_subtitle">Zet de WM Keyboard-vinkjes voor spelers terug naar een schone installatie</string>
+    <string name="musicapps_reset_subtitle">Zet de Syntax-vinkjes voor spelers terug naar een schone installatie</string>
     <string name="musicapps_reset_title">Resetten naar de meegeleverde lijst</string>
     <string name="musicapps_search_empty">Geen geïnstalleerde app komt hiermee overeen.</string>
     <string name="musicapps_search_hint">Zoek geïnstalleerde apps</string>
@@ -8951,7 +8951,7 @@
         <item quantity="other">%1$d adressen, als een lijst</item>
     </plurals>
     <string name="offline_import_avro_done">Desktop Avro\'s woordenboek, voor de Bengaalse kandidatenlijst</string>
-    <string name="offline_import_bergamot_browser_note">Deze links gaan naar de kopie van Mozilla\'s bestanden op GitHub door WM Keyboard, die in elke browser opent.</string>
+    <string name="offline_import_bergamot_browser_note">Deze links gaan naar de kopie van Mozilla\'s bestanden op GitHub door Syntax, die in elke browser opent.</string>
     <string name="offline_import_bergamot_subtitle">Drie of vier bestanden van een richting tegelijk opgehaald op een ander apparaat</string>
     <string name="offline_import_bergamot_waiting">Bewaard voor %1$s. Het heeft nog steeds de andere bestanden of de Firefox Translations-bibliotheek nodig</string>
     <string name="offline_import_busy">Een download van hetzelfde bestand is momenteel bezig. Probeer het opnieuw zodra deze is voltooid.</string>
@@ -9135,7 +9135,7 @@
     <string name="onboarding_persona_title">Maak het van jou</string>
     <string name="onboarding_recommended_badge">Aanbevolen</string>
     <string name="onboarding_restore_action">Een back-up terugzetten</string>
-    <string name="onboarding_restore_info">Stapt u over vanaf een andere telefoon of toetsenbord? Een back-up van WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys of AnySoftKeyboard stelt alles in en de app slaat de vragen over.</string>
+    <string name="onboarding_restore_info">Stapt u over vanaf een andere telefoon of toetsenbord? Een back-up van Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys of AnySoftKeyboard stelt alles in en de app slaat de vragen over.</string>
     <string name="onboarding_restored_info">Je back-up is hersteld. Schakel het toetsenbord hierboven in en druk op Voltooien.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Een snelle veeg verplaatst de cursor. Houd ingedrukt en veeg om van taal te wisselen</string>
     <string name="onboarding_spacebar_cursor_language_title">Cursor en taal</string>
@@ -9173,7 +9173,7 @@
     <string name="onboarding_welcome_offline_info">Typen werkt offline. Je hoeft vooraf niets te downloaden of in te stellen. AI-tools, spraakmodellen en API-sleutels zijn optioneel en kun je later toevoegen.</string>
     <string name="onboarding_welcome_required">Druk bovenaan op Overslaan om dit later te doen.</string>
     <string name="onboarding_welcome_subtitle">Twee stappen en je kunt typen.</string>
-    <string name="onboarding_welcome_title">Welkom bij WM Keyboard</string>
+    <string name="onboarding_welcome_title">Welkom bij Syntax</string>
     <string name="onnx_module_title">ONNX Runtime</string>
     <string name="opus_module_title">Compressie voor spraakupload</string>
     <string name="panel_layout_editor_caption">Druk op een cel om deze te wijzigen. Componentcellen bevatten de actieve onderdelen van het paneel. Rijen met een component delen de hoogte die de toetsenrijen overlaten.</string>
@@ -9253,11 +9253,11 @@
     <string name="paperless_wifi_only_info">Scans worden alleen geüpload via wifi of een andere verbinding die geen data verbruikt. Bij mobiele data blijven ze op de telefoon en worden ze later geüpload.</string>
     <string name="paperless_wifi_only_subtitle">Scans wachten op een netwerk dat niet gemeten is</string>
     <string name="paperless_wifi_only_title">Alleen uploaden via Wi-Fi</string>
-    <string name="passthrough_service_label">WM Keyboard-gebaren</string>
+    <string name="passthrough_service_label">Syntax-gebaren</string>
     <string name="phone_sync_background_info">Zonder dit maken de telefoons alleen verbinding wanneer het toetsenbord op beide open is, of terwijl KDE Connect op de achtergrond actief blijft op een van beide. Hiermee brengt deze telefoon zijn KDE Connect-link ongeveer elke 15 minuten gedurende 45 seconden tot tot stand terwijl deze op Wi-Fi is aangesloten. Alles wat wacht op de andere telefoon, of daarvandaan komt, wordt gesynchroniseerd als die telefoon op dat moment ook luistert; schakel dit dus op beide in. Android bepaalt wanneer de controle daadwerkelijk wordt uitgevoerd en rekt de pauze op wanneer de telefoon inactief is, waardoor een verbinding waarschijnlijker in plaats van zeker is. Dit kost een beetje batterij. Standaard uitgeschakeld.</string>
     <string name="phone_sync_background_subtitle">Ongeveer 45 seconden elke 15 minuten via Wi-Fi, zodat de telefoons elkaar kunnen bereiken terwijl het toetsenbord gesloten is</string>
     <string name="phone_sync_background_title">Zoek er naar op de achtergrond</string>
-    <string name="phone_sync_info">Vink een telefoon of tablet aan die je via KDE Connect hebt gekoppeld, en de twee sturen hun synchronisatiebestanden rechtstreeks via je wifinetwerk naar elkaar, zonder tussenliggende server. Wijzigingen worden samengevoegd volgens dezelfde regels als elke andere locatie. Een wijziging wacht op elke telefoon tot de andere binnen bereik is en wordt dan verzonden. Beide telefoons moeten op hetzelfde moment luisteren: met het toetsenbord op beide geopend, of met \'Zoek ze in de achtergrond\' ingeschakeld. Niets ertussenin houdt de bestanden vast terwijl een van beide is uitgeschakeld of afwezig, dus deze ontvangt alles de volgende keer dat de twee elkaar ontmoeten. Als je wijzigingen wilt overbrengen naar een telefoon die zich nooit op dezelfde wifi bevindt, voeg dan ook een locatie toe die beide kunnen bereiken, zoals een WebDAV-map of een computer met WM Keyboard gekoppeld aan beide.</string>
+    <string name="phone_sync_info">Vink een telefoon of tablet aan die je via KDE Connect hebt gekoppeld, en de twee sturen hun synchronisatiebestanden rechtstreeks via je wifinetwerk naar elkaar, zonder tussenliggende server. Wijzigingen worden samengevoegd volgens dezelfde regels als elke andere locatie. Een wijziging wacht op elke telefoon tot de andere binnen bereik is en wordt dan verzonden. Beide telefoons moeten op hetzelfde moment luisteren: met het toetsenbord op beide geopend, of met \'Zoek ze in de achtergrond\' ingeschakeld. Niets ertussenin houdt de bestanden vast terwijl een van beide is uitgeschakeld of afwezig, dus deze ontvangt alles de volgende keer dat de twee elkaar ontmoeten. Als je wijzigingen wilt overbrengen naar een telefoon die zich nooit op dezelfde wifi bevindt, voeg dan ook een locatie toe die beide kunnen bereiken, zoals een WebDAV-map of een computer met Syntax gekoppeld aan beide.</string>
     <string name="phone_sync_kde_off">KDE Connect is uit. Schakel het hulpmiddel in om te synchroniseren met een telefoon</string>
     <string name="phone_sync_pair_title">Koppel een telefoon</string>
     <string name="phone_sync_status_done">Up-to-date, laatst gesynchroniseerd %1$s</string>
@@ -9266,7 +9266,7 @@
     <string name="phone_sync_status_reachable">Nu bereikbaar, up-to-date</string>
     <string name="phone_sync_status_sent">%1$s verzonden, wacht op bevestiging</string>
     <string name="phone_sync_status_waiting">Wijzigingen van %1$s wachten hierop</string>
-    <string name="phone_sync_subtitle">Synchroniseer rechtstreeks met een andere telefoon waarop WM Keyboard draait, zonder server ertussen</string>
+    <string name="phone_sync_subtitle">Synchroniseer rechtstreeks met een andere telefoon waarop Syntax draait, zonder server ertussen</string>
     <string name="phone_sync_title">Telefoons via KDE Connect</string>
     <string name="phoneformats_add_action">Een indeling toevoegen</string>
     <string name="phoneformats_add_body">Typ een telefoonnummer dat je vaak kopieert. Het toetsenbord maakt er een indeling van. Je kunt ook zelf een indeling schrijven: X is elk cijfer, en een cijfer dat je typt moet overeenkomen.</string>
@@ -9748,7 +9748,7 @@
         <item quantity="one">De app heeft %1$s geïmporteerd met %2$d pictogram.</item>
         <item quantity="other">De app heeft %1$s geïmporteerd met %2$d pictogrammen.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Dat bestand is geen WM Keyboard-pictogrampakket.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Dat bestand is geen Syntax-pictogrampakket.</string>
     <string name="plugins_icons_import_read_error">De app kon dat bestand niet lezen.</string>
     <string name="plugins_icons_import_repairs_intro">De app heeft dit tijdens het importeren gewijzigd:</string>
     <string name="plugins_icons_import_subtitle">Opent een .wmicons-bestand dat iemand heeft gedeeld</string>
@@ -9792,7 +9792,7 @@
     <string name="plugins_icons_pack_active_desc">Actief</string>
     <string name="plugins_icons_pack_author_suffix">, door %1$s</string>
     <string name="plugins_icons_pack_builtin_name">Ingebouwde iconen</string>
-    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (outlined), de set die bij WM Keyboard wordt geleverd</string>
+    <string name="plugins_icons_pack_builtin_supporting">Material Symbols (outlined), de set die bij Syntax wordt geleverd</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">De app verwijdert zijn %1$d icoon van je apparaat.</item>
         <item quantity="other">De app verwijdert zijn %1$d iconen van je apparaat.</item>
@@ -9838,7 +9838,7 @@
     <string name="plugins_install_actions_intro">Dit voegt deze toe aan de balk boven geselecteerde tekst:</string>
     <string name="plugins_install_checking_title">Plug-in controleren…</string>
     <string name="plugins_install_confirm_title">“%1$s” installeren?</string>
-    <string name="plugins_install_default_description">Een WM Keyboard-plugin.</string>
+    <string name="plugins_install_default_description">Een Syntax-plugin.</string>
     <string name="plugins_install_done_message">De app heeft %1$s geïnstalleerd.</string>
     <string name="plugins_install_failed_error">De app kon die plug-in niet installeren.</string>
     <string name="plugins_install_file_subtitle">Selecteer een .wmplugin-bestand</string>
@@ -9855,7 +9855,7 @@
     <string name="plugins_log_title">Logboek</string>
     <string name="plugins_module_title">Plug-ins</string>
     <string name="plugins_new_since_update">De laatste update heeft toegevoegd: %1$s. Ze zijn uitgeschakeld totdat je ze inschakelt.</string>
-    <string name="plugins_not_a_plugin_error">Dat bestand is geen WM Keyboard-plugin.</string>
+    <string name="plugins_not_a_plugin_error">Dat bestand is geen Syntax-plugin.</string>
     <string name="plugins_parked_delete">Verwijder de gegevens die %1$s heeft bewaard</string>
     <string name="plugins_parked_delete_confirm_body">Dit kan niet ongedaan worden gemaakt. Als u de plug-in opnieuw installeert, wordt deze leeg gestart.</string>
     <string name="plugins_parked_delete_confirm_title">Gegevens die door %1$s werden bewaard verwijderen?</string>
@@ -10076,7 +10076,7 @@
     <string name="privacy_lock_use_pin">Pincode gebruiken</string>
     <string name="privacy_native_downloads_confirm_action">Inschakelen</string>
     <string name="privacy_native_downloads_confirm_title">Bestanden downloaden die F-Droid niet heeft gecontroleerd?</string>
-    <string name="privacy_native_downloads_info">Deze F-Droid-build laat de native bibliotheken achter sommige functies weg, zoals offline spraakgestuurd typen en grammaticacontrole. Als deze instelling is ingeschakeld, downloadt het toetsenbord een bibliotheek de eerste keer dat de functie deze nodig heeft, vanuit de WM Keyboard-gegevensrepository op GitHub. Door dit in te schakelen, kies je ervoor om de controles van F-Droid te omzeilen: F-Droid heeft deze bestanden niet gebouwd of beoordeeld. Voordat het toetsenbord een bestand gebruikt, vergelijkt het het bestand met een controlesom die in deze app is ingebouwd. Je kunt de bestanden ook zelf importeren via Instellingen › Over › Opslag.</string>
+    <string name="privacy_native_downloads_info">Deze F-Droid-build laat de native bibliotheken achter sommige functies weg, zoals offline spraakgestuurd typen en grammaticacontrole. Als deze instelling is ingeschakeld, downloadt het toetsenbord een bibliotheek de eerste keer dat de functie deze nodig heeft, vanuit de Syntax-gegevensrepository op GitHub. Door dit in te schakelen, kies je ervoor om de controles van F-Droid te omzeilen: F-Droid heeft deze bestanden niet gebouwd of beoordeeld. Voordat het toetsenbord een bestand gebruikt, vergelijkt het het bestand met een controlesom die in deze app is ingebouwd. Je kunt de bestanden ook zelf importeren via Instellingen › Over › Opslag.</string>
     <string name="privacy_native_downloads_title">Download functiebibliotheken</string>
     <string name="privacy_on_device_info">Typen werkt volledig op dit apparaat. De woordenlijsten, voorspelling, autocorrectie, transliteratie en emoji-zoekopdrachten maken deel uit van de app en geen van deze heeft een netwerkverbinding nodig. De app verzamelt niets over jou en heeft geen eigen analyses. Handschrift, tekstscannen en QR-scannen zijn gebouwd op Google\'s ML Kit, die zijn eigen diagnostische gegevens aan Google rapporteert terwijl je ze gebruikt. Alleen een tool gebruikt het netwerk, en alleen op het moment dat je erop drukt: vertalen, weer, webzoeken, afbeeldingen zoeken, GIF\'s, stickers, woordenboekopzoekingen en de AI-tools. Je kunt ze elk uitschakelen op het scherm Tools.</string>
     <string name="privacy_other_apps_group_title">Andere apps</string>
@@ -10121,10 +10121,10 @@
     <string name="privacy_permissions_network_state_title">Netwerkstatus</string>
     <string name="privacy_permissions_notifications_subtitle">Mediabediening op het toetsenbord en eenmalige codes uit je meldingen</string>
     <string name="privacy_permissions_notifications_title">Toegang tot meldingen</string>
-    <string name="privacy_permissions_one_entry_info">Het toetsenbord heeft vijf toegankelijkheidsservices: schermlezergebaren, AI-schermlezen, gesplitst scherm, systeemknoppen en de aanraakmuis. Elke service is afzonderlijk, zodat je alleen de benodigde bevoegdheden kunt verlenen. Als dit is ingeschakeld, toont Android in plaats daarvan één WM Keyboard-service, en het inschakelen hiervan geeft het toetsenbord alle vijf de bevoegdheden tegelijk. Elk onderdeel reageert nog steeds alleen wanneer je de bijbehorende functie gebruikt.\n\n      Het schakelen verbergt de oude vermeldingen, dus schakel de nieuwe achteraf in via de toegankelijkheidsinstellingen van Android. Als \'Beveiligde instellingen schrijven\' is verleend via Shizuku of root, doet het toetsenbord dit automatisch voor je.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Toon WM Keyboard eenmalig in de toegankelijkheidsinstellingen van Android in plaats van eenmalig per functie</string>
+    <string name="privacy_permissions_one_entry_info">Het toetsenbord heeft vijf toegankelijkheidsservices: schermlezergebaren, AI-schermlezen, gesplitst scherm, systeemknoppen en de aanraakmuis. Elke service is afzonderlijk, zodat je alleen de benodigde bevoegdheden kunt verlenen. Als dit is ingeschakeld, toont Android in plaats daarvan één Syntax-service, en het inschakelen hiervan geeft het toetsenbord alle vijf de bevoegdheden tegelijk. Elk onderdeel reageert nog steeds alleen wanneer je de bijbehorende functie gebruikt.\n\n      Het schakelen verbergt de oude vermeldingen, dus schakel de nieuwe achteraf in via de toegankelijkheidsinstellingen van Android. Als \'Beveiligde instellingen schrijven\' is verleend via Shizuku of root, doet het toetsenbord dit automatisch voor je.</string>
+    <string name="privacy_permissions_one_entry_subtitle">Toon Syntax eenmalig in de toegankelijkheidsinstellingen van Android in plaats van eenmalig per functie</string>
     <string name="privacy_permissions_one_entry_title">Één toegankelijkheidsitem</string>
-    <string name="privacy_permissions_one_entry_turn_on">Schakel de WM Keyboard-invoer in in de toegankelijkheidsinstellingen van Android</string>
+    <string name="privacy_permissions_one_entry_turn_on">Schakel de Syntax-invoer in in de toegankelijkheidsinstellingen van Android</string>
     <string name="privacy_permissions_overlay_subtitle">De zwevende knop die het toetsenbord opent zonder tekstveld</string>
     <string name="privacy_permissions_overlay_title">Weergeven over andere apps</string>
     <string name="privacy_permissions_runtime_group_title">Machtigingen</string>
@@ -10148,7 +10148,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptische feedback wanneer je op een toets drukt</string>
     <string name="privacy_permissions_vibrate_title">Trillen</string>
     <string name="privacy_qualcomm_licence_accept">Accepteren en downloaden</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Om AI op de NPU uit te voeren, heeft het toetsenbord de QNN-runtime van Qualcomm voor de chip van je telefoon nodig (ongeveer %1$s). Het toetsenbord downloadt deze van het eigen pakket van Qualcomm op Maven Central, dus Qualcomm verstrekt deze bestanden onder zijn AI Stack-licentie, niet WM Keyboard. De licentie stelt dat je 18 jaar of ouder moet zijn en dat je akkoord gaat met de voorwaarden.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Om AI op de NPU uit te voeren, heeft het toetsenbord de QNN-runtime van Qualcomm voor de chip van je telefoon nodig (ongeveer %1$s). Het toetsenbord downloadt deze van het eigen pakket van Qualcomm op Maven Central, dus Qualcomm verstrekt deze bestanden onder zijn AI Stack-licentie, niet Syntax. De licentie stelt dat je 18 jaar of ouder moet zijn en dat je akkoord gaat met de voorwaarden.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Licentie van Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU-runtime</string>
     <string name="privacy_qualcomm_licence_view">Licentie bekijken</string>
@@ -10440,7 +10440,7 @@
     <string name="py_diag_unknown_ui_argument">ui.%2$s heeft geen argument \"%1$s\".</string>
     <string name="py_diag_unknown_value">\"%1$s\" is niet een van: %2$s.</string>
     <string name="py_diag_unreachable">Deze code wordt nooit uitgevoerd: deze komt na een return, raise, break of continue.</string>
-    <string name="py_diag_unsupported">WM Keyboard-plug-ins kunnen %1$s niet gebruiken.</string>
+    <string name="py_diag_unsupported">Syntax-plug-ins kunnen %1$s niet gebruiken.</string>
     <string name="py_diag_unused_local">“%1$s” is toegewezen maar wordt nooit gelezen.</string>
     <string name="py_diag_unused_parameter">De parameter \"%1$s\" wordt nooit gelezen.</string>
     <string name="py_diag_use_instead">‘%1$s’ bestaat hier niet. Gebruik ‘%2$s’.</string>
@@ -11561,7 +11561,7 @@
         <item quantity="one">%1$d bestand, %2$s</item>
         <item quantity="other">%1$d bestanden, %2$s</item>
     </plurals>
-    <string name="send_share_label">Verzenden met WM Keyboard</string>
+    <string name="send_share_label">Verzenden met Syntax</string>
     <string name="send_share_label_short">Verzenden met WMK</string>
     <string name="send_share_mode_link">Link</string>
     <string name="send_share_mode_nearby">In de buurt</string>
@@ -11572,10 +11572,10 @@
     <string name="send_share_sending">Versturen naar %1$s</string>
     <string name="send_share_sent">Verzonden naar %1$s</string>
     <string name="send_share_share">Delen</string>
-    <string name="send_share_sheet_info">Voegt \"Verzenden met WM Keyboard\" toe aan het share-sheet van andere apps, naast de apps waarnaar je deelt. Deze instelling staat standaard aan.</string>
-    <string name="send_share_sheet_subtitle">Verzenden met WM Keyboard, naast de apps waar je naar deelt.</string>
+    <string name="send_share_sheet_info">Voegt \"Verzenden met Syntax\" toe aan het share-sheet van andere apps, naast de apps waarnaar je deelt. Deze instelling staat standaard aan.</string>
+    <string name="send_share_sheet_subtitle">Verzenden met Syntax, naast de apps waar je naar deelt.</string>
     <string name="send_share_sheet_title">Tonen in deelvensters van andere apps</string>
-    <string name="send_share_title">Versturen met WM Keyboard</string>
+    <string name="send_share_title">Versturen met Syntax</string>
     <string name="send_share_to">Naar %1$s</string>
     <string name="send_share_unreadable">Die bestanden konden niet worden gelezen.</string>
     <string name="send_share_upload">Uploaden</string>
@@ -12552,7 +12552,7 @@
     </plurals>
     <string name="supporters_hero_none">Wees de eerste die bijdraagt</string>
     <string name="supporters_hero_tagline">Gratis, zonder advertenties en zonder betaald abonnement, dankzij mensen zoals zij.</string>
-    <string name="supporters_intro">WM Keyboard is gratis, zonder advertenties en zonder betaald abonnement. Deze mensen hebben het toch ondersteund. Alleen de naam die ieder heeft opgegeven wordt hier getoond. De lijst op de website toont ook wat ieder heeft gegeven.</string>
+    <string name="supporters_intro">Syntax is gratis, zonder advertenties en zonder betaald abonnement. Deze mensen hebben het toch ondersteund. Alleen de naam die ieder heeft opgegeven wordt hier getoond. De lijst op de website toont ook wat ieder heeft gegeven.</string>
     <string name="supporters_just_now">Zojuist</string>
     <string name="supporters_kind_member">Lid</string>
     <string name="supporters_kind_tip">Fooi</string>
@@ -12585,13 +12585,13 @@
     <string name="text_actions_save_note">Opslaan als notitie</string>
     <string name="text_actions_settings_actions_info">Opent een blad over de app met de tekst die je hebt geselecteerd. Vertaal het, voer er een AI-actie op uit, of herschrijf het met de acties uit de onderstaande lijst (hoofdletters, regels, de converters), de een na de ander. Ongedaan maken gaat een stap terug.\n\n      Wanneer de tekst in een vak staat dat je kunt bewerken, vervangt \'Vervangen\' het resultaat door je selectie. Wanneer dat niet zo is, zoals op een webpagina, neemt \'Kopiëren\' het in plaats daarvan over.\n\n      Dit werkt ongeacht of de eigen balk van het toetsenbord aan of uit staat.</string>
     <string name="text_actions_settings_actions_subtitle">Vertalen, AI en deze acties op tekst geselecteerd in elke app</string>
-    <string name="text_actions_settings_actions_title">WM Keyboard in het selectiemenu</string>
+    <string name="text_actions_settings_actions_title">Syntax in het selectiemenu</string>
     <string name="text_actions_settings_group">In selectiemenu\'s van andere apps</string>
     <string name="text_actions_settings_info">Selecteer tekst in een willekeurige app, en het menu dat Kopiëren en Plakken aanbiedt, kan ook de acties van het toetsenbord aanbieden. Je hoeft niet met dit toetsenbord te typen of de tekst ergens anders eerst te kopiëren.\n\n      Elke schakelaar hier is één item in het menu van elke app, dus schakel de items in die je gebruikt.</string>
     <string name="text_actions_settings_show_ask_ai">AI vragen in het scherm</string>
     <string name="text_actions_settings_show_look_up">Opzoeken op het blad</string>
     <string name="text_actions_settings_show_note">Opslaan als notitie op het blad</string>
-    <string name="text_actions_settings_show_subtitle">Toon deze knop op het venster dat WM Keyboard opent vanuit het selectiemenu</string>
+    <string name="text_actions_settings_show_subtitle">Toon deze knop op het venster dat Syntax opent vanuit het selectiemenu</string>
     <string name="text_actions_settings_show_translate">Vertalen op het blad</string>
     <string name="text_actions_settings_translate_info">Voegt WM Vertalen toe aan het menu dat andere apps tonen voor geselecteerde tekst. Een tik opent de vertaling van de selectie direct. De Vertaaltool moet zijn ingeschakeld. Deze instelling staat standaard uit.</string>
     <string name="text_actions_settings_translate_subtitle">Een item dat direct de vertaling opent. Vereist de Vertaal-tool</string>
@@ -13168,9 +13168,9 @@
         <item quantity="other">Thema\'s importeren: %d tot nu toe gelezen</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Een .clinktheme-bestand</string>
-    <string name="theme_import_damaged_error">Dat is een WM Keyboard-thema, maar het bestand is beschadigd of onvolledig. Exporteer het opnieuw en verzend het bestand zelf in plaats van de tekst.</string>
+    <string name="theme_import_damaged_error">Dat is een Syntax-thema, maar het bestand is beschadigd of onvolledig. Exporteer het opnieuw en verzend het bestand zelf in plaats van de tekst.</string>
     <string name="theme_import_done_message">De app heeft %1$s geïmporteerd.</string>
-    <string name="theme_import_file_subtitle">Een WM Keyboard-thema, of een ZIP met meerdere</string>
+    <string name="theme_import_file_subtitle">Een Syntax-thema, of een ZIP met meerdere</string>
     <string name="theme_import_file_title">Themabestand</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">Een .flex-themabestand</string>
@@ -13197,7 +13197,7 @@
     <string name="theme_import_row_title">Thema importeren</string>
     <string name="theme_import_screenshot_subtitle">De kleuren, toetsvorm en achtergrond, afgelezen van een foto van een toetsenbord</string>
     <string name="theme_import_unreadable_error">De app kan dat bestand niet lezen. Het is mogelijk groter dan 64 MB of niet meer aanwezig.</string>
-    <string name="theme_import_wrong_file_error">Dat bestand is geen WM Keyboard-thema.</string>
+    <string name="theme_import_wrong_file_error">Dat bestand is geen Syntax-thema.</string>
     <string name="theme_key_background_title">Toetsachtergrond</string>
     <string name="theme_key_border_title">Toetsrand</string>
     <string name="theme_key_caps_art_section_body">Een afbeelding die op de toetsen zelf wordt weergegeven in plaats de achtergrond. Een afbeelding op de toetsen snijdt de achtergrondafbeelding van het thema in stukjes, één op elke toets, en een geanimeerde afbeelding blijft daar afspelen. De schuifregelaar voor vervaging van de afbeeldingsachtergrond onder Bord vervaagt de stukjes ook.\n\n      De thema-afbeelding is dezelfde afbeelding als de achtergrondafbeelding onder Bord. Als je deze op de ene plaats wijzigt of verwijdert, verandert deze op beide. Wanneer je er hier een selecteert, komt deze op de toetsen te staan en toont het bord alleen de kleur of het verloop daartussen. De landschapsachtergrondafbeelding, als je die instelt, vervangt deze op de toetsen in landschap.</string>
@@ -13631,7 +13631,7 @@
     <string name="theme_skin_remove_action">Toetskunst verwijderen</string>
     <string name="theme_skin_section_body">Handgetekende toetsen uit een bestand: elk type toets is getekend als lagen van vectorvormen, ingekleurd met de kleuren van het thema zelf. De bestandslay-out komt overeen met de skin-documenten van het Kyng-toetsenbord. Toetsontwerp vervangt de toetskleuren, het materiaal en de rand.</string>
     <string name="theme_skin_section_title">Hoofdkunst</string>
-    <string name="theme_skin_unreadable">Dit bestand heeft geen key art die WM Keyboard kan lezen.</string>
+    <string name="theme_skin_unreadable">Dit bestand heeft geen key art die Syntax kan lezen.</string>
     <string name="theme_sound_title">Toetsgeluid</string>
     <string name="theme_strip_sheet_title">Suggestiebalk</string>
     <string name="theme_suggestion_bar_body">De kleur achter de balken boven en onder de toetsen. Dit is de suggestiebalk, de werkbalkrij, de emoji-rij, de symboolrij, de woordenboekbalk, de fancy tekstbalk en de selectiemacro\'s. Bij Auto tonen de balken de kleur van het toetsenbord, of de afbeelding of het verloop van het toetsenbord. De woorden op de balk behouden hun kleur van het toetsenbord. Als je deze kleur heel anders maakt dan het toetsenbord, stel dan ook Suggestietekst in de groep Panelen en suggesties in.</string>
@@ -13796,17 +13796,17 @@
     <string name="tool_dashboard_use_title">Laatst gebruikt</string>
     <string name="tool_dashboard_used_by">Gebruikt door %1$s</string>
     <string name="tool_dashboard_uses">Gebruikt %1$s</string>
-    <string name="tool_icon_menu_subtitle">Een regel in het menu die wordt geopend door ingedrukt houden op het WM Keyboard-pictogram</string>
+    <string name="tool_icon_menu_subtitle">Een regel in het menu die wordt geopend door ingedrukt houden op het Syntax-pictogram</string>
     <string name="tool_icon_menu_title">In het menu van het app-icoon</string>
     <string name="tool_open_action">Openen</string>
     <string name="tool_open_box_subtitle">Boven een eigen tekstvak, met het toetsenbord open en de tool geopend</string>
     <string name="tool_open_page_subtitle">Opent een eigen scherm in deze app</string>
     <string name="tool_open_screen_subtitle">Volledig scherm, zoals het startschermpictogram het opent</string>
     <string name="tool_open_title">Openen buiten het toetsenbord</string>
-    <string name="tool_screen_not_current">Dit hulpprogramma wordt uitgevoerd in WM Keyboard. Maak WM Keyboard je toetsenbord om het hier te openen.</string>
+    <string name="tool_screen_not_current">Dit hulpprogramma wordt uitgevoerd in Syntax. Maak Syntax je toetsenbord om het hier te openen.</string>
     <string name="tool_screen_starting">WM-toetsenbord starten…</string>
     <string name="tool_shortcut_field_hint">Tekst die het hulpmiddel typt komt hier terecht</string>
-    <string name="tool_shortcut_not_current">De tool wordt geopend in WM Keyboard, wat niet het actieve toetsenbord is</string>
+    <string name="tool_shortcut_not_current">De tool wordt geopend in Syntax, wat niet het actieve toetsenbord is</string>
     <string name="tool_shortcut_switch_action">Van toetsenbord wisselen</string>
     <string name="toolai_ai_action_append_info">Het resultaat wordt toegevoegd na uw tekst. Uw tekst blijft zoals deze is. Als dit is uitgeschakeld, vervangt het resultaat uw tekst.</string>
     <string name="toolai_ai_action_append_subtitle">Vervangen voegt het resultaat toe na je tekst in plaats van in de plaats ervan</string>
@@ -13851,7 +13851,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Importeren vanuit WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Importeert acties van WM Translate. Opnieuw importeren werkt deze bij.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate heeft geen acties om te delen.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate heeft niet gereageerd. Werk het bij of schakel de WM Keyboard-verbinding in.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate heeft niet gereageerd. Werk het bij of schakel de Syntax-verbinding in.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">%1$d actie geïmporteerd van WM Translate.</item>
         <item quantity="other">%1$d acties geïmporteerd van WM Translate.</item>
@@ -14110,9 +14110,9 @@
     <string name="toolai_ai_translate_to_hint">Bijvoorbeeld Engels, Bengaals, Japans</string>
     <string name="toolai_ai_translate_to_label">Doeltaal voor de Vertaal-actie</string>
     <string name="toolai_api_key_yours_hint">De app gebruikt jouw sleutel</string>
-    <string name="toolai_assistant_info">Vermeldt WM Keyboard tussen de digitale assistent-apps van Android. Als je dit selecteert, opent een lange druk op de thuis- of aan/uit-knop, of een veeg omhoog vanuit een benedenhoek, een kort menu over de app waarin je je bevindt: vraag over het scherm, leg het uit, vertaal het, spreek een vraag in of start een chat. Elk opent de AI-chat met de modellen en tools van de AI-tool, en er wordt niets verzonden totdat je het verzendt. De tekst van het scherm wordt alleen meegeleverd wanneer \"Tekst van scherm gebruiken\" is ingeschakeld in de assistent-instellingen van Android. Terwijl WM Keyboard de assistent is, is het ook de spraakherkenner van de telefoon, met gebruik van de engines op het scherm Spraaktypen. Dit inschakelen verandert de assistent niet: selecteer WM Keyboard in de rij hieronder.</string>
+    <string name="toolai_assistant_info">Vermeldt Syntax tussen de digitale assistent-apps van Android. Als je dit selecteert, opent een lange druk op de thuis- of aan/uit-knop, of een veeg omhoog vanuit een benedenhoek, een kort menu over de app waarin je je bevindt: vraag over het scherm, leg het uit, vertaal het, spreek een vraag in of start een chat. Elk opent de AI-chat met de modellen en tools van de AI-tool, en er wordt niets verzonden totdat je het verzendt. De tekst van het scherm wordt alleen meegeleverd wanneer \"Tekst van scherm gebruiken\" is ingeschakeld in de assistent-instellingen van Android. Terwijl Syntax de assistent is, is het ook de spraakherkenner van de telefoon, met gebruik van de engines op het scherm Spraaktypen. Dit inschakelen verandert de assistent niet: selecteer Syntax in de rij hieronder.</string>
     <string name="toolai_assistant_pick_hint">Tik op \'Digitale assistent\'-app op deze pagina en kies WM-toetsenbord</string>
-    <string name="toolai_assistant_pick_subtitle">Opent de instellingen van Android, waar WM Keyboard kan worden geselecteerd</string>
+    <string name="toolai_assistant_pick_subtitle">Opent de instellingen van Android, waar Syntax kan worden geselecteerd</string>
     <string name="toolai_assistant_pick_title">Kies de assistent van de telefoon</string>
     <string name="toolai_assistant_subtitle">Het assistentgebaar opent een menu met AI-chatacties</string>
     <string name="toolai_assistant_title">Gebruiken als assistent van de telefoon</string>
@@ -14266,7 +14266,7 @@
     <string name="toolai_strip_suggest_chars_info">Hoeveel tekens voor de cursor bij elk verzoek naar het model worden gestuurd. Meer tekst geeft het model meer context en levert betere suggesties op. Minder tekst is sneller en er wordt minder van wat u schrijft verzonden.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Hoeveel tekens voor de cursor elk verzoek verstuurt</string>
     <string name="toolai_strip_suggest_chars_title">Tekst om te verzenden</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Verstuurt ook de laatste berichten op het scherm, zodat suggesties bij het gesprek passen en een leeg berichtenvak een start van een antwoord krijgt. Hiervoor is de schermleesdienst van WM Keyboard AI vereist.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Verstuurt ook de laatste berichten op het scherm, zodat suggesties bij het gesprek passen en een leeg berichtenvak een start van een antwoord krijgt. Hiervoor is de schermleesdienst van Syntax AI vereist.</string>
     <string name="toolai_strip_suggest_chat_title">Gebruik de chat op het scherm</string>
     <string name="toolai_strip_suggest_composing_delay_title">Wachten voordat midden in een woord wordt gevraagd</string>
     <string name="toolai_strip_suggest_composing_info">Het toetsenbord vraagt het model ook om suggesties midden in een woord, en voor de conversie van een Chinees of Japans leesteken. Dit verstuurt veel meer verzoeken, wat meer kost bij een betaalde aanbieder. Een model dat redeneert voordat het antwoordt is hier te traag voor en wordt overgeslagen.</string>
@@ -14549,7 +14549,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Behoud de volledige 4:3-foto in plaats van het deel in de zoeker</string>
     <string name="tooldetail_camera_fullframe_title">De hele foto verzenden</string>
     <string name="tooldetail_camera_gallery_info">Deze instelling staat standaard uit, omdat foto\'s die je hier maakt normaal gesproken eenmalig worden verzonden en niet bedoeld zijn om te bewaren. Aan: het toetsenbord kopieert elke foto naar de galerij en verzendt deze ook.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Bewaar foto\'s ook in Afbeeldingen/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Bewaar foto\'s ook in Afbeeldingen/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Opslaan in de galerij</string>
     <string name="tooldetail_camera_haptics_title">Haptiek</string>
     <string name="tooldetail_camera_info">Het toetsenbord snijdt foto\'s bij tot wat de zoeker laat zien, slaat ze op in de privéopslag van de app en verstuurt ze naar de chat. Er gaat niets naar je galerij en de camera draait alleen terwijl het gereedschap open is.\n\n      Schakel “De hele foto verzenden” in als je de volledige 4:3-foto wilt en niet alleen het deel in de zoeker.</string>
@@ -14732,7 +14732,7 @@
     <string name="tooldetail_doc_scan_builtin_subtitle">Scannen met de eigen scanner van het toetsenbord in plaats van die van Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Gebruik de ingebouwde scanner</string>
     <string name="tooldetail_doc_scan_gallery_info">Slaat elke gescande pagina ook op in Afbeeldingen/WM Toetsenbord, zodat je een kopie behoudt nadat deze is verzonden. Deze instelling staat standaard uit.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Bewaar gescande pagina\'s ook in Afbeeldingen/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Bewaar gescande pagina\'s ook in Afbeeldingen/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Opslaan in de galerij</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">De ingebouwde scanner wordt geopend op de plaats van de toetsen, net als de tekstscanner, en de app blijft erboven zichtbaar. Als dit is uitgeschakeld, opent de scanner op volledig scherm. Deze instelling staat standaard aan.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">De ingebouwde scanner opent in plaats van de toetsen, net als de tekstscanner. Uit: volledig scherm</string>
@@ -14819,14 +14819,14 @@
     <string name="tooldetail_grammar_giella_installed">Versie %1$s, %2$s. Controleert als eerste wanneer het toetsenbord in deze taal staat.</string>
     <string name="tooldetail_grammar_giella_module_info">GiellaLT-grammaticacontrole is een extra onderdeel van het toetsenbord. Dit wordt opgehaald met de eerste grammaticacontrole die u downloadt.</string>
     <string name="tooldetail_grammar_giella_size">%1$s download, %2$s</string>
-    <string name="tooldetail_grammar_info">Grammaticacontrole draait op uw apparaat met de Harper-engine, dezelfde die achter harper-ls zit. Het werkt offline en uploadt niets van wat u typt. Open de tool terwijl u schrijft om de problemen met een druk op de knop te zien. De dialect-chip op het paneel wijzigt ook het dialect. Harper kan ook fungeren als de systeemspellingcontrole van Android. De onderstrepingen en correctiemenu\'s in andere apps zijn daar dan ook van afkomstig. De knop hierboven opent het scherm Systeemspellingscontrole. Selecteer daar WM Keyboard. Dit volgt het dialect dat u hierboven selecteert. Als uw apparaat dat scherm verbergt, opent de knop in plaats daarvan de instellingen voor de invoermethode.</string>
+    <string name="tooldetail_grammar_info">Grammaticacontrole draait op uw apparaat met de Harper-engine, dezelfde die achter harper-ls zit. Het werkt offline en uploadt niets van wat u typt. Open de tool terwijl u schrijft om de problemen met een druk op de knop te zien. De dialect-chip op het paneel wijzigt ook het dialect. Harper kan ook fungeren als de systeemspellingcontrole van Android. De onderstrepingen en correctiemenu\'s in andere apps zijn daar dan ook van afkomstig. De knop hierboven opent het scherm Systeemspellingscontrole. Selecteer daar Syntax. Dit volgt het dialect dat u hierboven selecteert. Als uw apparaat dat scherm verbergt, opent de knop in plaats daarvan de instellingen voor de invoermethode.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Spelfouten worden onderstreept en een tik hierop toont geen pop-up met correcties. Gebruik dit als je de fouten alleen wilt zien en zelf wilt oplossen. Deze instelling staat standaard uit.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Markeer spelfouten maar bied geen correcties aan</string>
     <string name="tooldetail_grammar_no_suggestions_title">Alleen onderstrepen, geen pop-up voor correcties</string>
     <string name="tooldetail_grammar_providers_group">Controles</string>
     <string name="tooldetail_grammar_providers_info">Wie je schrijven controleert, in volgorde. Een controle gaat naar de eerste controleur die aan staat en de taal kent waarin je typt, en naar de volgende wanneer die geen antwoord kan geven. Harper draait op de telefoon, werkt offline en controleert alleen Engels. Niets van wat je typt verlaat de telefoon hiermee. LanguageTool controleert meer dan 30 talen, maar het draait op een server, dus de tekst in het veld wordt elke keer dat het wordt gecontroleerd daarheen verzonden: naar api.languagetool.org, de openbare server van LanguageTool, tenzij je het adres invoert van een server die je zelf beheert. Het staat uit totdat je het inschakelt. Er wordt nooit een wachtwoordveld of tekst getypt in incognitomodus verzonden. De openbare server verwerkt 20 controles per minuut, dus een lange notitie wordt stukje bij beetje gecontroleerd.</string>
     <string name="tooldetail_grammar_system_group">Systeembreed</string>
-    <string name="tooldetail_grammar_system_subtitle">Stel WM Keyboard in als de spellingscontrole van Android</string>
+    <string name="tooldetail_grammar_system_subtitle">Stel Syntax in als de spellingscontrole van Android</string>
     <string name="tooldetail_grammar_system_title">Gebruik Harper overal</string>
     <string name="tooldetail_handwriting_auto_space_info">Plaatst automatisch een spatie tussen woorden die u na elkaar schrijft, zodat u niet zelf op de spatiebalk hoeft te drukken. Deze instelling steht standaard aan.</string>
     <string name="tooldetail_handwriting_auto_space_subtitle">Plaats een spatie tussen woorden die je na elkaar schrijft</string>
@@ -15029,8 +15029,8 @@
     <string name="tooldetail_launcher_route_untested">niet gecontroleerd</string>
     <string name="tooldetail_launcher_route_vivo">vivo klein venster</string>
     <string name="tooldetail_launcher_route_xiaomi">Xiaomi klein venster</string>
-    <string name="tooldetail_launcher_shizuku_allow">Wordt uitgevoerd. Tik om WM Keyboard toe te staan</string>
-    <string name="tooldetail_launcher_shizuku_denied">Shizuku is geïnstrueerd het niet opnieuw te vragen. Sta WM Keyboard toe in de lijst met apps van Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">Wordt uitgevoerd. Tik om Syntax toe te staan</string>
+    <string name="tooldetail_launcher_shizuku_denied">Shizuku is geïnstrueerd het niet opnieuw te vragen. Sta Syntax toe in de lijst met apps van Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Laat apps zwevend of gesplitst openen op telefoons die dat weigeren. Tik om Shizuku te verkrijgen</string>
     <string name="tooldetail_launcher_shizuku_on">Toegestaan. Zwevende vensters en gesplitst scherm kunnen dit gebruiken waar niets anders werkt</string>
     <string name="tooldetail_launcher_shizuku_start">Geïnstalleerd, niet actief. Tik om te openen en te starten</string>
@@ -15129,7 +15129,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Welke apps tellen als muziek. %1$d gekozen</string>
     <string name="tooldetail_mediactl_apps_title">Muziekspelers</string>
     <string name="tooldetail_mediactl_group">Mediabediening</string>
-    <string name="tooldetail_mediactl_info">Android staat een app alleen toe om het afspelen van andere apps te lezen via een notificatieluisteraar. De luisteraar die WM Keyboard registreert, leest helemaal geen notificaties. Hij bestaat zodat het mediagereedschap de sessie kan vinden die het bestuurt.</string>
+    <string name="tooldetail_mediactl_info">Android staat een app alleen toe om het afspelen van andere apps te lezen via een notificatieluisteraar. De luisteraar die Syntax registreert, leest helemaal geen notificaties. Hij bestaat zodat het mediagereedschap de sessie kan vinden die het bestuurt.</string>
     <string name="tooldetail_mediactl_pin_info">De pin is tijdelijk. Hij komt aan het einde van de werkbalk, verplaatst nooit de tools die je zelf hebt vastgepind en verdwijnt wanneer de speler verdwijnt. Als je de mediatool al hebt vastgepind, verandert er niets.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Zet de mediatool op de werkbalk terwijl een muziek-app speelt</string>
     <string name="tooldetail_mediactl_pin_title">Vastmaken tijdens afspelen van muziek</string>
@@ -15449,8 +15449,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Herstelt ongeveer 7% van een beschadigde code. Bevat de meeste tekst</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Herstelt ongeveer 15%. Goed voor een code op een scherm</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Herstelt ongeveer 25%. Goed voor een code die je afdrukt</string>
-    <string name="tooldetail_qr_gen_gallery_info">Slaat elke code die u maakt ook op in Afbeeldingen/WM Keyboard. Deze instelling staat standaard uit.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Bewaar gegenereerde codes ook in Afbeeldingen/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Slaat elke code die u maakt ook op in Afbeeldingen/Syntax. Deze instelling staat standaard uit.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Bewaar gegenereerde codes ook in Afbeeldingen/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Opslaan in de galerij</string>
     <string name="tooldetail_qr_gen_send_image_desc">Altijd een gewone afbeelding, die elke app accepteert</string>
     <string name="tooldetail_qr_gen_send_info">Sommige chat-apps tonen een inkomende afbeelding zonder tekstballon. Dat kan eruitzien als een sticker, ook al is het als afbeelding verzonden. Stickermodus biedt in plaats daarvan het WhatsApp-stickertype aan, waar de app dit ondersteunt.</string>
@@ -15528,10 +15528,10 @@
     <string name="tooldetail_remote_pair_code_field">Code op de tv</string>
     <string name="tooldetail_remote_pair_connecting">Verbinden…</string>
     <string name="tooldetail_remote_pair_done">Gekoppeld. De afstandsbediening staat in het paneel Afstandsbediening van het toetsenbord.</string>
-    <string name="tooldetail_remote_pair_lg">Kijk naar de tv: deze vraagt of je WM Keyboard wilt accepteren. Kies Accepteren met de afstandsbediening van de tv.</string>
+    <string name="tooldetail_remote_pair_lg">Kijk naar de tv: deze vraagt of je Syntax wilt accepteren. Kies Accepteren met de afstandsbediening van de tv.</string>
     <string name="tooldetail_remote_pair_refused">De tv zei nee. Probeer het opnieuw en accepteer op de tv.</string>
     <string name="tooldetail_remote_pair_roku_blocked">De Roku weigert afstandsbedieningen. Open op de Roku Instellingen, Systeem, Geavanceerde systeeminstellingen, Besturing via mobiele apps en sta netwerktoegang toe.</string>
-    <string name="tooldetail_remote_pair_samsung">Kijk naar de tv: er wordt gevraagd of WM Keyboard mag worden toegestaan. Kies Toestaan met de afstandsbediening van de tv.</string>
+    <string name="tooldetail_remote_pair_samsung">Kijk naar de tv: er wordt gevraagd of Syntax mag worden toegestaan. Kies Toestaan met de afstandsbediening van de tv.</string>
     <string name="tooldetail_remote_pair_timed_out">Niemand reageerde op tijd op de tv. Probeer het opnieuw en accepteer de melding.</string>
     <string name="tooldetail_remote_pair_title">%1$s koppelen</string>
     <string name="tooldetail_remote_pair_unreachable">Geen gehoor op dat adres. Controleer of de tv aan staat en is verbonden met dezelfde wifi als deze telefoon.</string>
@@ -15673,8 +15673,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">De lijst kon niet worden opgehaald. Typ het adres van de server onder Instellingen.</string>
     <string name="tooldetail_speed_run_group">De run</string>
     <string name="tooldetail_speed_run_info">Een test pingt de server tien keer, downloadt vervolgens gedurende de hier ingestelde tijd en uploadt daarna gedurende dezelfde periode. De hoofdcijfers negeren het eerste vijfde deel van elke overdracht, omdat de verbindingen dan nog aan het opbouwen zijn.</string>
-    <string name="tooldetail_speed_save_gallery_info">Een kopie van elke kaart die u verzendt, wordt opgeslagen in Pictures/WM Keyboard. De knop Opslaan op het paneel slaat een kaart op, ongeacht of dit is ingeschakeld of niet. Deze instelling staat standaard uit.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Een kopie van elke kaart die je verstuurt, wordt opgeslagen in Pictures/WM Keyboard. De knop Opslaan in het paneel slaat er een op, ongeacht of dit is ingeschakeld of niet.</string>
+    <string name="tooldetail_speed_save_gallery_info">Een kopie van elke kaart die u verzendt, wordt opgeslagen in Pictures/Syntax. De knop Opslaan op het paneel slaat een kaart op, ongeacht of dit is ingeschakeld of niet. Deze instelling staat standaard uit.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Een kopie van elke kaart die je verstuurt, wordt opgeslagen in Pictures/Syntax. De knop Opslaan in het paneel slaat er een op, ongeacht of dit is ingeschakeld of niet.</string>
     <string name="tooldetail_speed_save_gallery_title">Verzonden kaarten opslaan in de galerij</string>
     <string name="tooldetail_speed_send_mode_image">Afbeelding</string>
     <string name="tooldetail_speed_send_mode_info">Hoe een kaart van het formaat \'Sticker\' wordt verzonden. Een sticker wordt groot weergegeven met een doorzichtige achtergrond in apps die stickers accepteren. Een foto werkt in elke app. Kaarten van de andere formaten worden altijd als foto verzonden.</string>
@@ -15827,7 +15827,7 @@
     <string name="tooldetail_todo_sync_done">Gesynchroniseerd. %1$d erin, %2$d eruit, %3$d verwijderd.</string>
     <string name="tooldetail_todo_sync_failed">De synchronisatie is mislukt: %1$s</string>
     <string name="tooldetail_todo_sync_group">Synchronisatie van taken-app</string>
-    <string name="tooldetail_todo_sync_info">WM Keyboard leest en schrijft de lijst via de taken-app op deze telefoon. Het maakt zelf nooit verbinding met je server; DAVx5 doet dat, volgens zijn eigen schema.\n\n      Taken die je hier toevoegt verschijnen in de taken-app, en taken die je daar toevoegt verschijnen hier. Vinkjes, bewerkingen en verwijderingen werken in beide richtingen. Stappen blijven stappen. De takenlijst heeft geen herinneringen, dus een herinnering die in de taken-app is ingesteld, blijft daar.\n\n      jtx Board wordt niet ondersteund. De provider reageert alleen op synchronisatieadapters, en een wijziging die op die manier wordt geschreven, bereikt de server nooit.</string>
+    <string name="tooldetail_todo_sync_info">Syntax leest en schrijft de lijst via de taken-app op deze telefoon. Het maakt zelf nooit verbinding met je server; DAVx5 doet dat, volgens zijn eigen schema.\n\n      Taken die je hier toevoegt verschijnen in de taken-app, en taken die je daar toevoegt verschijnen hier. Vinkjes, bewerkingen en verwijderingen werken in beide richtingen. Stappen blijven stappen. De takenlijst heeft geen herinneringen, dus een herinnering die in de taken-app is ingesteld, blijft daar.\n\n      jtx Board wordt niet ondersteund. De provider reageert alleen op synchronisatieadapters, en een wijziging die op die manier wordt geschreven, bereikt de server nooit.</string>
     <string name="tooldetail_todo_sync_last">Laatst gesynchroniseerd %1$s</string>
     <string name="tooldetail_todo_sync_never">Nog niet gesynchroniseerd</string>
     <string name="tooldetail_todo_sync_no_list">De takenlijst is verdwenen. Kies een andere.</string>
@@ -16121,7 +16121,7 @@
     <string name="tooldetail_wiki_source_title">Waar te zoeken</string>
     <string name="tooldetail_wmcalendar_backend_app">WM-agenda</string>
     <string name="tooldetail_wmcalendar_backend_device">De agenda van de telefoon</string>
-    <string name="tooldetail_wmcalendar_backend_info">De agenda van de telefoon is elke agenda die je accounts naar de telefoon synchroniseren en vereist toegang tot de agenda. WM Calendar vereist hier geen toegang: het toetsenbord vraagt de app, die alleen antwoordt aan de echte WM Keyboard. Gebeurtenissen van WM Calendar worden gewijzigd en verwijderd in WM Calendar; Open in app brengt je erheen. Als WM Calendar wordt verwijderd, gaat het hulpprogramma terug naar de agenda van de telefoon.</string>
+    <string name="tooldetail_wmcalendar_backend_info">De agenda van de telefoon is elke agenda die je accounts naar de telefoon synchroniseren en vereist toegang tot de agenda. WM Calendar vereist hier geen toegang: het toetsenbord vraagt de app, die alleen antwoordt aan de echte Syntax. Gebeurtenissen van WM Calendar worden gewijzigd en verwijderd in WM Calendar; Open in app brengt je erheen. Als WM Calendar wordt verwijderd, gaat het hulpprogramma terug naar de agenda van de telefoon.</string>
     <string name="tooldetail_wmcalendar_backend_subtitle">Welke kalender het hulpmiddel toont en waar nieuwe evenementen aan worden toegevoegd.</string>
     <string name="tooldetail_wmcalendar_backend_title">Evenementen van</string>
     <string name="tooldetail_wmcalendar_images_info">De foto wordt op de telefoon gelezen door de engine die de OCR-tool zou gebruiken voor je eerste toetsenbordtaal die gelezen kan worden: ML Kit, PaddleOCR of een Tesseract-pakket. Er wordt nooit om een online lezer gevraagd en er wordt niets voor gedownload: als er geen engine klaarstaan op de telefoon, krijgt WM Calendar te horen dat het lezen is mislukt. Alleen de echte WM Calendar krijgt antwoord, en alleen voor een foto die deze deelt vanuit zijn eigen bestanden.</string>
@@ -17748,8 +17748,8 @@
     <string name="update_action_later">Niet nu</string>
     <string name="update_action_notes">Wat is er nieuw</string>
     <string name="update_action_update">Nu bijwerken</string>
-    <string name="update_card_available_body">Een nieuwere versie van WM Keyboard is beschikbaar op %1$s. Jij kiest wanneer je deze downloadt en installeert.</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s is op %2$s. Jij kiest wanneer je het downloadt en wanneer je het installeert.</string>
+    <string name="update_card_available_body">Een nieuwere versie van Syntax is beschikbaar op %1$s. Jij kiest wanneer je deze downloadt en installeert.</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s is op %2$s. Jij kiest wanneer je het downloadt en wanneer je het installeert.</string>
     <string name="update_card_available_title">Update beschikbaar</string>
     <string name="update_card_downloading_title">Update downloaden</string>
     <string name="update_card_installing_body">De app start zo opnieuw op.</string>
@@ -17846,7 +17846,7 @@
     <string name="video_gif_used_whole">De hele video wordt gebruikt.</string>
     <string name="video_gif_working">Als je dit verbergt, wordt de GIF nog steeds gemaakt. Open het scherm met offline GIF-pakketten om te zien hoe het ervoor staat of om het te annuleren.</string>
     <string name="video_gif_working_more">De volgende video komt na deze.</string>
-    <string name="video_gif_working_shared">Dit venster blijft open totdat de GIF klaar is, omdat WM Keyboard de gedeelde video mogelijk alleen gebruikt terwijl deze open is. Je kunt overschakelen naar een andere app. Als Android dit venster als eerste sluit, wordt er niets toegevoegd.</string>
+    <string name="video_gif_working_shared">Dit venster blijft open totdat de GIF klaar is, omdat Syntax de gedeelde video mogelijk alleen gebruikt terwijl deze open is. Je kunt overschakelen naar een andere app. Als Android dit venster als eerste sluit, wordt er niets toegevoegd.</string>
     <string name="vocab_add_antonyms_label">Antoniemen, gescheiden door komma\'s</string>
     <string name="vocab_add_definition_label">Definitie</string>
     <string name="vocab_add_example_label">Voorbeeldzin</string>
@@ -17953,7 +17953,7 @@
     <string name="vocab_pack_translations_collapse_desc">De vertaaltalen verbergen</string>
     <string name="vocab_pack_translations_expand_desc">Toon de vertaaltalen</string>
     <string name="vocab_pack_translations_summary">Vertalingen · %1$d van %2$d talen</string>
-    <string name="vocab_packs_available_info">Woordenlijsten uit de WM Keyboard-datarepository, met definities, uitspraken en voorbeelden van Wiktionary en WordNet.</string>
+    <string name="vocab_packs_available_info">Woordenlijsten uit de Syntax-datarepository, met definities, uitspraken en voorbeelden van Wiktionary en WordNet.</string>
     <string name="vocab_packs_available_title">Beschikbaar om te downloaden</string>
     <string name="vocab_packs_import_subtitle">Een .wmvocab.json-bestand, zoals de app een lijst exporteert</string>
     <string name="vocab_packs_import_title">Een pack-bestand importeren</string>
@@ -18160,7 +18160,7 @@
     <string name="voice_input_error_no_engine">Er is geen spraakengine gereed voor deze taal. Download een model of stel een server in onder Spraaktypvoering.</string>
     <string name="voice_input_error_no_speech">Niets gehoord</string>
     <string name="voice_input_error_other">Kon de woorden niet achterhalen</string>
-    <string name="voice_input_error_permission">WM Keyboard heeft microfoontoestemming nodig</string>
+    <string name="voice_input_error_permission">Syntax heeft microfoontoestemming nodig</string>
     <string name="voice_input_label">WM Toetsenbord spraakinvoer</string>
     <string name="voice_input_listening">Luisteren…</string>
     <string name="voice_input_mic">Microfoon. Tik om te voltooien</string>
@@ -18338,9 +18338,9 @@
     <string name="voice_suppress_symbols_subtitle">Laat de symbolen weg die de herkenner schrijft, zoals @ $ en %</string>
     <string name="voice_suppress_symbols_title">Symbolen onderdrukken</string>
     <string name="voice_system_info">Herkenning gebruikt de spraakherkenner van je apparaat. Op Android 12 en later draait dit op je apparaat wanneer het taalmodel is geïnstalleerd. Als dat niet zo is, gaat de audio naar de herkenningsservice terwijl je spreekt. Houd de microfoon ingedrukt om te spreken in walkietalkie-stijl. Het stopt wanneer je loslaat.</string>
-    <string name="voice_system_input_info">Vermeldt WM Keyboard tussen de spraakinvoer-apps van Android, zodat de microfoon in de zoekbalk van een browser, een notitie-app of een launcher de engines kan gebruiken die op dit scherm zijn ingesteld zonder dat het toetsenbord open is. Elke taal gebruikt zijn eigen engine, net als hier. Als u dit inschakelt, verandert de spraakinvoer van de telefoon niet: kies WM Keyboard in de rij hieronder. Met de herkenner van de telefoon als engine gaan verzoeken daarnaar toe. Schakel dit uit en WM Keyboard verlaat de lijst.</string>
-    <string name="voice_system_input_pick_hint">Tik op Spraakinvoer op deze pagina en kies WM Keyboard</string>
-    <string name="voice_system_input_pick_subtitle">Opent de instellingen van Android, waar WM Keyboard kan worden geselecteerd</string>
+    <string name="voice_system_input_info">Vermeldt Syntax tussen de spraakinvoer-apps van Android, zodat de microfoon in de zoekbalk van een browser, een notitie-app of een launcher de engines kan gebruiken die op dit scherm zijn ingesteld zonder dat het toetsenbord open is. Elke taal gebruikt zijn eigen engine, net als hier. Als u dit inschakelt, verandert de spraakinvoer van de telefoon niet: kies Syntax in de rij hieronder. Met de herkenner van de telefoon als engine gaan verzoeken daarnaar toe. Schakel dit uit en Syntax verlaat de lijst.</string>
+    <string name="voice_system_input_pick_hint">Tik op Spraakinvoer op deze pagina en kies Syntax</string>
+    <string name="voice_system_input_pick_subtitle">Opent de instellingen van Android, waar Syntax kan worden geselecteerd</string>
     <string name="voice_system_input_pick_title">Kies de spraakinvoer van de telefoon</string>
     <string name="voice_system_input_subtitle">Bied de spraakengines van het toetsenbord aan als spraakinvoer van de telefoon</string>
     <string name="voice_system_input_title">Spraakinvoer voor andere apps</string>

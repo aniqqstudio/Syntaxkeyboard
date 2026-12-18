@@ -23,7 +23,7 @@
     <string name="about_app_language_system">Padrão do sistema (%1$s)</string>
     <string name="about_app_language_title">Idioma do aplicativo</string>
     <string name="about_app_title">Aplicativo</string>
-    <string name="about_bug_report_email_subject">Relatório de erro do WM Keyboard</string>
+    <string name="about_bug_report_email_subject">Relatório de erro do Syntax</string>
     <string name="about_bundled_addis_scribe_used">Modelos offline do Sherpa para amárico, tigrínia, afã oromo e suaíli, baixados mediante solicitação</string>
     <string name="about_bundled_aiowebostv_used">O registro de uma TV LG é exibido quando o controle remoto da TV se emparelha com ela</string>
     <string name="about_bundled_androidx_used">O kit de ferramentas de interface do usuário, navegação, DataStore, CameraX e preenchimento automático</string>
@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Lê códigos QR e códigos de barras no dispositivo sem serviços do Google (biblioteca nativa)</string>
     <string name="about_community_body">O grupo do Telegram é o lugar mais rápido para fazer uma pergunta, ver o que outras pessoas criaram e saber de um lançamento em primeira mão. Bugs ainda devem ser enviados ao GitHub, onde podem ser rastreados até uma correção. Toque e segure em uma conta para copiar seu link.</string>
     <string name="about_community_title">Comunidade</string>
-    <string name="about_data_packs_body">O aplicativo baixa os pacotes de dados do repositório de dados do WM Keyboard quando você precisa deles. Cada pacote mantém a licença de sua fonte, independentemente de você instalá-lo ou não.</string>
+    <string name="about_data_packs_body">O aplicativo baixa os pacotes de dados do repositório de dados do Syntax quando você precisa deles. Cada pacote mantém a licença de sua fonte, independentemente de você instalá-lo ou não.</string>
     <string name="about_data_title">Dados e diagnósticos</string>
     <string name="about_debug_info_subtitle">O que o campo na frente pediu ao teclado para colar em um relatório de bug</string>
     <string name="about_debug_info_title">Informações de depuração</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Um problema é a melhor primeira escolha. Outra pessoa pode ter o mesmo problema. E-mail também é bom se o seu relatório for privado. Em ambos os casos, envie o texto de Diagnóstico acima com seu relatório. Ele diz qual é a versão e o dispositivo, e nunca contém o texto que você digitou.</string>
     <string name="about_feedback_title">Feedback</string>
     <string name="about_follow_subtitle">Dicas, novos recursos e vídeos curtos</string>
-    <string name="about_follow_title">Seguir o WM Keyboard</string>
+    <string name="about_follow_title">Seguir o Syntax</string>
     <string name="about_free_software_body">O teclado WM é um software livre. Você pode usá-lo, alterá-lo e distribuí-lo para outras pessoas. Você deve manter o aviso de direitos autorais e o texto da licença com ele.</string>
     <string name="about_launcher_name_info">Isso altera apenas o nome abaixo do ícone, na sua gaveta de aplicativos e na tela inicial. Em todos os outros lugares, como nas configurações de aplicativos do Android, na lista de teclados e nas lojas de aplicativos, o aplicativo mantém seu nome completo. Se você abriu o aplicativo pelo ícone, esta tela abrirá novamente quando você alterar o nome. Seu iniciador pode levar alguns segundos para mostrar o novo nome. Se o ícone desaparecer da tela inicial, adicione-o novamente a partir da gaveta de aplicativos.</string>
-    <string name="about_launcher_name_subtitle">Mostrar \"WMK\" sob o ícone do aplicativo, não \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Mostrar \"WMK\" sob o ícone do aplicativo, não \"Syntax\"</string>
     <string name="about_launcher_name_title">Nome curto do aplicativo</string>
     <string name="about_launcher_shown_info">Desative isto para remover o ícone. O teclado continua a funcionar e estas definições continuam a um toque de distância: a tecla de definições no teclado, a entrada do teclado nas definições de teclado do Android ou uma ligação de definições. Os atalhos de pressão longa no ícone desaparecem com ele. No Android 10 e superior, o Android pode colocar um ícone de volta que abre a página de informações da aplicação, porque o faz para todas as aplicações instaladas sem ícone próprio. Apenas as aplicações que vieram com o telemóvel escapam a isto. Para parar isto para todas as aplicações, execute adb shell settings put global show_hidden_icon_apps_enabled 0 a partir de um computador.</string>
     <string name="about_launcher_shown_subtitle">O ícone da aplicação na sua gaveta de aplicações e no seu ecrã inicial</string>
@@ -259,8 +259,8 @@
     <string name="about_setting_links_subtitle">Copie um link da web que abre uma configuração</string>
     <string name="about_setting_links_title">Links de configuração</string>
     <string name="about_settings_app_title">Aplicativo de configurações</string>
-    <string name="about_share_blurb">Experimente o WM Keyboard, um aplicativo de teclado muito bom!</string>
-    <string name="about_share_chooser_title">Compartilhar WM Keyboard</string>
+    <string name="about_share_blurb">Experimente o Syntax, um aplicativo de teclado muito bom!</string>
+    <string name="about_share_chooser_title">Compartilhar Syntax</string>
     <string name="about_share_fdroid_link">Compartilhar o link do F-Droid</string>
     <string name="about_share_github_link">Compartilhar o link do GitHub</string>
     <string name="about_share_play_link">Compartilhar o link da Play Store</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Idioma</item>
         <item quantity="other">Idiomas</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Este complemento precisa de uma versão mais recente do WM Keyboard.</string>
+    <string name="addon_detail_needs_newer_app">Este complemento precisa de uma versão mais recente do Syntax.</string>
     <string name="addon_detail_not_found">O aplicativo não consegue encontrar esse complemento. O repositório possivelmente mudou.</string>
     <string name="addon_detail_offline_body">Esta tela mostra os dados que o aplicativo salvou no momento da instalação. O aplicativo não pode ler o repositório agora, portanto, não pode verificar se há atualizações.</string>
     <string name="addon_detail_plugins_off_body">Os plugins estão desativados. Ative \"Permitir plugins\" em Ferramentas › Plugins. Em seguida, instale este complemento.\n      A ferramenta Plugins na barra de ferramentas é uma configuração diferente. Ela apenas controla onde o painel abre.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Oscilação</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom pop</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Escolha uma ferramenta e confirme onde o iniciador a coloca</string>
     <string name="app_shortcuts_home_add_title">Adicionar uma ferramenta ao ecrã principal</string>
     <string name="app_shortcuts_home_group">Tela inicial</string>
@@ -623,7 +623,7 @@
     <string name="app_shortcuts_menu_add_title">Adicionar ao menu</string>
     <string name="app_shortcuts_menu_empty">O menu está vazio. Um toque longo no ícone mostra apenas o que o seu iniciador adiciona por conta própria.</string>
     <string name="app_shortcuts_menu_group">Menu de ícones de aplicações</string>
-    <string name="app_shortcuts_menu_info">O que um toque longo no ícone do WM Keyboard mostra, com a primeira linha no topo. O Android mantém até %1$d aqui, e a maioria dos iniciadores desenha quatro ou cinco deles.</string>
+    <string name="app_shortcuts_menu_info">O que um toque longo no ícone do Syntax mostra, com a primeira linha no topo. O Android mantém até %1$d aqui, e a maioria dos iniciadores desenha quatro ou cinco deles.</string>
     <string name="app_shortcuts_menu_reset_action">Redefinir</string>
     <string name="app_shortcuts_menu_reset_subtitle">Temas de teclado, Conversar com a IA, Idiomas e Ferramentas de teclado, como em uma nova instalação</string>
     <string name="app_shortcuts_menu_reset_title">Voltar para o menu padrão</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Atalho %1$s · toque para editá-lo no Android</string>
     <string name="backup_android_shortcuts_off">O teclado não oferece estes recursos enquanto a expansão de atalhos do dicionário do Android estiver desativada</string>
     <string name="backup_android_shortcuts_title">No dicionário pessoal do Android</string>
-    <string name="backup_android_unavailable_body">O Android só compartilha seu dicionário pessoal com o teclado em uso. Defina o WM Keyboard como seu teclado atual e tente novamente.</string>
+    <string name="backup_android_unavailable_body">O Android só compartilha seu dicionário pessoal com o teclado em uso. Defina o Syntax como seu teclado atual e tente novamente.</string>
     <string name="backup_android_unavailable_title">O dicionário do Android não está disponível</string>
     <string name="backup_auto_charging_info">É assim que o aplicativo sempre funcionou. Desative se você raramente carrega seu dispositivo por tempo suficiente, porque um backup que nunca encontra um carregador nunca é executado, e nada avisa que ele não foi feito. O trabalho em si são alguns segundos de cópia, então custa pouca bateria.</string>
     <string name="backup_auto_charging_subtitle">Aguarde até que o seu dispositivo esteja ligado à corrente</string>
@@ -1059,13 +1059,13 @@
     <string name="backup_auto_dest_imap_desc">Uma pasta em sua conta de e-mail. Requer o servidor IMAP e uma senha.</string>
     <string name="backup_auto_dest_mega_desc">Uma pasta no seu MEGA, criptografada neste telefone. Faça login com seu e-mail e senha</string>
     <string name="backup_auto_dest_nearby">Dispositivo próximo</string>
-    <string name="backup_auto_dest_nearby_desc">Um computador com WM Keyboard, via KDE Connect na mesma rede. Criado quando você o emparelha</string>
+    <string name="backup_auto_dest_nearby_desc">Um computador com Syntax, via KDE Connect na mesma rede. Criado quando você o emparelha</string>
     <string name="backup_auto_dest_nfs_desc">Uma pasta em uma exportação NFS na sua rede. Precisa do servidor e do caminho de exportação</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Sua conta Microsoft, na pasta do aplicativo</string>
     <string name="backup_auto_dest_pcloud_desc">Uma pasta no seu pCloud. Faça login com seu e-mail e senha</string>
     <string name="backup_auto_dest_profile">Outro perfil</string>
-    <string name="backup_auto_dest_profile_desc">WM Keyboard no seu espaço privado ou perfil de trabalho, neste telefone. Apenas para sincronização</string>
+    <string name="backup_auto_dest_profile_desc">Syntax no seu espaço privado ou perfil de trabalho, neste telefone. Apenas para sincronização</string>
     <string name="backup_auto_dest_proton_desc">Uma pasta no seu Proton Drive, criptografada neste telefone. Faça login com sua conta Proton</string>
     <string name="backup_auto_dest_qnap_desc">Uma pasta partilhada no seu QNAP NAS. Necessita do respetivo endereço e da sua conta QTS</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">A maioria dos servidores NAS em uma rede doméstica cria seu próprio certificado de segurança, o qual nenhuma autoridade assinou. Com esta opção ativada, o aplicativo aceita esse certificado, lembra-se daquele da primeira conexão e recusa um diferente mais tarde. Deixe esta opção desativada para um servidor que possui um certificado assinado.</string>
     <string name="backup_nas_own_cert_subtitle">A maioria das caixas NAS em uma rede doméstica usa um certificado gerado por elas mesmas. O aplicativo lembra o certificado da primeira conexão e recusa um diferente mais tarde.</string>
     <string name="backup_nas_own_cert_title">Aceitar o certificado do NAS</string>
-    <string name="backup_nas_path_hint_qnap">Do topo do NAS, começando com uma pasta compartilhada, por exemplo /Public/WM Keyboard. O aplicativo cria as pastas abaixo do compartilhamento.</string>
-    <string name="backup_nas_path_hint_synology">Do topo do NAS. /home/Drive é o seu Synology Drive, então /home/Drive/WM Keyboard coloca os backups lá. O aplicativo cria as últimas pastas se elas não estiverem lá.</string>
+    <string name="backup_nas_path_hint_qnap">Do topo do NAS, começando com uma pasta compartilhada, por exemplo /Public/Syntax. O aplicativo cria as pastas abaixo do compartilhamento.</string>
+    <string name="backup_nas_path_hint_synology">Do topo do NAS. /home/Drive é o seu Synology Drive, então /home/Drive/Syntax coloca os backups lá. O aplicativo cria as últimas pastas se elas não estiverem lá.</string>
     <string name="backup_nas_server_hint_qnap">Por exemplo, nas.local ou 192.168.1.20. O aplicativo usa HTTPS na porta 443 se você não digitar nenhuma porta. Os links do myQNAPcloud não funcionam.</string>
     <string name="backup_nas_server_hint_synology">Por exemplo, nas.local ou 192.168.1.20:5001. O aplicativo usa HTTPS na porta 5001 se você não digitar nenhuma porta. Endereços QuickConnect não funcionam.</string>
     <string name="backup_nas_server_label">Endereço</string>
@@ -1596,8 +1596,8 @@
     <string name="backup_nfs_port_label">Porta NFS</string>
     <string name="backup_nfs_ports_hint">0 pergunta ao servidor. Altere isto apenas se o servidor não tiver um mapeador de portas.</string>
     <string name="backup_nfs_uid_label">ID do usuário</string>
-    <string name="backup_not_a_backup">Esse ficheiro não é uma cópia de segurança do WM Keyboard.</string>
-    <string name="backup_not_a_settings_backup">Esse arquivo não é um backup de configurações do WM Keyboard.</string>
+    <string name="backup_not_a_backup">Esse ficheiro não é uma cópia de segurança do Syntax.</string>
+    <string name="backup_not_a_settings_backup">Esse arquivo não é um backup de configurações do Syntax.</string>
     <string name="backup_pause_day">1 dia</string>
     <string name="backup_pause_dialog_title">Pausar por quanto tempo?</string>
     <string name="backup_pause_hour">1 hora</string>
@@ -1622,20 +1622,20 @@
     </plurals>
     <string name="backup_pick_words_title">Excluir palavras</string>
     <string name="backup_pick_words_unlisted">Apenas palavras que nenhuma lista possui</string>
-    <string name="backup_profile_clips_subtitle">Todo texto que você copia aqui vai para a área de transferência do WM Keyboard no outro perfil imediatamente, enquanto os dois estão vinculados. Senhas e outros clipes ocultos nunca vão. Sem isso, os clipes vão na próxima sincronização, quando Área de transferência estiver marcada em O que sincronizar.</string>
+    <string name="backup_profile_clips_subtitle">Todo texto que você copia aqui vai para a área de transferência do Syntax no outro perfil imediatamente, enquanto os dois estão vinculados. Senhas e outros clipes ocultos nunca vão. Sem isso, os clipes vão na próxima sincronização, quando Área de transferência estiver marcada em O que sincronizar.</string>
     <string name="backup_profile_clips_title">Enviar cada cópia de uma vez</string>
     <string name="backup_profile_code_hint">Use o mesmo código em ambos os perfis. Copie este para o outro perfil ou cole o código de lá.</string>
     <string name="backup_profile_code_invalid">Um código tem 20 letras e dígitos. Copie-o do outro perfil e cole-o aqui.</string>
     <string name="backup_profile_code_label">Código de pareamento</string>
     <string name="backup_profile_copy">Copiar o código</string>
     <string name="backup_profile_copy_command">Copiar o comando</string>
-    <string name="backup_profile_intro">Adicione outro perfil no WM Keyboard no seu espaço privado ou perfil de trabalho também, e dê a ambos o mesmo código. Enquanto ambos estiverem em execução, eles trocam arquivos de sincronização neste telefone entre si. Nada sai do telefone.</string>
+    <string name="backup_profile_intro">Adicione outro perfil no Syntax no seu espaço privado ou perfil de trabalho também, e dê a ambos o mesmo código. Enquanto ambos estiverem em execução, eles trocam arquivos de sincronização neste telefone entre si. Nada sai do telefone.</string>
     <string name="backup_profile_linked">Agora ligado ao outro perfil.</string>
     <string name="backup_profile_not_linked">Não vinculado no momento. O outro perfil está bloqueado ou o Teclado WM nele não sincroniza através de Outro perfil.</string>
     <string name="backup_profile_paste">Colar um código</string>
     <string name="backup_profile_paste_failed">A área de transferência não tem um código de pareamento.</string>
     <string name="backup_profile_separated">O Android 17 e versões posteriores mantêm aplicativos em perfis diferentes separados. Para permitir que as duas cópias se alcancem, execute este comando uma vez a partir de um computador com adb. O outro perfil mostra seu próprio comando: execute esse também. Em seguida, reinicie o telefone.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">O outro perfil não respondeu. Desbloqueie-o, abra o WM Keyboard nele e certifique-se de que ele sincronize com o Outro perfil usando o mesmo código.</string>
+    <string name="backup_profile_test_failed">O outro perfil não respondeu. Desbloqueie-o, abra o Syntax nele e certifique-se de que ele sincronize com o Outro perfil usando o mesmo código.</string>
     <string name="backup_profile_test_ok">Funciona. O outro perfil respondeu.</string>
     <string name="backup_proton_captcha">O Proton quer verificar se você é uma pessoa. Faça login uma vez em proton.me em um navegador nesta rede e tente novamente aqui.</string>
     <string name="backup_proton_info">O Proton Drive encripta cada ficheiro neste telemóvel, tal como fazem as aplicações do Proton. O Proton ainda não tem uma interface pública para aplicações como esta, pelo que o Proton pode alterá-la e as cópias de segurança podem parar até que a aplicação seja atualizada. A aplicação mantém a sessão de início de sessão e a palavra-passe da sua chave num formato protegido, e não a sua palavra-passe.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Compartilhe as alterações com os seus outros dispositivos</string>
     <string name="backup_sync_enabled_title">Sincronizar este dispositivo</string>
     <string name="backup_sync_error_memory">Este dispositivo ficou sem memória durante a sincronização. Desmarque figurinhas ou temas no que é sincronizado e tente sincronizar novamente.</string>
-    <string name="backup_sync_error_newer">Outro dispositivo está a executar uma versão mais recente do WM Keyboard e as respetivas alterações estão protegidas de uma forma que esta versão não consegue abrir. Atualize a aplicação neste dispositivo.</string>
+    <string name="backup_sync_error_newer">Outro dispositivo está a executar uma versão mais recente do Syntax e as respetivas alterações estão protegidas de uma forma que esta versão não consegue abrir. Atualize a aplicação neste dispositivo.</string>
     <string name="backup_sync_error_passphrase">Outro dispositivo usa uma senha diferente. Use a mesma senha em todos os dispositivos.</string>
     <string name="backup_sync_error_too_big">Demasiado grande para este dispositivo sincronizar: %1$s. Tudo o resto foi sincronizado.</string>
     <string name="backup_sync_error_too_big_remote">Um arquivo de outro dispositivo é muito grande para este dispositivo ler, portanto suas alterações foram omitidas. Desmarque figurinhas ou temas nesse dispositivo.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Mantenha seu teclado igual em todos os seus dispositivos</string>
     <string name="backup_sync_needs_target">Marque um local em Sincronizar através de.</string>
     <string name="backup_sync_paired_info">Um computador emparelhado torna-se uma localização aqui, Dispositivo próximo, e é selecionado. A sincronização deste dispositivo está ativada com ele. Os dois enviam um ao outro os seus ficheiros de sincronização enquanto ambos estão na mesma rede e o teclado está aberto.</string>
-    <string name="backup_sync_paired_subtitle">Um computador com WM Keyboard pareado via KDE Connect sincroniza com este telefone</string>
+    <string name="backup_sync_paired_subtitle">Um computador com Syntax pareado via KDE Connect sincroniza com este telefone</string>
     <string name="backup_sync_paired_title">Sincronizar com dispositivos pareados</string>
     <string name="backup_sync_screen_subtitle">Mantenha seus dispositivos iguais</string>
     <string name="backup_sync_secrets_info">Também sincroniza suas chaves de API e senhas de serviços para que você não precise digitar tudo de novo em cada dispositivo. Elas são criptografadas com uma frase secreta antes de saírem do telefone. Esta configuração está desativada por padrão.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Peso</string>
     <string name="bergamot_module_title">Mecanismo de traduções do Firefox</string>
     <string name="chewing_module_title">Mecanismo Zhuyin Chewing</string>
-    <string name="clink_community_file_body">O Clink entrega seus itens de comunidade apenas para o aplicativo Clink, portanto, o WM Keyboard não pode baixar este. Exporte-o do Clink (ou peça o arquivo para quem o compartilhou) e importe esse arquivo aqui.</string>
+    <string name="clink_community_file_body">O Clink entrega seus itens de comunidade apenas para o aplicativo Clink, portanto, o Syntax não pode baixar este. Exporte-o do Clink (ou peça o arquivo para quem o compartilhou) e importe esse arquivo aqui.</string>
     <string name="clink_community_file_group">Importando</string>
     <string name="clink_community_import_subtitle">Um arquivo .clinktheme ou .clinklayout, ou o JSON do Clink</string>
     <string name="clink_community_import_title">Importar um arquivo Clink</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Tema</string>
     <string name="clink_community_loading">A procurar o item na página da comunidade do Clink…</string>
     <string name="clink_community_not_found">Este item não está mais na página da comunidade do Clink ou está muito abaixo na lista para ser encontrado.</string>
-    <string name="clink_community_not_importable">O WM Keyboard importa temas e layouts do Clink. Este tipo de item não tem equivalente aqui, portanto seu arquivo não será importado.</string>
+    <string name="clink_community_not_importable">O Syntax importa temas e layouts do Clink. Este tipo de item não tem equivalente aqui, portanto seu arquivo não será importado.</string>
     <string name="clink_community_open_page">Abrir página da comunidade do Clink</string>
     <string name="clink_community_title">Do Clink</string>
     <string name="clink_community_unknown_author">alguém</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">O teclado lê o aplicativo em primeiro plano no momento em que você copia, através do Acesso de Uso. Algumas cópias não têm um aplicativo de origem, por exemplo, uma cópia de uma sincronização em segundo plano. Nada sobre o uso do seu aplicativo sai do seu dispositivo.</string>
     <string name="clipboard_track_source_subtitle">Registrar de qual aplicativo um clipe vem. Pressione e segure um clipe para ver. Isso requer a permissão de Acesso ao Uso</string>
     <string name="clipboard_track_source_title">Mostrar o aplicativo de origem</string>
-    <string name="clipboard_trim_copies_info">O histórico da área de transferência remove os espaços e quebras de linha em redor do texto que copia, mas a área de transferência do sistema mantém-nos, pelo que colar a partir do menu de uma aplicação pode trazê-los de volta. Com esta definição ativada, estes também são removidos do texto simples na área de transferência do sistema, independentemente da opção Alterar também a área de transferência do sistema. O texto com mais do que uma linha perde apenas as linhas em branco antes dele e mantém os espaços antes da primeira linha para que o código copiado continue alinhado. O código copiado como uma única linha perde a indentação. Nada dentro do texto é alterado e uma cópia apenas de espaços permanece inalterada. O mesmo se aplica a texto formatado (que perderia a formatação), imagens, ficheiros, links que uma aplicação não copia como texto simples, cópias marcadas ou parecidas com uma palavra-passe, cópias feitas num campo de palavra-passe e cópias que o teclado mantém privadas. Isto funciona apenas enquanto o WM Keyboard for o seu teclado e o histórico da área de transferência estiver ativado, e não enquanto o modo incógnito o pausar ou o telemóvel estiver bloqueado. No Android 13 e posterior, a pré-visualização de cópia do telemóvel pode ser atualizada ou aparecer novamente com o texto cortado. A partir do Android 12, o texto cortado conta como copiado do WM Keyboard, pelo que colá-lo de volta na aplicação de origem pode mostrar a mensagem do Android indicando que a aplicação colou da sua área de transferência. Esta definição está desativada por predefinição.</string>
+    <string name="clipboard_trim_copies_info">O histórico da área de transferência remove os espaços e quebras de linha em redor do texto que copia, mas a área de transferência do sistema mantém-nos, pelo que colar a partir do menu de uma aplicação pode trazê-los de volta. Com esta definição ativada, estes também são removidos do texto simples na área de transferência do sistema, independentemente da opção Alterar também a área de transferência do sistema. O texto com mais do que uma linha perde apenas as linhas em branco antes dele e mantém os espaços antes da primeira linha para que o código copiado continue alinhado. O código copiado como uma única linha perde a indentação. Nada dentro do texto é alterado e uma cópia apenas de espaços permanece inalterada. O mesmo se aplica a texto formatado (que perderia a formatação), imagens, ficheiros, links que uma aplicação não copia como texto simples, cópias marcadas ou parecidas com uma palavra-passe, cópias feitas num campo de palavra-passe e cópias que o teclado mantém privadas. Isto funciona apenas enquanto o Syntax for o seu teclado e o histórico da área de transferência estiver ativado, e não enquanto o modo incógnito o pausar ou o telemóvel estiver bloqueado. No Android 13 e posterior, a pré-visualização de cópia do telemóvel pode ser atualizada ou aparecer novamente com o texto cortado. A partir do Android 12, o texto cortado conta como copiado do Syntax, pelo que colá-lo de volta na aplicação de origem pode mostrar a mensagem do Android indicando que a aplicação colou da sua área de transferência. Esta definição está desativada por predefinição.</string>
     <string name="clipboard_trim_copies_subtitle">Espaços e quebras de linha ao redor de texto simples também são removidos da área de transferência do sistema</string>
     <string name="clipboard_trim_copies_title">Cortar texto copiado</string>
     <string name="clipboard_tuck_after_expired">Quando o tempo esgotar</string>
@@ -3170,7 +3170,7 @@
     <string name="emojimix_send_title">Enviar como</string>
     <string name="emojimix_sources_address_info">Com Adicionar uma fonte, você cola um endereço. Pode ser uma lista de misturas, que fornece os dois emojis e o endereço da imagem de cada um. Pode ser o endereço de uma imagem de mistura: o teclado calcula os outros endereços a partir dele e também precisa de uma lista para saber quais misturas existem. Também pode ser um misturador, que responde a quaisquer dois emojis com a mistura deles: cole um exemplo ou escreva {left} e {right} onde os emojis aparecem. Importar um arquivo também aceita uma lista que você salvou neste telefone. O teclado conecta-se apenas aos endereços nas fontes que você adiciona.</string>
     <string name="emojimix_sources_empty">Adicione uma fonte para usar isto.</string>
-    <string name="emojimix_sources_info">O WM Keyboard não vem com nenhuma mistura. Uma fonte é onde ele as obtém, e você adiciona as suas próprias. Você pode importar imagens de misturas como um arquivo zip ou uma pasta. Nomeie cada imagem com seus dois emojis, como 1f603_1f601.png ou 😃_😁.png. As imagens importadas são copiadas para este telefone e funcionam sem conexão.</string>
+    <string name="emojimix_sources_info">O Syntax não vem com nenhuma mistura. Uma fonte é onde ele as obtém, e você adiciona as suas próprias. Você pode importar imagens de misturas como um arquivo zip ou uma pasta. Nomeie cada imagem com seus dois emojis, como 1f603_1f601.png ou 😃_😁.png. As imagens importadas são copiadas para este telefone e funcionam sem conexão.</string>
     <string name="emojimix_sources_title">Fontes</string>
     <string name="emojimix_style_chip_label">Um chip</string>
     <string name="emojimix_style_info">Como a barra de sugestões oferece combinações de emojis. Miniaturas mostram pequenas imagens das combinações na própria barra. Um chip mostra um único botão que abre as combinações. Uma linha acima adiciona uma linha separada de combinações sobre a barra. O padrão é Miniaturas.</string>
@@ -3355,7 +3355,7 @@
     <string name="expander_text_export">Exportar como .txt</string>
     <string name="expander_text_exported">Exportado</string>
     <string name="expander_text_go_to_first">Ir para o primeiro</string>
-    <string name="expander_text_header_1">Snippets do WM Keyboard. Cada um começa com uma linha como === omw ===, depois qualquer @settings e, em seguida, seu texto.</string>
+    <string name="expander_text_header_1">Snippets do Syntax. Cada um começa com uma linha como === omw ===, depois qualquer @settings e, em seguida, seu texto.</string>
     <string name="expander_text_header_2">Uma linha de --- inicia outra expansão do mesmo trecho. Linhas começando com # aqui em cima são ignoradas.</string>
     <string name="expander_text_import">Abrir um arquivo .txt</string>
     <plurals name="expander_text_import_title">
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Quando tira uma captura de ecrã desta aplicação, o formulário de comentários abre-se com essa captura de ecrã anexada, pronta a enviar. Nada é enviado até premir enviar. Esta definição está desativada por predefinição.</string>
     <string name="feedback_screenshot_needs_14">Requer o Android 14 ou posterior, que avisa o aplicativo quando ele está em uma captura de tela</string>
     <string name="feedback_screenshot_not_saved">Não foi possível salvar a tela nesta versão do Android. Tire uma captura de tela para anexá-la você mesmo.</string>
-    <string name="feedback_screenshot_saved">A captura de tela foi salva na sua galeria, em Imagens › WM Keyboard. Anexe-a ao problema a partir de lá.</string>
+    <string name="feedback_screenshot_saved">A captura de tela foi salva na sua galeria, em Imagens › Syntax. Anexe-a ao problema a partir de lá.</string>
     <string name="feedback_screenshot_subtitle">Tirar uma captura de ecrã desta aplicação abre o formulário de feedback com essa tela</string>
     <string name="feedback_screenshot_title">Captura de tela para enviar feedback</string>
     <string name="feedback_send_email">E-mail</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">O que nos quer dizer?</string>
     <string name="feedback_title">Enviar feedback</string>
     <string name="feedback_topic_copied">Seu relatório foi copiado. Cole-o no tópico que se abrir.</string>
-    <string name="feedback_topic_copied_with_picture">O seu relatório foi copiado e a captura de tela está em Imagens › WM Keyboard. Cole o texto no tópico que se abre e anexe a imagem.</string>
+    <string name="feedback_topic_copied_with_picture">O seu relatório foi copiado e a captura de tela está em Imagens › Syntax. Cole o texto no tópico que se abre e anexe a imagem.</string>
     <string name="field_name_clipboard_entities">Fragmentos copiados</string>
     <string name="field_name_clipboard_list">Histórico da área de transferência</string>
     <string name="field_name_clipboard_search">Pesquisa na área de transferência</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Os backups automáticos também vão para cá</string>
     <string name="files_servers_files_only">Apenas ficheiros, sem cópias de segurança automáticas</string>
     <string name="files_servers_group">Servidores e nuvens</string>
-    <string name="files_servers_info">A ferramenta Ficheiros lista estes itens em Locais, onde pode abrir, adicionar, mudar o nome e mover ficheiros neles. Eles partilham uma lista com as localizações em Cópia de segurança: uma localização configurada para cópias de segurança aparece aqui, e uma que adicionar aqui obtém cópias de segurança automáticas apenas se a assinalar em Cópia de segurança automática. Nada vai para um servidor do WM Keyboard.</string>
+    <string name="files_servers_info">A ferramenta Ficheiros lista estes itens em Locais, onde pode abrir, adicionar, mudar o nome e mover ficheiros neles. Eles partilham uma lista com as localizações em Cópia de segurança: uma localização configurada para cópias de segurança aparece aqui, e uma que adicionar aqui obtém cópias de segurança automáticas apenas se a assinalar em Cópia de segurança automática. Nada vai para um servidor do Syntax.</string>
     <string name="files_servers_remove_body">O aplicativo esquece como entrar nele e para de usá-lo para arquivos e backups. Nada no servidor é excluído.</string>
     <string name="files_servers_subtitle">Seus próprios servidores e contas em nuvem, em Locais na ferramenta de Arquivos</string>
     <string name="files_servers_title">Servidores e nuvens</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">O tamanho do botão flutuante. Um botão maior é mais fácil de tocar e cobre mais o aplicativo abaixo dele.</string>
     <string name="floating_button_size_subtitle">Qual o tamanho do botão</string>
     <string name="floating_button_size_title">Tamanho</string>
-    <string name="floating_button_stay_away_info">O Android para o WM Keyboard quando você escolhe outro teclado, e o botão vai com ele. Com isso ativado, o serviço de botões do sistema desenha o botão em vez disso. Abrir o teclado ou uma ferramenta a partir dele muda de volta para o WM Keyboard primeiro e, em seguida, executa o que você pressionou. Os botões do sistema e a abertura de um aplicativo funcionam sem a troca.</string>
+    <string name="floating_button_stay_away_info">O Android para o Syntax quando você escolhe outro teclado, e o botão vai com ele. Com isso ativado, o serviço de botões do sistema desenha o botão em vez disso. Abrir o teclado ou uma ferramenta a partir dele muda de volta para o Syntax primeiro e, em seguida, executa o que você pressionou. Os botões do sistema e a abertura de um aplicativo funcionam sem a troca.</string>
     <string name="floating_button_stay_away_subtitle">Manter o botão na tela após mudar para outro teclado</string>
     <string name="floating_button_stay_away_subtitle_service">Requer que o serviço de botões do sistema esteja ativado nas definições de acessibilidade do Android</string>
     <string name="floating_button_stay_away_title">Ficar com outros teclados</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Toque em uma foto</string>
     <string name="gh_change_button">Alterar casa</string>
     <string name="gh_choose_button">Escolha uma casa</string>
-    <string name="gh_revoke_note">Para revogar o acesso do lado do Google, remova o WM Keyboard nas aplicações de terceiros da sua conta Google, ou nas aplicações vinculadas da aplicação Google Home.</string>
+    <string name="gh_revoke_note">Para revogar o acesso do lado do Google, remova o Syntax nas aplicações de terceiros da sua conta Google, ou nas aplicações vinculadas da aplicação Google Home.</string>
     <string name="gh_unavailable">As APIs do Google Home não estão nesta versão, ou os serviços do Play estão ausentes neste telefone.</string>
     <string name="grammar_module_title">Corretor gramatical</string>
     <string name="ha_ai_tools_subtitle">As ferramentas do chat incluem suas casas; cada uma pergunta antes de agir</string>
@@ -4487,10 +4487,10 @@
     <string name="home_screen_theme_edit_title">Editar tema</string>
     <string name="home_screen_themes_title">Temas do teclado</string>
     <string name="home_search_desc">Configurações de pesquisa</string>
-    <string name="home_setup_active_body">O WM Keyboard é o seu teclado ativo.</string>
-    <string name="home_setup_disabled_body">Ative o WM Keyboard nas configurações do sistema. Em seguida, selecione-o como seu teclado.</string>
+    <string name="home_setup_active_body">O Syntax é o seu teclado ativo.</string>
+    <string name="home_setup_disabled_body">Ative o Syntax nas configurações do sistema. Em seguida, selecione-o como seu teclado.</string>
     <string name="home_setup_enable_action">Ativar teclado</string>
-    <string name="home_setup_enabled_body">O WM Keyboard está ativado. Pressione o botão abaixo para alternar para ele.</string>
+    <string name="home_setup_enabled_body">O Syntax está ativado. Pressione o botão abaixo para alternar para ele.</string>
     <string name="home_setup_switch_action">Trocar teclado</string>
     <string name="home_setup_title">Configuração</string>
     <string name="home_shortcut_add_action">Adicionar</string>
@@ -4553,7 +4553,7 @@
     <string name="import_choose_another">Escolher outro arquivo</string>
     <string name="import_clink_done">O aplicativo salvou %1$s. Abra Temas para visualizá-lo.</string>
     <string name="import_clink_file_body">Este é um tema do Clink. O aplicativo o salva como um tema seu, e não muda para ele automaticamente.</string>
-    <string name="import_clink_protected_body">Esta é uma exportação empacotada do Clink. O Clink criptografa esses dados para que apenas o Clink possa abri-los, e o WM Keyboard não viola isso. Os temas dos repositórios de temas do Clink no GitHub são arquivos simples e são importados como estão: adicione um como um repositório complementar ou baixe o arquivo .clinktheme.</string>
+    <string name="import_clink_protected_body">Esta é uma exportação empacotada do Clink. O Clink criptografa esses dados para que apenas o Clink possa abri-los, e o Syntax não viola isso. Os temas dos repositórios de temas do Clink no GitHub são arquivos simples e são importados como estão: adicione um como um repositório complementar ou baixe o arquivo .clinktheme.</string>
     <string name="import_clink_unreadable_body">O aplicativo não pode ler isso como um tema do Clink. No Clink, abra o menu de temas e escolha Exportar, depois selecione o arquivo .clinktheme que ele salva.</string>
     <string name="import_csv_body">Esta é uma tabela de trechos. O aplicativo os adiciona aos seus, em uma pasta chamada %1$s, para que você possa desativar todos eles de uma vez.</string>
     <string name="import_csv_folder_fallback">Importado</string>
@@ -4580,13 +4580,13 @@
     <string name="import_encrypted_body">Uma senha protege este backup. O aplicativo não pode mostrar o que há dentro até que você o abra. Depois de aberto, o aplicativo perguntará novamente antes de alterar qualquer coisa.</string>
     <string name="import_encrypted_failed">A aplicação não conseguiu abrir a cópia de segurança. A palavra-passe está incorreta ou o ficheiro está danificado. Nada no seu dispositivo foi alterado.</string>
     <string name="import_encrypted_label">Frase secreta</string>
-    <string name="import_encrypted_newer">Esta cópia de segurança foi feita por uma versão mais recente do WM Keyboard, que a protege de uma forma que esta versão não consegue abrir. Atualize a aplicação e importe novamente. Nada no seu dispositivo foi alterado.</string>
+    <string name="import_encrypted_newer">Esta cópia de segurança foi feita por uma versão mais recente do Syntax, que a protege de uma forma que esta versão não consegue abrir. Atualize a aplicação e importe novamente. Nada no seu dispositivo foi alterado.</string>
     <string name="import_encrypted_title">Abrir cópia de segurança?</string>
     <string name="import_espanso_body">Este é um arquivo Espanso. O aplicativo adiciona seus snippets aos seus, em uma pasta chamada %1$s, para que você possa desativar todos eles de uma vez.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">Este é um arquivo Espanso, mas o aplicativo não conseguiu ler nenhum snippet dele.</string>
     <string name="import_espanso_title">Nada para importar</string>
-    <string name="import_file_label">Importar para o WM Keyboard</string>
+    <string name="import_file_label">Importar para o Syntax</string>
     <string name="import_file_unreadable">O aplicativo não consegue ler esse arquivo.</string>
     <string name="import_flex_language_body">Este pacote de idioma do FlorisBoard contém estas tabelas: %1$s. O aplicativo instala a primeira com a qual pode digitar (Cangjie, Quick ou traço).</string>
     <string name="import_flex_language_title">Pacote de idioma do FlorisBoard</string>
@@ -4744,23 +4744,23 @@
     <string name="import_language_model_done">Modelo de contexto para %1$s importado</string>
     <string name="import_language_model_error">O teclado não consegue ler este modelo. Pode ser de uma versão mais nova do teclado ou estar danificado.</string>
     <string name="import_layout_body">A aplicação adiciona o esquema aos seus esquemas. O esquema permanece desativado. Para escrever com ele, ative-o em Idiomas.</string>
-    <string name="import_link_archive_body">Este link é um arquivo com mais de um arquivo que o WM Keyboard pode importar.</string>
+    <string name="import_link_archive_body">Este link é um arquivo com mais de um arquivo que o Syntax pode importar.</string>
     <string name="import_link_archive_title">Escolha um arquivo do arquivo</string>
     <string name="import_link_confirm_artifact">Este link é um artefato de compilação.</string>
-    <string name="import_link_confirm_artifact_nightly">O GitHub não permite que um aplicativo baixe um artefato sem uma conta, então isso passa por %1$s, um serviço que o WM Keyboard não opera. Para usar o GitHub diretamente, adicione um token na tela de Complementos.</string>
-    <string name="import_link_confirm_artifact_token">O WM Keyboard usará seu token do GitHub para obtê-lo.</string>
-    <string name="import_link_confirm_file">O WM Keyboard baixará %1$s de %2$s.</string>
-    <string name="import_link_confirm_lookup">O WM Keyboard perguntará a %1$s o que este link contém. Nada é importado até que você confirme.</string>
-    <string name="import_link_confirm_signal">Este link é um pacote de figurinhas do Signal. O WM Keyboard obterá o pacote de %1$s e o mostrará para você. Nada será adicionado até que você confirme.</string>
-    <string name="import_link_confirm_telegram">Este link é um conjunto de stickers do Telegram. O WM Keyboard obterá o conjunto a partir de %1$s com o seu token de bot e irá mostrá-lo. Nada será adicionado até que o confirme.</string>
+    <string name="import_link_confirm_artifact_nightly">O GitHub não permite que um aplicativo baixe um artefato sem uma conta, então isso passa por %1$s, um serviço que o Syntax não opera. Para usar o GitHub diretamente, adicione um token na tela de Complementos.</string>
+    <string name="import_link_confirm_artifact_token">O Syntax usará seu token do GitHub para obtê-lo.</string>
+    <string name="import_link_confirm_file">O Syntax baixará %1$s de %2$s.</string>
+    <string name="import_link_confirm_lookup">O Syntax perguntará a %1$s o que este link contém. Nada é importado até que você confirme.</string>
+    <string name="import_link_confirm_signal">Este link é um pacote de figurinhas do Signal. O Syntax obterá o pacote de %1$s e o mostrará para você. Nada será adicionado até que você confirme.</string>
+    <string name="import_link_confirm_telegram">Este link é um conjunto de stickers do Telegram. O Syntax obterá o conjunto a partir de %1$s com o seu token de bot e irá mostrá-lo. Nada será adicionado até que o confirme.</string>
     <string name="import_link_error_download">O download não terminou.</string>
-    <string name="import_link_error_insecure">O WM Keyboard importa apenas de endereços https.</string>
-    <string name="import_link_error_network">O WM Keyboard não consegue acessar este link.</string>
+    <string name="import_link_error_insecure">O Syntax importa apenas de endereços https.</string>
+    <string name="import_link_error_network">O Syntax não consegue acessar este link.</string>
     <string name="import_link_error_not_a_link">Não há um endereço da web no que você compartilhou.</string>
-    <string name="import_link_error_nothing">Este link não contém nada que o WM Keyboard possa importar.</string>
+    <string name="import_link_error_nothing">Este link não contém nada que o Syntax possa importar.</string>
     <string name="import_link_field_label">Link</string>
     <string name="import_link_label">Importar de um link</string>
-    <string name="import_link_pick_other_body">Nenhum destes é um dos formatos próprios do WM Keyboard. Você ainda pode escolher um, e o WM Keyboard irá lê-lo para ver o que é.</string>
+    <string name="import_link_pick_other_body">Nenhum destes é um dos formatos próprios do Syntax. Você ainda pode escolher um, e o Syntax irá lê-lo para ver o que é.</string>
     <string name="import_link_pick_title">Escolha um arquivo</string>
     <string name="import_link_progress_bytes">%1$s de %2$s</string>
     <string name="import_link_progress_title">Obtendo o arquivo</string>
@@ -4770,7 +4770,7 @@
     <string name="import_link_row_subtitle">Cole o endereço de um tema, um layout, um pacote ou um repositório</string>
     <string name="import_link_row_title">Importar de um link</string>
     <string name="import_link_title">Importar de um link?</string>
-    <string name="import_link_token_body">Um token é opcional. O WM Keyboard precisa de um apenas para artefatos de compilação e para arquivos em um repositório privado. Ele é enviado apenas para o GitHub, nunca é colocado em um backup e você pode removê-lo aqui a qualquer momento.</string>
+    <string name="import_link_token_body">Um token é opcional. O Syntax precisa de um apenas para artefatos de compilação e para arquivos em um repositório privado. Ele é enviado apenas para o GitHub, nunca é colocado em um backup e você pode removê-lo aqui a qualquer momento.</string>
     <string name="import_link_token_label">Token</string>
     <string name="import_link_token_set">Definir</string>
     <string name="import_link_token_title">Token do GitHub</string>
@@ -4795,10 +4795,10 @@
     <string name="import_multiling_title">Do Multiling O Keyboard</string>
     <string name="import_name_label">Nome</string>
     <string name="import_name_title">Importar %1$s?</string>
-    <string name="import_not_a_backup">Esse arquivo não é um backup do WM Keyboard.</string>
-    <string name="import_not_a_plugin">Esse arquivo não é um plugin do WM Keyboard.</string>
-    <string name="import_not_a_settings_backup">Esse arquivo não é um backup de configurações do WM Keyboard.</string>
-    <string name="import_not_a_sticker_pack">Esse arquivo não é um pacote de figurinhas do WM Keyboard.</string>
+    <string name="import_not_a_backup">Esse arquivo não é um backup do Syntax.</string>
+    <string name="import_not_a_plugin">Esse arquivo não é um plugin do Syntax.</string>
+    <string name="import_not_a_settings_backup">Esse arquivo não é um backup de configurações do Syntax.</string>
+    <string name="import_not_a_sticker_pack">Esse arquivo não é um pacote de figurinhas do Syntax.</string>
     <string name="import_offline_app_language_body">%1$s contém o texto do aplicativo em outro idioma. A importação o instala para que o aplicativo possa exibir esse idioma.</string>
     <string name="import_offline_app_language_title">Instalar um idioma de interface?</string>
     <string name="import_offline_body">%1$s contém ficheiros que o teclado normalmente transfere, como listas de palavras, pares de palavras ou nomes de emojis. A importação instala-os.</string>
@@ -5146,7 +5146,7 @@
     <string name="import_telegram_bot_section_title">O seu bot</string>
     <string name="import_telegram_botfather_subtitle">Abre o @BotFather no Telegram ou no seu navegador</string>
     <string name="import_telegram_botfather_title">Crie um bot com o @BotFather</string>
-    <string name="import_telegram_caption">O Telegram fornece seus conjuntos de figurinhas para outros aplicativos apenas através de um bot. Um bot é uma conta gratuita do Telegram para programas, e você cria uma em um minuto. O WM Keyboard usa seu bot para obter um conjunto. Ele não usa sua própria conta do Telegram e não faz mais nada com o bot. Figurinhas animadas e de vídeo tornam-se figurinhas animadas que você pode enviar em todos os aplicativos. Um conjunto que você adiciona torna-se um de seus próprios pacotes. As figurinhas continuam sendo obra da pessoa que as criou, portanto, adicione apenas conjuntos que você possa usar.</string>
+    <string name="import_telegram_caption">O Telegram fornece seus conjuntos de figurinhas para outros aplicativos apenas através de um bot. Um bot é uma conta gratuita do Telegram para programas, e você cria uma em um minuto. O Syntax usa seu bot para obter um conjunto. Ele não usa sua própria conta do Telegram e não faz mais nada com o bot. Figurinhas animadas e de vídeo tornam-se figurinhas animadas que você pode enviar em todos os aplicativos. Um conjunto que você adiciona torna-se um de seus próprios pacotes. As figurinhas continuam sendo obra da pessoa que as criou, portanto, adicione apenas conjuntos que você possa usar.</string>
     <string name="import_telegram_chooser_label">Adicionar figurinhas ao Teclado WM</string>
     <string name="import_telegram_downloading">Baixando %1$d de %2$d</string>
     <string name="import_telegram_error_bad_token">O Telegram não aceita seu token de bot. Copie-o novamente do @BotFather.</string>
@@ -5180,7 +5180,7 @@
     <string name="import_unreadable_body">O arquivo não está disponível. Algo o moveu ou excluiu, ou o aplicativo que o compartilhou interrompeu o acesso a ele.</string>
     <string name="import_unreadable_title">O aplicativo não consegue abrir esse arquivo</string>
     <string name="import_unrecognized_body">O teclado não consegue ler esse arquivo. Não é um tema, um layout, um pacote de snippets, um pacote de adesivos, um pacote de ícones, um plugin ou um backup.</string>
-    <string name="import_unrecognized_title">Não é um arquivo do WM Keyboard</string>
+    <string name="import_unrecognized_title">Não é um arquivo do Syntax</string>
     <string name="import_vocab_body">“%1$s” foi adicionado aos seus pacotes de vocabulário. Suas palavras recebem cartões, lembretes e flashcards.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">Importada %d palavra.</item>
@@ -5308,7 +5308,7 @@
     <string name="kdeconnect_clipboard_send_info">Senhas e códigos nunca são enviados por conta própria. Nada é enviado de um campo de senha, ou enquanto o modo anônimo pausa a área de transferência. A guia Enviar ainda pode enviar a área de transferência quando você solicitar.</string>
     <string name="kdeconnect_clipboard_send_subtitle">O texto copiado aqui está pronto para ser colado lá</string>
     <string name="kdeconnect_clipboard_send_title">Enviar a área de transferência deste telefone</string>
-    <string name="kdeconnect_codes_info">Quando um código chega em uma notificação, o telefone envia apenas o código para o computador pareado, nunca a mensagem em que ele veio. O WM Keyboard no computador oferece o código acima do cursor, e um desktop KDE Connect o mostra como uma notificação. Tudo permanece na sua rede local. Isso requer que \"Códigos de notificações\" esteja ativado em \"Digitação\", pois é isso que lê as notificações.</string>
+    <string name="kdeconnect_codes_info">Quando um código chega em uma notificação, o telefone envia apenas o código para o computador pareado, nunca a mensagem em que ele veio. O Syntax no computador oferece o código acima do cursor, e um desktop KDE Connect o mostra como uma notificação. Tudo permanece na sua rede local. Isso requer que \"Códigos de notificações\" esteja ativado em \"Digitação\", pois é isso que lê as notificações.</string>
     <string name="kdeconnect_codes_subtitle">Um código de verificação que chega aqui também é oferecido no computador</string>
     <string name="kdeconnect_codes_title">Enviar códigos de uso único</string>
     <string name="kdeconnect_device_battery">Relatório de bateria</string>
@@ -5395,8 +5395,8 @@
     <string name="kdeconnect_pipeline_info">Desligado: o que o computador envia é digitado exatamente. Ligado: um teclado latino na mesa escreve em bengali através do Avro, e sugestões e autocorreção são aplicadas.</string>
     <string name="kdeconnect_pipeline_subtitle">Execute suas teclas através do layout deste teclado, como um teclado físico</string>
     <string name="kdeconnect_pipeline_title">Usar o idioma do teclado</string>
-    <string name="kdeconnect_receive_files_info">Os arquivos enviados por um computador pareado são salvos em Downloads, na pasta WM Keyboard, e adicionados ao histórico da área de transferência. Esta configuração está ativada por padrão.</string>
-    <string name="kdeconnect_receive_files_subtitle">Salvo em Downloads, no WM Keyboard e adicionado ao histórico da área de transferência</string>
+    <string name="kdeconnect_receive_files_info">Os arquivos enviados por um computador pareado são salvos em Downloads, na pasta Syntax, e adicionados ao histórico da área de transferência. Esta configuração está ativada por padrão.</string>
+    <string name="kdeconnect_receive_files_subtitle">Salvo em Downloads, no Syntax e adicionado ao histórico da área de transferência</string>
     <string name="kdeconnect_receive_files_title">Receber arquivos</string>
     <string name="kdeconnect_refresh">Atualizar</string>
     <string name="kdeconnect_remote_typing_info">Permite que o teclado de um computador emparelhado digite no campo de texto deste telefone. Funciona enquanto este teclado estiver visível e, após ocultá-lo, enquanto o campo em que você o abriu permanecer selecionado, para que um terminal possa usar toda a tela. Abrir outro aplicativo ou campo encerra o recurso até que o teclado seja exibido novamente. Ele nunca funciona enquanto o telefone está bloqueado.</string>
@@ -5865,7 +5865,7 @@
     <string name="langemoji_emoji_grid_size_info">O painel de emojis ajusta tantas colunas quanto a sua largura permitir, e cada célula tem pelo menos esta largura. Um tamanho menor coloca mais emojis em uma tela. Um tamanho maior os espalha, e cada um é mais fácil de tocar. Quando o tamanho do emoji abaixo precisa de mais espaço do que isso, as células crescem para se ajustar.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Qual a largura mínima de cada célula da grade de emojis. Um tamanho menor cabe mais colunas</string>
     <string name="langemoji_emoji_grid_size_title">Tamanho da grade</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Dispositivos mais antigos, e algumas marcas, possuem uma fonte de emoji mais antiga que os emojis mais recentes. Esses emojis aparecem como uma caixa vazia (\"tofu\"). Esta configuração oculta todos os emojis que a fonte de emoji do seu dispositivo não consegue desenhar. Para vê-los todos, defina a fonte de emoji acima como \"Google\" (Noto Color Emoji). Você também pode instalar uma fonte de emoji completa a partir dos Addons, como Twemoji ou OpenMoji. O WM Keyboard não possui sua própria fonte de emoji. Ele usa a fonte que você selecionar aqui.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Dispositivos mais antigos, e algumas marcas, possuem uma fonte de emoji mais antiga que os emojis mais recentes. Esses emojis aparecem como uma caixa vazia (\"tofu\"). Esta configuração oculta todos os emojis que a fonte de emoji do seu dispositivo não consegue desenhar. Para vê-los todos, defina a fonte de emoji acima como \"Google\" (Noto Color Emoji). Você também pode instalar uma fonte de emoji completa a partir dos Addons, como Twemoji ou OpenMoji. O Syntax não possui sua própria fonte de emoji. Ele usa a fonte que você selecionar aqui.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">A fonte que você selecionou acima cobre apenas os emojis com os quais foi criada. Geralmente, apenas a versão mais recente possui os emojis mais novos. O teclado não oculta esses emojis. Ele desenha cada um na fonte de emoji do seu dispositivo, para que você ainda possa vê-los, mas em outro estilo.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Omitir emojis que aparecem como uma caixa em branco no painel, na pesquisa e nas sugestões</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Ocultar emojis que seu dispositivo não consegue exibir</string>
@@ -6058,7 +6058,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Adicionar idioma</string>
     <string name="langemoji_lang_app_name_first_info">Isso coloca o nome do aplicativo na frente do idioma no rótulo do seletor. O Android decide como estilizar o rótulo e o nome do aplicativo, como qual deles fica em negrito ou cinza. Esta configuração altera apenas o texto do rótulo, não o estilo.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">A etiqueta diz \"WM Keyboard · &lt;idioma&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">A etiqueta diz \"Syntax · &lt;idioma&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Mostrar nome do aplicativo primeiro</string>
     <string name="langemoji_lang_app_rule_add">Definir o idioma para um aplicativo</string>
     <string name="langemoji_lang_app_rule_info">Escolha um aplicativo e o idioma em que ele deve ser aberto, ou Lembrar o último. Uma regra tem preferência sobre o idioma por aplicativo para esse aplicativo. Você ainda pode alterar o idioma enquanto digita nele, e a regra será aplicada novamente na próxima vez que você voltar de outro aplicativo.</string>
@@ -6087,7 +6087,7 @@
     <string name="langemoji_lang_keymaps_title">Layouts de teclado</string>
     <string name="langemoji_lang_metered_subtitle">Confirmar downloads de idiomas quando não estiver em uma rede Wi-Fi</string>
     <string name="langemoji_lang_metered_title">Perguntar antes de baixar usando dados móveis</string>
-    <string name="langemoji_lang_os_switcher_info">O teclado registra cada layout que você ativa como um subtipo de método de entrada do Android. A tela \"Escolher método de entrada\" do sistema os lista, e você pode alternar entre eles lá. Desative isso para manter a alternância de idioma apenas dentro do teclado, com a tecla 🌐, deslizando a barra de espaço ou pelo seletor. O teclado então não fornece subtipos ao sistema, e a tela o lista como \"WM Keyboard\" em vez de um nome de idioma.\n\n      Registrar um idioma e torná-lo alternável são duas coisas diferentes. O Android lista apenas os idiomas que algo ativa. Até lá, o Android os seleciona por conta própria a partir dos idiomas do seu dispositivo, e geralmente seleciona um. No Android 14 e superior, o teclado ativa todos eles para você. Em versões mais antigas, selecione-os manualmente nas configurações do sistema com a linha abaixo.</string>
+    <string name="langemoji_lang_os_switcher_info">O teclado registra cada layout que você ativa como um subtipo de método de entrada do Android. A tela \"Escolher método de entrada\" do sistema os lista, e você pode alternar entre eles lá. Desative isso para manter a alternância de idioma apenas dentro do teclado, com a tecla 🌐, deslizando a barra de espaço ou pelo seletor. O teclado então não fornece subtipos ao sistema, e a tela o lista como \"Syntax\" em vez de um nome de idioma.\n\n      Registrar um idioma e torná-lo alternável são duas coisas diferentes. O Android lista apenas os idiomas que algo ativa. Até lá, o Android os seleciona por conta própria a partir dos idiomas do seu dispositivo, e geralmente seleciona um. No Android 14 e superior, o teclado ativa todos eles para você. Em versões mais antigas, selecione-os manualmente nas configurações do sistema com a linha abaixo.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Adicionar cada idioma ao alternador de método de entrada do sistema</string>
     <string name="langemoji_lang_os_switcher_title">Listar idiomas no seletor do Android</string>
     <string name="langemoji_lang_per_app_title">Idioma por aplicativo</string>
@@ -6549,7 +6549,7 @@
     <string name="languages_phonetic_english_switch_title">Alternar na barra de sugestões</string>
     <string name="languages_phonetic_english_title">Digitar palavras em inglês como inglês</string>
     <string name="languages_phonetic_guide_action">Abrir guia</string>
-    <string name="languages_phonetic_guide_subtitle">Todas as regras com exemplos, no site do WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">Todas as regras com exemplos, no site do Syntax</string>
     <string name="languages_phonetic_guide_title">Guia completo</string>
     <string name="languages_phonetic_siblings_info">A digitação romanizada é flexível, então, ao pressionar espaço, o teclado pode substituir o que você digitou por uma palavra do dicionário com o mesmo som. asi torna-se আছি, a palavra que as pessoas geralmente querem dizer. Isso acontece mesmo com o corretor ortográfico desativado, pois faz parte de como %1$s é digitado. Desative para obter sempre exatamente o que as regras de digitação soletram. As palavras do dicionário ainda aparecem na barra de sugestões, para que você possa tocar em uma. As grafias conhecidas têm sua própria configuração acima.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Digite asi para obter আছি em vez de আসি</string>
@@ -6763,7 +6763,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Um botão Zawgyi nos layouts birmaneses escreve texto para fontes Zawgyi</string>
     <string name="languages_zawgyi_allowed_title">Permitir saída Zawgyi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Um telefone configurado para Zawgyi tem uma fonte Zawgyi no lugar da sua fonte Myanmar, e essa fonte mostra letras Unicode na ordem errada. As teclas e sugestões do teclado são Unicode, então, em tal telefone, podem parecer quebradas. Com isso ativado, o teclado desenha birmanês na sua própria cópia da Noto Sans Myanmar, uma fonte Unicode, independentemente da fonte que o telefone usa. A fonte é baixada uma vez do repositório de dados do WM Keyboard (195 KB) na primeira vez que as teclas precisarem dela. Uma fonte Myanmar que você escolheu em Aparência ainda tem prioridade.</string>
+    <string name="languages_zawgyi_key_font_info">Um telefone configurado para Zawgyi tem uma fonte Zawgyi no lugar da sua fonte Myanmar, e essa fonte mostra letras Unicode na ordem errada. As teclas e sugestões do teclado são Unicode, então, em tal telefone, podem parecer quebradas. Com isso ativado, o teclado desenha birmanês na sua própria cópia da Noto Sans Myanmar, uma fonte Unicode, independentemente da fonte que o telefone usa. A fonte é baixada uma vez do repositório de dados do Syntax (195 KB) na primeira vez que as teclas precisarem dela. Uma fonte Myanmar que você escolheu em Aparência ainda tem prioridade.</string>
     <string name="languages_zawgyi_key_font_subtitle">Desenhe as teclas birmanesas em Noto Sans Myanmar, para um telefone cuja fonte própria é Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Fonte de teclado Unicode</string>
     <string name="launcherappicons_caption">Toque em um aplicativo para escolher outro ícone para ele a partir de qualquer pacote instalado. Os ícones fornecidos pelo próprio pacote aparecem primeiro.</string>
@@ -7863,8 +7863,8 @@
     <string name="link_update_available_versioned">A versão %1$s está em %2$s. Atualize e depois abra a ligação novamente.</string>
     <string name="link_update_check_failed">A verificação de uma versão mais recente falhou.</string>
     <string name="link_update_checking">Procurando por uma versão mais recente…</string>
-    <string name="link_update_lead_row">Este link abre uma configuração que o WM Keyboard %1$s não possui.</string>
-    <string name="link_update_lead_screen">Este link abre uma tela que o WM Keyboard %1$s não possui.</string>
+    <string name="link_update_lead_row">Este link abre uma configuração que o Syntax %1$s não possui.</string>
+    <string name="link_update_lead_screen">Este link abre uma tela que o Syntax %1$s não possui.</string>
     <string name="link_update_missing_body">O link diz que a versão %1$s tem isso, então uma atualização não ajuda. O link pode conter um erro, ou a configuração foi movida ou removida.</string>
     <string name="link_update_no_updater">Esta cópia do aplicativo não consegue verificar atualizações. Procure por uma versão mais recente onde você baixou o aplicativo ou nos lançamentos do GitHub.</string>
     <string name="link_update_no_updater_versioned">Esta cópia do aplicativo não pode verificar atualizações. Obtenha a versão %1$s ou mais recente onde você obteve o aplicativo, ou nas versões lançadas no GitHub.</string>
@@ -7915,7 +7915,7 @@
     <string name="location_lookup_address_info">O teclado envia o ponto, com a precisão que escolheu, para o servidor de endereços uma vez por cada partilha. O servidor predefinido é o Nominatim do OpenStreetMap. Desativado, nada sobre a sua posição sai do telemóvel até que envie o texto você mesmo.</string>
     <string name="location_lookup_address_subtitle">Mostrar uma rua e uma cidade, não apenas números</string>
     <string name="location_lookup_address_title">Pesquisar o endereço</string>
-    <string name="location_map_link_card">Uma página do WM Keyboard com um botão para cada mapa</string>
+    <string name="location_map_link_card">Uma página do Syntax com um botão para cada mapa</string>
     <string name="location_map_link_geo">link geo:, abre o aplicativo de mapas do próprio leitor</string>
     <string name="location_map_link_info">O serviço de mapas que um link de localização compartilhado abre. O padrão é o Google Maps.</string>
     <string name="location_map_link_subtitle">O mapa que um link compartilhado abre</string>
@@ -7970,15 +7970,15 @@
     <string name="lookup_screen_off">Ative a leitura de tela para pesquisar palavras na tela</string>
     <string name="lookup_selection">Pesquisar \"%1$s\"</string>
     <string name="lookup_settings_anki_auto">Automático</string>
-    <string name="lookup_settings_anki_auto_desc">Direto para o baralho quando o AnkiDroid permitir que o WM Keyboard adicione a ele, caso contrário, o editor do AnkiDroid, preenchido</string>
+    <string name="lookup_settings_anki_auto_desc">Direto para o baralho quando o AnkiDroid permitir que o Syntax adicione a ele, caso contrário, o editor do AnkiDroid, preenchido</string>
     <string name="lookup_settings_anki_direct">Direto para o baralho</string>
-    <string name="lookup_settings_anki_direct_desc">Direto para o baralho. Na primeira vez, o WM Keyboard solicitará permissão ao AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Direto para o baralho. Na primeira vez, o Syntax solicitará permissão ao AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Editor do AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">O editor de notas do AnkiDroid abre, preenchido, e você salva a nota lá. Não precisa de permissão.</string>
     <string name="lookup_settings_anki_info">Como uma palavra vai para o AnkiDroid como um cartão de memória. Direto para o baralho adiciona o cartão sem etapas adicionais e pede permissão ao AnkiDroid na primeira vez. O editor do AnkiDroid abre com a nota preenchida para você verificar e salvar. Automático usa a primeira opção quando o AnkiDroid permite e o editor caso contrário. O padrão é Automático.</string>
     <string name="lookup_settings_anki_subtitle">Como uma palavra vai para o AnkiDroid</string>
     <string name="lookup_settings_anki_title">Adicionar ao Anki</string>
-    <string name="lookup_settings_deck_hint">Feito na primeira utilização. Um tipo de nota chamado WM Keyboard Look-up também é criado.</string>
+    <string name="lookup_settings_deck_hint">Feito na primeira utilização. Um tipo de nota chamado Syntax Look-up também é criado.</string>
     <string name="lookup_settings_deck_title">Baralho AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Opcional. Obtenha uma chave em api.forvo.com para adicionar as vozes do Forvo. Ela nunca é incluída em um backup.</string>
     <string name="lookup_settings_forvo_title">Chave da API do Forvo</string>
@@ -8000,7 +8000,7 @@
     <string name="lookup_settings_tap_title">Toque em uma palavra na tela</string>
     <string name="lookup_translations">Traduções</string>
     <string name="lookup_voice_forvo">Forvo: %1$s</string>
-    <string name="media_listener_label">Controles de mídia do WM Keyboard</string>
+    <string name="media_listener_label">Controles de mídia do Syntax</string>
     <string name="models_cancel_download_desc">Cancelar o download</string>
     <string name="models_catalog_hide_desc">Ocultar a lista de modelos</string>
     <string name="models_catalog_show_desc">Mostrar a lista de modelos</string>
@@ -8377,7 +8377,7 @@
     <string name="musicapps_off_body">Essas marcações não fazem nada até que a ferramenta de mídia esteja ligada e configurada para se fixar enquanto a música toca.</string>
     <string name="musicapps_other_group">Outros aplicativos</string>
     <string name="musicapps_players_group">Reprodutores</string>
-    <string name="musicapps_reset_subtitle">Restaura os players marcados pelo WM Keyboard em uma instalação nova</string>
+    <string name="musicapps_reset_subtitle">Restaura os players marcados pelo Syntax em uma instalação nova</string>
     <string name="musicapps_reset_title">Redefinir para a lista original</string>
     <string name="musicapps_search_empty">Nenhum aplicativo instalado corresponde a isso.</string>
     <string name="musicapps_search_hint">Pesquisar aplicativos instalados</string>
@@ -8948,7 +8948,7 @@
         <item quantity="other">%1$d endereços, como uma lista</item>
     </plurals>
     <string name="offline_import_avro_done">Dicionário Avro para desktop, para a lista de candidatos em bengali</string>
-    <string name="offline_import_bergamot_browser_note">Estes links vão para a cópia do WM Keyboard dos arquivos da Mozilla no GitHub, que abre em qualquer navegador.</string>
+    <string name="offline_import_bergamot_browser_note">Estes links vão para a cópia do Syntax dos arquivos da Mozilla no GitHub, que abre em qualquer navegador.</string>
     <string name="offline_import_bergamot_subtitle">Três ou quatro arquivos de uma direção buscados em outro dispositivo, todos de uma vez</string>
     <string name="offline_import_bergamot_waiting">Mantido para %1$s. Ainda necessita dos outros ficheiros ou da biblioteca do Firefox Translations</string>
     <string name="offline_import_busy">Um download do mesmo item está em andamento. Tente novamente quando terminar.</string>
@@ -9132,7 +9132,7 @@
     <string name="onboarding_persona_title">Deixe do seu jeito</string>
     <string name="onboarding_recommended_badge">Recomendado</string>
     <string name="onboarding_restore_action">Restaurar um backup</string>
-    <string name="onboarding_restore_info">Mudando de outro telefone ou teclado? Um backup do WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys ou AnySoftKeyboard configura tudo, e o aplicativo pula as perguntas.</string>
+    <string name="onboarding_restore_info">Mudando de outro telefone ou teclado? Um backup do Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys ou AnySoftKeyboard configura tudo, e o aplicativo pula as perguntas.</string>
     <string name="onboarding_restored_info">Seu backup foi restaurado. Ative o teclado acima e pressione Concluir.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Um deslize rápido move o cursor. Pressione e segure, depois deslize para alterar o idioma</string>
     <string name="onboarding_spacebar_cursor_language_title">Cursor e idioma</string>
@@ -9170,7 +9170,7 @@
     <string name="onboarding_welcome_offline_info">A escrita funciona offline. Não precisa de transferir nem configurar nada primeiro. As ferramentas de IA, os modelos de voz e as chaves de API são opcionais e pode adicioná-los mais tarde.</string>
     <string name="onboarding_welcome_required">Ative o Teclado WM e selecione-o para continuar. Pressione Ignorar no topo da tela para configurá-lo mais tarde.</string>
     <string name="onboarding_welcome_subtitle">Dois passos e você estará digitando.</string>
-    <string name="onboarding_welcome_title">Bem-vindo ao WM Keyboard</string>
+    <string name="onboarding_welcome_title">Bem-vindo ao Syntax</string>
     <string name="onnx_module_title">Tempo de Execução ONNX</string>
     <string name="opus_module_title">Compressão de carregamento de voz</string>
     <string name="panel_layout_editor_caption">Pressione uma célula para alterá-la. As células de componente contêm as partes ativas do painel. Linhas com um componente compartilham a altura deixada pelas linhas de teclas.</string>
@@ -9254,7 +9254,7 @@
     <string name="phone_sync_background_info">Sem isso, os telefones só se conectam enquanto o teclado estiver aberto em ambos, ou enquanto o KDE Connect permanecer ativo em segundo plano em um deles. Com isso, este telefone ativa seu link do KDE Connect por cerca de 45 segundos a cada 15 minutos enquanto estiver no Wi-Fi. Qualquer conteúdo aguardando pelo outro telefone, ou vindo dele, é transmitido se o outro telefone também estiver ouvindo naquele momento, portanto, ative-o em ambos. O Android decide quando a verificação realmente é executada e aumenta o intervalo enquanto o telefone estiver ocioso, tornando a conexão mais provável, mas não garantida. Isso consome um pouco de bateria. Desativado por padrão.</string>
     <string name="phone_sync_background_subtitle">Cerca de 45 segundos a cada 15 minutos em Wi-Fi, para que os telefones possam se conectar com o teclado fechado</string>
     <string name="phone_sync_background_title">Procurar por eles em segundo plano</string>
-    <string name="phone_sync_info">Selecione um telemóvel ou tablet emparelhado através do KDE Connect, e os dois enviam entre si os respetivos ficheiros de sincronização diretamente por Wi-Fi, sem um servidor intermediário. As alterações são fundidas pelas mesmas regras de qualquer outro local. Uma alteração aguarda em cada telemóvel até que o outro esteja ao alcance e, em seguida, é enviada. Ambos os telemóveis têm de estar à escuta ao mesmo tempo: com o teclado aberto em ambos, ou com \"Procurar em segundo plano\" ativado. Nada no meio retém os ficheiros enquanto um deles estiver desligado ou ausente, para que receba tudo da próxima vez que os dois se encontrarem. Se precisar que as alterações cheguem a um telemóvel que nunca está no mesmo Wi-Fi, adicione também um local que ambos possam alcançar, tal como uma pasta WebDAV ou um computador com o WM Keyboard emparelhado com ambos.</string>
+    <string name="phone_sync_info">Selecione um telemóvel ou tablet emparelhado através do KDE Connect, e os dois enviam entre si os respetivos ficheiros de sincronização diretamente por Wi-Fi, sem um servidor intermediário. As alterações são fundidas pelas mesmas regras de qualquer outro local. Uma alteração aguarda em cada telemóvel até que o outro esteja ao alcance e, em seguida, é enviada. Ambos os telemóveis têm de estar à escuta ao mesmo tempo: com o teclado aberto em ambos, ou com \"Procurar em segundo plano\" ativado. Nada no meio retém os ficheiros enquanto um deles estiver desligado ou ausente, para que receba tudo da próxima vez que os dois se encontrarem. Se precisar que as alterações cheguem a um telemóvel que nunca está no mesmo Wi-Fi, adicione também um local que ambos possam alcançar, tal como uma pasta WebDAV ou um computador com o Syntax emparelhado com ambos.</string>
     <string name="phone_sync_kde_off">O KDE Connect está desligado. Ative a ferramenta para sincronizar com um telemóvel</string>
     <string name="phone_sync_pair_title">Emparelhar um telefone</string>
     <string name="phone_sync_status_done">Atualizado, última sincronização em %1$s</string>
@@ -9263,7 +9263,7 @@
     <string name="phone_sync_status_reachable">Acedido agora, atualizado</string>
     <string name="phone_sync_status_sent">Enviado %1$s, aguardando confirmação</string>
     <string name="phone_sync_status_waiting">Alterações de %1$s estão aguardando</string>
-    <string name="phone_sync_subtitle">Sincronize diretamente com outro telefone executando o WM Keyboard, sem nenhum servidor intermediário</string>
+    <string name="phone_sync_subtitle">Sincronize diretamente com outro telefone executando o Syntax, sem nenhum servidor intermediário</string>
     <string name="phone_sync_title">Telefones via KDE Connect</string>
     <string name="phoneformats_add_action">Adicionar um formato</string>
     <string name="phoneformats_add_body">Digite um número de telefone que você copia com frequência. O teclado criará um formato a partir dele. Você também pode escrever um formato por conta própria: X é qualquer dígito, e um dígito que você digitar deve corresponder.</string>
@@ -9745,7 +9745,7 @@
         <item quantity="one">O aplicativo importou %1$s com %2$d ícone.</item>
         <item quantity="other">O aplicativo importou %1$s com %2$d ícones.</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">Esse arquivo não é um pacote de ícones do WM Keyboard.</string>
+    <string name="plugins_icons_import_not_a_pack_error">Esse arquivo não é um pacote de ícones do Syntax.</string>
     <string name="plugins_icons_import_read_error">O aplicativo não pôde ler esse arquivo.</string>
     <string name="plugins_icons_import_repairs_intro">O aplicativo alterou isto na entrada:</string>
     <string name="plugins_icons_import_subtitle">Abre um arquivo .wmicons que alguém compartilhou</string>
@@ -9852,7 +9852,7 @@
     <string name="plugins_log_title">Registro</string>
     <string name="plugins_module_title">Plugins</string>
     <string name="plugins_new_since_update">A última atualização adicionou: %1$s. Estão desativados até os ativar.</string>
-    <string name="plugins_not_a_plugin_error">Esse arquivo não é um plugin do WM Keyboard.</string>
+    <string name="plugins_not_a_plugin_error">Esse arquivo não é um plugin do Syntax.</string>
     <string name="plugins_parked_delete">Eliminar os dados mantidos por %1$s</string>
     <string name="plugins_parked_delete_confirm_body">Esta ação não pode ser anulada. Instalar o plugin novamente fará com que comece vazio.</string>
     <string name="plugins_parked_delete_confirm_title">Excluir os dados mantidos por %1$s?</string>
@@ -10073,7 +10073,7 @@
     <string name="privacy_lock_use_pin">Usar PIN</string>
     <string name="privacy_native_downloads_confirm_action">Ativar</string>
     <string name="privacy_native_downloads_confirm_title">Baixar arquivos que o F-Droid não verificou?</string>
-    <string name="privacy_native_downloads_info">Esta compilação F-Droid deixa de fora as bibliotecas nativas por trás de alguns recursos, como digitação por voz offline e verificação gramatical. Com essa configuração ativada, o teclado baixa uma biblioteca na primeira vez que seu recurso precisa dela, do repositório de dados do WM Keyboard no GitHub. Ao ativar isso, você escolhe ignorar as verificações do F-Droid: o F-Droid não compilou ou revisou esses arquivos. Antes de o teclado usar um arquivo, ele compara o arquivo com uma soma de verificação que está integrada a este aplicativo. Você também pode importar os arquivos por conta própria em Configurações › Sobre › Armazenamento.</string>
+    <string name="privacy_native_downloads_info">Esta compilação F-Droid deixa de fora as bibliotecas nativas por trás de alguns recursos, como digitação por voz offline e verificação gramatical. Com essa configuração ativada, o teclado baixa uma biblioteca na primeira vez que seu recurso precisa dela, do repositório de dados do Syntax no GitHub. Ao ativar isso, você escolhe ignorar as verificações do F-Droid: o F-Droid não compilou ou revisou esses arquivos. Antes de o teclado usar um arquivo, ele compara o arquivo com uma soma de verificação que está integrada a este aplicativo. Você também pode importar os arquivos por conta própria em Configurações › Sobre › Armazenamento.</string>
     <string name="privacy_native_downloads_title">Baixar bibliotecas de recursos</string>
     <string name="privacy_on_device_info">A digitação funciona totalmente neste dispositivo. As listas de palavras, previsão, autocorreção, transliteração e pesquisa de emoji fazem parte do aplicativo, e nenhuma delas precisa de uma conexão de rede. O aplicativo não possui telemetria nem análises. Apenas uma ferramenta usa a rede, e apenas no momento em que você a pressiona: traduzir, clima, pesquisa na web, pesquisa de imagens, GIFs, figurinhas, consulta de dicionário e as ferramentas de IA. Você pode desativar cada uma delas na tela de Ferramentas.</string>
     <string name="privacy_other_apps_group_title">Outros aplicativos</string>
@@ -10118,10 +10118,10 @@
     <string name="privacy_permissions_network_state_title">Estado da rede</string>
     <string name="privacy_permissions_notifications_subtitle">Controles de mídia no teclado e códigos de uso único das suas notificações</string>
     <string name="privacy_permissions_notifications_title">Acesso às notificações</string>
-    <string name="privacy_permissions_one_entry_info">O teclado possui cinco serviços de acessibilidade: gestos do leitor de tela, leitura de tela por IA, tela dividida, botões do sistema e o mouse por toque. Cada um é separado para que você possa dar a ele apenas o poder necessário. Com isso ativado, o Android lista um único serviço WM Keyboard e, ao ativá-lo, o teclado recebe todos os cinco poderes de uma vez. Cada parte ainda age apenas quando você usa seu recurso.\n\n      Alternar oculta as entradas antigas, portanto, ative a nova nas configurações de acessibilidade do Android posteriormente. Com as configurações seguras de gravação concedidas por meio do Shizuku ou root, o teclado faz isso para você.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Listar o WM Keyboard uma vez nas configurações de acessibilidade do Android, em vez de uma vez por recurso</string>
+    <string name="privacy_permissions_one_entry_info">O teclado possui cinco serviços de acessibilidade: gestos do leitor de tela, leitura de tela por IA, tela dividida, botões do sistema e o mouse por toque. Cada um é separado para que você possa dar a ele apenas o poder necessário. Com isso ativado, o Android lista um único serviço Syntax e, ao ativá-lo, o teclado recebe todos os cinco poderes de uma vez. Cada parte ainda age apenas quando você usa seu recurso.\n\n      Alternar oculta as entradas antigas, portanto, ative a nova nas configurações de acessibilidade do Android posteriormente. Com as configurações seguras de gravação concedidas por meio do Shizuku ou root, o teclado faz isso para você.</string>
+    <string name="privacy_permissions_one_entry_subtitle">Listar o Syntax uma vez nas configurações de acessibilidade do Android, em vez de uma vez por recurso</string>
     <string name="privacy_permissions_one_entry_title">Uma entrada de acessibilidade</string>
-    <string name="privacy_permissions_one_entry_turn_on">Ative a entrada do WM Keyboard nas configurações de acessibilidade do Android</string>
+    <string name="privacy_permissions_one_entry_turn_on">Ative a entrada do Syntax nas configurações de acessibilidade do Android</string>
     <string name="privacy_permissions_overlay_subtitle">O botão flutuante que abre o teclado sem um campo de texto</string>
     <string name="privacy_permissions_overlay_title">Exibir sobre outros aplicativos</string>
     <string name="privacy_permissions_runtime_group_title">Permissões</string>
@@ -10145,7 +10145,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Feedback tátil ao pressionar uma tecla</string>
     <string name="privacy_permissions_vibrate_title">Vibração</string>
     <string name="privacy_qualcomm_licence_accept">Aceitar e baixar</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Para executar IA na NPU, o teclado precisa do runtime QNN da Qualcomm para o chip do seu telefone (cerca de %1$s). O teclado baixa-o do pacote da própria Qualcomm no Maven Central, portanto a Qualcomm fornece esses arquivos sob a sua Licença AI Stack, não o WM Keyboard. A licença diz que você deve ter 18 anos ou mais e que aceita os seus termos.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Para executar IA na NPU, o teclado precisa do runtime QNN da Qualcomm para o chip do seu telefone (cerca de %1$s). O teclado baixa-o do pacote da própria Qualcomm no Maven Central, portanto a Qualcomm fornece esses arquivos sob a sua Licença AI Stack, não o Syntax. A licença diz que você deve ter 18 anos ou mais e que aceita os seus termos.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Licença da Qualcomm</string>
     <string name="privacy_qualcomm_licence_title">Runtime da NPU Qualcomm</string>
     <string name="privacy_qualcomm_licence_view">Ver licença</string>
@@ -11570,7 +11570,7 @@
     <string name="send_share_sending">Enviando para %1$s</string>
     <string name="send_share_sent">Enviado para %1$s</string>
     <string name="send_share_share">Compartilhar</string>
-    <string name="send_share_sheet_info">Adiciona \"Enviar com WM Keyboard\" à planilha de compartilhamento de outros aplicativos, ao lado dos apps com os quais você compartilha. Esta configuração está ativada por padrão.</string>
+    <string name="send_share_sheet_info">Adiciona \"Enviar com Syntax\" à planilha de compartilhamento de outros aplicativos, ao lado dos apps com os quais você compartilha. Esta configuração está ativada por padrão.</string>
     <string name="send_share_sheet_subtitle">Envie com o Teclado WM, ao lado dos aplicativos com os quais você compartilha.</string>
     <string name="send_share_sheet_title">Mostrar nas folhas de compartilhamento de outros aplicativos</string>
     <string name="send_share_title">Enviar com o teclado WM</string>
@@ -12550,7 +12550,7 @@
     </plurals>
     <string name="supporters_hero_none">Seja o primeiro a contribuir</string>
     <string name="supporters_hero_tagline">Gratuito, sem anúncios e sem plano pago, por causa de pessoas como estas.</string>
-    <string name="supporters_intro">O WM Keyboard é gratuito, sem anúncios e sem planos pagos. Estas pessoas apoiaram mesmo assim. Apenas o nome que cada uma forneceu é exibido aqui. A lista no site também mostra o que cada uma contribuiu.</string>
+    <string name="supporters_intro">O Syntax é gratuito, sem anúncios e sem planos pagos. Estas pessoas apoiaram mesmo assim. Apenas o nome que cada uma forneceu é exibido aqui. A lista no site também mostra o que cada uma contribuiu.</string>
     <string name="supporters_just_now">Agora mesmo</string>
     <string name="supporters_kind_member">Membro</string>
     <string name="supporters_kind_tip">Gorjeta</string>
@@ -12703,7 +12703,7 @@
     <string name="theme_assets_readme_on_screen">Na tela: %1$d × %2$d px</string>
     <string name="theme_assets_readme_screen">Ecrã: %1$s, densidade %2$.2f</string>
     <string name="theme_assets_readme_template">Desenhar em: %1$d × %2$d px</string>
-    <string name="theme_assets_readme_title">Modelos de tema do WM Keyboard</string>
+    <string name="theme_assets_readme_title">Modelos de tema do Syntax</string>
     <string name="theme_assets_save_board">Salvar imagem do tabuleiro</string>
     <string name="theme_assets_save_failed">Não foi possível salvar os modelos</string>
     <string name="theme_assets_save_pack">Guardar todos os modelos</string>
@@ -13166,9 +13166,9 @@
         <item quantity="other">Importando temas: %d lidos até agora</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Um arquivo .clinktheme</string>
-    <string name="theme_import_damaged_error">Este é um tema do WM Keyboard, mas o ficheiro está danificado ou incompleto. Exporte-o novamente e envie o próprio ficheiro em vez do seu texto.</string>
+    <string name="theme_import_damaged_error">Este é um tema do Syntax, mas o ficheiro está danificado ou incompleto. Exporte-o novamente e envie o próprio ficheiro em vez do seu texto.</string>
     <string name="theme_import_done_message">O aplicativo importou %1$s.</string>
-    <string name="theme_import_file_subtitle">Um tema do WM Keyboard ou um ZIP com vários</string>
+    <string name="theme_import_file_subtitle">Um tema do Syntax ou um ZIP com vários</string>
     <string name="theme_import_file_title">Ficheiro de tema</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">Um ficheiro de tema .flex</string>
@@ -13195,7 +13195,7 @@
     <string name="theme_import_row_title">Importar um tema</string>
     <string name="theme_import_screenshot_subtitle">As cores, formato das teclas e fundo, lidos a partir da foto de um teclado</string>
     <string name="theme_import_unreadable_error">O aplicativo não pôde ler esse arquivo. Ele pode ser maior que 64 MB ou não estar mais lá.</string>
-    <string name="theme_import_wrong_file_error">Esse arquivo não é um tema do WM Keyboard.</string>
+    <string name="theme_import_wrong_file_error">Esse arquivo não é um tema do Syntax.</string>
     <string name="theme_key_background_title">Fundo da tecla</string>
     <string name="theme_key_border_title">Borda da tecla</string>
     <string name="theme_key_caps_art_section_body">Uma imagem mostrada nas próprias teclas em vez de atrás delas. A imagem nas teclas corta a imagem de fundo do tema em pedaços, um em cada tecla, e uma animada continua sendo reproduzida lá. O controle deslizante de desfoque de imagem em Painel também desfoca as pedaços.\n\n      A imagem do tema é a mesma imagem que a imagem de fundo em Painel. Se você alterar ou remover em um lugar, ela muda em ambos. Quando você seleciona uma aqui, ela vai para as teclas, e o painel mostra apenas sua cor ou gradiente entre elas. A imagem de fundo da paisagem, se você definir uma, a substitui nas teclas em paisagem.</string>
@@ -13629,7 +13629,7 @@
     <string name="theme_skin_remove_action">Remover arte das teclas</string>
     <string name="theme_skin_section_body">Teclas desenhadas à mão a partir de um arquivo: cada tipo de tecla desenhado como camadas de formas vetoriais, coloridas pelas cores do próprio tema. O layout do arquivo corresponde aos documentos de skin do teclado Kyng. A arte das teclas substitui as cores, o material e a borda das teclas.</string>
     <string name="theme_skin_section_title">Arte principal</string>
-    <string name="theme_skin_unreadable">Este ficheiro não tem elementos visuais de teclas que o WM Keyboard consiga ler.</string>
+    <string name="theme_skin_unreadable">Este ficheiro não tem elementos visuais de teclas que o Syntax consiga ler.</string>
     <string name="theme_sound_title">Som da tecla</string>
     <string name="theme_strip_sheet_title">Barra de sugestões</string>
     <string name="theme_suggestion_bar_body">A cor atrás das barras acima e abaixo das teclas. Esta é a faixa de sugestões, a linha da barra de ferramentas, a linha de emojis, a linha de símbolos, a barra de dicionário, a barra de texto elegante e as macros de seleção. No modo Automático, as barras mostram a cor do teclado, ou a imagem ou gradiente do teclado. As palavras na faixa mantêm sua cor do teclado. Se você tornar esta cor muito diferente da do teclado, defina também o texto de Sugestão no grupo Painéis e sugestões.</string>
@@ -13801,10 +13801,10 @@
     <string name="tool_open_page_subtitle">Abre sua própria tela neste aplicativo</string>
     <string name="tool_open_screen_subtitle">Tela cheia, da maneira como o ícone da tela inicial a abre</string>
     <string name="tool_open_title">Abrir fora do teclado</string>
-    <string name="tool_screen_not_current">Esta ferramenta é executada dentro do WM Keyboard. Torne o WM Keyboard o seu teclado para abri-la aqui.</string>
+    <string name="tool_screen_not_current">Esta ferramenta é executada dentro do Syntax. Torne o Syntax o seu teclado para abri-la aqui.</string>
     <string name="tool_screen_starting">Iniciando o Teclado WM…</string>
     <string name="tool_shortcut_field_hint">O texto digitado pela ferramenta vai aqui</string>
-    <string name="tool_shortcut_not_current">A ferramenta abre no WM Keyboard, que não é o teclado em uso</string>
+    <string name="tool_shortcut_not_current">A ferramenta abre no Syntax, que não é o teclado em uso</string>
     <string name="tool_shortcut_switch_action">Alternar teclado</string>
     <string name="toolai_ai_action_append_info">O resultado é adicionado após o seu texto. O seu texto permanece inalterado. Com esta opção desativada, o resultado substitui o seu texto.</string>
     <string name="toolai_ai_action_append_subtitle">Substituir adiciona o resultado após o seu texto em vez de no lugar dele</string>
@@ -14108,9 +14108,9 @@
     <string name="toolai_ai_translate_to_hint">Por exemplo: inglês, bengali, japonês</string>
     <string name="toolai_ai_translate_to_label">Idioma de destino para a ação de Traduzir</string>
     <string name="toolai_api_key_yours_hint">O aplicativo usa sua chave</string>
-    <string name="toolai_assistant_info">Lista o WM Keyboard entre os aplicativos de assistente digital do Android. Escolhido lá, um toque longo no botão de início ou liga/desliga, ou um deslize para cima a partir de um canto inferior, abre um menu curto sobre o aplicativo em que você está: pergunte sobre a tela, explique-a, traduza-a, pergunte por voz ou inicie um bate-papo. Cada um abre o bate-papo de IA com os modelos e ferramentas da ferramenta de IA, e nada é enviado até que você o envie. O texto da tela só é incluído quando a opção \"Usar texto da tela\" está ativada nas configurações do assistente do Android. Embora o WM Keyboard seja o assistente, ele também é o reconhecedor de voz do telefone, usando os mecanismos na tela de digitação por voz. Ativar isso não altera o assistente: escolha o WM Keyboard na linha abaixo.</string>
-    <string name="toolai_assistant_pick_hint">Toque em App de assistente digital nesta página e escolha WM Keyboard</string>
-    <string name="toolai_assistant_pick_subtitle">Abre as configurações do Android, onde o WM Keyboard pode ser selecionado</string>
+    <string name="toolai_assistant_info">Lista o Syntax entre os aplicativos de assistente digital do Android. Escolhido lá, um toque longo no botão de início ou liga/desliga, ou um deslize para cima a partir de um canto inferior, abre um menu curto sobre o aplicativo em que você está: pergunte sobre a tela, explique-a, traduza-a, pergunte por voz ou inicie um bate-papo. Cada um abre o bate-papo de IA com os modelos e ferramentas da ferramenta de IA, e nada é enviado até que você o envie. O texto da tela só é incluído quando a opção \"Usar texto da tela\" está ativada nas configurações do assistente do Android. Embora o Syntax seja o assistente, ele também é o reconhecedor de voz do telefone, usando os mecanismos na tela de digitação por voz. Ativar isso não altera o assistente: escolha o Syntax na linha abaixo.</string>
+    <string name="toolai_assistant_pick_hint">Toque em App de assistente digital nesta página e escolha Syntax</string>
+    <string name="toolai_assistant_pick_subtitle">Abre as configurações do Android, onde o Syntax pode ser selecionado</string>
     <string name="toolai_assistant_pick_title">Escolher o assistente do telefone</string>
     <string name="toolai_assistant_subtitle">O gesto do assistente abre um menu de ações de chat de IA</string>
     <string name="toolai_assistant_title">Usar como o assistente do telefone</string>
@@ -14264,7 +14264,7 @@
     <string name="toolai_strip_suggest_chars_info">Quantos caracteres antes do cursor vão para o modelo a cada solicitação. Mais texto dá ao modelo mais material para trabalhar e oferece melhores sugestões. Menos texto é mais rápido e menos do que você escreve é enviado.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Quantos caracteres antes do cursor cada solicitação envia</string>
     <string name="toolai_strip_suggest_chars_title">Texto a enviar</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Também envia as últimas mensagens na tela para que as sugestões se ajustem à conversa e uma caixa de mensagem vazia receba o início de uma resposta. Requer o serviço de leitura de tela WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Também envia as últimas mensagens na tela para que as sugestões se ajustem à conversa e uma caixa de mensagem vazia receba o início de uma resposta. Requer o serviço de leitura de tela Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Usar o chat na tela</string>
     <string name="toolai_strip_suggest_composing_delay_title">Aguardar antes de perguntar no meio da palavra</string>
     <string name="toolai_strip_suggest_composing_info">O teclado também consulta o modelo enquanto está a meio de uma palavra e para a conversão de uma leitura em chinês ou japonês. Isto envia muitos mais pedidos, o que custa mais com um fornecedor pago. Um modelo que raciocina antes de responder é demasiado lento para isto e é ignorado.</string>
@@ -14547,7 +14547,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Mantenha a imagem completa 4:3 em vez da parte no visor</string>
     <string name="tooldetail_camera_fullframe_title">Enviar a foto inteira</string>
     <string name="tooldetail_camera_gallery_info">Esta configuração está desativada por padrão, porque as fotos que você tira aqui normalmente são envios únicos e não fotos para guardar. Ativado: o teclado copia cada foto para a galeria e também a envia.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Também manter fotos em Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Também manter fotos em Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Salvar na galeria</string>
     <string name="tooldetail_camera_haptics_title">Haptics</string>
     <string name="tooldetail_camera_info">O teclado corta as fotos para o que o visor mostra, salva-as no armazenamento privado do aplicativo e envia-as para o chat. Nada vai para sua galeria, e a câmera funciona apenas enquanto a ferramenta está aberta.\n\n      Ative “Enviar a foto inteira” se você quiser a imagem 4:3 completa e não apenas a parte no visor.</string>
@@ -14729,8 +14729,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Isso abre o scanner de documentos do próprio teclado. Ele encontra a página na imagem da câmera ou em uma foto, permite mover seus cantos, achata a imagem e pode limpá-la para papel branco em cores, cinza ou preto e branco. As páginas digitalizadas retornam como imagens. O teclado as coloca no chat como uma foto da câmera quando ele abre novamente. Tudo é executado no seu dispositivo, sem os serviços do Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Digitalize com o scanner do próprio teclado em vez do Google</string>
     <string name="tooldetail_doc_scan_builtin_title">Use o scanner embutido</string>
-    <string name="tooldetail_doc_scan_gallery_info">Também guarda cada página digitalizada em Pictures/WM Keyboard, para manter uma cópia após o envio. Esta definição está desativada por predefinição.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Também manter páginas digitalizadas em Imagens/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Também guarda cada página digitalizada em Pictures/Syntax, para manter uma cópia após o envio. Esta definição está desativada por predefinição.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Também manter páginas digitalizadas em Imagens/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Salvar na galeria</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">O scanner integrado abre no lugar das teclas, como o scanner de texto, e o aplicativo permanece visível acima dele. Com isso desativado, o scanner abre em tela inteira. Esta configuração está ativada por padrão.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">O scanner integrado abre no lugar das teclas, como o scanner de texto. Desativado: ecrã inteiro</string>
@@ -14817,7 +14817,7 @@
     <string name="tooldetail_grammar_giella_installed">Versão %1$s, %2$s. Verifica primeiro quando o teclado está neste idioma.</string>
     <string name="tooldetail_grammar_giella_module_info">A verificação gramatical GiellaLT é uma parte adicional do teclado. É obtida com o primeiro verificador gramatical que transferir.</string>
     <string name="tooldetail_grammar_giella_size">%1$s de download, %2$s</string>
-    <string name="tooldetail_grammar_info">A verificação gramatical é executada no seu dispositivo com o motor Harper, o mesmo por trás do harper-ls. Funciona offline e não envia nada do que você digita. Abra a ferramenta enquanto escreve para ver os problemas com correções de um toque. O chip de dialeto no painel também altera o dialeto. O Harper também pode atuar como o corretor ortográfico do sistema Android. Os sublinhados e menus de correção dentro de outros aplicativos também vêm dele. O botão acima abre a tela do corretor ortográfico do sistema. Selecione o WM Keyboard lá. Ele segue o dialeto que você seleciona acima. Se o seu dispositivo ocultar essa tela, o botão abre as configurações do método de entrada.</string>
+    <string name="tooldetail_grammar_info">A verificação gramatical é executada no seu dispositivo com o motor Harper, o mesmo por trás do harper-ls. Funciona offline e não envia nada do que você digita. Abra a ferramenta enquanto escreve para ver os problemas com correções de um toque. O chip de dialeto no painel também altera o dialeto. O Harper também pode atuar como o corretor ortográfico do sistema Android. Os sublinhados e menus de correção dentro de outros aplicativos também vêm dele. O botão acima abre a tela do corretor ortográfico do sistema. Selecione o Syntax lá. Ele segue o dialeto que você seleciona acima. Se o seu dispositivo ocultar essa tela, o botão abre as configurações do método de entrada.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Os erros ortográficos são sublinhados e, ao tocar em um, não aparece nenhuma janela pop-up com correções. Use esta opção se quiser apenas ver os erros e corrigi-los você mesmo. Esta definição está desativada por padrão.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Marque os erros ortográficos, mas não ofereça correções</string>
     <string name="tooldetail_grammar_no_suggestions_title">Apenas sublinhado, sem pop-up de correção</string>
@@ -15028,7 +15028,7 @@
     <string name="tooldetail_launcher_route_vivo">janela flutuante da vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Janela pequena da Xiaomi</string>
     <string name="tooldetail_launcher_shizuku_allow">Em execução. Toque para permitir o Teclado WM</string>
-    <string name="tooldetail_launcher_shizuku_denied">O Shizuku foi configurado para não perguntar novamente. Permita o WM Keyboard na lista de aplicativos do Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_denied">O Shizuku foi configurado para não perguntar novamente. Permita o Syntax na lista de aplicativos do Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Permite que os aplicativos abram flutuando ou divididos em telefones que recusarem isso. Toque para obter o Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Permitido. Janelas flutuantes e tela dividida podem usar onde mais nada funciona</string>
     <string name="tooldetail_launcher_shizuku_start">Instalado, não está em execução. Toque para abrir e iniciar</string>
@@ -15127,7 +15127,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Quais aplicativos contam como música. %1$d escolhidos</string>
     <string name="tooldetail_mediactl_apps_title">Reprodutores de música</string>
     <string name="tooldetail_mediactl_group">Controle de mídia</string>
-    <string name="tooldetail_mediactl_info">O Android só permite que um aplicativo leia a reprodução de outros aplicativos por meio de um ouvinte de notificação. O ouvinte que o WM Keyboard registra não lê nenhuma notificação. Ele existe para que a ferramenta de mídia possa encontrar a sessão que ela controla.</string>
+    <string name="tooldetail_mediactl_info">O Android só permite que um aplicativo leia a reprodução de outros aplicativos por meio de um ouvinte de notificação. O ouvinte que o Syntax registra não lê nenhuma notificação. Ele existe para que a ferramenta de mídia possa encontrar a sessão que ela controla.</string>
     <string name="tooldetail_mediactl_pin_info">O alfinete é temporário. Ele vai para o final da barra de ferramentas, nunca move as ferramentas que você fixou e desaparece quando o player desaparece. Se você já fixou a ferramenta de mídia, nada muda.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Colocar a ferramenta de mídia na barra de ferramentas sozinha enquanto um aplicativo de música está tocando</string>
     <string name="tooldetail_mediactl_pin_title">Fixar enquanto a música toca</string>
@@ -15447,8 +15447,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Repara cerca de 7% de um código danificado. Comporta a maior quantidade de texto</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Repara cerca de 15%. Bom para um código em uma tela</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Repara cerca de 25%. Bom para um código que você imprime</string>
-    <string name="tooldetail_qr_gen_gallery_info">Também guarda cada código que cria em Pictures/WM Keyboard. Esta definição está desativada por predefinição.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Também manter códigos gerados em Imagens/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Também guarda cada código que cria em Pictures/Syntax. Esta definição está desativada por predefinição.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Também manter códigos gerados em Imagens/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Salvar na galeria</string>
     <string name="tooldetail_qr_gen_send_image_desc">Sempre uma imagem simples, que todos os aplicativos aceitam</string>
     <string name="tooldetail_qr_gen_send_info">Alguns aplicativos de chat exibem uma imagem recebida simples sem balão. Isso pode parecer um adesivo, embora tenha sido enviado como uma imagem. O modo de adesivo oferece o tipo de adesivo do WhatsApp, onde o aplicativo o suporta.</string>
@@ -15526,10 +15526,10 @@
     <string name="tooldetail_remote_pair_code_field">Código na TV</string>
     <string name="tooldetail_remote_pair_connecting">Conectando…</string>
     <string name="tooldetail_remote_pair_done">Emparelhado. O controlo remoto está no painel Remoto do teclado.</string>
-    <string name="tooldetail_remote_pair_lg">Olhe para a TV: ela pergunta se deseja aceitar o WM Keyboard. Escolha Aceitar com o próprio controle remoto da TV.</string>
+    <string name="tooldetail_remote_pair_lg">Olhe para a TV: ela pergunta se deseja aceitar o Syntax. Escolha Aceitar com o próprio controle remoto da TV.</string>
     <string name="tooldetail_remote_pair_refused">A televisão recusou. Tente novamente e aceite na televisão.</string>
     <string name="tooldetail_remote_pair_roku_blocked">O Roku está a recusar comandos. No Roku, abra Definições, Sistema, Definições avançadas do sistema, Controlo por aplicações móveis e permita o acesso à rede.</string>
-    <string name="tooldetail_remote_pair_samsung">Olhe para a televisão: pergunta se deseja permitir o WM Keyboard. Escolha Permitir com o próprio comando da televisão.</string>
+    <string name="tooldetail_remote_pair_samsung">Olhe para a televisão: pergunta se deseja permitir o Syntax. Escolha Permitir com o próprio comando da televisão.</string>
     <string name="tooldetail_remote_pair_timed_out">Ninguém respondeu na TV a tempo. Tente novamente e aceite o aviso.</string>
     <string name="tooldetail_remote_pair_title">Emparelhar %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Não houve resposta nesse endereço. Verifique se a televisão está ligada e na mesma rede Wi-Fi que este telemóvel.</string>
@@ -15671,8 +15671,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">A lista não pôde ser obtida. Digite o endereço do servidor em Configuração.</string>
     <string name="tooldetail_speed_run_group">A corrida</string>
     <string name="tooldetail_speed_run_info">Uma execução envia pings ao servidor dez vezes, depois baixa pelo tempo definido aqui e, em seguida, envia pelo mesmo tempo. Os números principais excluem o primeiro quinto de cada transferência, onde as conexões ainda estão sendo estabelecidas.</string>
-    <string name="tooldetail_speed_save_gallery_info">Uma cópia de cada cartão que você envia é salva em Imagens/WM Keyboard. O botão Salvar no painel salva um cartão, independentemente de esta opção estar ativada ou não. Esta configuração fica desativada por padrão.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Uma cópia de cada cartão que você envia vai para Pictures/WM Keyboard. O botão Salvar do painel salva um, esteja isso ativado ou não.</string>
+    <string name="tooldetail_speed_save_gallery_info">Uma cópia de cada cartão que você envia é salva em Imagens/Syntax. O botão Salvar no painel salva um cartão, independentemente de esta opção estar ativada ou não. Esta configuração fica desativada por padrão.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Uma cópia de cada cartão que você envia vai para Pictures/Syntax. O botão Salvar do painel salva um, esteja isso ativado ou não.</string>
     <string name="tooldetail_speed_save_gallery_title">Guardar cartões enviados na galeria</string>
     <string name="tooldetail_speed_send_mode_image">Imagem</string>
     <string name="tooldetail_speed_send_mode_info">Como um cartão do tamanho de figurinha é enviado. Uma figurinha aparece grande com um fundo transparente, em aplicativos que aceitam figurinhas. Uma imagem funciona em qualquer aplicativo. Cartões de outros tamanhos são sempre enviados como imagens.</string>
@@ -15825,7 +15825,7 @@
     <string name="tooldetail_todo_sync_done">Sincronizado. %1$d recebidos, %2$d enviados, %3$d removidos.</string>
     <string name="tooldetail_todo_sync_failed">A sincronização falhou: %1$s</string>
     <string name="tooldetail_todo_sync_group">Sincronização do app de tarefas</string>
-    <string name="tooldetail_todo_sync_info">O WM Keyboard lê e escreve a lista através do aplicativo de tarefas neste telefone. Ele nunca se conecta ao seu servidor por conta própria; o DAVx5 faz isso, em seu próprio cronograma. Tarefas que você adiciona aqui aparecem no aplicativo de tarefas, e tarefas que você adiciona lá aparecem aqui. Marcações, edições e exclusões funcionam nos dois sentidos. As etapas permanecem etapas. A lista de tarefas não possui lembretes, portanto, um lembrete definido no aplicativo de tarefas permanece lá. O jtx Board não é suportado. Seu provedor apenas responde a adaptadores de sincronização, e uma alteração escrita dessa forma nunca chega ao servidor.</string>
+    <string name="tooldetail_todo_sync_info">O Syntax lê e escreve a lista através do aplicativo de tarefas neste telefone. Ele nunca se conecta ao seu servidor por conta própria; o DAVx5 faz isso, em seu próprio cronograma. Tarefas que você adiciona aqui aparecem no aplicativo de tarefas, e tarefas que você adiciona lá aparecem aqui. Marcações, edições e exclusões funcionam nos dois sentidos. As etapas permanecem etapas. A lista de tarefas não possui lembretes, portanto, um lembrete definido no aplicativo de tarefas permanece lá. O jtx Board não é suportado. Seu provedor apenas responde a adaptadores de sincronização, e uma alteração escrita dessa forma nunca chega ao servidor.</string>
     <string name="tooldetail_todo_sync_last">Última sincronização em %1$s</string>
     <string name="tooldetail_todo_sync_never">Ainda não sincronizado</string>
     <string name="tooldetail_todo_sync_no_list">A lista de tarefas desapareceu. Escolha outra.</string>
@@ -16134,7 +16134,7 @@
     <string name="tooldetail_wmcalendar_share_title">Partilhar IA com o Calendário WM</string>
     <string name="tooldetail_wmchroma_get_subtitle">Esta ferramenta é baseada no WM Chroma, um seletor de cores separado que não está instalado</string>
     <string name="tooldetail_wmchroma_get_title">Obter WM Chroma</string>
-    <string name="tooldetail_wmchroma_open_subtitle">As paletas, cores recentes e capturas de tela vêm do WM Chroma. A chave \'Trabalhar com o WM Keyboard\', em Configurações &gt; Sistema, liga e desliga o link</string>
+    <string name="tooldetail_wmchroma_open_subtitle">As paletas, cores recentes e capturas de tela vêm do WM Chroma. A chave \'Trabalhar com o Syntax\', em Configurações &gt; Sistema, liga e desliga o link</string>
     <string name="tooldetail_wmchroma_open_title">Abrir WM Chroma</string>
     <string name="tooldetail_wmnotes_missing">O WM Notes não está instalado. Com ele, estas notas também podem ser lidas e alteradas no WM Notes.</string>
     <string name="tooldetail_wmnotes_share_follow">Mantenha o passo</string>
@@ -17285,7 +17285,7 @@
     <string name="typing_smart_chips_info">Quando uma ferramenta pode responder ao texto que você digitou, a faixa de sugestões oferece a resposta em vez de candidatos a palavras. Pressione a resposta para digitar o resultado. Pressione o botão à direita para abrir a ferramenta completa com os mesmos números nela. O teclado reconhece tudo no seu dispositivo. Ele baixa apenas taxas de câmbio, e somente após você digitar um valor em uma moeda.</string>
     <string name="typing_smart_chips_subtitle">Responda a somas, conversões e palavras-chave de ferramentas na barra de sugestões</string>
     <string name="typing_smart_chips_title">Chips inteligentes</string>
-    <string name="typing_smart_colours_info">Um código hexadecimal com um #, ou uma cor CSS como rgb() ou oklch(), digitado no final do que você escreveu, é enviado para o WM Chroma, que o nomeia e o escreve nos formatos que você escolheu lá. Um toque digita o primeiro no lugar do código, e um toque longo mostra o próximo. Hexadecimais compostos apenas por letras, como #bad ou #cafe, são lidos como uma hashtag. Nada acontece sem o WM Chroma instalado e sua chave \"Work with WM Keyboard\" ligada.</string>
+    <string name="typing_smart_colours_info">Um código hexadecimal com um #, ou uma cor CSS como rgb() ou oklch(), digitado no final do que você escreveu, é enviado para o WM Chroma, que o nomeia e o escreve nos formatos que você escolheu lá. Um toque digita o primeiro no lugar do código, e um toque longo mostra o próximo. Hexadecimais compostos apenas por letras, como #bad ou #cafe, são lidos como uma hashtag. Nada acontece sem o WM Chroma instalado e sua chave \"Work with Syntax\" ligada.</string>
     <string name="typing_smart_colours_subtitle">Digite #3b82f6 e a barra oferece em outro formato, com nome. Requer WM Chroma</string>
     <string name="typing_smart_colours_title">Converter c\'digos de cor</string>
     <string name="typing_smart_contact_message_ask">Perguntar sempre</string>
@@ -17748,8 +17748,8 @@
     <string name="update_action_later">Agora não</string>
     <string name="update_action_notes">O que há de novo</string>
     <string name="update_action_update">Atualizar agora</string>
-    <string name="update_card_available_body">Uma versão mais recente do WM Keyboard está na Play Store. Ela é baixada em segundo plano, e você escolhe quando instalá-la.</string>
-    <string name="update_card_available_body_versioned">O WM Keyboard %1$s está na versão %2$s. Você escolhe quando baixar e quando instalar.</string>
+    <string name="update_card_available_body">Uma versão mais recente do Syntax está na Play Store. Ela é baixada em segundo plano, e você escolhe quando instalá-la.</string>
+    <string name="update_card_available_body_versioned">O Syntax %1$s está na versão %2$s. Você escolhe quando baixar e quando instalar.</string>
     <string name="update_card_available_title">Atualização disponível</string>
     <string name="update_card_downloading_title">Baixando a atualização</string>
     <string name="update_card_installing_body">O aplicativo será reiniciado em instantes.</string>
@@ -17846,7 +17846,7 @@
     <string name="video_gif_used_whole">O vídeo inteiro será usado.</string>
     <string name="video_gif_working">Se ocultar isto, o GIF continuará a ser criado. Para ver o progresso ou cancelá-lo, abra o ecrã de pacotes GIF offline.</string>
     <string name="video_gif_working_more">O próximo vídeo vem após este.</string>
-    <string name="video_gif_working_shared">Esta janela permanece aberta até que o GIF esteja concluído, porque o WM Keyboard pode usar apenas o vídeo partilhado enquanto estiver aberta. Pode mudar para outra aplicação. Se o Android fechar esta janela primeiro, nada é adicionado.</string>
+    <string name="video_gif_working_shared">Esta janela permanece aberta até que o GIF esteja concluído, porque o Syntax pode usar apenas o vídeo partilhado enquanto estiver aberta. Pode mudar para outra aplicação. Se o Android fechar esta janela primeiro, nada é adicionado.</string>
     <string name="vocab_add_antonyms_label">Antônimos, separados por vírgula</string>
     <string name="vocab_add_definition_label">Definição</string>
     <string name="vocab_add_example_label">Frase de exemplo</string>
@@ -17953,7 +17953,7 @@
     <string name="vocab_pack_translations_collapse_desc">Ocultar os idiomas de tradução</string>
     <string name="vocab_pack_translations_expand_desc">Mostrar os idiomas de tradução</string>
     <string name="vocab_pack_translations_summary">Traduções · %1$d de %2$d idiomas</string>
-    <string name="vocab_packs_available_info">Listas de palavras do repositório de dados do WM Keyboard, com definições, pronúncias e exemplos do Wikcionário e WordNet.</string>
+    <string name="vocab_packs_available_info">Listas de palavras do repositório de dados do Syntax, com definições, pronúncias e exemplos do Wikcionário e WordNet.</string>
     <string name="vocab_packs_available_title">Disponível para download</string>
     <string name="vocab_packs_import_subtitle">Um arquivo .wmvocab.json, conforme o aplicativo exporta uma lista</string>
     <string name="vocab_packs_import_title">Importar um arquivo de pacote</string>
@@ -18160,8 +18160,8 @@
     <string name="voice_input_error_no_engine">Nenhum mecanismo de voz está pronto para este idioma. Baixe um modelo ou configure um servidor em Digitação por voz.</string>
     <string name="voice_input_error_no_speech">Não ouvi nada</string>
     <string name="voice_input_error_other">Não foi possível reconhecer as palavras</string>
-    <string name="voice_input_error_permission">O WM Keyboard precisa de permissão para usar o microfone</string>
-    <string name="voice_input_label">Entrada de voz do WM Keyboard</string>
+    <string name="voice_input_error_permission">O Syntax precisa de permissão para usar o microfone</string>
+    <string name="voice_input_label">Entrada de voz do Syntax</string>
     <string name="voice_input_listening">Ouvindo…</string>
     <string name="voice_input_mic">Microfone. Toque para terminar</string>
     <string name="voice_input_retry">Tentar novamente</string>
@@ -18339,8 +18339,8 @@
     <string name="voice_suppress_symbols_title">Ocultar símbolos</string>
     <string name="voice_system_info">O reconhecimento usa o reconhecedor de voz do seu dispositivo. No Android 12 ou posterior, ele é executado no seu dispositivo quando o modelo de idioma está instalado. Caso contrário, o áudio é enviado para o serviço de reconhecimento enquanto você fala. Pressione e segure o microfone para falar no estilo walkie-talkie. Ele para quando você solta.</string>
     <string name="voice_system_input_info">Lista o Teclado WM entre os aplicativos de entrada de voz do Android, para que o microfone na caixa de pesquisa de um navegador, em um aplicativo de notas ou em um inicializador possa usar os mecanismos configurados nesta tela sem que o teclado esteja aberto. Cada idioma usa seu próprio mecanismo, assim como aqui. Ativar isso não altera a entrada de voz do telefone: escolha o Teclado WM na linha abaixo. Com o reconhecedor do telefone como mecanismo, as solicitações vão para ele. Desative isso e o Teclado WM sai da lista.</string>
-    <string name="voice_system_input_pick_hint">Toque em Entrada de voz nesta página e escolha o WM Keyboard</string>
-    <string name="voice_system_input_pick_subtitle">Abre as configurações do Android, onde o WM Keyboard pode ser selecionado</string>
+    <string name="voice_system_input_pick_hint">Toque em Entrada de voz nesta página e escolha o Syntax</string>
+    <string name="voice_system_input_pick_subtitle">Abre as configurações do Android, onde o Syntax pode ser selecionado</string>
     <string name="voice_system_input_pick_title">Escolher a entrada de voz do telemóvel</string>
     <string name="voice_system_input_subtitle">Oferecer os motores de voz do teclado como entrada de voz do telemóvel</string>
     <string name="voice_system_input_title">Entrada de voz para outros aplicativos</string>

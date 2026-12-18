@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Nuskaito QR kodus ir brūkšninius kodus įrenginyje be „Google“ paslaugų (vietinė biblioteka)</string>
     <string name="about_community_body">„Telegram“ grupė yra greičiausia vieta užduoti klausimą, pamatyti, ką sukūrė kiti žmonės, ir pirmiesiems sužinoti apie naują versiją. Klaidos vis tiek siunčiamos į „GitHub“, kur jas galima stebėti iki ištaisymo. Palieskite ir palaikykite paskyrą, kad nukopijuotumėte jos nuorodą.</string>
     <string name="about_community_title">Bendruomenė</string>
-    <string name="about_data_packs_body">Programėlė atsisiunčia duomenų paketus iš WM Keyboard duomenų saugyklos, kai jų prireikia. Kiekvienas paketas išlaiko savo šaltinio licenciją, nepriklausomai nuo to, ar jį įdiegiate, ar ne.</string>
+    <string name="about_data_packs_body">Programėlė atsisiunčia duomenų paketus iš Syntax duomenų saugyklos, kai jų prireikia. Kiekvienas paketas išlaiko savo šaltinio licenciją, nepriklausomai nuo to, ar jį įdiegiate, ar ne.</string>
     <string name="about_data_title">Duomenys ir diagnostika</string>
     <string name="about_debug_info_subtitle">Ko priekyje esantis laukas prašė klaviatūros, kad būtų galima įklijuoti į klaidų ataskaitą</string>
     <string name="about_debug_info_title">Derinimo informacija</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Problemos pranešimas yra geresnis pirmasis pasirinkimas. Kitam asmeniui gali kilti ta pati problema. El. paštas taip pat tinka, jei jūsų pranešimas yra privatus. Abiem atvejais kartu su pranešimu atsiųskite aukščiau pateiktą diagnostikos tekstą. Jame nurodyta, kokia tai versija ir koks įrenginys, ir jame niekada nėra jūsų įvesto teksto.</string>
     <string name="about_feedback_title">Atsiliepimai</string>
     <string name="about_follow_subtitle">Patarimai, naujos funkcijos ir trumpi vaizdo įrašai</string>
-    <string name="about_follow_title">Sekti „WM Keyboard“</string>
-    <string name="about_free_software_body">„WM Keyboard“ yra nemokama programinė įranga. Galite ją naudoti, keisti ir platinti kitiems. Privalote išsaugoti autorių teisių pranešimą ir licencijos tekstą.</string>
+    <string name="about_follow_title">Sekti „Syntax“</string>
+    <string name="about_free_software_body">„Syntax“ yra nemokama programinė įranga. Galite ją naudoti, keisti ir platinti kitiems. Privalote išsaugoti autorių teisių pranešimą ir licencijos tekstą.</string>
     <string name="about_launcher_name_info">Tai pakeičia tik pavadinimą po piktograma, programų stalčiuje ir pagrindiniame ekrane. Visur kitur, pavyzdžiui, „Android“ programų nustatymuose, klaviatūrų sąraše ir programų parduotuvėse, programa išlaiko savo pilną pavadinimą. Jei atidarėte programą paspaudę jos piktogramą, šis ekranas vėl atsidarys, kai pakeisite pavadinimą. Gali prireikti kelių sekundžių, kol paleidimo priemonė parodys naują pavadinimą. Jei piktograma dingo iš pagrindinio ekrano, pridėkite ją iš naujo iš programų stalčiaus.</string>
-    <string name="about_launcher_name_subtitle">Rodyti „WMK“ po programos piktograma, o ne „WM Keyboard“</string>
+    <string name="about_launcher_name_subtitle">Rodyti „WMK“ po programos piktograma, o ne „Syntax“</string>
     <string name="about_launcher_name_title">Trumpas programos pavadinimas</string>
     <string name="about_launcher_shown_info">Išjunkite tai, kad pašalintumėte piktogramą. Klaviatūra veiks toliau, o šie nustatymai vis tiek bus pasiekiami vienu bakstelėjimu: klaviatūros nustatymų klavišas, klaviatūros įrašas „Android“ klaviatūros nustatymuose arba nustatymų nuoroda. Ilgo paspaudimo nuorodos ant piktogramos taip pat dings. „Android 10“ ir naujesnėse versijose „Android“ gali grąžinti piktogramą, kuri atidaro programos informacijos puslapį, nes taip daroma su kiekviena įdiegta programa, neturinčia savo piktogramos. Tik su telefonu gautos programos to išvengia. Norėdami tai sustabdyti visoms programoms, kompiuteryje paleiskite „adb shell settings put global show_hidden_icon_apps_enabled 0“.</string>
     <string name="about_launcher_shown_subtitle">Programėlės piktograma jūsų programų meniu ir pagrindiniame ekrane</string>
@@ -259,12 +259,12 @@
     <string name="about_setting_links_subtitle">Nukopijuokite žiniatinklio nuorodą, kuri atidaro vieną nustatymą</string>
     <string name="about_setting_links_title">Nustatymų nuorodos</string>
     <string name="about_settings_app_title">Nustatymų programėlė</string>
-    <string name="about_share_blurb">Išbandykite „WM Keyboard“ – labai gerą klaviatūros programėlę!</string>
+    <string name="about_share_blurb">Išbandykite „Syntax“ – labai gerą klaviatūros programėlę!</string>
     <string name="about_share_chooser_title">Bendrinti WM klaviatūrą</string>
     <string name="about_share_fdroid_link">Bendrinti F-Droid nuorodą</string>
     <string name="about_share_github_link">Bendrinti „GitHub“ nuorodą</string>
     <string name="about_share_play_link">Bendrinti „Play“ parduotuvės nuorodą</string>
-    <string name="about_social_cd">„WM Keyboard“ tinkle %1$s, %2$s</string>
+    <string name="about_social_cd">„Syntax“ tinkle %1$s, %2$s</string>
     <string name="about_source_title">Pirminis kodas</string>
     <string name="about_storage_subtitle">Peržiūrėkite, ką programa saugo jūsų įrenginyje, ir ištrinkite tai</string>
     <string name="about_storage_title">Saugykla</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Kalba</item>
         <item quantity="other">Kalbos</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Šiam priedui reikia naujesnės „WM Keyboard“ versijos.</string>
+    <string name="addon_detail_needs_newer_app">Šiam priedui reikia naujesnės „Syntax“ versijos.</string>
     <string name="addon_detail_not_found">Programėlė negali rasti šio priedo. Gali būti, kad saugykla pasikeitė.</string>
     <string name="addon_detail_offline_body">Šiame ekrane rodomi duomenys, kuriuos programa išsaugojo diegimo metu. Programa dabar negali nuskaityti saugyklos, todėl negali patikrinti, ar yra naujinių.</string>
     <string name="addon_detail_plugins_off_body">Papildiniai išjungti. Įjunkite „Leisti papildinius“ skiltyje Įrankiai › Papildiniai. Tada įdiekite šį priedą. Įrankių juostoje esantis papildinių įrankis yra kitas nustatymas. Jis valdo tik tai, kur atsidaro skydelis.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Svyravimas</string>
     <string name="animations_zoom_label">Mastelio keitimas</string>
     <string name="animations_zoom_pop_label">Iššokantis mastelio keitimas</string>
-    <string name="app_name">WM klaviatūra</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Pasirinkite įrankį, tada patvirtinkite, kur jį padeda jūsų paleidimo priemonė</string>
     <string name="app_shortcuts_home_add_title">Pridėti įrankį į pagrindinį ekraną</string>
     <string name="app_shortcuts_home_group">Pradinis ekranas</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Nuoroda %1$s · bakstelėkite, kad redaguotumėte „Android“</string>
     <string name="backup_android_shortcuts_off">Klaviatūra jų nesiūlo, kol išjungta funkcija „Išplėsti „Android“ žodyno nuorodas“</string>
     <string name="backup_android_shortcuts_title">„Android“ asmeniniame žodyne</string>
-    <string name="backup_android_unavailable_body">„Android“ bendrina asmeninį žodyną tik su naudojama klaviatūra. Nustatykite „WM Keyboard“ kaip dabartinę klaviatūrą ir bandykite dar kartą.</string>
+    <string name="backup_android_unavailable_body">„Android“ bendrina asmeninį žodyną tik su naudojama klaviatūra. Nustatykite „Syntax“ kaip dabartinę klaviatūrą ir bandykite dar kartą.</string>
     <string name="backup_android_unavailable_title">„Android“ žodynas nepasiekiamas</string>
     <string name="backup_auto_charging_info">Tai programa darė visada. Išjunkite, jei retai kraunate įrenginį pakankamai ilgai, nes atsarginė kopija, kuri niekada neranda įkroviklio, niekada nebus sukurta, ir niekas nepraneš, kad tai neįvyko. Pats procesas yra tik kelios sekundės kopijavimo, todėl baterijos beveik neeikvoja.</string>
     <string name="backup_auto_charging_subtitle">Palaukite, kol įrenginys bus prijungtas prie įkroviklio</string>
@@ -1059,13 +1059,13 @@
     <string name="backup_auto_dest_imap_desc">Aplankas jūsų el. pašto paskyroje. Tam reikia IMAP serverio ir slaptažodžio</string>
     <string name="backup_auto_dest_mega_desc">Aplankas jūsų „MEGA“ paskyroje, užšifruotas šiame telefone. Prisijunkite el. paštu ir slaptažodžiu</string>
     <string name="backup_auto_dest_nearby">Netoliese esantis įrenginys</string>
-    <string name="backup_auto_dest_nearby_desc">Kompiuteris su „WM Keyboard“ per „KDE Connect“ tame pačiame tinkle. Sukurta susiejus įrenginius</string>
+    <string name="backup_auto_dest_nearby_desc">Kompiuteris su „Syntax“ per „KDE Connect“ tame pačiame tinkle. Sukurta susiejus įrenginius</string>
     <string name="backup_auto_dest_nfs_desc">Aplankas NFS eksportavimo vietoje jūsų tinkle. Reikalingas serveris ir eksportavimo kelias</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">Jūsų „Microsoft“ paskyra, programos aplanke</string>
     <string name="backup_auto_dest_pcloud_desc">Aplankas jūsų „pCloud“. Prisijunkite naudodami el. paštą ir slaptažodį</string>
     <string name="backup_auto_dest_profile">Kitas profilis</string>
-    <string name="backup_auto_dest_profile_desc">„WM Keyboard“ jūsų asmeninėje erdvėje arba darbo profilyje šiame telefone. Tik sinchronizavimui</string>
+    <string name="backup_auto_dest_profile_desc">„Syntax“ jūsų asmeninėje erdvėje arba darbo profilyje šiame telefone. Tik sinchronizavimui</string>
     <string name="backup_auto_dest_proton_desc">Aplankas jūsų „Proton Drive“, užšifruotas šiame telefone. Prisijunkite su savo „Proton“ paskyra</string>
     <string name="backup_auto_dest_qnap_desc">Bendrinamas aplankas jūsų QNAP NAS. Reikalingas jo adresas ir jūsų QTS paskyra</string>
     <string name="backup_auto_dest_s3">S3</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Daugelis NAS įrenginių namų tinkle sukuria savo saugumo sertifikatą, kurio nepasirašė jokia įstaiga. Įjungus šią parinktį, programėlė priima šį sertifikatą, įsimena gautą per pirmąjį prisijungimą ir vėliau atmeta kitokį. Išjunkite šią parinktį serveriui, turinčiam pasirašytą sertifikatą.</string>
     <string name="backup_nas_own_cert_subtitle">Daugelis NAS įrenginių namų tinkle naudoja savo pačių sugeneruotą sertifikatą. Programa įsimena pirmojo prisijungimo sertifikatą ir vėliau atmeta kitokį.</string>
     <string name="backup_nas_own_cert_title">Priimti NAS sertifikatą</string>
-    <string name="backup_nas_path_hint_qnap">Nuo NAS viršaus, pradedant bendrinamu aplanku, pavyzdžiui, /Public/WM Keyboard. Programėlė sukuria aplankus žemiau bendrinamo.</string>
-    <string name="backup_nas_path_hint_synology">Nuo NAS viršaus. /home/Drive yra jūsų „Synology Drive“, todėl įvedus /home/Drive/WM Keyboard atsarginės kopijos išsaugomos ten. Programėlė sukuria paskutinius aplankus, jei jų nėra.</string>
+    <string name="backup_nas_path_hint_qnap">Nuo NAS viršaus, pradedant bendrinamu aplanku, pavyzdžiui, /Public/Syntax. Programėlė sukuria aplankus žemiau bendrinamo.</string>
+    <string name="backup_nas_path_hint_synology">Nuo NAS viršaus. /home/Drive yra jūsų „Synology Drive“, todėl įvedus /home/Drive/Syntax atsarginės kopijos išsaugomos ten. Programėlė sukuria paskutinius aplankus, jei jų nėra.</string>
     <string name="backup_nas_server_hint_qnap">Pavyzdžiui, nas.local arba 192.168.1.20. Jei nenurodysite prievado, programėlė naudoja HTTPS per 443 prievadą. myQNAPcloud nuorodos neveikia.</string>
     <string name="backup_nas_server_hint_synology">Pavyzdžiui, nas.local arba 192.168.1.20:5001. Jei nenurodysite prievado, programėlė naudoja HTTPS per 5001 prievadą. „QuickConnect“ adresai neveikia.</string>
     <string name="backup_nas_server_label">Adresas</string>
@@ -1597,7 +1597,7 @@
     <string name="backup_nfs_ports_hint">0 užklausia serverio. Keiskite tik tuo atveju, jei serveris neturi prievadų susiejimo programos.</string>
     <string name="backup_nfs_uid_label">Naudotojo ID</string>
     <string name="backup_not_a_backup">Šis failas nėra WM klaviatūros atsarginė kopija.</string>
-    <string name="backup_not_a_settings_backup">Šis failas nėra „WM Keyboard“ nustatymų atsarginė kopija.</string>
+    <string name="backup_not_a_settings_backup">Šis failas nėra „Syntax“ nustatymų atsarginė kopija.</string>
     <string name="backup_pause_day">1 diena</string>
     <string name="backup_pause_dialog_title">Kiek laiko pristabdyti?</string>
     <string name="backup_pause_hour">1 valanda</string>
@@ -1622,7 +1622,7 @@
     </plurals>
     <string name="backup_pick_words_title">Ištrinti žodžius</string>
     <string name="backup_pick_words_unlisted">Tik žodžiai, kurių nėra jokiame sąraše</string>
-    <string name="backup_profile_clips_subtitle">Kiekvienas čia nukopijuotas tekstas iš karto patenka į kito profilio „WM Keyboard“ iškarpinę, kol abu yra susieti. Slaptažodžiai ir kiti paslėpti elementai niekada nekeliauja. Be to, iškarpos perkeliamos kito sinchronizavimo metu, kai skiltyje „Kas sinchronizuojama“ pažymėta „Iškarpinė“.</string>
+    <string name="backup_profile_clips_subtitle">Kiekvienas čia nukopijuotas tekstas iš karto patenka į kito profilio „Syntax“ iškarpinę, kol abu yra susieti. Slaptažodžiai ir kiti paslėpti elementai niekada nekeliauja. Be to, iškarpos perkeliamos kito sinchronizavimo metu, kai skiltyje „Kas sinchronizuojama“ pažymėta „Iškarpinė“.</string>
     <string name="backup_profile_clips_title">Siųsti kiekvieną kopiją iš karto</string>
     <string name="backup_profile_code_hint">Abiejuose profiliuose naudokite tą patį kodą. Nukopijuokite šį į kitą profilį arba įklijuokite kodą iš ten.</string>
     <string name="backup_profile_code_invalid">Kodą sudaro 20 raidžių ir skaitmenų. Nukopijuokite jį iš kito profilio ir įklijuokite čia.</string>
@@ -1631,11 +1631,11 @@
     <string name="backup_profile_copy_command">Kopijuoti komandą</string>
     <string name="backup_profile_intro">Pridėkite kitą profilį WM klaviatūroje savo asmeninėje erdvėje arba darbo profilyje ir priskirkite abiems tą patį kodą. Kol abu veikia, jie telefone vienas kitam perduoda sinchronizavimo failus. Niekas neišeina iš telefono.</string>
     <string name="backup_profile_linked">Dabar susieta su kitu profiliu.</string>
-    <string name="backup_profile_not_linked">Dabar nesusiete. Kitas profilis užrakintas arba ten esanti „WM Keyboard“ nesinchronizuoja per kitą profilį.</string>
+    <string name="backup_profile_not_linked">Dabar nesusiete. Kitas profilis užrakintas arba ten esanti „Syntax“ nesinchronizuoja per kitą profilį.</string>
     <string name="backup_profile_paste">Įklijuoti kodą</string>
     <string name="backup_profile_paste_failed">Iškarpinėje nėra susiejimo kodo.</string>
     <string name="backup_profile_separated">„Android 17“ ir naujesnės versijos laiko programėles atskiruose profiliuose. Kad abi kopijos galėtų pasiekti viena kitą, vieną kartą paleiskite šią komandą iš kompiuterio per adb. Kitas profilis rodo savo komandą – paleiskite ir ją. Tada iš naujo paleiskite telefoną.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Kitas profilis neatsakė. Atrakinkite jį, ten atidarykite „WM Keyboard“ ir įsitikinkite, kad jis sinchronizuojamas per kitą profilį su tuo pačiu kodu.</string>
+    <string name="backup_profile_test_failed">Kitas profilis neatsakė. Atrakinkite jį, ten atidarykite „Syntax“ ir įsitikinkite, kad jis sinchronizuojamas per kitą profilį su tuo pačiu kodu.</string>
     <string name="backup_profile_test_ok">Veikia. Kitas profilis atsakė.</string>
     <string name="backup_proton_captcha">„Proton“ nori patikrinti, ar esate žmogus. Vieną kartą prisijunkite prie proton.me naršyklėje šiame tinkle, tada bandykite dar kartą čia.</string>
     <string name="backup_proton_info">„Proton Drive“ užšifruoja kiekvieną šiame telefone esantį failą, kaip tai daro ir kitos „Proton“ programos. „Proton“ dar neturi viešos sąsajos tokioms programoms, todėl gali ją pakeisti, o atsarginės kopijos gali sustoti, kol programa bus atnaujinta. Programa apsaugota forma išsaugo prisijungimo sesiją ir jūsų raktažodį, o ne slaptažodį.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Bendrinkite pakeitimus su kitais įrenginiais</string>
     <string name="backup_sync_enabled_title">Sinchronizuoti šį įrenginį</string>
     <string name="backup_sync_error_memory">Sinchronizuojant šiame įrenginyje pritrūko atminties. Sinchronizuojamuose elementuose atžymėkite lipdukus arba temas, tada sinchronizuokite iš naujo.</string>
-    <string name="backup_sync_error_newer">Kitas įrenginys naudoja naujesnę „WM Keyboard“ versiją, ir jo pakeitimai užrakinti taip, kad ši versija negali jų atidaryti. Atnaujinkite programą šiame įrenginyje.</string>
+    <string name="backup_sync_error_newer">Kitas įrenginys naudoja naujesnę „Syntax“ versiją, ir jo pakeitimai užrakinti taip, kad ši versija negali jų atidaryti. Atnaujinkite programą šiame įrenginyje.</string>
     <string name="backup_sync_error_passphrase">Kitas įrenginys naudoja kitą slaptafrazę. Naudokite tą pačią slaptafrazę kiekviename įrenginyje.</string>
     <string name="backup_sync_error_too_big">Per didelis šiam įrenginiui sinchronizuoti: %1$s. Viskas kita sinchronizuota.</string>
     <string name="backup_sync_error_too_big_remote">Failas iš kito įrenginio yra per didelis, kad šis įrenginys galėtų jį perskaityti, todėl jo pakeitimai buvo praleisti. Šiame įrenginyje nuimkite žymėjimą nuo lipdukų ar temų.</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">Naudokite tą pačią klaviatūrą visuose savo įrenginiuose</string>
     <string name="backup_sync_needs_target">Pažymėkite vietą skiltyje „Sinchronizuoti per“.</string>
     <string name="backup_sync_paired_info">Suporuotas kompiuteris čia tampa vieta, netoliese esančiu įrenginiu, ir yra pažymėtas. Sinchronizavimas su šiuo įrenginiu įjungtas. Abu įrenginiai siunčia vienas kitam sinchronizavimo failus, kai abu yra tame pačiame tinkle ir klaviatūra atidaryta.</string>
-    <string name="backup_sync_paired_subtitle">Kompiuteris su „WM Keyboard“, kurį susiejate per „KDE Connect“, sinchronizuojamas su šiuo telefonu</string>
+    <string name="backup_sync_paired_subtitle">Kompiuteris su „Syntax“, kurį susiejate per „KDE Connect“, sinchronizuojamas su šiuo telefonu</string>
     <string name="backup_sync_paired_title">Sinchronizuoti su susietais įrenginiais</string>
     <string name="backup_sync_screen_subtitle">Išlaikykite savo įrenginius vienodus</string>
     <string name="backup_sync_secrets_info">Taip pat sinchronizuoja jūsų paslaugų API raktus ir slaptažodžius, kad nereikėtų jų įvedinėti iš naujo kiekviename įrenginyje. Prieš išsiunčiant iš telefono, jie užšifruojami slaptafrazės pagalba. Pagal numatytuosius nustatymus šis nustatymas išjungtas.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Svoris</string>
     <string name="bergamot_module_title">„Firefox“ vertimo variklis</string>
     <string name="chewing_module_title">„Chewing Zhuyin“ variklis</string>
-    <string name="clink_community_file_body">„Clink“ bendruomenės elementus perduoda tik „Clink“ programai, todėl „WM Keyboard“ negali jo atsisiųsti. Eksportuokite jį iš „Clink“ (arba paprašykite failo to, kas juo pasidalijo), tada importuokite šį failą čia.</string>
+    <string name="clink_community_file_body">„Clink“ bendruomenės elementus perduoda tik „Clink“ programai, todėl „Syntax“ negali jo atsisiųsti. Eksportuokite jį iš „Clink“ (arba paprašykite failo to, kas juo pasidalijo), tada importuokite šį failą čia.</string>
     <string name="clink_community_file_group">Importavimas</string>
     <string name="clink_community_import_subtitle">.clinktheme arba .clinklayout failas, arba Clink JSON</string>
     <string name="clink_community_import_title">Importuoti „Clink“ failą</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Tema</string>
     <string name="clink_community_loading">Ieškoma elemento „Clink“ bendruomenės puslapyje...</string>
     <string name="clink_community_not_found">Šio elemento „Clink“ bendruomenės puslapyje jau nėra arba jis sąraše yra per žemai.</string>
-    <string name="clink_community_not_importable">„WM Keyboard“ importuoja „Clink“ temas ir išdėstymus. Šio tipo elementas čia neturi atitikmens, todėl jo failas nebus importuojamas.</string>
+    <string name="clink_community_not_importable">„Syntax“ importuoja „Clink“ temas ir išdėstymus. Šio tipo elementas čia neturi atitikmens, todėl jo failas nebus importuojamas.</string>
     <string name="clink_community_open_page">Atidaryti „Clink“ bendruomenės puslapį</string>
     <string name="clink_community_title">Iš „Clink“</string>
     <string name="clink_community_unknown_author">kažkas</string>
@@ -1958,7 +1958,7 @@
     <string name="clip_detects_test_result">Rasta:\n      %1$s</string>
     <string name="clip_detects_test_title">Išbandyti aptikimus</string>
     <string name="clip_share_added">Pridėta prie klaviatūros iškarpinės</string>
-    <string name="clip_share_label">Pridėti prie „WM Keyboard“ iškarpinės</string>
+    <string name="clip_share_label">Pridėti prie „Syntax“ iškarpinės</string>
     <string name="clip_share_label_short">Pridėti prie WMK iškarpinės</string>
     <string name="clipboard_backspace_undoes_paste_info">Šis nustatymas yra įjungtas pagal nutylėjimą. Iš karto po įklijavimo vienas grįžtamasis klavišas ištrina viską, ką įklijavote. Tai veikia įklijavimo klavišui ir įrankiui, iškarpų skydelio ar pasiūlymų juostos iškarpai, taip pat kaomoji ar kitam tekstui, kurį įkelia klaviatūros skydelis. Kai įvedate tekstą, perkeliate žymeklį arba pakeičiate teksto laukus, grįžtamasis klavišas vėl ištrina po vieną simbolį. Tai neveikia įklijuojant iš pačios programėlės meniu arba terminale.</string>
     <string name="clipboard_backspace_undoes_paste_subtitle">Vienas grįžtamasis klavišas po įklijavimo ištrina visą įklijuotą tekstą</string>
@@ -3170,7 +3170,7 @@
     <string name="emojimix_send_title">Siųsti kaip</string>
     <string name="emojimix_sources_address_info">Naudodami „Pridėti šaltinį“, įklijuojate adresą. Tai gali būti miksavimų sąrašas, kuriame pateikiami du jaustukai ir kiekvieno iš jų paveikslėlio adresas. Tai gali būti vieno mikso paveikslėlio adresas: klaviatūra iš jo apskaičiuoja kitus adresus, taip pat jai reikia sąrašo, kad žinotų, kurie miksavimai egzistuoja. Tai taip pat gali būti maišytuvas, kuris į bet kuriuos du jaustukus atako jų miksu: įklijuokite vieną pavyzdį arba parašykite {left} ir {right} ten, kur eina jaustukai. Failo importavimas taip pat naudoja šiame telefone išsaugotą sąrašą. Klaviatūra jungiasi tik prie jūsų pridėtų šaltinių adresų.</string>
     <string name="emojimix_sources_empty">Pridėkite šaltinį, kad galėtumėte tai naudoti.</string>
-    <string name="emojimix_sources_info">„WM Keyboard“ pateikiama be jokių derinių. Šaltinis yra vieta, iš kurios jie gaunami, ir jūs pridedate savus. Galite importuoti derinių nuotraukas kaip ZIP failą arba aplanką. Pavadinkite kiekvieną nuotrauką pagal jos du jaustukus, pavyzdžiui, 1f603_1f601.png arba 😃_😁.png. Importuotos nuotraukos nukopijuojamos į šį telefoną ir veikia be ryšio.</string>
+    <string name="emojimix_sources_info">„Syntax“ pateikiama be jokių derinių. Šaltinis yra vieta, iš kurios jie gaunami, ir jūs pridedate savus. Galite importuoti derinių nuotraukas kaip ZIP failą arba aplanką. Pavadinkite kiekvieną nuotrauką pagal jos du jaustukus, pavyzdžiui, 1f603_1f601.png arba 😃_😁.png. Importuotos nuotraukos nukopijuojamos į šį telefoną ir veikia be ryšio.</string>
     <string name="emojimix_sources_title">Šaltiniai</string>
     <string name="emojimix_style_chip_label">Vienas lustas</string>
     <string name="emojimix_style_info">Kaip pasiūlymų juosta pateikia jaustukų derinius. Miniatiūros rodo mažus derinių paveikslėlius pačioje juostoje. Viena kortelė rodo vieną mygtuką, kuris atidaro derinius. Viršuje esanti eilutė prideda atskirą derinių eilutę virš juostos. Numatytasis nustatymas yra „Miniatiūros“.</string>
@@ -3324,7 +3324,7 @@
     <string name="expander_target_community_body">Nusiųskite jų aplanką į bendruomenės priedų saugyklą „GitHub“, kad bet kas galėtų juos įdiegti.</string>
     <string name="expander_target_espanso">„Espanso“ atitikmenų failas</string>
     <string name="expander_target_espanso_body">.yml failas, kurį reikia įdėti į „Espanso“ atitikmenų aplanką kompiuteryje.</string>
-    <string name="expander_target_native">„WM Keyboard“ failas</string>
+    <string name="expander_target_native">„Syntax“ failas</string>
     <string name="expander_target_native_body">Išsaugo viską, įskaitant aplankus ir tai, kurie fragmentai klausia pirmiausia.</string>
     <string name="expander_target_package">„Espanso“ paketas</string>
     <string name="expander_target_package_body">.zip failas, kurį galite įdiegti kompiuteryje arba bendrinti su kitais.</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Kai padarote šios programėlės ekrano kopiją, atsiliepimų forma atsidaro su pridėta ekrano kopija, paruošta išsiųsti. Niekas neišsiunčiama, kol nepaspausite „siųsti“. Šis nustatymas pagal nutylėjimą yra išjungtas.</string>
     <string name="feedback_screenshot_needs_14">Reikalinga „Android 14“ arba naujesnė versija, kuri praneša programai, kai ji patek-ti į ekrano kopiją</string>
     <string name="feedback_screenshot_not_saved">Ekrano kopijos nepavyko išsaugoti šioje „Android“ versijoje. Padarykite ekrano kopiją patys ir pridėkite.</string>
-    <string name="feedback_screenshot_saved">Ekrano kopija išsaugota jūsų galerijoje, aplanke Paveikslėliai › WM Keyboard. Pridėkite ją prie pranešimo iš ten.</string>
+    <string name="feedback_screenshot_saved">Ekrano kopija išsaugota jūsų galerijoje, aplanke Paveikslėliai › Syntax. Pridėkite ją prie pranešimo iš ten.</string>
     <string name="feedback_screenshot_subtitle">Padarius šios programos ekrano kopiją, atidaroma atsiliepimų forma su tuo ekranu</string>
     <string name="feedback_screenshot_title">Ekrano kopija atsiliepimams siųsti</string>
     <string name="feedback_send_email">El. paštas</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">Ką norite mums pasakyti?</string>
     <string name="feedback_title">Siųsti atsiliepimą</string>
     <string name="feedback_topic_copied">Ataskaita nukopijuota. Įklijuokite ją į atsiveriančią temą.</string>
-    <string name="feedback_topic_copied_with_picture">Jūsų pranešimas nukopijuotas, o ekrano kopija yra aplanke „Nuotraukos › WM Keyboard“. Įklijuokite tekstą atsidarančioje temoje ir pridėkite paveikslėlį.</string>
+    <string name="feedback_topic_copied_with_picture">Jūsų pranešimas nukopijuotas, o ekrano kopija yra aplanke „Nuotraukos › Syntax“. Įklijuokite tekstą atsidarančioje temoje ir pridėkite paveikslėlį.</string>
     <string name="field_name_clipboard_entities">Nukopijuoti fragmentai</string>
     <string name="field_name_clipboard_list">Iškarpinės istorija</string>
     <string name="field_name_clipboard_search">Iškarpinės paieška</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Automatinės atsarginės kopijos siunčiamos ir čia</string>
     <string name="files_servers_files_only">Tik failai, jokių automatinių atsarginių kopijų</string>
     <string name="files_servers_group">Serveriai ir debesys</string>
-    <string name="files_servers_info">Failų įrankis juos išvardija skiltyje „Vietos“, kur galite juos atidaryti, pridėti, pervardyti ir perkelti. Jie dalijasi vienu sąrašu su atsarginių kopijų vietomis: atsarginėms kopijoms nustatyta vieta rodoma čia, o čia pridėta vieta automatiškai kuria atsargines kopijas tik tuo atveju, jei ją pažymėsite skiltyje „Automatinė atsarginė kopija“. Į „WM Keyboard“ serverį niekas nesiunčiama.</string>
+    <string name="files_servers_info">Failų įrankis juos išvardija skiltyje „Vietos“, kur galite juos atidaryti, pridėti, pervardyti ir perkelti. Jie dalijasi vienu sąrašu su atsarginių kopijų vietomis: atsarginėms kopijoms nustatyta vieta rodoma čia, o čia pridėta vieta automatiškai kuria atsargines kopijas tik tuo atveju, jei ją pažymėsite skiltyje „Automatinė atsarginė kopija“. Į „Syntax“ serverį niekas nesiunčiama.</string>
     <string name="files_servers_remove_body">Programėlė pamiršta, kaip prie jo prisijungti, ir nustoja jį naudoti failams bei atsarginėms kopijoms. Serveryje nieko neištrinama.</string>
     <string name="files_servers_subtitle">Jūsų pačių serveriai ir debesijos paskyros skiltyje „Vietos“ faile įrankyje</string>
     <string name="files_servers_title">Serveriai ir debesys</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">Plaukiojančio mygtuko dydis. Didesnį mygtuką lengviau paliesti, ir jis užstoja didesnę po juo esančios programėlės dalį.</string>
     <string name="floating_button_size_subtitle">Koks didelis yra mygtukas</string>
     <string name="floating_button_size_title">Dydis</string>
-    <string name="floating_button_stay_away_info">„Android“ sustabdo „WM Keyboard“, kai pasirenkate kitą klaviatūrą, ir mygtukas dingsta kartu su ja. Įjungus šią parinktį, mygtuką atvaizduoja sistemos mygtukų paslaugos. Atidarius klaviatūrą ar įrankį iš jos, pirmiausia perjungiama atgal į „WM Keyboard“, o tada atliekamas paspaustas veiksmas. Sistemos mygtukai ir programos atidarymas veikia neperjungiant.</string>
+    <string name="floating_button_stay_away_info">„Android“ sustabdo „Syntax“, kai pasirenkate kitą klaviatūrą, ir mygtukas dingsta kartu su ja. Įjungus šią parinktį, mygtuką atvaizduoja sistemos mygtukų paslaugos. Atidarius klaviatūrą ar įrankį iš jos, pirmiausia perjungiama atgal į „Syntax“, o tada atliekamas paspaustas veiksmas. Sistemos mygtukai ir programos atidarymas veikia neperjungiant.</string>
     <string name="floating_button_stay_away_subtitle">Palikti mygtuką ekrane perjungus į kitą klaviatūrą</string>
     <string name="floating_button_stay_away_subtitle_service">Reikia „Android“ pritaikymo neįgaliesiems nustatymuose įjungti sistemos mygtukų paslaugą</string>
     <string name="floating_button_stay_away_title">Likti su kitomis klaviatūromis</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Bakstelėkite nuotrauką</string>
     <string name="gh_change_button">Keisti pagrindinį ekraną</string>
     <string name="gh_choose_button">Pasirinkti namus</string>
-    <string name="gh_revoke_note">Norėdami atšaukti prieigą „Google“ pusėje, pašalinkite „WM Keyboard“ savo „Google“ paskyros trečiųjų šalių programų skiltyje arba „Google Home“ programos susietų programų skiltyje.</string>
+    <string name="gh_revoke_note">Norėdami atšaukti prieigą „Google“ pusėje, pašalinkite „Syntax“ savo „Google“ paskyros trečiųjų šalių programų skiltyje arba „Google Home“ programos susietų programų skiltyje.</string>
     <string name="gh_unavailable">„Google Home“ API nėra šiame kūrimo pakete arba šiame telefone trūksta „Play“ paslaugų.</string>
     <string name="grammar_module_title">Gramatikos tikrintuvas</string>
     <string name="ha_ai_tools_subtitle">Pokalbio įrankiai apima jūsų namus; kiekvienas jų prieš veikdamas paklausia</string>
@@ -4488,8 +4488,8 @@
     <string name="home_screen_theme_edit_title">Redaguoti temą</string>
     <string name="home_screen_themes_title">Klaviatūros temos</string>
     <string name="home_search_desc">Paieškos nustatymai</string>
-    <string name="home_setup_active_body">„WM Keyboard“ yra jūsų aktyvi klaviatūra.</string>
-    <string name="home_setup_disabled_body">Įjunkite „WM Keyboard“ sistemos nustatymuose. Tada pasirinkite ją kaip savo klaviatūrą.</string>
+    <string name="home_setup_active_body">„Syntax“ yra jūsų aktyvi klaviatūra.</string>
+    <string name="home_setup_disabled_body">Įjunkite „Syntax“ sistemos nustatymuose. Tada pasirinkite ją kaip savo klaviatūrą.</string>
     <string name="home_setup_enable_action">Įjungti klaviatūrą</string>
     <string name="home_setup_enabled_body">WM klaviatūra įjungta. Paspauskite žemiau esantį mygtuką, kad į ją perjungtumėte.</string>
     <string name="home_setup_switch_action">Perjungti klaviatūrą</string>
@@ -4501,7 +4501,7 @@
     <string name="home_shortcut_no_answer">Piktograma nepridėta. Patikrinkite šios programos pagrindinio ekrano nuorodos leidimą</string>
     <string name="home_shortcut_notes_label">Pastabos</string>
     <string name="home_shortcut_picker_pages">Nustatymų puslapiai</string>
-    <string name="home_shortcut_picker_title">„WM Keyboard“ įrankis</string>
+    <string name="home_shortcut_picker_title">„Syntax“ įrankis</string>
     <string name="home_shortcut_todo_label">Darbų sąrašas</string>
     <string name="home_shortcut_tool_screen_subtitle">Įdėkite %1$s į pagrindinį ekraną. Jis atsidaro per visą ekraną, be jokio teksto laukelio, kuriame reikėtų rašyti iš pradžių</string>
     <string name="home_shortcut_tool_subtitle">Įdėkite %1$s į pagrindinį ekraną. Ji atidaro klaviatūrą su įrankiu ant jos virš savo teksto laukelio</string>
@@ -4529,7 +4529,7 @@
     <string name="home_voice_subtitle">Atpažinimo variklis, mikrofono vaizdas, sakytinė skyryba</string>
     <string name="home_voice_title">Įvedimas balsu</string>
     <string name="home_welcome_body">Pasirinkite skiltį kairėje, kad atidarytumėte ją čia.</string>
-    <string name="home_welcome_title">„WM Keyboard“ nustatymai</string>
+    <string name="home_welcome_title">„Syntax“ nustatymai</string>
     <string name="hue_find_searching">Ieškoma „Hue“ tilto šiame tinkle… arba įveskite jo adresą.</string>
     <string name="hue_find_title">Šliuzai šiame tinkle</string>
     <string name="hue_pair_again_button">Susieti iš naujo</string>
@@ -4554,7 +4554,7 @@
     <string name="import_choose_another">Pasirinkti kitą failą</string>
     <string name="import_clink_done">Programėlė išsaugojo %1$s. Atidarykite apipavidalinimus, kad juos peržiūrėtumėte.</string>
     <string name="import_clink_file_body">Tai yra apipavidalinimas iš „Clink“. Programėlė išsaugo jį kaip jūsų apipavidalinimą ir neperjungia į jį.</string>
-    <string name="import_clink_protected_body">Tai yra supakuotas „Clink“ eksportas. „Clink“ juos užšifruoja, kad juos galėtų atidaryti tik „Clink“, o „WM Keyboard“ to nesugadina. Temos iš „Clink“ temų saugyklų „GitHub“ yra paprasti failai ir importuojami tokie, kokie yra: pridėkite vieną kaip papildomą saugyklą arba atsisiųskite jo .clinktheme failą.</string>
+    <string name="import_clink_protected_body">Tai yra supakuotas „Clink“ eksportas. „Clink“ juos užšifruoja, kad juos galėtų atidaryti tik „Clink“, o „Syntax“ to nesugadina. Temos iš „Clink“ temų saugyklų „GitHub“ yra paprasti failai ir importuojami tokie, kokie yra: pridėkite vieną kaip papildomą saugyklą arba atsisiųskite jo .clinktheme failą.</string>
     <string name="import_clink_unreadable_body">Programėlė negali perskaityti šio failo kaip „Clink“ apipavidalinimo. „Clink“ atidarykite apipavidalinimų meniu ir pasirinkite „Export“ (eksportuoti), tada pasirinkite išsaugotą „.clinktheme“ failą.</string>
     <string name="import_csv_body">Tai fragmentų lentelė. Programa prideda juos prie jūsų aplanko, pavadinto %1$s, kad galėtumėte visus juos išjungti vienu metu.</string>
     <string name="import_csv_folder_fallback">Importuota</string>
@@ -4745,23 +4745,23 @@
     <string name="import_language_model_done">Importuotas %1$s konteksto modelis</string>
     <string name="import_language_model_error">Klaviatūra negali perskaityti šio modelio. Jis gali būti iš naujesnės klaviatūros versijos arba pažeistas.</string>
     <string name="import_layout_body">Programa prideda išdėstymą prie jūsų išdėstymų. Išdėstymas lieka išjungtas. Norėdami rašyti naudodami jį, įjunkite jį skiltyje „Kalbos“.</string>
-    <string name="import_link_archive_body">Ši nuoroda yra archyvas su daugiau nei vienu failu, kurį „WM Keyboard“ gali importuoti.</string>
+    <string name="import_link_archive_body">Ši nuoroda yra archyvas su daugiau nei vienu failu, kurį „Syntax“ gali importuoti.</string>
     <string name="import_link_archive_title">Pasirinkite failą iš archyvo</string>
     <string name="import_link_confirm_artifact">Ši nuoroda yra kūrimo artefaktas.</string>
-    <string name="import_link_confirm_artifact_nightly">„GitHub“ neleidžia programai atsisiųsti artefakto be paskyros, todėl tai vyksta per %1$s – paslaugą, kurios „WM Keyboard“ nevaldo. Norėdami naudoti „GitHub“ tiesiogiai, pridėkite prieigos raktą priedų ekrane.</string>
-    <string name="import_link_confirm_artifact_token">„WM Keyboard“ naudos jūsų „GitHub“ prieigos raktą, kad jį gautų.</string>
-    <string name="import_link_confirm_file">„WM Keyboard“ atsisiųs %1$s iš %2$s.</string>
-    <string name="import_link_confirm_lookup">„WM Keyboard“ paklaus %1$s, ką ši nuoroda slepia. Nieko neimportuojama, kol nepatvirtinsite.</string>
-    <string name="import_link_confirm_signal">Ši nuoroda yra „Signal“ lipdukų paketas. „WM Keyboard“ gaus paketą iš %1$s ir parodys jį jums. Nieko nepridedama, kol nepatvirtinsite.</string>
-    <string name="import_link_confirm_telegram">Ši nuoroda yra „Telegram“ lipdukų rinkinys. „WM Keyboard“ gaus rinkinį iš %1$s naudodama jūsų boto prieigos raktą ir parodys jį jums. Nieko nebus pridėta, kol nepatvirtinsite.</string>
+    <string name="import_link_confirm_artifact_nightly">„GitHub“ neleidžia programai atsisiųsti artefakto be paskyros, todėl tai vyksta per %1$s – paslaugą, kurios „Syntax“ nevaldo. Norėdami naudoti „GitHub“ tiesiogiai, pridėkite prieigos raktą priedų ekrane.</string>
+    <string name="import_link_confirm_artifact_token">„Syntax“ naudos jūsų „GitHub“ prieigos raktą, kad jį gautų.</string>
+    <string name="import_link_confirm_file">„Syntax“ atsisiųs %1$s iš %2$s.</string>
+    <string name="import_link_confirm_lookup">„Syntax“ paklaus %1$s, ką ši nuoroda slepia. Nieko neimportuojama, kol nepatvirtinsite.</string>
+    <string name="import_link_confirm_signal">Ši nuoroda yra „Signal“ lipdukų paketas. „Syntax“ gaus paketą iš %1$s ir parodys jį jums. Nieko nepridedama, kol nepatvirtinsite.</string>
+    <string name="import_link_confirm_telegram">Ši nuoroda yra „Telegram“ lipdukų rinkinys. „Syntax“ gaus rinkinį iš %1$s naudodama jūsų boto prieigos raktą ir parodys jį jums. Nieko nebus pridėta, kol nepatvirtinsite.</string>
     <string name="import_link_error_download">Atsisiuntimas nebuvo baigtas.</string>
-    <string name="import_link_error_insecure">„WM Keyboard“ importuoja tik iš https adresų.</string>
-    <string name="import_link_error_network">„WM Keyboard“ negali pasiekti šios nuorodos.</string>
+    <string name="import_link_error_insecure">„Syntax“ importuoja tik iš https adresų.</string>
+    <string name="import_link_error_network">„Syntax“ negali pasiekti šios nuorodos.</string>
     <string name="import_link_error_not_a_link">Bendrinamame turinyje nėra žiniatinklio adreso.</string>
-    <string name="import_link_error_nothing">Šioje nuorodoje nėra nieko, ką „WM Keyboard“ galėtų importuoti.</string>
+    <string name="import_link_error_nothing">Šioje nuorodoje nėra nieko, ką „Syntax“ galėtų importuoti.</string>
     <string name="import_link_field_label">Nuoroda</string>
     <string name="import_link_label">Importuoti iš nuorodos</string>
-    <string name="import_link_pick_other_body">Nė vienas iš šių nėra „WM Keyboard“ formatas. Vis tiek galite pasirinkti vieną, o „WM Keyboard“ jį nuskaitys, kad sužinotų, kas tai yra.</string>
+    <string name="import_link_pick_other_body">Nė vienas iš šių nėra „Syntax“ formatas. Vis tiek galite pasirinkti vieną, o „Syntax“ jį nuskaitys, kad sužinotų, kas tai yra.</string>
     <string name="import_link_pick_title">Pasirinkite failą</string>
     <string name="import_link_progress_bytes">%1$s iš %2$s</string>
     <string name="import_link_progress_title">Gaunamas failas</string>
@@ -4771,7 +4771,7 @@
     <string name="import_link_row_subtitle">Įklijuokite temos, išdėstymo, paketo ar saugyklos adresą</string>
     <string name="import_link_row_title">Importuoti iš nuorodos</string>
     <string name="import_link_title">Importuoti iš nuorodos?</string>
-    <string name="import_link_token_body">Prieigos raktas yra neprivalomas. „WM Keyboard“ jo reikia tik kūrimo artefaktams ir failams privačioje saugykloje. Jis siunčiamas tik į „GitHub“, niekada neįtraukiamas į atsarginę kopiją ir bet kada galite jį čia pašalinti.</string>
+    <string name="import_link_token_body">Prieigos raktas yra neprivalomas. „Syntax“ jo reikia tik kūrimo artefaktams ir failams privačioje saugykloje. Jis siunčiamas tik į „GitHub“, niekada neįtraukiamas į atsarginę kopiją ir bet kada galite jį čia pašalinti.</string>
     <string name="import_link_token_label">Prieigos raktas</string>
     <string name="import_link_token_set">Nustatyti</string>
     <string name="import_link_token_title">GitHub prieigos raktas</string>
@@ -4797,9 +4797,9 @@
     <string name="import_name_label">Pavadinimas</string>
     <string name="import_name_title">Importuoti %1$s?</string>
     <string name="import_not_a_backup">Tas failas nėra WM klaviatūros atsarginė kopija.</string>
-    <string name="import_not_a_plugin">Šis failas nėra „WM Keyboard“ papildinys.</string>
-    <string name="import_not_a_settings_backup">Šis failas nėra „WM Keyboard“ nustatymų atsarginė kopija.</string>
-    <string name="import_not_a_sticker_pack">Tas failas nėra „WM Keyboard“ lipdukų paketas.</string>
+    <string name="import_not_a_plugin">Šis failas nėra „Syntax“ papildinys.</string>
+    <string name="import_not_a_settings_backup">Šis failas nėra „Syntax“ nustatymų atsarginė kopija.</string>
+    <string name="import_not_a_sticker_pack">Tas failas nėra „Syntax“ lipdukų paketas.</string>
     <string name="import_offline_app_language_body">%1$s saugo programėlės tekstą kita kalba. Importavimas jį įdiegia, kad programėlė galėtų rodyti tą kalbą.</string>
     <string name="import_offline_app_language_title">Įdiegti sąsajos kalbą?</string>
     <string name="import_offline_body">%1$s saugo failus, kuriuos klaviatūra paprastai atsisiunčia, pvz., žodžių sąrašus, žodžių poras ar jaustukų pavadinimus. Importavimas juos įdiegia.</string>
@@ -4875,7 +4875,7 @@
     <string name="import_signal_downloading">Atsisiunčiama %1$d iš %2$d</string>
     <string name="import_signal_error_bad_key">Šios nuorodos raktas neatidaro paketo. Paprašykite nuorodos dar kartą.</string>
     <string name="import_signal_error_not_found">„Signal“ neturi lipdukų paketo su šia nuoroda. Paketas buvo pašalintas arba nuoroda neišsami.</string>
-    <string name="import_signal_gallery_subtitle">Atidaro bendruomenės galeriją jūsų naršyklėje. Paspauskite „Pridėti prie Signal“ ant lipdukų paketo, tada pasirinkite „WM Keyboard“.</string>
+    <string name="import_signal_gallery_subtitle">Atidaro bendruomenės galeriją jūsų naršyklėje. Paspauskite „Pridėti prie Signal“ ant lipdukų paketo, tada pasirinkite „Syntax“.</string>
     <string name="import_signal_gallery_title">Raskite lipdukų paketus svetainėje signalstickers.org</string>
     <string name="import_signal_link_body">Įklijuokite paketo nuorodą. Paketo nuoroda prasideda signal.art/addstickers. Programa parodo paketą prieš jį pridedant.</string>
     <string name="import_signal_link_error">Tai nėra „Signal“ lipdukų paketo nuoroda.</string>
@@ -5147,7 +5147,7 @@
     <string name="import_telegram_bot_section_title">Jūsų botas</string>
     <string name="import_telegram_botfather_subtitle">Atidaro @BotFather „Telegram“ programoje arba naršyklėje</string>
     <string name="import_telegram_botfather_title">Sukurkite botą su @BotFather</string>
-    <string name="import_telegram_caption">„Telegram“ savo lipdukų rinkinius kitoms programėlėms teikia tik per botą. Botas – tai nemokama „Telegram“ paskyra programoms, kurią sukursite per minutę. „WM Keyboard“ naudoja jūsų botą rinkiniui gauti. Ji nenaudoja jūsų asmeninės „Telegram“ paskyros ir daugiau nieko kito su botu nedaro. Animuoti ir vaizdo lipdukai tampa animuotais lipdukais, kuriuos galite siųsti bet kurioje programėlėje. Pridėtas rinkinys tampa vienu iš jūsų pačių paketų. Lipdukai išlieka jų kūrėjo nuosavybe, todėl pridėkite tik tuos rinkinius, kuriuos galite naudoti.</string>
+    <string name="import_telegram_caption">„Telegram“ savo lipdukų rinkinius kitoms programėlėms teikia tik per botą. Botas – tai nemokama „Telegram“ paskyra programoms, kurią sukursite per minutę. „Syntax“ naudoja jūsų botą rinkiniui gauti. Ji nenaudoja jūsų asmeninės „Telegram“ paskyros ir daugiau nieko kito su botu nedaro. Animuoti ir vaizdo lipdukai tampa animuotais lipdukais, kuriuos galite siųsti bet kurioje programėlėje. Pridėtas rinkinys tampa vienu iš jūsų pačių paketų. Lipdukai išlieka jų kūrėjo nuosavybe, todėl pridėkite tik tuos rinkinius, kuriuos galite naudoti.</string>
     <string name="import_telegram_chooser_label">Pridėti lipdukus į WM klaviatūrą</string>
     <string name="import_telegram_downloading">Atsisiunčiama %1$d iš %2$d</string>
     <string name="import_telegram_error_bad_token">„Telegram“ nepriima jūsų boto prieigos rakto. Nukopijuokite jį dar kartą iš @BotFather.</string>
@@ -5181,7 +5181,7 @@
     <string name="import_unreadable_body">Failas nepasiekiamas. Kažkas jį perkėlė ar ištrynė, arba programėlė, kuri juo dalijosi, nutraukė prieigą.</string>
     <string name="import_unreadable_title">Programa negali atidaryti šio failo</string>
     <string name="import_unrecognized_body">Klaviatūra negali nuskaityti šio failo. Tai nėra tema, išdėstymas, fragmentų paketas, lipdukų paketas, piktogramų paketas, papildinys ar atsarginė kopija.</string>
-    <string name="import_unrecognized_title">Tai nėra „WM Keyboard“ failas</string>
+    <string name="import_unrecognized_title">Tai nėra „Syntax“ failas</string>
     <string name="import_vocab_body">„%1$s“ pridėta prie jūsų žodyno paketų. Jo žodžiai gauna korteles, priminimus ir atminties korteles.</string>
     <plurals name="import_vocab_done">
         <item quantity="one">Importuotas %d žodis.</item>
@@ -5309,7 +5309,7 @@
     <string name="kdeconnect_clipboard_send_info">Slaptažodžiai ir kodai niekada nesiunčiami automatiškai. Nieko nesiunčiama iš slaptažodžių lauko arba kai inkognito režimas pristabdo iškarpinę. „Siųsti“ skirtukas vis tiek gali išsiųsti iškarpinę, kai to paprašysite.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Čia nukopijuotas tekstas yra paruoštas įklijuoti ten</string>
     <string name="kdeconnect_clipboard_send_title">Siųsti šio telefono iškarpinę</string>
-    <string name="kdeconnect_codes_info">Kai pranešime gaunamas kodas, telefonas siunčia tik patį kodą į susietą kompiuterį, niekada nesiunčia pranešimo, kuriame jis buvo. Kompiuterio „WM Keyboard“ siūlo jį virš žymeklio, o „KDE Connect“ darbalaukis rodo jį kaip pranešimą. Viskas lieka jūsų vietiniame tinkle. Tam reikia įjungti „Kodai iš pranešimų“ skiltyje „Rašymas“, nes būtent tai nuskaito pranešimus.</string>
+    <string name="kdeconnect_codes_info">Kai pranešime gaunamas kodas, telefonas siunčia tik patį kodą į susietą kompiuterį, niekada nesiunčia pranešimo, kuriame jis buvo. Kompiuterio „Syntax“ siūlo jį virš žymeklio, o „KDE Connect“ darbalaukis rodo jį kaip pranešimą. Viskas lieka jūsų vietiniame tinkle. Tam reikia įjungti „Kodai iš pranešimų“ skiltyje „Rašymas“, nes būtent tai nuskaito pranešimus.</string>
     <string name="kdeconnect_codes_subtitle">Čia gautas patvirtinimo kodas taip pat rodomas kompiuteryje</string>
     <string name="kdeconnect_codes_title">Siųsti vienkartinius kodus</string>
     <string name="kdeconnect_device_battery">Baterijos ataskaita</string>
@@ -5325,7 +5325,7 @@
     <string name="kdeconnect_devices_nearby">Netoliese</string>
     <string name="kdeconnect_devices_nearby_empty">Ieškoma… Atidarykite „KDE Connect“ kompiuteryje</string>
     <string name="kdeconnect_devices_off">Įjunkite „KDE Connect“, kad rastumėte kompiuterius</string>
-    <string name="kdeconnect_devices_pair_code_info">Kompiuteris su „WMK Desktop“ rodo susiejimo kodą skiltyje „Atsarginė kopija ir atkūrimas“ › „Sinchronizuoti įrenginius“ › „Susieti telefoną“. Nukreipkite šio telefono kamerą į jį ir atidarykite nuorodą: „WM Keyboard“ atsidarys čia ir susisies be kodo palyginimo.</string>
+    <string name="kdeconnect_devices_pair_code_info">Kompiuteris su „WMK Desktop“ rodo susiejimo kodą skiltyje „Atsarginė kopija ir atkūrimas“ › „Sinchronizuoti įrenginius“ › „Susieti telefoną“. Nukreipkite šio telefono kamerą į jį ir atidarykite nuorodą: „Syntax“ atsidarys čia ir susisies be kodo palyginimo.</string>
     <string name="kdeconnect_devices_paired">Susietas</string>
     <string name="kdeconnect_devices_screen_subtitle">Suporuoti kompiuteriai ir netoliese esantys</string>
     <string name="kdeconnect_devices_subtitle">%1$d susieta</string>
@@ -5396,7 +5396,7 @@
     <string name="kdeconnect_pipeline_info">Išjungta: tai, ką siunčia kompiuteris, įrašoma tiksliai. Įjungta: lotyniška klaviatūra ant stalo rašo bengalų kalba per „Avro“, taikomi pasiūlymai ir automatinis taisymas.</string>
     <string name="kdeconnect_pipeline_subtitle">Vykdyti klavišus per šios klaviatūros išdėstymą, kaip aparatinę klaviatūrą</string>
     <string name="kdeconnect_pipeline_title">Naudoti klaviatūros kalbą</string>
-    <string name="kdeconnect_receive_files_info">Failai, kuriuos siunčia susietas kompiuteris, išsaugomi aplanke „Downloads“, aplanke „WM Keyboard“, ir pridedami prie iškarpinės istorijos. Pagal nutylėjimą šis nustatymas įjungtas.</string>
+    <string name="kdeconnect_receive_files_info">Failai, kuriuos siunčia susietas kompiuteris, išsaugomi aplanke „Downloads“, aplanke „Syntax“, ir pridedami prie iškarpinės istorijos. Pagal nutylėjimą šis nustatymas įjungtas.</string>
     <string name="kdeconnect_receive_files_subtitle">Išsaugota aplanke „Atsisiuntimai“, WM klaviatūroje ir pridėta prie iškarpinės istorijos</string>
     <string name="kdeconnect_receive_files_title">Gauti failus</string>
     <string name="kdeconnect_refresh">Atnaujinti</string>
@@ -5410,7 +5410,7 @@
     <string name="kdeconnect_share_connecting">Ieškoma jūsų kompiuterio…</string>
     <string name="kdeconnect_share_label">Siųsti į kompiuterį</string>
     <string name="kdeconnect_share_none">Nepasiekiamas joks susietas kompiuteris</string>
-    <string name="kdeconnect_share_off">„KDE Connect“ išjungtas „WM Keyboard“ klaviatūroje</string>
+    <string name="kdeconnect_share_off">„KDE Connect“ išjungtas „Syntax“ klaviatūroje</string>
     <string name="kdeconnect_share_sending">Siunčiama į %1$s…</string>
     <string name="kdeconnect_share_sent">Išsiųsta į %1$s</string>
     <string name="kdeconnect_share_sheet_info">Prideda suporuotą kompiuterį prie kitų programų bendrinimo meniu, kad galėtumėte iš bet kurios programos siųsti jam failą arba nuorodą. Rodoma tik suporavus kompiuterį. Šis nustatymas pagal nutylėjimą yra įjungtas.</string>
@@ -5754,7 +5754,7 @@
     <string name="langemoji_emoji_added_import_none">Nėra ką pridėti. Klaviatūroje jau yra visi šiame faile esantys jaustukai.</string>
     <string name="langemoji_emoji_added_import_subtitle">Pridėkite visus jaustukus, kurių klaviatūra dar neturi, iš sąrašo adresu unicode.org/Public/emoji/latest/emoji-test.txt</string>
     <string name="langemoji_emoji_added_import_title">Importuoti emoji-test.txt</string>
-    <string name="langemoji_emoji_added_info">Kiekvienas „Unicode“ leidimas prideda naujų jaustukų. Kol „WM Keyboard“ atnaujinimas jų neįtrauks, galite juos pridėti čia. Pridėtas jaustukas rodomas savo skirtuko pabaigoje jaustukų skydelyje. Galite ieškoti jo pagal pavadinimą ir raktinius žodžius, įtraukti į mėgstamiausius, ir jis bus rodomas skiltyje „Naujausi“. Kai atnaujinime bus įtrauktas jaustukas, jo eilutė čia tai nurodys ir galėsite jį ištrinti. Pridėti jaustukai įtraukiami į jūsų atsargines kopijas ir sinchronizuojami su jūsų nustatymais.</string>
+    <string name="langemoji_emoji_added_info">Kiekvienas „Unicode“ leidimas prideda naujų jaustukų. Kol „Syntax“ atnaujinimas jų neįtrauks, galite juos pridėti čia. Pridėtas jaustukas rodomas savo skirtuko pabaigoje jaustukų skydelyje. Galite ieškoti jo pagal pavadinimą ir raktinius žodžius, įtraukti į mėgstamiausius, ir jis bus rodomas skiltyje „Naujausi“. Kai atnaujinime bus įtrauktas jaustukas, jo eilutė čia tai nurodys ir galėsite jį ištrinti. Pridėti jaustukai įtraukiami į jūsų atsargines kopijas ir sinchronizuojami su jūsų nustatymais.</string>
     <string name="langemoji_emoji_added_keywords_hint">Atskirkite juos kableliais. Paieška randa jaustuką pagal jo pavadinimą ir šiuos žodžius.</string>
     <string name="langemoji_emoji_added_keywords_label">Raktažodžiai</string>
     <string name="langemoji_emoji_added_list_title">Jūsų pridėti jaustukai</string>
@@ -5866,7 +5866,7 @@
     <string name="langemoji_emoji_grid_size_info">Jaustukų skydelyje telpa tiek stulpelių, kiek leidžia jo plotis, o kiekvienas langelis yra bent tokio pločio. Mažesnis dydis leidžia sutalpinti daugiau jaustukų viename ekrane. Didesnis dydis juos išskirsto, todėl lengviau pataikyti. Kai žemiau esančiam jaustuko dydžiui reikia daugiau vietos nei šis, langeliai padidėja, kad jį atitiktų.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Koks yra minimalus kiekvieno jaustukų tinklelio langelio plotis. Mažesnis dydis leidžia sutalpinti daugiau stulpelių</string>
     <string name="langemoji_emoji_grid_size_title">Tinklelio dydis</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Senesni įrenginiai ir kai kurie prekių ženklai turi jaustukų šriftą, kuris yra senesnis už naujausius jaustukus. Tokie jaustukai rodomi kaip tuščias „tofu“ langelis. Šis nustatymas paslepia visus jaustukus, kurių jūsų įrenginio jaustukų šriftas negali atvaizduoti. Norėdami matyti juos visus, aukščiau esantį jaustukų šriftą nustatykite į „Google“ (Noto Color Emoji). Taip pat galite įdiegti visą jaustukų šriftą iš priedų, pvz., „Twemoji“ arba „OpenMoji“. „WM Keyboard“ neturi savo jaustukų šrifto. Jis naudoja čia pasirinktą šriftą.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Senesni įrenginiai ir kai kurie prekių ženklai turi jaustukų šriftą, kuris yra senesnis už naujausius jaustukus. Tokie jaustukai rodomi kaip tuščias „tofu“ langelis. Šis nustatymas paslepia visus jaustukus, kurių jūsų įrenginio jaustukų šriftas negali atvaizduoti. Norėdami matyti juos visus, aukščiau esantį jaustukų šriftą nustatykite į „Google“ (Noto Color Emoji). Taip pat galite įdiegti visą jaustukų šriftą iš priedų, pvz., „Twemoji“ arba „OpenMoji“. „Syntax“ neturi savo jaustukų šrifto. Jis naudoja čia pasirinktą šriftą.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Jūsų pasirinktas šriftas apima tik tuos jaustukus, su kuriais jis buvo sukurtas. Paprastai tik naujausioje laidoje yra naujausi jaustukai. Klaviatūra tų jaustukų neslepia. Ji piešia kiekvieną iš jų jūsų įrenginio jaustukų šriftu, todėl vis tiek jį matote, bet kitu stiliumi.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Praleisti jaustukus, kurie skydelyje, paieškoje ir pasiūlymuose rodomi kaip tuščias langelis</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Slėpti jaustukus, kurių jūsų įrenginys negali rodyti</string>
@@ -6059,7 +6059,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Pridėti kalbą</string>
     <string name="langemoji_lang_app_name_first_info">Tai įdeda programos pavadinimą prieš kalbą perjungiklio etiketėje. „Android“ nusprendžia, kaip stilizuoti etiketę ir programos pavadinimą, pavyzdžiui, kuris iš jų yra paryškintas ar pilkas. Šis nustatymas keičia tik etiketės tekstą, o ne stilių.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Etiketėje parašyta „WM Keyboard · &lt;kalba&gt;“</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Etiketėje parašyta „Syntax · &lt;kalba&gt;“</string>
     <string name="langemoji_lang_app_name_first_title">Pirmiausia rodyti programos pavadinimą</string>
     <string name="langemoji_lang_app_rule_add">Nustatyti programėlės kalbą</string>
     <string name="langemoji_lang_app_rule_info">Pasirinkite programą ir kalbą, kuria ji turėtų atsidaryti, arba Prisiminti paskutinę. Taisyklė nustelbia kiekvienos programos kalbos prisiminimą tai programai. Vis tiek galite keisti kalbą rašydami ten, o taisyklė vėl įsigalios kitą kartą grįžus iš kitos programos.</string>
@@ -6088,7 +6088,7 @@
     <string name="langemoji_lang_keymaps_title">Klaviatūros išdėstymai</string>
     <string name="langemoji_lang_metered_subtitle">Nustatyta duomenų taupymo režime kartu su kitais atsisiuntimais</string>
     <string name="langemoji_lang_metered_title">Atsisiuntimai naudojant mobiliuosius duomenis</string>
-    <string name="langemoji_lang_os_switcher_info">Klaviatūra registruoja kiekvieną įjungtą išdėstymą kaip „Android“ įvesties metodo porūšį. Sistemos „Pasirinkti įvesties metodą“ lape jie išvardijami ir ten galite juos keisti. Išjunkite tai, kad kalbų perjungimas liktų tik klaviatūroje, naudojant 🌐 klavišą, braukiant per tarpelio klavišą arba naudojant parinkiklį. Tada klaviatūra sistemai nepateikia jokių porūšių, o lape ji rodoma kaip „WM Keyboard“, o ne kaip vienos kalbos pavadinimas.\n\n      Kalbos registravimas ir jos padarymas perjungiamu yra du skirtingi dalykai. „Android“ išvardija tik tas kalbas, kurias kažkas įjungia. Iki tol „Android“ pati jas pasirenka iš jūsų įrenginio kalbų ir paprastai pasirenka vieną. „Android 14“ ir naujesnėse versijose klaviatūra jas visas įjungia už jus. Senesnėse versijose pasirinkite jas rankiniu būdu sistemos nustatymuose, naudodami toliau pateiktą eilutę.</string>
+    <string name="langemoji_lang_os_switcher_info">Klaviatūra registruoja kiekvieną įjungtą išdėstymą kaip „Android“ įvesties metodo porūšį. Sistemos „Pasirinkti įvesties metodą“ lape jie išvardijami ir ten galite juos keisti. Išjunkite tai, kad kalbų perjungimas liktų tik klaviatūroje, naudojant 🌐 klavišą, braukiant per tarpelio klavišą arba naudojant parinkiklį. Tada klaviatūra sistemai nepateikia jokių porūšių, o lape ji rodoma kaip „Syntax“, o ne kaip vienos kalbos pavadinimas.\n\n      Kalbos registravimas ir jos padarymas perjungiamu yra du skirtingi dalykai. „Android“ išvardija tik tas kalbas, kurias kažkas įjungia. Iki tol „Android“ pati jas pasirenka iš jūsų įrenginio kalbų ir paprastai pasirenka vieną. „Android 14“ ir naujesnėse versijose klaviatūra jas visas įjungia už jus. Senesnėse versijose pasirinkite jas rankiniu būdu sistemos nustatymuose, naudodami toliau pateiktą eilutę.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Pridėti kiekvieną kalbą prie sistemos įvesties metodo perjungiklio</string>
     <string name="langemoji_lang_os_switcher_title">Išvardyti kalbas „Android“ perjungiklyje</string>
     <string name="langemoji_lang_per_app_title">Kalba pagal programą</string>
@@ -7866,8 +7866,8 @@
     <string name="link_update_available_versioned">%1$s versija yra %2$s. Atnaujinkite, tada vėl atidarykite nuorodą.</string>
     <string name="link_update_check_failed">Nepavyko patikrinti, ar yra naujesnė versija.</string>
     <string name="link_update_checking">Ieškoma naujesnės versijos...</string>
-    <string name="link_update_lead_row">Ši nuoroda atidaro nustatymą, kurio „WM Keyboard %1$s“ neturi.</string>
-    <string name="link_update_lead_screen">Ši nuoroda atidaro ekraną, kurio „WM Keyboard“ %1$s neturi.</string>
+    <string name="link_update_lead_row">Ši nuoroda atidaro nustatymą, kurio „Syntax %1$s“ neturi.</string>
+    <string name="link_update_lead_screen">Ši nuoroda atidaro ekraną, kurio „Syntax“ %1$s neturi.</string>
     <string name="link_update_missing_body">Nuorodoje teigiama, kad %1$s versija tai turi, todėl atnaujinimas nepadeda. Nuorodoje gali būti klaida, arba nustatymas buvo perkeltas ar pašalintas.</string>
     <string name="link_update_no_updater">Ši programos kopija negali patikrinti atnaujinimų. Naujesnės versijos ieškokite ten, kur atsisiuntėte programą, arba „GitHub“ leidinių puslapyje.</string>
     <string name="link_update_no_updater_versioned">Ši programėlės kopija negali tikrinti naujinių. Gaukite %1$s ar naujesnę versiją ten, kur atsisiuntėte programėlę, arba iš „GitHub“ laidų.</string>
@@ -7918,7 +7918,7 @@
     <string name="location_lookup_address_info">Klaviatūra vieną kartą kiekvienam bendrinimui išsiunčia tašką su jūsų pasirinktu tikslumu į adresų serverį. Numatytasis serveris yra „Nominatim“ iš „OpenStreetMap“. Kai išjungta, jokia informacija apie jūsų buvimo vietą nepalieka telefono, kol patys neišsiunčiate teksto.</string>
     <string name="location_lookup_address_subtitle">Rodyti gatvę ir miestą, ne tik skaičius</string>
     <string name="location_lookup_address_title">Ieškoti adreso</string>
-    <string name="location_map_link_card">„WM Keyboard“ puslapis su mygtuku kiekvienam žemėlapiui</string>
+    <string name="location_map_link_card">„Syntax“ puslapis su mygtuku kiekvienam žemėlapiui</string>
     <string name="location_map_link_geo">geo: nuoroda, atidaro skaitytojo žemėlapių programą</string>
     <string name="location_map_link_info">Žemėlapių paslauga, kurią atidaro bendrinama vietos nuoroda. Numatytoji yra „Google Maps“.</string>
     <string name="location_map_link_subtitle">Žemėlapis, kurį atidaro bendrinama nuoroda</string>
@@ -7973,15 +7973,15 @@
     <string name="lookup_screen_off">Įjunkite ekrano skaitymą, kad galėtumėte ieškoti žodžių ekrane</string>
     <string name="lookup_selection">Ieškoti „%1$s“</string>
     <string name="lookup_settings_anki_auto">Automatinis</string>
-    <string name="lookup_settings_anki_auto_desc">Tiesiogiai į kaladę, kai „AnkiDroid“ leidžia „WM Keyboard“ į ją pridėti, kitu atveju – į užpildytą „AnkiDroid“ redaktorių</string>
+    <string name="lookup_settings_anki_auto_desc">Tiesiogiai į kaladę, kai „AnkiDroid“ leidžia „Syntax“ į ją pridėti, kitu atveju – į užpildytą „AnkiDroid“ redaktorių</string>
     <string name="lookup_settings_anki_direct">Tiesiogiai į kortelių kaladę</string>
-    <string name="lookup_settings_anki_direct_desc">Tiesiogiai į kaladę. Pirmą kartą „WM Keyboard“ paprašys „AnkiDroid“ leidimo.</string>
+    <string name="lookup_settings_anki_direct_desc">Tiesiogiai į kaladę. Pirmą kartą „Syntax“ paprašys „AnkiDroid“ leidimo.</string>
     <string name="lookup_settings_anki_editor">„AnkiDroid“ redaktorius</string>
     <string name="lookup_settings_anki_editor_desc">Atsidaro „AnkiDroid“ užrašų redaktorius su užpildytais duomenimis, kuriuos ten galite išsaugoti. Nereikia jokių leidimų.</string>
     <string name="lookup_settings_anki_info">Kaip žodis patenka į „AnkiDroid“ kaip atmintinė. „Tiesiogiai į kaladę“ prideda kortelę be jokių papildomų žingsnių ir pirmą kartą prašo „AnkiDroid“ leidimo. „AnkiDroid“ redaktorius atidaro užpildytą užrašą, kad galėtumėte patikrinti ir išsaugoti. „Automatinis“ naudoja pirmąjį, kai „AnkiDroid“ leidžia, o kitu atveju – redaktorių. Numatytasis yra „Automatinis“.</string>
     <string name="lookup_settings_anki_subtitle">Kaip žodis patenka į „AnkiDroid“</string>
     <string name="lookup_settings_anki_title">Pridėti į „Anki“</string>
-    <string name="lookup_settings_deck_hint">Sukurta pirmo naudojimo metu. Taip pat sukuriamas užrašų tipas „WM Keyboard Look-up“.</string>
+    <string name="lookup_settings_deck_hint">Sukurta pirmo naudojimo metu. Taip pat sukuriamas užrašų tipas „Syntax Look-up“.</string>
     <string name="lookup_settings_deck_title">AnkiDroid kaladė</string>
     <string name="lookup_settings_forvo_hint">Pasirenkama. Gaukite raktą adresu api.forvo.com, kad pridėtumėte „Forvo“ balsus. Jis niekada neįtraukiamas į atsarginę kopiją.</string>
     <string name="lookup_settings_forvo_title">Forvo API raktas</string>
@@ -8380,7 +8380,7 @@
     <string name="musicapps_off_body">Šios varnelės nieko nedaro, kol medijos įrankis nėra įjungtas ir nustatytas prisegti save, kol groja muzika.</string>
     <string name="musicapps_other_group">Kitos programos</string>
     <string name="musicapps_players_group">Grotuvai</string>
-    <string name="musicapps_reset_subtitle">Atkuria „WM Keyboard“ grotuvo žymes po švaraus įdiegimo</string>
+    <string name="musicapps_reset_subtitle">Atkuria „Syntax“ grotuvo žymes po švaraus įdiegimo</string>
     <string name="musicapps_reset_title">Atkurti pradinį sąrašą</string>
     <string name="musicapps_search_empty">Nėra atitinkančių įdiegtų programų.</string>
     <string name="musicapps_search_hint">Ieškoti įdiegtų programų</string>
@@ -8951,7 +8951,7 @@
         <item quantity="other">%1$d adresai sąrašo pavidalu</item>
     </plurals>
     <string name="offline_import_avro_done">„Desktop Avro“ žodynas, skirtas bengalų kalbos kandidatų sąrašui</string>
-    <string name="offline_import_bergamot_browser_note">Šios nuorodos vedą į „WM Keyboard“ „Mozilla“ failų kopiją „GitHub“ platformoje, kuri atsidaro bet kurioje naršyklėje.</string>
+    <string name="offline_import_bergamot_browser_note">Šios nuorodos vedą į „Syntax“ „Mozilla“ failų kopiją „GitHub“ platformoje, kuri atsidaro bet kurioje naršyklėje.</string>
     <string name="offline_import_bergamot_subtitle">Trys arba keturi krypties failai, nuskaityti kitame įrenginyje vienu metu</string>
     <string name="offline_import_bergamot_waiting">Saugoma %1$s. Vis dar reikia kitų failų arba „Firefox Translations“ bibliotekos</string>
     <string name="offline_import_busy">Vyksta to paties failo atsisiuntimas. Bandykite dar kartą, kai jis bus baigtas.</string>
@@ -9135,7 +9135,7 @@
     <string name="onboarding_persona_title">Pritaikykite sau</string>
     <string name="onboarding_recommended_badge">Rekomenduojama</string>
     <string name="onboarding_restore_action">Atkurti atsarginę kopiją</string>
-    <string name="onboarding_restore_info">Pereinate iš kito telefono ar klaviatūros? „WM Keyboard“, „HeliBoard“, „LeanType“, „FUTO Keyboard“, „FlorisBoard“, „CleverKeys“ arba „AnySoftKeyboard“ atsarginė kopija viską nustato, o programa praleidžia klausimus.</string>
+    <string name="onboarding_restore_info">Pereinate iš kito telefono ar klaviatūros? „Syntax“, „HeliBoard“, „LeanType“, „FUTO Keyboard“, „FlorisBoard“, „CleverKeys“ arba „AnySoftKeyboard“ atsarginė kopija viską nustato, o programa praleidžia klausimus.</string>
     <string name="onboarding_restored_info">Jūsų atsarginė kopija atkurta. Įjunkite klaviatūrą aukščiau, tada paspauskite „Baigti“.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Greitas perbraukimas perkelia žymeklį. Paspauskite ir palaikykite, tada perbraukite, kad pakeistumėte kalbą</string>
     <string name="onboarding_spacebar_cursor_language_title">Žymeklis ir kalba</string>
@@ -9173,7 +9173,7 @@
     <string name="onboarding_welcome_offline_info">Rašymas veikia neprisijungus prie interneto. Nereikia nieko iš anksto atsisiųsti ar nustatyti. Dirbtinio intelekto įrankiai, balso modeliai ir API raktai yra pasirenkami, juos galite pridėti vėliau.</string>
     <string name="onboarding_welcome_required">Paspauskite „Praleisti“ viršuje, kad atliktumėte tai vėliau.</string>
     <string name="onboarding_welcome_subtitle">Du žingsniai ir galite rašyti.</string>
-    <string name="onboarding_welcome_title">Sveiki atvykę į „WM Keyboard“</string>
+    <string name="onboarding_welcome_title">Sveiki atvykę į „Syntax“</string>
     <string name="onnx_module_title">„ONNX Runtime“</string>
     <string name="opus_module_title">Balso įkėlimo glaudinimas</string>
     <string name="panel_layout_editor_caption">Paspauskite langelį, kad jį pakeistumėte. Komponentų langeliuose yra aktyvios skydelio dalys. Eilutės su komponentu dalijasi aukščiu, kurį palieka klavišų eilutės.</string>
@@ -9257,7 +9257,7 @@
     <string name="phone_sync_background_info">Be to, telefonai susisiekia tik tada, kai klaviatūra atidaryta abiejuose, arba kai „KDE Connect“ veikia vieno iš jų fone. Naudojant šią funkciją, šis telefonas įjungia savo „KDE Connect“ ryšį maždaug 45 sekundėms kas 15 minučių, kai jis yra prisijungęs prie „Wi-Fi“. Viskas, kas laukia kito telefono arba iš jo, persiunčiamas, jei tas telefonas tuo metu taip pat klauso, todėl įjunkite tai abiejuose. „Android“ nusprendžia, kada patikrinimas iš tikrųjų vyksta, ir pratęsia tarpą, kol telefonas yra tuščiosios eigos būsenos, todėl tai padidina susitikimo tikimybę, o ne garantuoja. Tai kainuoja šiek tiek baterijos. Pagal nutylėjimą išjungta.</string>
     <string name="phone_sync_background_subtitle">Apie 45 sekundes kas 15 minučių per „Wi-Fi“, kad telefonai galėtų susitikti uždarius klaviatūrą</string>
     <string name="phone_sync_background_title">Ieškoti jų fone</string>
-    <string name="phone_sync_info">Pažymėkite telefoną arba planšetinį kompiuterį, kurį susiejote per „KDE Connect“, ir jiedu siųs vienas kitam sinchronizavimo failus tiesiogiai per „Wi-Fi“ tinklą be jokio tarpinio serverio. Pakeitimai sujungiami pagal tas pačias taisykles kaip ir bet kurioje kitoje vietoje. Pakeitimas laukia kiekviename telefone, kol kitas bus pasiekiamas, ir tada iškeliauja. Abu telefonai turi klausytis tuo pačiu metu: kai klaviatūra atidaryta abu arba įjungta „Ieškoti jų fone“. Joks tarpinis elementas nelaiko failų, kol vienas iš jų išjungtas arba toli, todėl kitą kartą susitikus jie gauna viską. Jei reikia, kad pakeitimai pasiektų telefoną, kuris niekada nėra tame pačiame „Wi-Fi“ tinkle, pridėkite vietą, kurią abu taip pat gali pasiekti, pvz., „WebDAV“ aplanką arba kompiuterį su „WM Keyboard“, susietą su abiem.</string>
+    <string name="phone_sync_info">Pažymėkite telefoną arba planšetinį kompiuterį, kurį susiejote per „KDE Connect“, ir jiedu siųs vienas kitam sinchronizavimo failus tiesiogiai per „Wi-Fi“ tinklą be jokio tarpinio serverio. Pakeitimai sujungiami pagal tas pačias taisykles kaip ir bet kurioje kitoje vietoje. Pakeitimas laukia kiekviename telefone, kol kitas bus pasiekiamas, ir tada iškeliauja. Abu telefonai turi klausytis tuo pačiu metu: kai klaviatūra atidaryta abu arba įjungta „Ieškoti jų fone“. Joks tarpinis elementas nelaiko failų, kol vienas iš jų išjungtas arba toli, todėl kitą kartą susitikus jie gauna viską. Jei reikia, kad pakeitimai pasiektų telefoną, kuris niekada nėra tame pačiame „Wi-Fi“ tinkle, pridėkite vietą, kurią abu taip pat gali pasiekti, pvz., „WebDAV“ aplanką arba kompiuterį su „Syntax“, susietą su abiem.</string>
     <string name="phone_sync_kde_off">„KDE Connect“ išjungta. Įjunkite įrankį, kad sinchronizuotumėte su telefonu</string>
     <string name="phone_sync_pair_title">Susieti telefoną</string>
     <string name="phone_sync_status_done">Naujausia, paskutinį kartą sinchronizuota %1$s</string>
@@ -9266,7 +9266,7 @@
     <string name="phone_sync_status_reachable">Pasiekiamas dabar, atnaujintas</string>
     <string name="phone_sync_status_sent">Išsiųsta %1$s, laukiama patvirtinimo</string>
     <string name="phone_sync_status_waiting">Pakeitimų iš %1$s laukiama</string>
-    <string name="phone_sync_subtitle">Sinchronizuokite tiesiogiai su kitu telefonu, kuriame veikia „WM Keyboard“, be jokio tarpinio serverio</string>
+    <string name="phone_sync_subtitle">Sinchronizuokite tiesiogiai su kitu telefonu, kuriame veikia „Syntax“, be jokio tarpinio serverio</string>
     <string name="phone_sync_title">Telefonai per „KDE Connect“</string>
     <string name="phoneformats_add_action">Pridėti formatą</string>
     <string name="phoneformats_add_body">Įveskite telefono numerį, kurį dažnai kopijuojate. Klaviatūra sukurs iš jo formatą. Taip pat galite patys parašyti formatą: X yra bet koks skaitmuo, o įvestas skaitmuo turi atitikti.</string>
@@ -9792,7 +9792,7 @@
     <string name="plugins_icons_pack_active_desc">Aktyvus</string>
     <string name="plugins_icons_pack_author_suffix">, autorius %1$s</string>
     <string name="plugins_icons_pack_builtin_name">Integruotos piktogramos</string>
-    <string name="plugins_icons_pack_builtin_supporting">„Material Symbols“ (kontūriniai), rinkinys, pateikiamas su „WM Keyboard“</string>
+    <string name="plugins_icons_pack_builtin_supporting">„Material Symbols“ (kontūriniai), rinkinys, pateikiamas su „Syntax“</string>
     <plurals name="plugins_icons_pack_delete_confirm_body">
         <item quantity="one">Programa ištrina savo %1$d piktogramą iš jūsų įrenginio.</item>
         <item quantity="other">Programa ištrina savo %1$d piktogramų iš jūsų įrenginio.</item>
@@ -10076,7 +10076,7 @@
     <string name="privacy_lock_use_pin">Naudoti PIN kodą</string>
     <string name="privacy_native_downloads_confirm_action">Įjungti</string>
     <string name="privacy_native_downloads_confirm_title">Atsisiųsti failus, kurių „F-Droid“ nepatikrino?</string>
-    <string name="privacy_native_downloads_info">Šioje „F-Droid“ laidoje trūksta kai kurių funkcijų veikimui reikalingų vietinių bibliotekų, pvz., balso įvedimo neprisijungus ar gramatikos tikrinimo. Įjungus šį nustatymą, klaviatūra atsisiunčia biblioteką pirmą kartą, kai funkcijai jos prireikia, iš „WM Keyboard“ duomenų saugyklos „GitHub“. Įjungdami šią funkciją, jūs pasirenkate apeiti „F-Droid“ patikrinimus: „F-Droid“ nesukūrė ir neperžiūrėjo šių failų. Prieš klaviatūrai naudojant failą, ji palygina jį su programėlėje integruota kontroline suma. Taip pat galite patys importuoti failus per Nustatymai › Apie › Saugykla.</string>
+    <string name="privacy_native_downloads_info">Šioje „F-Droid“ laidoje trūksta kai kurių funkcijų veikimui reikalingų vietinių bibliotekų, pvz., balso įvedimo neprisijungus ar gramatikos tikrinimo. Įjungus šį nustatymą, klaviatūra atsisiunčia biblioteką pirmą kartą, kai funkcijai jos prireikia, iš „Syntax“ duomenų saugyklos „GitHub“. Įjungdami šią funkciją, jūs pasirenkate apeiti „F-Droid“ patikrinimus: „F-Droid“ nesukūrė ir neperžiūrėjo šių failų. Prieš klaviatūrai naudojant failą, ji palygina jį su programėlėje integruota kontroline suma. Taip pat galite patys importuoti failus per Nustatymai › Apie › Saugykla.</string>
     <string name="privacy_native_downloads_title">Atsisiųsti funkcijų bibliotekas</string>
     <string name="privacy_on_device_info">Rašymas veikia visiškai šiame įrenginyje. Žodžių sąrašai, numatymas, automatinis taisymas, transliteracija ir jaustukų paieška yra programos dalis, ir nė vienam iš jų nereikia tinklo ryšio. Programa nerenka jokios informacijos apie jus ir neturi savo analizės įrankių. Rašysenos atpažinimas, teksto nuskaitymas ir QR nuskaitymas yra sukurti naudojant „Google ML Kit“, kuris siunčia savo diagnostiką „Google“, kol jūs jais naudojatės. Tik įrankiai naudoja tinklą, ir tik tuo momentu, kai juos paspaudžiate: vertimas, orai, žiniatinklio paieška, vaizdų paieška, GIF, lipdukai, žodyno paieška ir AI įrankiai. Kiekvieną iš jų galite išjungti įrankių ekrane.</string>
     <string name="privacy_other_apps_group_title">Kitos programėlės</string>
@@ -10121,10 +10121,10 @@
     <string name="privacy_permissions_network_state_title">Tinklo būsena</string>
     <string name="privacy_permissions_notifications_subtitle">Medijos valdikliai klaviatūroje ir vienkartiniai kodai iš jūsų pranešimų</string>
     <string name="privacy_permissions_notifications_title">Prieiga prie pranešimų</string>
-    <string name="privacy_permissions_one_entry_info">Klaviatūra turi penkias pritaikymo neįgaliesiems paslaugas: ekrano skaitytuvo gestus, dirbtinio intelekto ekrano skaitymą, padalytą ekraną, sistemos mygtukus ir jutiklinę pelę. Kiekviena iš jų yra atskira, kad galėtumėte suteikti tik jai reikalingą galią. Kai ši parinktis įjungta, „Android“ vietoje to pateikia vieną „WM Keyboard“ paslaugą, o ją įjungus klaviatūra įgyja visas penkias galias iš karto. Kiekviena dalis vis tiek veikia tik tada, kai naudojatės jos funkcija.\n\n      Perjungus paslepiami senieji įrašai, todėl po to „Android“ pritaikymo neįgaliesiems nustatymuose įjunkite naująjį. Jei naudojant „Shizuku“ arba „root“ suteikti saugūs rašymo nustatymai, klaviatūra tai atlieka už jus.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Sąraše „WM Keyboard“ rodykite vieną kartą „Android“ pritaikymo neįgaliesiems nustatymuose, o ne po kartą kiekvienai funkcijai</string>
+    <string name="privacy_permissions_one_entry_info">Klaviatūra turi penkias pritaikymo neįgaliesiems paslaugas: ekrano skaitytuvo gestus, dirbtinio intelekto ekrano skaitymą, padalytą ekraną, sistemos mygtukus ir jutiklinę pelę. Kiekviena iš jų yra atskira, kad galėtumėte suteikti tik jai reikalingą galią. Kai ši parinktis įjungta, „Android“ vietoje to pateikia vieną „Syntax“ paslaugą, o ją įjungus klaviatūra įgyja visas penkias galias iš karto. Kiekviena dalis vis tiek veikia tik tada, kai naudojatės jos funkcija.\n\n      Perjungus paslepiami senieji įrašai, todėl po to „Android“ pritaikymo neįgaliesiems nustatymuose įjunkite naująjį. Jei naudojant „Shizuku“ arba „root“ suteikti saugūs rašymo nustatymai, klaviatūra tai atlieka už jus.</string>
+    <string name="privacy_permissions_one_entry_subtitle">Sąraše „Syntax“ rodykite vieną kartą „Android“ pritaikymo neįgaliesiems nustatymuose, o ne po kartą kiekvienai funkcijai</string>
     <string name="privacy_permissions_one_entry_title">Vienas pritaikomumo įrašas</string>
-    <string name="privacy_permissions_one_entry_turn_on">Įjunkite „WM Keyboard“ įrašą „Android“ pritaikymo neįgaliesiems nustatymuose</string>
+    <string name="privacy_permissions_one_entry_turn_on">Įjunkite „Syntax“ įrašą „Android“ pritaikymo neįgaliesiems nustatymuose</string>
     <string name="privacy_permissions_overlay_subtitle">Plaukiojantis mygtukas, kuris atidaro klaviatūrą be teksto lauko</string>
     <string name="privacy_permissions_overlay_title">Rodymas virš kitų programų</string>
     <string name="privacy_permissions_runtime_group_title">Leidimai</string>
@@ -10148,7 +10148,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptinis grįžtamasis ryšys paspaudus klavišą</string>
     <string name="privacy_permissions_vibrate_title">Vibracija</string>
     <string name="privacy_qualcomm_licence_accept">Priimti ir atsisiųsti</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Kad DI veiktų NPU, klaviatūrai reikia „Qualcomm“ QNN vykdymo aplinkos jūsų telefono lustui (apie %1$s). Klaviatūra ją atsisiunčia iš „Qualcomm“ paketo „Maven Central“, todėl „Qualcomm“ suteikia šiuos failus pagal savo DI paketo licenciją, o ne „WM Keyboard“. Licencijoje nurodyta, kad turite būti 18 metų ar vyresni ir sutinkate su jos sąlygomis.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Kad DI veiktų NPU, klaviatūrai reikia „Qualcomm“ QNN vykdymo aplinkos jūsų telefono lustui (apie %1$s). Klaviatūra ją atsisiunčia iš „Qualcomm“ paketo „Maven Central“, todėl „Qualcomm“ suteikia šiuos failus pagal savo DI paketo licenciją, o ne „Syntax“. Licencijoje nurodyta, kad turite būti 18 metų ar vyresni ir sutinkate su jos sąlygomis.</string>
     <string name="privacy_qualcomm_licence_dialog_title">„Qualcomm“ licencija</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU vykdymo laikas</string>
     <string name="privacy_qualcomm_licence_view">Peržiūrėti licenciją</string>
@@ -11562,7 +11562,7 @@
         <item quantity="one">%1$d failas, %2$s</item>
         <item quantity="other">%1$d failai, %2$s</item>
     </plurals>
-    <string name="send_share_label">Siųsti naudojant „WM Keyboard“</string>
+    <string name="send_share_label">Siųsti naudojant „Syntax“</string>
     <string name="send_share_label_short">Siųsti su WMK</string>
     <string name="send_share_mode_link">Nuoroda</string>
     <string name="send_share_mode_nearby">Netoliese</string>
@@ -11574,9 +11574,9 @@
     <string name="send_share_sent">Išsiųsta %1$s</string>
     <string name="send_share_share">Bendrinti</string>
     <string name="send_share_sheet_info">Prideda „Siųsti naudojant WM klaviatūrą“ prie kitų programėlių bendrinimo meniu, šalia programėlių, kurioms bendrinate. Šis nustatymas įjungtas pagal nutylėjimą.</string>
-    <string name="send_share_sheet_subtitle">Siųskite su „WM Keyboard“, šalia programų, kuriomis dalinatės.</string>
+    <string name="send_share_sheet_subtitle">Siųskite su „Syntax“, šalia programų, kuriomis dalinatės.</string>
     <string name="send_share_sheet_title">Rodyti kitų programų bendrinimo lapuose</string>
-    <string name="send_share_title">Siųsti su „WM Keyboard“</string>
+    <string name="send_share_title">Siųsti su „Syntax“</string>
     <string name="send_share_to">Kam: %1$s</string>
     <string name="send_share_unreadable">Šių failų nepavyko perskaityti.</string>
     <string name="send_share_upload">Įkelti</string>
@@ -12553,7 +12553,7 @@
     </plurals>
     <string name="supporters_hero_none">Tapkite pirmuoju, prisidėjusiu prie iniciatyvos</string>
     <string name="supporters_hero_tagline">Nemokama, be skelbimų ir be mokamų lygių, dėka tokių žmonių kaip šie.</string>
-    <string name="supporters_intro">„WM Keyboard“ yra nemokama, be skelbimų ir be mokamų lygių. Šie žmonės vis tiek ją parėmė. Čia rodomas tik kiekvieno nurodytas vardas. Svetainėje esančiame sąraše taip pat rodoma, ką kiekvienas paaukojo.</string>
+    <string name="supporters_intro">„Syntax“ yra nemokama, be skelbimų ir be mokamų lygių. Šie žmonės vis tiek ją parėmė. Čia rodomas tik kiekvieno nurodytas vardas. Svetainėje esančiame sąraše taip pat rodoma, ką kiekvienas paaukojo.</string>
     <string name="supporters_just_now">Ką tik</string>
     <string name="supporters_kind_member">Narys</string>
     <string name="supporters_kind_tip">Arbatpinigiai</string>
@@ -12592,7 +12592,7 @@
     <string name="text_actions_settings_show_ask_ai">Klausti dirbtinio intelekto lape</string>
     <string name="text_actions_settings_show_look_up">Ieškoti lape</string>
     <string name="text_actions_settings_show_note">Išsaugoti kaip užrašą lape</string>
-    <string name="text_actions_settings_show_subtitle">Rodyti šį mygtuką skydelyje, kurį „WM Keyboard“ atveria iš pasirinkimo meniu</string>
+    <string name="text_actions_settings_show_subtitle">Rodyti šį mygtuką skydelyje, kurį „Syntax“ atveria iš pasirinkimo meniu</string>
     <string name="text_actions_settings_show_translate">Versti lape</string>
     <string name="text_actions_settings_translate_info">Prideda „WM Translate“ į meniu, kurį kitos programos rodo pažymėtam tekstui. Bakstelėjimas atidaro pasirinkto teksto vertimą tiesiogiai. Vertimo įrankis turi būti įjungtas. Šis nustatymas išjungtas pagal numatytuosius nustatymus.</string>
     <string name="text_actions_settings_translate_subtitle">Įrašas, kuris atidaromas tiesiai vertime. Reikalingas vertimo įrankis</string>
@@ -13169,9 +13169,9 @@
         <item quantity="other">Importuojamos temos: perskaityta %d</item>
     </plurals>
     <string name="theme_import_clink_subtitle">Failas .clinktheme</string>
-    <string name="theme_import_damaged_error">Tai yra „WM Keyboard“ apipavidalinimo tema, tačiau failas yra pažeistas arba neužbaigtas. Eksportuokite jį iš naujo, tuomet siųskite patį failą, o ne jo tekstą.</string>
+    <string name="theme_import_damaged_error">Tai yra „Syntax“ apipavidalinimo tema, tačiau failas yra pažeistas arba neužbaigtas. Eksportuokite jį iš naujo, tuomet siųskite patį failą, o ne jo tekstą.</string>
     <string name="theme_import_done_message">Programa importavo %1$s.</string>
-    <string name="theme_import_file_subtitle">„WM Keyboard“ tema arba kelių temų ZIP archyvas</string>
+    <string name="theme_import_file_subtitle">„Syntax“ tema arba kelių temų ZIP archyvas</string>
     <string name="theme_import_file_title">Temos failas</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">.flex temos failas</string>
@@ -13198,7 +13198,7 @@
     <string name="theme_import_row_title">Importuoti apipavidalinimą</string>
     <string name="theme_import_screenshot_subtitle">Spalvos, klavišo forma ir fonas, nuskaityti iš klaviatūros nuotraukos</string>
     <string name="theme_import_unreadable_error">Programėlė negalėjo perskaityti šio failo. Jis gali būti didesnis nei 64 MB arba jo nebėra.</string>
-    <string name="theme_import_wrong_file_error">Šis failas nėra „WM Keyboard“ tema.</string>
+    <string name="theme_import_wrong_file_error">Šis failas nėra „Syntax“ tema.</string>
     <string name="theme_key_background_title">Klavišo fonas</string>
     <string name="theme_key_border_title">Klavišo rėmelis</string>
     <string name="theme_key_caps_art_section_body">Paveikslėlis, rodomas tiesiai ant pačių klavišų, o ne už jų. Paveikslėlis ant klavišų padalija temos fono paveikslėlį į dalis – po vieną kiekviename klaviše, ir ten toliau rodomas animuotas paveikslėlis. Suliejimo slankiklis skiltyje „Lenta“ taip pat sulieja šias dalis.\n\n      Temos paveikslėlis yra toks pat kaip fono paveikslėlis skiltyje „Lenta“. Jei pakeisite arba pašalinsite jį vienoje vietoje, jis pasikeis abiejuose. Kai pasirinksite jį čia, jis bus rodomas ant klavišų, o lentoje tarp jų bus rodoma tik spalva arba gradientas. Kraštovaizdžio fono paveikslėlis, jei jį nustatysite, pakeis jį ant klavišų kraštovaizdžio režimu.</string>
@@ -13632,7 +13632,7 @@
     <string name="theme_skin_remove_action">Pašalinti klavišų apipavidalinimą</string>
     <string name="theme_skin_section_body">Rankomis piešti klavišai iš failo: kiekvienas klavišas nupieštas kaip vektorinių formų sluoksniai, nudažyti temos spalvomis. Failo išdėstymas atitinka „Kyng“ klaviatūros apvalkalo dokumentus. Klavišų grafika pakeičia klavišų spalvas, medžiagą ir kraštinę.</string>
     <string name="theme_skin_section_title">Mygtukų dizainas</string>
-    <string name="theme_skin_unreadable">Šiame faile nėra klavišų apipavidalinimo, kurį „WM Keyboard“ galėtų nuskaityti.</string>
+    <string name="theme_skin_unreadable">Šiame faile nėra klavišų apipavidalinimo, kurį „Syntax“ galėtų nuskaityti.</string>
     <string name="theme_sound_title">Klavišų garsas</string>
     <string name="theme_strip_sheet_title">Pasiūlymų juosta</string>
     <string name="theme_suggestion_bar_body">Spalva už juostų virš ir po klavišais. Tai pasiūlymų juosta, įrankių juosta, jaustukų eilutė, simbolių eilutė, žodyno juosta, išgalvoto teksto juosta ir pasirinkimo makrokomandos. Nustačius „Automatinis“, juostos rodo klaviatūros spalvą, vaizdą arba gradientą. Juostoje esantys žodžiai išlaiko savo spalvą iš klaviatūros. Jei šią spalvą padarysite labai besiskiriančią nuo klaviatūros, taip pat nustatykite pasiūlymų tekstą skydelių ir pasiūlymų grupėje.</string>
@@ -13804,10 +13804,10 @@
     <string name="tool_open_page_subtitle">Atidaro savo ekraną šioje programėlėje</string>
     <string name="tool_open_screen_subtitle">Pilnas ekranas, taip, kaip jį atidaro jo piktograma pagrindiniame ekrane</string>
     <string name="tool_open_title">Atidaryti už klaviatūros ribų</string>
-    <string name="tool_screen_not_current">Šis įrankis veikia „WM Keyboard“ viduje. Padarykite „WM Keyboard“ savo klaviatūra, kad galėtumėte ją atidaryti čia.</string>
+    <string name="tool_screen_not_current">Šis įrankis veikia „Syntax“ viduje. Padarykite „Syntax“ savo klaviatūra, kad galėtumėte ją atidaryti čia.</string>
     <string name="tool_screen_starting">Paleidžiama WM klaviatūra…</string>
     <string name="tool_shortcut_field_hint">Tekstas, kurį įrankis įrašo, rodomas čia</string>
-    <string name="tool_shortcut_not_current">Įrankis atsidaro „WM Keyboard“, kuri nėra šiuo metu naudojama klaviatūra</string>
+    <string name="tool_shortcut_not_current">Įrankis atsidaro „Syntax“, kuri nėra šiuo metu naudojama klaviatūra</string>
     <string name="tool_shortcut_switch_action">Perjungti klaviatūrą</string>
     <string name="toolai_ai_action_append_info">Rezultatas pridedamas po jūsų teksto. Jūsų tekstas lieka toks pat. Kai tai išjungta, rezultatas užima jūsų teksto vietą.</string>
     <string name="toolai_ai_action_append_subtitle">Pakeitimas prideda rezultatą po jūsų teksto, o ne vietoje jo</string>
@@ -13852,7 +13852,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Importuoti iš „WM Translate“</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Perkelia „WM Translate“ veiksmus. Pakartotinis importavimas juos atnaujina.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">„WM Translate“ neturi bendrinamų veiksmų.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">„WM Translate“ neatsakė. Atnaujinkite jį arba įjunkite jo „WM Keyboard“ ryšį.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">„WM Translate“ neatsakė. Atnaujinkite jį arba įjunkite jo „Syntax“ ryšį.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Importuotas %1$d veiksmas iš „WM Translate“.</item>
         <item quantity="other">Importuoti %1$d veiksmai iš „WM Translate“.</item>
@@ -13928,7 +13928,7 @@
     <string name="toolai_ai_builtin_wikipedia_subtitle">Skaito straipsnio santrauką enciklopedijos įrankio naudojama Vikipedijos kalba</string>
     <string name="toolai_ai_builtin_wikipedia_title">Vikipedija</string>
     <string name="toolai_ai_builtin_wm_docs_subtitle">Ieško šios klaviatūros dokumentacijoje, kad atsakytų į klausimus apie pačią klaviatūrą. Į dokumentacijos svetainę siunčia tik paieškos žodžius.</string>
-    <string name="toolai_ai_builtin_wm_docs_title">„WM Keyboard“ dokumentacija</string>
+    <string name="toolai_ai_builtin_wm_docs_title">„Syntax“ dokumentacija</string>
     <string name="toolai_ai_chat_delete_body">Tai ištrins %1$s. Šio veiksmo anuliuoti negalima.</string>
     <string name="toolai_ai_chat_delete_many_body">Pasirinkti pokalbiai bus visam laikui ištrinti. Šio veiksmo atšaukti negalima.</string>
     <plurals name="toolai_ai_chat_delete_many_title">
@@ -14111,9 +14111,9 @@
     <string name="toolai_ai_translate_to_hint">Pavyzdžiui, anglų, bengalų, japonų</string>
     <string name="toolai_ai_translate_to_label">Tikslinė kalba vertimo veiksmui</string>
     <string name="toolai_api_key_yours_hint">Programėlė naudoja jūsų raktą</string>
-    <string name="toolai_assistant_info">Įtraukia „WM Keyboard“ į „Android“ skaitmeninio asistente programėlių sąrašą. Jį pasirinkus, ilgai paspaudus pagrindinį arba įjungimo mygtuką arba perbraukus aukštyn iš apatinio kampo, atidaromas trumpas meniu virš esamos programėlės: klauskite apie ekraną, paaiškinkite jį, išverskite, klauskite balsu arba pradėkite pokalbį. Kiekvienas iš jų atidaro AI pokalbį su AI įrankio modeliais ir įrankiais, ir niekas neišsiunčiama, kol patys neišsiųsite. Ekrano tekstas įtraukiamas tik tada, kai „Android“ asistente nustatymuose įjungta parinktis „Naudoti tekstą iš ekrano“. Kol „WM Keyboard“ yra asistentas, ji taip pat yra telefono kalbos atpažinimo priemonė, naudojanti variklius, esančius balso rinkimo ekrane. Tai įjungus, asistentas nepasikeičia: pasirinkite „WM Keyboard“ toliau pateiktoje eilutėje.</string>
-    <string name="toolai_assistant_pick_hint">Šiame puslapyje palieskite skaitmeninio asistento programėlę ir pasirinkite „WM Keyboard“</string>
-    <string name="toolai_assistant_pick_subtitle">Atidaro „Android“ nustatymus, kuriuose galima pasirinkti „WM Keyboard“</string>
+    <string name="toolai_assistant_info">Įtraukia „Syntax“ į „Android“ skaitmeninio asistente programėlių sąrašą. Jį pasirinkus, ilgai paspaudus pagrindinį arba įjungimo mygtuką arba perbraukus aukštyn iš apatinio kampo, atidaromas trumpas meniu virš esamos programėlės: klauskite apie ekraną, paaiškinkite jį, išverskite, klauskite balsu arba pradėkite pokalbį. Kiekvienas iš jų atidaro AI pokalbį su AI įrankio modeliais ir įrankiais, ir niekas neišsiunčiama, kol patys neišsiųsite. Ekrano tekstas įtraukiamas tik tada, kai „Android“ asistente nustatymuose įjungta parinktis „Naudoti tekstą iš ekrano“. Kol „Syntax“ yra asistentas, ji taip pat yra telefono kalbos atpažinimo priemonė, naudojanti variklius, esančius balso rinkimo ekrane. Tai įjungus, asistentas nepasikeičia: pasirinkite „Syntax“ toliau pateiktoje eilutėje.</string>
+    <string name="toolai_assistant_pick_hint">Šiame puslapyje palieskite skaitmeninio asistento programėlę ir pasirinkite „Syntax“</string>
+    <string name="toolai_assistant_pick_subtitle">Atidaro „Android“ nustatymus, kuriuose galima pasirinkti „Syntax“</string>
     <string name="toolai_assistant_pick_title">Pasirinkite telefono asistentą</string>
     <string name="toolai_assistant_subtitle">Asistento gestas atveria dirbtinio intelekto pokalbių veiksmų meniu</string>
     <string name="toolai_assistant_title">Naudoti kaip telefono asistentą</string>
@@ -14267,7 +14267,7 @@
     <string name="toolai_strip_suggest_chars_info">Kiek simbolių prieš žymeklį pateikiama modeliui su kiekviena užklausa. Daugiau teksto suteikia modeliui daugiau medžiagos ir geresnių pasiūlymų. Mažiau teksto yra greitesnis ir mažiau to, ką parašėte, yra išsiunčiama.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Kiek simbolių prieš žymeklį siunčiama su kiekviena užklausa</string>
     <string name="toolai_strip_suggest_chars_title">Siunčiamas tekstas</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Taip pat išsiunčia paskutines žinutes ekrane, kad pasiūlymai atitiktų pokalbį, o tuščioje žinutės dėžutėje atsirastų atsakymo pradžia. Reikia „WM Keyboard AI“ ekrano skaitymo paslaugos.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Taip pat išsiunčia paskutines žinutes ekrane, kad pasiūlymai atitiktų pokalbį, o tuščioje žinutės dėžutėje atsirastų atsakymo pradžia. Reikia „Syntax AI“ ekrano skaitymo paslaugos.</string>
     <string name="toolai_strip_suggest_chat_title">Naudokite pokalbį ekrane</string>
     <string name="toolai_strip_suggest_composing_delay_title">Palaukti prieš klausiant žodžio viduryje</string>
     <string name="toolai_strip_suggest_composing_info">Klaviatūra taip pat teiraujasi modelio, kai rašote žodį, ir kinų ar japonų skaitymo konvertavimui. Tai siunčia daug daugiau užklausų, kas mokamam paslaugų teikėjui kainuoja brangiau. Modelis, kuris mąsto prieš atsakydamas, tam per lėtas ir praleidžiamas.</string>
@@ -14550,7 +14550,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Išsaugoti visą 4:3 nuotrauką, o ne tik vaizdą ieškiklyje</string>
     <string name="tooldetail_camera_fullframe_title">Siųsti visą nuotrauką</string>
     <string name="tooldetail_camera_gallery_info">Šis nustatymas pagal numatytuosius nustatymus yra išjungtas, nes čia darytos nuotraukos paprastai yra vienkartinės ir nėra skirtos saugoti. Įjungta: klaviatūra nukopijuoja kiekvieną nuotrauką į galeriją ir taip pat ją išsiunčia.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Taip pat laikykite nuotraukas aplanke Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Taip pat laikykite nuotraukas aplanke Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Išsaugoti galerijoje</string>
     <string name="tooldetail_camera_haptics_title">Haptika</string>
     <string name="tooldetail_camera_info">Klaviatūra apkerpa nuotraukas iki to, ką rodo vaizdo ieškiklis, išsaugo jas privačioje programos saugykloje ir išsiunčia į pokalbį. Nieko nepatenka į jūsų galeriją, o kamera veikia tik tol, kol įrankis atidarytas.\n\n      Įjunkite „Siųsti visą nuotrauką“, jei norite viso 4:3 vaizdo, o ne tik dalies vaizdo ieškiklyje.</string>
@@ -14732,8 +14732,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Tai atidaro klaviatūros dokumentų skaitytuvą. Jis randa puslapį fotoaparato vaizde ar nuotraukoje, leidžia perkelti jo kampus, ištiesina jį ir gali išvalyti iki balto popieriaus lapo spalvotai, pilkai arba juodai baltai. Nuskaityti puslapiai grąžinami kaip vaizdai. Klaviatūra įdeda juos į pokalbį kaip fotoaparato nuotrauką, kai ji vėl atidaroma. Viskas veikia jūsų įrenginyje, be „Google Play“ paslaugų.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Nuskaitykite naudodami klaviatūros integruotą skaitytuvą vietoj „Google“ skaitytuvo</string>
     <string name="tooldetail_doc_scan_builtin_title">Naudoti integruotą skaitytuvą</string>
-    <string name="tooldetail_doc_scan_gallery_info">Taip pat išsaugo kiekvieną nuskaitytą puslapį aplanke Pictures/WM Keyboard, kad po išsiuntimo turėtumėte kopiją. Šis nustatymas pagal nutylėjimą yra išjungtas.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Taip pat išsaugokite nuskaitytus puslapius aplanke „Pictures/WM Keyboard“</string>
+    <string name="tooldetail_doc_scan_gallery_info">Taip pat išsaugo kiekvieną nuskaitytą puslapį aplanke Pictures/Syntax, kad po išsiuntimo turėtumėte kopiją. Šis nustatymas pagal nutylėjimą yra išjungtas.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Taip pat išsaugokite nuskaitytus puslapius aplanke „Pictures/Syntax“</string>
     <string name="tooldetail_doc_scan_gallery_title">Išsaugoti galerijoje</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Integruotas skaitytuvas atsidaro klavišų vietoje, kaip ir teksto skaitytuvas, o programėlė lieka matoma virš jo. Tai išjungus, skaitytuvas atsidaro per visą ekraną. Šis nustatymas pagal numatytuosius nustatymus yra įjungtas.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Integruotas skaitytuvas atsidaro klavišų vietoje, kaip ir teksto skaitytuvas. Išjungta: per visą ekraną</string>
@@ -14820,7 +14820,7 @@
     <string name="tooldetail_grammar_giella_installed">Versija %1$s, %2$s. Tikrina pirmiausia, kai klaviatūra yra šia kalba.</string>
     <string name="tooldetail_grammar_giella_module_info">GiellaLT gramatikos tikrinimas yra papildoma klaviatūros dalis. Ji gaunama su pirmuoju atsisiųstu gramatikos tikrintuvu.</string>
     <string name="tooldetail_grammar_giella_size">Parsisiunčiama %1$s, %2$s</string>
-    <string name="tooldetail_grammar_info">Gramatikos tikrinimas vykdomas jūsų įrenginyje naudojant „Harper“ variklį, tą patį, kuris naudojamas „harper-ls“. Jis veikia neprisijungus ir neįkelia nieko, ką rašote. Atidarykite įrankį rašydami, kad pamatytumėte problemas su vieno paspaudimo pataisymais. Skydelyje esantis dialekto lustas taip pat keičia dialektą.\n\n      „Harper“ taip pat gali veikti kaip „Android“ sistemos rašybos tikrintuvas. Pabraukimai ir taisymo meniu kitose programose tada taip pat gaunami iš jo. Aukščiau esantis mygtukas atidaro sistemos rašybos tikrintuvo ekraną. Ten pasirinkite „WM Keyboard“. Jis seka jūsų pasirinktą dialektą. Jei jūsų įrenginys slepia tą ekraną, mygtukas atidaro įvesties metodo nustatymus.</string>
+    <string name="tooldetail_grammar_info">Gramatikos tikrinimas vykdomas jūsų įrenginyje naudojant „Harper“ variklį, tą patį, kuris naudojamas „harper-ls“. Jis veikia neprisijungus ir neįkelia nieko, ką rašote. Atidarykite įrankį rašydami, kad pamatytumėte problemas su vieno paspaudimo pataisymais. Skydelyje esantis dialekto lustas taip pat keičia dialektą.\n\n      „Harper“ taip pat gali veikti kaip „Android“ sistemos rašybos tikrintuvas. Pabraukimai ir taisymo meniu kitose programose tada taip pat gaunami iš jo. Aukščiau esantis mygtukas atidaro sistemos rašybos tikrintuvo ekraną. Ten pasirinkite „Syntax“. Jis seka jūsų pasirinktą dialektą. Jei jūsų įrenginys slepia tą ekraną, mygtukas atidaro įvesties metodo nustatymus.</string>
     <string name="tooldetail_grammar_no_suggestions_info">Rašybos klaidos pabraukiamos, o palietus vieną iš jų nepasirodo iššokantis langas su pataisymais. Naudokite tai, jei norite tik matyti klaidas ir jas ištaisyti patys. Šis nustatymas pagal nutylėjimą yra išjungtas.</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">Pažymėkite rašybos klaidas, bet nesiūlykite taisymų</string>
     <string name="tooldetail_grammar_no_suggestions_title">Tik pabraukti, be pataisymų iššokančiojo lango</string>
@@ -15031,7 +15031,7 @@
     <string name="tooldetail_launcher_route_vivo">„vivo“ mažas langas</string>
     <string name="tooldetail_launcher_route_xiaomi">„Xiaomi“ mažas langas</string>
     <string name="tooldetail_launcher_shizuku_allow">Veikia. Palieskite, kad leistumųte „WM“ klaviatţurai</string>
-    <string name="tooldetail_launcher_shizuku_denied">„Shizuku“ buvo nurodyta daugiau neklausti. Leiskite „WM Keyboard“ „Shizuku“ programėlių sąraše.</string>
+    <string name="tooldetail_launcher_shizuku_denied">„Shizuku“ buvo nurodyta daugiau neklausti. Leiskite „Syntax“ „Shizuku“ programėlių sąraše.</string>
     <string name="tooldetail_launcher_shizuku_get">Leidžia programėlėms atsidaryti plaukiojančiame arba padalytame ekrane telefonuose, kurie tam prieštarauja. Palieskite, kad gautumėte „Shizuku“</string>
     <string name="tooldetail_launcher_shizuku_on">Leidžiama. Plaukiojantys langai ir padalintas ekranas gali tai naudoti ten, kur niekas kita neveikia</string>
     <string name="tooldetail_launcher_shizuku_start">Įdiegta, neveikia. Bakstelėkite, kad atidarytumėte ir paleistumėte</string>
@@ -15130,7 +15130,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Kurios programos laikomos muzikos programomis. Pasirinkta: %1$d</string>
     <string name="tooldetail_mediactl_apps_title">Muzikos grotuvai</string>
     <string name="tooldetail_mediactl_group">Medijos valdymas</string>
-    <string name="tooldetail_mediactl_info">„Android“ leidžia programai skaityti kitų programų atkūrimą tik per pranešimų klausytoją. „WM Keyboard“ registruojamas klausytojas neskaito jokių pranešimų. Jis egzistuoja tam, kad medijos įrankis galėtų rasti seansą, kurį jis valdo.</string>
+    <string name="tooldetail_mediactl_info">„Android“ leidžia programai skaityti kitų programų atkūrimą tik per pranešimų klausytoją. „Syntax“ registruojamas klausytojas neskaito jokių pranešimų. Jis egzistuoja tam, kad medijos įrankis galėtų rasti seansą, kurį jis valdo.</string>
     <string name="tooldetail_mediactl_pin_info">Smeigtukas yra laikinas. Jis atsiranda įrankių juostos pabaigoje, niekada neperkelia jūsų pačių prisegtų įrankių ir dingsta, kai dingsta grotuvas. Jei jau prisegėte medijos įrankį, niekas nepasikeis.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Kai groja muzikos programa, įrankių juostoje palikite tik medijos įrankį</string>
     <string name="tooldetail_mediactl_pin_title">Prisegti grojant muzikai</string>
@@ -15450,8 +15450,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Atkuria apie 7 % pažeisto kodo. Talpina daugiausia teksto</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Atkuria apie 15 %. Tinka kodui ekrane</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Atkuria apie 25 %. Tinka spausdinamam kodui</string>
-    <string name="tooldetail_qr_gen_gallery_info">Taip pat išsaugo kiekvieną sukurtą kodą aplanke „Pictures/WM Keyboard“. Šis nustatymas pagal nutylėjimą yra išjungtas.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Taip pat išsaugokite sugeneruotus kodus aplanke Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Taip pat išsaugo kiekvieną sukurtą kodą aplanke „Pictures/Syntax“. Šis nustatymas pagal nutylėjimą yra išjungtas.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Taip pat išsaugokite sugeneruotus kodus aplanke Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Išsaugoti galerijoje</string>
     <string name="tooldetail_qr_gen_send_image_desc">Visada paprastas vaizdas, kurį priima kiekviena programa</string>
     <string name="tooldetail_qr_gen_send_info">Kai kurios pokalbių programėlės rodo paprastą gaunamą vaizdą be burbulo. Tai gali atrodyti kaip lipdukas, nors buvo išsiųsta kaip vaizdas. Lipdukų režimas siūlo „WhatsApp“ lipduko tipą, jei programėlė jį palaiko.</string>
@@ -15529,10 +15529,10 @@
     <string name="tooldetail_remote_pair_code_field">Kodas televizoriaus ekrane</string>
     <string name="tooldetail_remote_pair_connecting">Jungiamasi…</string>
     <string name="tooldetail_remote_pair_done">Sureguliuota. Nuotolinis valdiklis yra klaviatūros nuotolinio valdymo pulte.</string>
-    <string name="tooldetail_remote_pair_lg">Pažiūrėkite į televizorių: jis klausia, ar priimti „WM Keyboard“. Televizoriaus nuotolinio valdymo pulteliu pasirinkite „Priimti“.</string>
+    <string name="tooldetail_remote_pair_lg">Pažiūrėkite į televizorių: jis klausia, ar priimti „Syntax“. Televizoriaus nuotolinio valdymo pulteliu pasirinkite „Priimti“.</string>
     <string name="tooldetail_remote_pair_refused">Televizorius atsisakė. Bandykite dar kartą ir patvirtinkite televizoriuje.</string>
     <string name="tooldetail_remote_pair_roku_blocked">„Roku“ atmesta nuotolinio valdymo pultelių užklausas. „Roku“ įrenginyje atidarykite „Settings“ (nustatymus), „System“ (sistemą), „Advanced system settings“ (išplėstinius sistemos nustatymus), „Control by mobile apps“ (valdymas mobiliosiomis programėlėmis) ir leiskite tinklo prieigą.</string>
-    <string name="tooldetail_remote_pair_samsung">Pažiūrėkite į televizorių: jame klausiama, ar leisti „WM Keyboard“. Televizoriaus nuotolinio valdymo pulteliu pasirinkite „Leisti“.</string>
+    <string name="tooldetail_remote_pair_samsung">Pažiūrėkite į televizorių: jame klausiama, ar leisti „Syntax“. Televizoriaus nuotolinio valdymo pulteliu pasirinkite „Leisti“.</string>
     <string name="tooldetail_remote_pair_timed_out">Per televizorių laiku niekas neatsakė. Bandykite dar kartą ir patvirtinkite raginimą.</string>
     <string name="tooldetail_remote_pair_title">Susieti %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Šiuo adresu niekas neatsakė. Patikrinkite, ar televizorius įjungtas ir prijungtas prie to paties „Wi-Fi“ tinklo kaip ir šis telefonas.</string>
@@ -15674,8 +15674,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Sąrašo nepavyko gauti. Vietoj to įveskite serverio adresą skiltyje „Sąranka“.</string>
     <string name="tooldetail_speed_run_group">Vykdymas</string>
     <string name="tooldetail_speed_run_info">Vykdymo metu serveris „pinginamas“ dešimt kartų, tada atsisiunčiama čia nustatytam laikui, o tada įkeliama tokiam pačiam laikui. Pagrindiniuose skaičiuose neįtrauktas pirmasis penktadalis kiekvieno perdavimo, kai ryšiai dar tik užmezgami.</string>
-    <string name="tooldetail_speed_save_gallery_info">Kiekvienos išsiųstos kortelės kopija išsaugoma aplanke „Pictures/WM Keyboard“. Skydelyje esantis mygtukas „Išsaugoti“ išsaugo kortelę nepriklausomai nuo to, ar ši parinktis įjungta, ar išjungta. Pagal nutylėjimą šis nustatymas yra išjungtas.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Kiekvienos išsiųstos kortelės kopija patenka į „Pictures/WM Keyboard“. Skydelio mygtukas „Išsaugoti“ išsaugo vieną kopiją, nepriklausomai nuo to, ar tai įjungta, ar ne.</string>
+    <string name="tooldetail_speed_save_gallery_info">Kiekvienos išsiųstos kortelės kopija išsaugoma aplanke „Pictures/Syntax“. Skydelyje esantis mygtukas „Išsaugoti“ išsaugo kortelę nepriklausomai nuo to, ar ši parinktis įjungta, ar išjungta. Pagal nutylėjimą šis nustatymas yra išjungtas.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Kiekvienos išsiųstos kortelės kopija patenka į „Pictures/Syntax“. Skydelio mygtukas „Išsaugoti“ išsaugo vieną kopiją, nepriklausomai nuo to, ar tai įjungta, ar ne.</string>
     <string name="tooldetail_speed_save_gallery_title">Išsaugoti išsiųstas korteles galerijoje</string>
     <string name="tooldetail_speed_send_mode_image">Paveikslėlis</string>
     <string name="tooldetail_speed_send_mode_info">Kaip siunčiama lipduko dydžio kortelė. Lipdukas rodomas didelis su permatomu fonu programėlėse, kurios palaiko lipdukus. Nuotrauka veikia kiekvienoje programėlėje. Kito dydžio kortelės visada siunčiamos kaip nuotraukos.</string>
@@ -17750,8 +17750,8 @@
     <string name="update_action_later">Ne dabar</string>
     <string name="update_action_notes">Kas naujo</string>
     <string name="update_action_update">Atnaujinti dabar</string>
-    <string name="update_card_available_body">Naujesnė „WM Keyboard“ versija yra %1$s. Jūs pasirenkate, kada ją atsisiųsti ir kada įdiegti.</string>
-    <string name="update_card_available_body_versioned">„WM Keyboard“ %1$s yra %2$s versijos. Jūs pasirenkate, kada ją atsisiųsti ir kada įdiegti.</string>
+    <string name="update_card_available_body">Naujesnė „Syntax“ versija yra %1$s. Jūs pasirenkate, kada ją atsisiųsti ir kada įdiegti.</string>
+    <string name="update_card_available_body_versioned">„Syntax“ %1$s yra %2$s versijos. Jūs pasirenkate, kada ją atsisiųsti ir kada įdiegti.</string>
     <string name="update_card_available_title">Yra naujinimų</string>
     <string name="update_card_downloading_title">Atsisiunčiamas naujinys</string>
     <string name="update_card_installing_body">Programa netrukus bus paleista iš naujo.</string>
@@ -17848,7 +17848,7 @@
     <string name="video_gif_used_whole">Bus panaudotas visas vaizdo įrašas.</string>
     <string name="video_gif_working">Jei tai paslėpsite, GIF vis tiek bus sukurtas. Norėdami pamatyti, kaip sekasi, arba jį atšaukti, atidarykite neprisijungus pasiekiamų GIF paketų ekraną.</string>
     <string name="video_gif_working_more">Kitas vaizdo įrašas bus po šio.</string>
-    <string name="video_gif_working_shared">Šis langas lieka atidarytas, kol GIFbaigiamas kurti, nes „WM Keyboard“ gali naudoti bendrinamą vaizdo įrašą tik tol, kol jis atidarytas. Galite perjungti į kitą programą. Jei „Android“ pirmiausia uždarys šį langą, niekas nebus pridėta.</string>
+    <string name="video_gif_working_shared">Šis langas lieka atidarytas, kol GIFbaigiamas kurti, nes „Syntax“ gali naudoti bendrinamą vaizdo įrašą tik tol, kol jis atidarytas. Galite perjungti į kitą programą. Jei „Android“ pirmiausia uždarys šį langą, niekas nebus pridėta.</string>
     <string name="vocab_add_antonyms_label">Antonimai, atskirti kableliais</string>
     <string name="vocab_add_definition_label">Apibrėžimas</string>
     <string name="vocab_add_example_label">Pavyzdinis sakinys</string>
@@ -18162,8 +18162,8 @@
     <string name="voice_input_error_no_engine">Šiai kalbai nėra paruošto balso variklio. Atsisiųskite modelį arba nustatykite serverį skiltyje „Balso įvedimas“.</string>
     <string name="voice_input_error_no_speech">Nieko neišgirdau</string>
     <string name="voice_input_error_other">Nepavyko atpažinti žodžių</string>
-    <string name="voice_input_error_permission">„WM Keyboard“ reikalingas mikrofono leidimas</string>
-    <string name="voice_input_label">„WM Keyboard“ įvestis balsu</string>
+    <string name="voice_input_error_permission">„Syntax“ reikalingas mikrofono leidimas</string>
+    <string name="voice_input_label">„Syntax“ įvestis balsu</string>
     <string name="voice_input_listening">Klausoma…</string>
     <string name="voice_input_mic">Mikrofonas. Palieskite, kad baigtumėte</string>
     <string name="voice_input_retry">Bandyti dar kartą</string>
@@ -18340,9 +18340,9 @@
     <string name="voice_suppress_symbols_subtitle">Praleiskite atpažinimo įrenginio rašomus simbolius, tokius kaip @, $ ir %</string>
     <string name="voice_suppress_symbols_title">Slopinti simbolius</string>
     <string name="voice_system_info">Atpažinimui naudojamas jūsų įrenginio kalbos atpažinimo įrankis. „Android 12“ ir naujesnėse versijose jis veikia jūsų įrenginyje, kai įdiegtas kalbos modelis. Jei ne, kalbant garsas siunčiamas į atpažinimo paslaugą. Paspauskite ir palaikykite mikrofoną, kad kalbėtumėte racijos stiliumi. Atleidus, įrašymas sustoja.</string>
-    <string name="voice_system_input_info">Įtraukia „WM Keyboard“ į „Android“ balso įvesties programų sąrašą, kad naršyklės paieškos laukelio, užrašų programėlės ar paleidiklio mikrofonas galėtų naudoti šiame ekrane nustatytus variklius neatidarant klaviatūros. Kiekviena kalba naudoja savo variklį, kaip ir čia. Įjungus tai nepasikeičia telefono balso įvestis: pasirinkite „WM Keyboard“ po žemiau esančia eilute. Jei varikliu nustatytas telefono atpažinimo įrankis, užklausos siunčiamos jam. Išjungus šią parinktį, „WM Keyboard“ pašalinama iš sąrašo.</string>
-    <string name="voice_system_input_pick_hint">Šiame puslapyje bakstelėkite „Valso įvestis“ ir pasirinkite „WM Keyboard“</string>
-    <string name="voice_system_input_pick_subtitle">Atidaro „Android“ nustatymus, kuriuose galima pasirinkti „WM Keyboard“</string>
+    <string name="voice_system_input_info">Įtraukia „Syntax“ į „Android“ balso įvesties programų sąrašą, kad naršyklės paieškos laukelio, užrašų programėlės ar paleidiklio mikrofonas galėtų naudoti šiame ekrane nustatytus variklius neatidarant klaviatūros. Kiekviena kalba naudoja savo variklį, kaip ir čia. Įjungus tai nepasikeičia telefono balso įvestis: pasirinkite „Syntax“ po žemiau esančia eilute. Jei varikliu nustatytas telefono atpažinimo įrankis, užklausos siunčiamos jam. Išjungus šią parinktį, „Syntax“ pašalinama iš sąrašo.</string>
+    <string name="voice_system_input_pick_hint">Šiame puslapyje bakstelėkite „Valso įvestis“ ir pasirinkite „Syntax“</string>
+    <string name="voice_system_input_pick_subtitle">Atidaro „Android“ nustatymus, kuriuose galima pasirinkti „Syntax“</string>
     <string name="voice_system_input_pick_title">Pasirinkite telefono balso įvestį</string>
     <string name="voice_system_input_subtitle">Pasiūlyti klaviatūros balso variklius kaip telefono balso įvestį</string>
     <string name="voice_system_input_title">Balso įvestis kitoms programėlėms</string>

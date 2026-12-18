@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Težava je boljša prva izbira. Druga oseba ima lahko isto težavo. E-pošta je prav tako dobra, če je vaše poročilo zasebno. V obeh primerih s poročilom pošljite zgornje besedilo diagnostike. Pove, katera različica in katera naprava je to, in nikoli ne vsebuje besedila, ki ste ga vnesli.</string>
     <string name="about_feedback_title">Povratne informacije</string>
     <string name="about_follow_subtitle">Nasveti, nove funkcije in kratki videoposnetki</string>
-    <string name="about_follow_title">Sledite WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard je prosta programska oprema. Lahko jo uporabljate, spreminjate in posredujete drugim. Obvezno morate ohraniti obvestilo o avtorskih pravicah in besedilo licence.</string>
+    <string name="about_follow_title">Sledite Syntax</string>
+    <string name="about_free_software_body">Syntax je prosta programska oprema. Lahko jo uporabljate, spreminjate in posredujete drugim. Obvezno morate ohraniti obvestilo o avtorskih pravicah in besedilo licence.</string>
     <string name="about_launcher_name_info">To spremeni samo ime pod ikono, v predalu aplikacij in na začetnem zaslonu. Povsod drugje, na primer v nastavitvah aplikacij Android, na seznamu tipkovnic in v trgovinah z aplikacijami, aplikacija ohrani svoje polno ime. Če ste aplikacijo odprli z njene ikone, se ta zaslon znova odpre, ko spremenite ime. Vaš zaganjalnik lahko potrebuje nekaj sekund, da prikaže novo ime. Če ikona izgine z začetnega zaslona, jo znova dodajte iz predala aplikacij.</string>
-    <string name="about_launcher_name_subtitle">Pod ikono aplikacije prikaži \"WMK\", ne \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Pod ikono aplikacije prikaži \"WMK\", ne \"Syntax\"</string>
     <string name="about_launcher_name_title">Kratko ime aplikacije</string>
     <string name="about_launcher_shown_info">Izklopite to, da odstranite ikono. Tipkovnica bo še naprej delovala, te nastavitve pa bodo še vedno na dosegu roke: tipka za nastavitve na tipkovnici, vnos tipkovnice v Androidovih nastavitvah tipkovnice ali povezava do nastavitev. Bližnjice za dolg pritisk na ikoni bodo izginile skupaj z njo. V sistemu Android 10 in novejših lahko Android namesto tega vrne ikono, ki odpira stran s podatki o aplikaciji, saj to počne za vsako nameščeno aplikacijo, ki nima svoje ikone. Temu se izognejo le aplikacije, ki so bile nameščene s telefonom. Če želite to ustaviti za vse aplikacije, iz računalnika zaženite ukaz adb shell settings put global show_hidden_icon_apps_enabled 0.</string>
     <string name="about_launcher_shown_subtitle">Ikona aplikacije v predalu za aplikacije in na začetnem zaslonu</string>
@@ -259,7 +259,7 @@
     <string name="about_setting_links_subtitle">Kopirajte spletno povezavo, ki odpre eno nastavitev</string>
     <string name="about_setting_links_title">Povezave do nastavitev</string>
     <string name="about_settings_app_title">Aplikacija z nastavitvami</string>
-    <string name="about_share_blurb">Preizkusite WM Keyboard, zelo dobro aplikacijo za tipkovnico!</string>
+    <string name="about_share_blurb">Preizkusite Syntax, zelo dobro aplikacijo za tipkovnico!</string>
     <string name="about_share_chooser_title">Deli tipkovnico WM</string>
     <string name="about_share_fdroid_link">Deli povezavo F-Droid</string>
     <string name="about_share_github_link">Deli povezavo do GitHub-a</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Guganje</string>
     <string name="animations_zoom_label">Povečava</string>
     <string name="animations_zoom_pop_label">Povečava s skokom</string>
-    <string name="app_name">Tipkovnica WM</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Izberite orodje in potrdite, kam ga postavi vaš zaganjalnik</string>
     <string name="app_shortcuts_home_add_title">Dodaj orodje na domači zaslon</string>
     <string name="app_shortcuts_home_group">Domači zaslon</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">Bližnjica %1$s · tapnite za urejanje v sistemu Android</string>
     <string name="backup_android_shortcuts_off">Tipkovnica teh ne ponuja, ko je izklopljena možnost »Razširi bližnjice v slovarju Android«</string>
     <string name="backup_android_shortcuts_title">V osebnem slovarju sistema Android</string>
-    <string name="backup_android_unavailable_body">Android deli svoj osebni slovar samo s tipkovnico, ki je v uporabi. Nastavite WM Keyboard kot svojo trenutno tipkovnico in poskusite znova.</string>
+    <string name="backup_android_unavailable_body">Android deli svoj osebni slovar samo s tipkovnico, ki je v uporabi. Nastavite Syntax kot svojo trenutno tipkovnico in poskusite znova.</string>
     <string name="backup_android_unavailable_title">Androidov slovar ni na voljo</string>
     <string name="backup_auto_charging_info">To je tisto, kar je aplikacija vedno počela. Izklopite to, če svojo napravo redko polnite dovolj dolgo, saj varnostna kopija, ki nikoli ne najde polnilnika, nikoli ne steče in nič vas ne obvesti, da ni uspela. Samo delo je nekaj sekund kopiranja, zato porabi malo baterije.</string>
     <string name="backup_auto_charging_subtitle">Počakajte, da napravo priključite na napajanje</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Preizkušanje...</string>
     <string name="backup_location_type_subtitle">Kam naj gredo varnostne kopije?</string>
     <string name="backup_location_type_title">Dodaj lokacijo</string>
-    <string name="backup_locations_info">Vsaka samodejna varnostna kopija gre na mesta, ki jih označite v Samodejnem varnostnem kopiranju. Sinhronizacija uporablja mesta, ki jih označite v Sinhronizaciji naprav. Nič ne gre na strežnik WM Keyboard.</string>
+    <string name="backup_locations_info">Vsaka samodejna varnostna kopija gre na mesta, ki jih označite v Samodejnem varnostnem kopiranju. Sinhronizacija uporablja mesta, ki jih označite v Sinhronizaciji naprav. Nič ne gre na strežnik Syntax.</string>
     <string name="backup_locations_title">Lokacije</string>
     <string name="backup_mega_info">MEGA šifrira vsako datoteko v tem telefonu, preden jo naloži, tako kot to počne aplikacija MEGA. Aplikacija hrani sejno prijavo in ne vašega gesla. Če jo želite zaključiti, zaprite sejo v varnostnih nastavitvah aplikacije MEGA.</string>
     <string name="backup_move_word_desc">Premakni %1$s v jezik</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Večina naprav NAS v domačem omrežju ustvari lastno varnostno potrdilo, ki ga ni podpisal noben overitelj. Z vklopom te možnosti aplikacija sprejme to potrdilo, si zapomni tistega iz prve povezave in kasneje zavrne drugačnega. Za strežnik s podpisanim potrdilom pustite to možnost izklopljeno.</string>
     <string name="backup_nas_own_cert_subtitle">Večina naprav NAS v domačem omrežju uporablja potrdilo, ki so ga ustvarile same. Aplikacija si zapomni potrdilo prve povezave in kasneje zavrne drugo.</string>
     <string name="backup_nas_own_cert_title">Sprejmi potrdilo naprave NAS</string>
-    <string name="backup_nas_path_hint_qnap">Z vrha naprave NAS, z začetkom v skupni mapi, na primer /Public/WM Keyboard. Aplikacija ustvari mape pod skupno rabo.</string>
-    <string name="backup_nas_path_hint_synology">Od vrha naprave NAS. /home/Drive je vaš Synology Drive, zato /home/Drive/WM Keyboard postavi varnostne kopije tja. Aplikacija ustvari zadnje mape, če jih ni.</string>
+    <string name="backup_nas_path_hint_qnap">Z vrha naprave NAS, z začetkom v skupni mapi, na primer /Public/Syntax. Aplikacija ustvari mape pod skupno rabo.</string>
+    <string name="backup_nas_path_hint_synology">Od vrha naprave NAS. /home/Drive je vaš Synology Drive, zato /home/Drive/Syntax postavi varnostne kopije tja. Aplikacija ustvari zadnje mape, če jih ni.</string>
     <string name="backup_nas_server_hint_qnap">Na primer nas.local ali 192.168.1.20. Aplikacija uporablja HTTPS na vratih 443, če ne vnesete vrat. Povezave myQNAPcloud ne delujejo.</string>
     <string name="backup_nas_server_hint_synology">Na primer nas.local ali 192.168.1.20:5001. Aplikacija uporablja HTTPS na vratih 5001, če ne vnesete vrat. Naslovi QuickConnect ne delujejo.</string>
     <string name="backup_nas_server_label">Naslov</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Deli spremembe z drugimi napravami</string>
     <string name="backup_sync_enabled_title">Sinhroniziraj to napravo</string>
     <string name="backup_sync_error_memory">Med sinhronizacijo je tej napravi zmanjkalo pomnilnika. Odznačite nalepke ali teme pri sinhronizaciji in poskusite znova.</string>
-    <string name="backup_sync_error_newer">Druga naprava uporablja novejšo različico tipkovnice WM Keyboard in njene spremembe so zaščitene na način, ki ga ta različica ne more odpreti. Posodobite aplikacijo v tej napravi.</string>
+    <string name="backup_sync_error_newer">Druga naprava uporablja novejšo različico tipkovnice Syntax in njene spremembe so zaščitene na način, ki ga ta različica ne more odpreti. Posodobite aplikacijo v tej napravi.</string>
     <string name="backup_sync_error_passphrase">Druga naprava uporablja drugačno geslo. Na vseh napravah uporabite isto geslo.</string>
     <string name="backup_sync_error_too_big">Preveliko za sinhronizacijo s tem napravo: %1$s. Vse ostalo je bilo sinhronizirano.</string>
     <string name="backup_sync_error_too_big_remote">Datoteka iz druge naprave je prevelika, da bi jo ta naprava lahko prebrala, zato so bile njene spremembe izpuščene. Na tisti napravi počistite nalepke ali teme.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Teža</string>
     <string name="bergamot_module_title">Prevajalni pogon Firefox</string>
     <string name="chewing_module_title">Mehanizem Chewing Zhuyin</string>
-    <string name="clink_community_file_body">Clink posreduje elemente skupnosti samo aplikaciji Clink, zato jih tipkovnica WM Keyboard ne more prenesti. Izvozite jo iz Clinka (ali prosite osebo, ki jo je delila, za datoteko) in nato uvozite to datoteko sem.</string>
+    <string name="clink_community_file_body">Clink posreduje elemente skupnosti samo aplikaciji Clink, zato jih tipkovnica Syntax ne more prenesti. Izvozite jo iz Clinka (ali prosite osebo, ki jo je delila, za datoteko) in nato uvozite to datoteko sem.</string>
     <string name="clink_community_file_group">Prinašanje v</string>
     <string name="clink_community_import_subtitle">Datoteka .clinktheme ali .clinklayout ali Clinkova datoteka JSON</string>
     <string name="clink_community_import_title">Uvozi datoteko Clink</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">Tipkovnica bere aplikacijo v ospredju v trenutku, ko kopirate, prek dostopa do uporabe. Nekatere kopije nimajo izvorne aplikacije, na primer kopija iz sinhronizacije v ozadju. Noben podatek o vaši uporabi aplikacij ne zapusti vaše naprave.</string>
     <string name="clipboard_track_source_subtitle">Zabeleži, iz katere aplikacije izvira posnetek. Pritisnite in pridržite posnetek, da si ga ogledate. To zahteva dovoljenje za dostop do uporabe</string>
     <string name="clipboard_track_source_title">Prikaži izvorno aplikacijo</string>
-    <string name="clipboard_trim_copies_info">Zgodovina odložišča izpušča presledke in prelome vrstic okoli kopiranega besedila, sistemsko odložišče pa jih ohrani, zato jih lepljenje iz menija aplikacije lahko povrne. S to vklopljeno nastavitvijo se odstranijo tudi iz golega besedila v sistemskem odložišču, ne glede na to, kaj pravi nastavitev za spremembo sistemskega odložišča. Besedilo z več vrsticami izgubi le prazne vrstice pred njim in ohrani presledke pred prvo vrstico, tako da je kopirana koda še vedno poravnana. Koda, kopirana kot ena vrstica, izgubi zamik. Nič v besedilu se ne spremeni, kopija samo s presledki pa ostane nespremenjena. Prav tako oblikovano besedilo, ki bi izgubilo oblikovanje, slike, datoteke, povezave, ki jih aplikacija ne kopira kot navadno besedilo, kopije, ki so označene ali izgledajo kot geslo, kopije, narejene v polju za geslo, in kopije, ki jih tipkovnica ohranja zasebne. To deluje samo, ko je tipkovnica WM Keyboard vaša tipkovnica in je zgodovina odložišča vklopljena, ne pa med incognito načinom ali ko je telefon zaklenjen. V Androidu 13 in novejšem se lahko predogled kopiranja v telefonu posodobi ali ponovno prikaže s prirejenim besedilom. Od Androida 12 dalje se prirejeno besedilo šteje za kopirano iz tipkovnice WM Keyboard, zato lahko lepljenje nazaj v aplikacijo, iz katere je prišlo, prikaže Androidovo sporočilo, da je aplikacija lepila iz vašega odložišča. Ta nastavitev je privzeto izklopljena.</string>
+    <string name="clipboard_trim_copies_info">Zgodovina odložišča izpušča presledke in prelome vrstic okoli kopiranega besedila, sistemsko odložišče pa jih ohrani, zato jih lepljenje iz menija aplikacije lahko povrne. S to vklopljeno nastavitvijo se odstranijo tudi iz golega besedila v sistemskem odložišču, ne glede na to, kaj pravi nastavitev za spremembo sistemskega odložišča. Besedilo z več vrsticami izgubi le prazne vrstice pred njim in ohrani presledke pred prvo vrstico, tako da je kopirana koda še vedno poravnana. Koda, kopirana kot ena vrstica, izgubi zamik. Nič v besedilu se ne spremeni, kopija samo s presledki pa ostane nespremenjena. Prav tako oblikovano besedilo, ki bi izgubilo oblikovanje, slike, datoteke, povezave, ki jih aplikacija ne kopira kot navadno besedilo, kopije, ki so označene ali izgledajo kot geslo, kopije, narejene v polju za geslo, in kopije, ki jih tipkovnica ohranja zasebne. To deluje samo, ko je tipkovnica Syntax vaša tipkovnica in je zgodovina odložišča vklopljena, ne pa med incognito načinom ali ko je telefon zaklenjen. V Androidu 13 in novejšem se lahko predogled kopiranja v telefonu posodobi ali ponovno prikaže s prirejenim besedilom. Od Androida 12 dalje se prirejeno besedilo šteje za kopirano iz tipkovnice Syntax, zato lahko lepljenje nazaj v aplikacijo, iz katere je prišlo, prikaže Androidovo sporočilo, da je aplikacija lepila iz vašega odložišča. Ta nastavitev je privzeto izklopljena.</string>
     <string name="clipboard_trim_copies_subtitle">Presledki in prelomi vrstic okoli golega besedila se prav tako odstranijo iz sistemskega odložnika</string>
     <string name="clipboard_trim_copies_title">Obreűi kopirano besedilo</string>
     <string name="clipboard_tuck_after_expired">Ko mu poteče čas</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Ko posnamete zaslonsko sliko te aplikacije, se odpre obrazec za povratne informacije s priloženo sliko, ki je pripravljena za pošiljanje. Dokler ne pritisnete gumba za pošiljanje, se ne pošlje ničesar. Ta nastavitev je privzeto izklopljena.</string>
     <string name="feedback_screenshot_needs_14">Zahteva Android 14 ali novejši, ki aplikaciji pove, kdaj je na posnetku zaslona</string>
     <string name="feedback_screenshot_not_saved">Zaslonske slike ni bilo mogoče shraniti v tej različici Androida. Naredite posnetek zaslona, da jo priložite sami.</string>
-    <string name="feedback_screenshot_saved">Zaslonska slika je shranjena v vaši galeriji v mapi Slike › WM Keyboard. Od tam jo priložite k težavi.</string>
+    <string name="feedback_screenshot_saved">Zaslonska slika je shranjena v vaši galeriji v mapi Slike › Syntax. Od tam jo priložite k težavi.</string>
     <string name="feedback_screenshot_subtitle">Zajem zaslona te aplikacije odpre obrazec za povratne informacije s tem zaslonom</string>
     <string name="feedback_screenshot_title">Zajem zaslona za pošiljanje povratnih informacij</string>
     <string name="feedback_send_email">E-pošta</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">Kaj nam želite povedati?</string>
     <string name="feedback_title">Pošlji povratne informacije</string>
     <string name="feedback_topic_copied">Vaše poročilo je kopirano. Prilepite ga v temo, ki se odpre.</string>
-    <string name="feedback_topic_copied_with_picture">Vaše poročilo je kopirano, zaslonska slika pa je shranjena v Slike › WM Keyboard. Prilepite besedilo v temo, ki se odpre, in priložite sliko.</string>
+    <string name="feedback_topic_copied_with_picture">Vaše poročilo je kopirano, zaslonska slika pa je shranjena v Slike › Syntax. Prilepite besedilo v temo, ki se odpre, in priložite sliko.</string>
     <string name="field_name_clipboard_entities">Kopirani fragmenti</string>
     <string name="field_name_clipboard_list">Zgodovina odložišča</string>
     <string name="field_name_clipboard_search">Iskanje po odložišču</string>
@@ -3770,7 +3770,7 @@
     <string name="floating_button_size_info">Velikost plavajočega gumba. Večji gumb je lažje zadeti in pokriva več aplikacije pod njim.</string>
     <string name="floating_button_size_subtitle">Kako velik je gumb</string>
     <string name="floating_button_size_title">Velikost</string>
-    <string name="floating_button_stay_away_info">Android ustavi tipkovnico WM Keyboard, ko izberete drugo tipkovnico, in gumb izgine z njo. S tem vklopljenim storitev sistemskih gumbov namesto tega nariše gumb. Odpiranje tipkovnice ali orodja iz nje najprej preklopi nazaj na tipkovnico WM Keyboard, nato pa izvede to, kar ste pritisnili. Sistemski gumbi in odpiranje aplikacije delujejo brez preklapljanja.</string>
+    <string name="floating_button_stay_away_info">Android ustavi tipkovnico Syntax, ko izberete drugo tipkovnico, in gumb izgine z njo. S tem vklopljenim storitev sistemskih gumbov namesto tega nariše gumb. Odpiranje tipkovnice ali orodja iz nje najprej preklopi nazaj na tipkovnico Syntax, nato pa izvede to, kar ste pritisnili. Sistemski gumbi in odpiranje aplikacije delujejo brez preklapljanja.</string>
     <string name="floating_button_stay_away_subtitle">Obdržite gumb na zaslonu, ko preklopite na drugo tipkovnico</string>
     <string name="floating_button_stay_away_subtitle_service">Zahteva vklopljeno storitev sistemskih gumbov v nastavitvah dostopnosti sistema Android</string>
     <string name="floating_button_stay_away_title">Ostanite pri drugih tipkovnicah</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Tapnite fotografijo</string>
     <string name="gh_change_button">Spremeni dom</string>
     <string name="gh_choose_button">Izberite dom</string>
-    <string name="gh_revoke_note">Če želite preklicati dostop na Googlovi strani, odstranite WM Keyboard v nastavitvah svojega Google računa pod aplikacijami tretjih oseb ali v aplikaciji Google Home pod povezanimi aplikacijami.</string>
+    <string name="gh_revoke_note">Če želite preklicati dostop na Googlovi strani, odstranite Syntax v nastavitvah svojega Google računa pod aplikacijami tretjih oseb ali v aplikaciji Google Home pod povezanimi aplikacijami.</string>
     <string name="gh_unavailable">Vmesniki Google Home API niso v tej različici ali pa na tem telefonu manjkajo storitve Play.</string>
     <string name="grammar_module_title">Preverjanje slovnice</string>
     <string name="ha_ai_tools_subtitle">Orodja klepeta vključujejo vaše domove; vsak vpraša, preden ukrepa</string>
@@ -4488,7 +4488,7 @@
     <string name="home_screen_theme_edit_title">Uredi temo</string>
     <string name="home_screen_themes_title">Teme tipkovnice</string>
     <string name="home_search_desc">Nastavitve iskanja</string>
-    <string name="home_setup_active_body">WM Keyboard je vaša aktivna tipkovnica.</string>
+    <string name="home_setup_active_body">Syntax je vaša aktivna tipkovnica.</string>
     <string name="home_setup_disabled_body">V sistemskih nastavitvah vklopite tipkovnico WM. Nato jo izberite kot svojo tipkovnico.</string>
     <string name="home_setup_enable_action">Vklopi tipkovnico</string>
     <string name="home_setup_enabled_body">Tipkovnica WM je vklopljena. Pritisnite spodnji gumb za preklop nanjo.</string>
@@ -4554,7 +4554,7 @@
     <string name="import_choose_another">Izberite drugo datoteko</string>
     <string name="import_clink_done">Aplikacija je shranila %1$s. Odprite Teme, da si jo ogledate.</string>
     <string name="import_clink_file_body">To je tema iz aplikacije Clink. Aplikacija jo shrani kot vašo temo in ne preklopi nanj.</string>
-    <string name="import_clink_protected_body">To je zapakiran izvoz Clink. Clink jih šifrira, tako da jih lahko odpre samo Clink, tipkovnica WM Keyboard pa tega ne krši. Teme iz repozitorijev tem Clink na GitHubu so navadne datoteke in se uvozne takšne, kot so: dodajte eno kot repozitorij dodatkov ali prenesite njeno datoteko .clinktheme.</string>
+    <string name="import_clink_protected_body">To je zapakiran izvoz Clink. Clink jih šifrira, tako da jih lahko odpre samo Clink, tipkovnica Syntax pa tega ne krši. Teme iz repozitorijev tem Clink na GitHubu so navadne datoteke in se uvozne takšne, kot so: dodajte eno kot repozitorij dodatkov ali prenesite njeno datoteko .clinktheme.</string>
     <string name="import_clink_unreadable_body">Aplikacija tega ne more prebrati kot temo Clink. V aplikaciji Clink odprite meni tem in izberite Izvozi, nato pa izberite shranjeno datoteko .clinktheme.</string>
     <string name="import_csv_body">To je tabela izrezkov. Aplikacija jih doda vašim v mapo z imenom %1$s, tako da jih lahko vse hkrati izklopite.</string>
     <string name="import_csv_folder_fallback">Uvoženo</string>
@@ -4581,7 +4581,7 @@
     <string name="import_encrypted_body">To varnostno kopijo ščiti geslo. Aplikacija vam ne more pokazati vsebine, dokler je ne odprete. Ko se odpre, vas aplikacija znova vpraša, preden karkoli spremeni.</string>
     <string name="import_encrypted_failed">Aplikacija ni mogla odpreti varnostne kopije. Geslo je napačno ali pa je datoteka poškodovana. Na vaši napravi se ni nič spremenilo.</string>
     <string name="import_encrypted_label">Geslo</string>
-    <string name="import_encrypted_newer">To varnostno kopijo je ustvarila novejša različica tipkovnice WM Keyboard, ki jo ščiti na način, ki ga ta različica ne more odpreti. Posodobite aplikacijo in jo znova uvozite. V naprava ni ničesar spremenjeno.</string>
+    <string name="import_encrypted_newer">To varnostno kopijo je ustvarila novejša različica tipkovnice Syntax, ki jo ščiti na način, ki ga ta različica ne more odpreti. Posodobite aplikacijo in jo znova uvozite. V naprava ni ničesar spremenjeno.</string>
     <string name="import_encrypted_title">Odpri varnostno kopijo?</string>
     <string name="import_espanso_body">To je datoteka Espanso. Aplikacija doda svoje izrezke vašim v mapo z imenom %1$s, tako da jih lahko vse hkrati izklopite.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4745,7 +4745,7 @@
     <string name="import_language_model_done">Vsebinski model za %1$s je uvožen</string>
     <string name="import_language_model_error">Tipkovnica ne more prebrati tega modela. Morda je iz novejše različice tipkovnice ali pa je poškodovan.</string>
     <string name="import_layout_body">Aplikacija doda razpored med vaše razporede. Razpored ostane izklopljen. Če želite tipkati z njim, ga vklopite v Jezikih.</string>
-    <string name="import_link_archive_body">Ta povezava je arhiv z več kot eno datoteko, ki jo WM Keyboard lahko uvozi.</string>
+    <string name="import_link_archive_body">Ta povezava je arhiv z več kot eno datoteko, ki jo Syntax lahko uvozi.</string>
     <string name="import_link_archive_title">Izberite datoteko iz arhiva</string>
     <string name="import_link_confirm_artifact">Ta povezava je gradbeni artefakt.</string>
     <string name="import_link_confirm_artifact_nightly">GitHub ne dovoli aplikaciji prenosa artefakta brez računa, zato gre to prek %1$s, storitve, ki je tipkovnica WM ne upravlja. Če želite uporabiti GitHub neposredno, dodajte žeton na zaslonu Dodatki.</string>
@@ -4755,7 +4755,7 @@
     <string name="import_link_confirm_signal">Ta povezava je paket nalepk Signal. Tipkovnica WM bo pridobila paket iz %1$s in vam ga prikazala. Nič ne bo dodano, dokler tega ne potrdite.</string>
     <string name="import_link_confirm_telegram">Ta povezava je komplet nalepk Telegram. Tipkovnica WM bo pridobila komplet iz %1$s z vašim žetonom bota in vam ga prikazala. Nič ni dodano, dokler tega ne potrdite.</string>
     <string name="import_link_error_download">Prenos se ni končal.</string>
-    <string name="import_link_error_insecure">WM Keyboard uvaža samo s povezav https.</string>
+    <string name="import_link_error_insecure">Syntax uvaža samo s povezav https.</string>
     <string name="import_link_error_network">Tipkovnica WM ne more doseči te povezave.</string>
     <string name="import_link_error_not_a_link">V tem, kar ste delili, ni spletnega naslova.</string>
     <string name="import_link_error_nothing">Ta povezava ne vsebuje ničesar, kar bi tipkovnica WM lahko uvozila.</string>
@@ -4875,7 +4875,7 @@
     <string name="import_signal_downloading">Prenašanje %1$d od %2$d</string>
     <string name="import_signal_error_bad_key">Ključ v tej povezavi ne odpre paketa. Ponovno zahtevajte povezavo.</string>
     <string name="import_signal_error_not_found">Signal nima paketa s to povezavo. Paket je bil odstranjen ali pa povezava ni popolna.</string>
-    <string name="import_signal_gallery_subtitle">Odpre galerijo skupnosti v vašem brskalniku. Tam pritisnite \"Dodaj v Signal\" na paketu, nato izberite WM Keyboard.</string>
+    <string name="import_signal_gallery_subtitle">Odpre galerijo skupnosti v vašem brskalniku. Tam pritisnite \"Dodaj v Signal\" na paketu, nato izberite Syntax.</string>
     <string name="import_signal_gallery_title">Najdi pakete na signalstickers.org</string>
     <string name="import_signal_link_body">Prilepite povezavo do paketa. Povezava do paketa se začne s signal.art/addstickers. Aplikacija prikaže paket, preden ga doda.</string>
     <string name="import_signal_link_error">To ni povezava do paketa nalepk Signal.</string>
@@ -5325,7 +5325,7 @@
     <string name="kdeconnect_devices_nearby">V bližini</string>
     <string name="kdeconnect_devices_nearby_empty">Iščem ... Odprite KDE Connect v računalniku</string>
     <string name="kdeconnect_devices_off">Vklopite KDE Connect za iskanje računalnikov</string>
-    <string name="kdeconnect_devices_pair_code_info">Računalnik z WMK Desktop prikaže kodo za seznanjanje pod Varnostno kopiranje in obnovitev › Sinhroniziraj naprave › Seznani telefon. Usmerite kamero tega telefona vanjo in odprite povezavo: WM Keyboard se odpre tukaj in se seznani, brez kode za primerjavo.</string>
+    <string name="kdeconnect_devices_pair_code_info">Računalnik z WMK Desktop prikaže kodo za seznanjanje pod Varnostno kopiranje in obnovitev › Sinhroniziraj naprave › Seznani telefon. Usmerite kamero tega telefona vanjo in odprite povezavo: Syntax se odpre tukaj in se seznani, brez kode za primerjavo.</string>
     <string name="kdeconnect_devices_paired">Seznanjeno</string>
     <string name="kdeconnect_devices_screen_subtitle">Seznanjeni računalniki in tisti v bližini</string>
     <string name="kdeconnect_devices_subtitle">%1$d seznanjenih</string>
@@ -5866,7 +5866,7 @@
     <string name="langemoji_emoji_grid_size_info">Plošča z emojiji se prilega tolikšnemu številu stolpcev, kolikor dopušča njena širina, vsaka celica pa je vsaj tako široka. Manjša velikost omogoča več emojijev na enem zaslonu. Večja velikost jih razporedi in vsakega je lažje zadeti. Ko velikost emojija spodaj potrebuje več prostora, kot je ta, se celice povečajo, da se mu prilagodijo.</string>
     <string name="langemoji_emoji_grid_size_subtitle">Kako široka je vsaka celica mreže emojijev, vsaj. Manjša velikost omogoča več stolpcev</string>
     <string name="langemoji_emoji_grid_size_title">Velikost mreže</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">Starejše naprave in nekatere znamke imajo nabor emotikonov, ki je starejši od najnovejših emotikonov. Takšni emotikoni so nato prikazani kot prazna kvadratna kocka (\"tofu\"). Ta nastavitev skrije vse emotikone, ki jih nabor pisave vaše naprave ne more prikazati. Če želite videti vse, zgoraj nastavite pisavo emotikonov na \"Google\" (Noto Color Emoji). Prav tako lahko v razdelku Dodatki namestite celoten nabor pisave emotikonov, kot sta Twemoji ali OpenMoji. WM Keyboard nima lastne pisave emotikonov. Uporablja pisavo, ki jo izberete tukaj.</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">Starejše naprave in nekatere znamke imajo nabor emotikonov, ki je starejši od najnovejših emotikonov. Takšni emotikoni so nato prikazani kot prazna kvadratna kocka (\"tofu\"). Ta nastavitev skrije vse emotikone, ki jih nabor pisave vaše naprave ne more prikazati. Če želite videti vse, zgoraj nastavite pisavo emotikonov na \"Google\" (Noto Color Emoji). Prav tako lahko v razdelku Dodatki namestite celoten nabor pisave emotikonov, kot sta Twemoji ali OpenMoji. Syntax nima lastne pisave emotikonov. Uporablja pisavo, ki jo izberete tukaj.</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">Pisava, ki ste jo izbrali zgoraj, pokriva le emojije, s katerimi je bila ustvarjena. Običajno ima samo najnovejša izdaja najnovejše emojije. Tipkovnica teh emojijev ne skrije. Vsakega nariše v pisavi emojijev vaše naprave, tako da ga še vedno vidite, vendar v drugem slogu.</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">Preskoči emojije, ki so v plošči, iskanju in predlogih prikazani kot prazen kvadratek</string>
     <string name="langemoji_emoji_hide_unrenderable_title">Skrij emojije, ki jih vaša naprava ne more prikazati</string>
@@ -6059,7 +6059,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Dodaj jezik</string>
     <string name="langemoji_lang_app_name_first_info">To postavi ime aplikacije pred jezik v oznaki preklopnika. Android določi, kako oblikuje oznako in ime aplikacije, na primer katero je krepko ali sivo. Ta nastavitev spremeni samo besedilo oznake, ne pa tudi oblikovanja.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Oznaka se glasi \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Oznaka se glasi \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Najprej prikaži ime aplikacije</string>
     <string name="langemoji_lang_app_rule_add">Nastavi jezik za aplikacijo</string>
     <string name="langemoji_lang_app_rule_info">Izberite aplikacijo in jezik, v katerem naj se odpre, ali Zapomni si zadnje. Pravilo ima prednost pred Zapomni si jezik za posamezno aplikacijo. Med tipkanjem tam lahko še vedno spremenite jezik, pravilo pa se ponovno uporabi, ko se naslednjič vrnete iz druge aplikacije.</string>
@@ -6088,7 +6088,7 @@
     <string name="langemoji_lang_keymaps_title">Postavitve tipk</string>
     <string name="langemoji_lang_metered_subtitle">Nastavljeno v varčevanju s podatki, skupaj z drugimi prenosi</string>
     <string name="langemoji_lang_metered_title">Prenosi prek mobilnih podatkov</string>
-    <string name="langemoji_lang_os_switcher_info">Tipkovnica registrira vsako postavitev, ki jo vklopite, kot podvrsto metode vnosa za Android. Sistemski list \"Izberi metodo vnosa\" jih nato navede in tam lahko preklapljate med njimi. Izklopite to, če želite preklapljanje jezikov ohraniti samo znotraj tipkovnice, s tipko 🌐, potegom po preslednici ali izbirnikom. Tipkovnica nato sistemu ne posreduje nobenih podvrst, list pa jo navede kot \"WM Keyboard\" namesto kot ime enega jezika.\n\n      Registracija jezika in omogočanje preklapljanja sta dve različni stvari. Android navede samo jezike, ki jih nekaj vklopi. Do takrat jih Android izbere sam iz jezikov vaše naprave in običajno izbere enega. V sistemu Android 14 in novejših tipkovnica vse vklopi namesto vas. Pri starejših različicah jih ročno izberite v sistemskih nastavitvah s spodnjo vrstico.</string>
+    <string name="langemoji_lang_os_switcher_info">Tipkovnica registrira vsako postavitev, ki jo vklopite, kot podvrsto metode vnosa za Android. Sistemski list \"Izberi metodo vnosa\" jih nato navede in tam lahko preklapljate med njimi. Izklopite to, če želite preklapljanje jezikov ohraniti samo znotraj tipkovnice, s tipko 🌐, potegom po preslednici ali izbirnikom. Tipkovnica nato sistemu ne posreduje nobenih podvrst, list pa jo navede kot \"Syntax\" namesto kot ime enega jezika.\n\n      Registracija jezika in omogočanje preklapljanja sta dve različni stvari. Android navede samo jezike, ki jih nekaj vklopi. Do takrat jih Android izbere sam iz jezikov vaše naprave in običajno izbere enega. V sistemu Android 14 in novejših tipkovnica vse vklopi namesto vas. Pri starejših različicah jih ročno izberite v sistemskih nastavitvah s spodnjo vrstico.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Dodajte vsak jezik v sistemski preklopnik vhodnih metod</string>
     <string name="langemoji_lang_os_switcher_title">Seznam jezikov v preklopniku Android</string>
     <string name="langemoji_lang_per_app_title">Jezik za posamezno aplikacijo</string>
@@ -6551,7 +6551,7 @@
     <string name="languages_phonetic_english_switch_title">Vklopi vrstico s predlogi</string>
     <string name="languages_phonetic_english_title">Tipkajte angleške besede kot angleščino</string>
     <string name="languages_phonetic_guide_action">Odpri vodnik</string>
-    <string name="languages_phonetic_guide_subtitle">Vsako pravilo s primeri na spletnem mestu WM Keyboard</string>
+    <string name="languages_phonetic_guide_subtitle">Vsako pravilo s primeri na spletnem mestu Syntax</string>
     <string name="languages_phonetic_guide_title">Celoten vodnik</string>
     <string name="languages_phonetic_siblings_info">Romanizirano tipkanje je ohlapno, zato lahko tipkovnica ob pritisku na preslednico zamenja to, kar ste vtipkali, s slovarsko besedo, ki zveni enako. »asi« postane »আছি«, beseda, ki jo ljudje običajno mislijo. To se zgodi tudi, če je samodejni popravek izklopljen, saj je to del načina tipkanja v jeziku %1$s. Izklopite to, če želite vedno dobiti točno to, kar črkujejo pravila tipkanja. Slovarske besede bodo še vedno prikazane v vrstici s predlogi, tako da lahko tapnete eno od njih. Znani zapisi imajo svojo nastavitev zgoraj.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Vnesite asi za pridobitev আছি namesto আসি</string>
@@ -7866,7 +7866,7 @@
     <string name="link_update_available_versioned">Različica %1$s je na %2$s. Posodobite in nato znova odprite povezavo.</string>
     <string name="link_update_check_failed">Preverjanje novejše različice ni uspelo.</string>
     <string name="link_update_checking">Iskanje novejše različice…</string>
-    <string name="link_update_lead_row">Ta povezava odpre nastavitev, ki je tipkovnica WM Keyboard %1$s nima.</string>
+    <string name="link_update_lead_row">Ta povezava odpre nastavitev, ki je tipkovnica Syntax %1$s nima.</string>
     <string name="link_update_lead_screen">Ta povezava odpre zaslon, ki ga tipkovnica WM %1$s nima.</string>
     <string name="link_update_missing_body">Povezava pravi, da ima to različica %1$s, zato posodobitev ne pomaga. Povezava ima lahko napako ali pa je bila nastavitev premaknjena oziroma odstranjena.</string>
     <string name="link_update_no_updater">Ta kopija aplikacije ne more preveriti posodobitev. Poiščite novejšo različico tam, kjer ste dobili aplikacijo, ali v izdajah na GitHubu.</string>
@@ -7973,15 +7973,15 @@
     <string name="lookup_screen_off">Vklopite branje zaslona za iskanje besed na zaslonu</string>
     <string name="lookup_selection">Poišči »%1$s«</string>
     <string name="lookup_settings_anki_auto">Samodejno</string>
-    <string name="lookup_settings_anki_auto_desc">Neposredno v komplet, ko AnkiDroid dovoli tipkovnici WM Keyboard dodajanje, sicer v izpolnjen urejevalnik AnkiDroid</string>
+    <string name="lookup_settings_anki_auto_desc">Neposredno v komplet, ko AnkiDroid dovoli tipkovnici Syntax dodajanje, sicer v izpolnjen urejevalnik AnkiDroid</string>
     <string name="lookup_settings_anki_direct">Naravnost na komplet</string>
-    <string name="lookup_settings_anki_direct_desc">Naravnost v komplet. Ob prvi uporabi bo WM Keyboard zahteval dovoljenje za AnkiDroid.</string>
+    <string name="lookup_settings_anki_direct_desc">Naravnost v komplet. Ob prvi uporabi bo Syntax zahteval dovoljenje za AnkiDroid.</string>
     <string name="lookup_settings_anki_editor">Urejevalnik AnkiDroid</string>
     <string name="lookup_settings_anki_editor_desc">Urejevalnik beležk AnkiDroid se odpre, izpolnjen, in tam shranite beležko. Ne potrebuje dovoljenj.</string>
     <string name="lookup_settings_anki_info">Kako beseda preide v AnkiDroid kot kartica. Neposredno v komplet doda kartico brez nadaljnjih korakov in prvič zahteva dovoljenje za AnkiDroid. Urejevalnik AnkiDroid odpre izpolnjeno opombo, da jo preverite in shranite. Samodejno uporabi prvo, ko AnkiDroid to dovoli, sicer pa urejevalnik. Privzeto je Samodejno.</string>
     <string name="lookup_settings_anki_subtitle">Kako beseda pride v AnkiDroid</string>
     <string name="lookup_settings_anki_title">Dodaj v Anki</string>
-    <string name="lookup_settings_deck_hint">Ustvarjeno ob prvi uporabi. Ustvari se tudi vrsta beležke z imenom WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">Ustvarjeno ob prvi uporabi. Ustvari se tudi vrsta beležke z imenom Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">Komplet AnkiDroid</string>
     <string name="lookup_settings_forvo_hint">Izbirno. Pridobite ključ na api.forvo.com, da dodate Forvove glasove. Nikoli ni shranjen v varnostni kopiji.</string>
     <string name="lookup_settings_forvo_title">Ključ API za Forvo</string>
@@ -8951,7 +8951,7 @@
         <item quantity="other">%1$d naslovi kot seznam</item>
     </plurals>
     <string name="offline_import_avro_done">Slovar namiznega programa Avro za seznam predlogov v bengalščini</string>
-    <string name="offline_import_bergamot_browser_note">Te povezave vodijo do kopije Mozillinih datotek na GitHubu v lasti tipkovnice WM Keyboard, ki se odpre v katerem koli brskalniku.</string>
+    <string name="offline_import_bergamot_browser_note">Te povezave vodijo do kopije Mozillinih datotek na GitHubu v lasti tipkovnice Syntax, ki se odpre v katerem koli brskalniku.</string>
     <string name="offline_import_bergamot_subtitle">Tri ali štiri datoteke smeri, prenesene v drugi naprava, naenkrat</string>
     <string name="offline_import_bergamot_waiting">Hranjeno za %1$s. Še vedno potrebuje druge datoteke ali knjižnico Firefox Translations</string>
     <string name="offline_import_busy">Prenos iste stvari že poteka. Poskusite znova, ko se konča.</string>
@@ -9135,7 +9135,7 @@
     <string name="onboarding_persona_title">Prilagodite ga po svoje</string>
     <string name="onboarding_recommended_badge">Priporočeno</string>
     <string name="onboarding_restore_action">Obnovi varnostno kopijo</string>
-    <string name="onboarding_restore_info">Se selite z drugega telefona ali tipkovnice? Varnostna kopija iz WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys ali AnySoftKeyboard vse nastavi, aplikacija pa preskoči vprašanja.</string>
+    <string name="onboarding_restore_info">Se selite z drugega telefona ali tipkovnice? Varnostna kopija iz Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys ali AnySoftKeyboard vse nastavi, aplikacija pa preskoči vprašanja.</string>
     <string name="onboarding_restored_info">Vaša varnostna kopija je obnovljena. Vklopite tipkovnico zgoraj in nato pritisnite Končaj.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Hiter poteg premakne kazalko. Pritisnite in pridržite, nato povlecite za spremembo jezika</string>
     <string name="onboarding_spacebar_cursor_language_title">Kazalka in jezik</string>
@@ -9257,7 +9257,7 @@
     <string name="phone_sync_background_info">Brez tega se telefona srečata samo, ko je tipkovnica odprta na obeh, ali ko KDE Connect ostane aktiven v ozadju na enem od njiju. Z njim ta telefon vzpostavi povezavo KDE Connect za približno 45 sekund vsakih 15 minut, ko je v omrežju Wi-Fi. Vse, kar čaka na drug telefon ali prihaja iz njega, se prebije, če takrat posluša tudi tisti telefon, zato ga vklopite na obeh. Android se odloči, kdaj se preverjanje dejansko izvede, in podaljša premor, ko je telefon v mirovanju, zato je srečanje bolj verjetno kot zanesljivo. Stane malo baterije. Privzeto izklopljeno.</string>
     <string name="phone_sync_background_subtitle">Približno 45 sekund vsakih 15 minut v omrežju Wi-Fi, tako da se telefona lahko povežeta, ko je tipkovnica zaprta</string>
     <string name="phone_sync_background_title">Išči jih v ozadju</string>
-    <string name="phone_sync_info">Označite telefon ali tablični računalnik, s katerim ste se seznanili prek storitve KDE Connect, in oba si bosta sinhronizacijske datoteke izmenjala neposredno prek omrežja Wi-Fi, brez vmesnega strežnika. Spremembe so združene po enakih pravilih kot na katerem koli drugem mestu. Sprememba na vsakem telefonu čaka, dokler ni drugi dosegljiv, in se nato prenese. Oba telefona morata poslušati v istem trenutku: z odprto tipkovnico na obeh ali z vklopljeno možnostjo »Išči jih v ozadju«. Vmes ni ničesar, kar bi zadržalo datoteke, medtem ko je eden izmed njiju izklopljen ali odsoten, zato dobi vse ob naslednjem srečanju. Če morate spremeniti telefon, ki nikoli ni v istem omrežju Wi-Fi, dodajte mesto, ki ga lahko dosežeta oba, na primer mapo WebDAV ali računalnik z nameščeno tipkovnico WM Keyboard, ki je seznanjena z obema.</string>
+    <string name="phone_sync_info">Označite telefon ali tablični računalnik, s katerim ste se seznanili prek storitve KDE Connect, in oba si bosta sinhronizacijske datoteke izmenjala neposredno prek omrežja Wi-Fi, brez vmesnega strežnika. Spremembe so združene po enakih pravilih kot na katerem koli drugem mestu. Sprememba na vsakem telefonu čaka, dokler ni drugi dosegljiv, in se nato prenese. Oba telefona morata poslušati v istem trenutku: z odprto tipkovnico na obeh ali z vklopljeno možnostjo »Išči jih v ozadju«. Vmes ni ničesar, kar bi zadržalo datoteke, medtem ko je eden izmed njiju izklopljen ali odsoten, zato dobi vse ob naslednjem srečanju. Če morate spremeniti telefon, ki nikoli ni v istem omrežju Wi-Fi, dodajte mesto, ki ga lahko dosežeta oba, na primer mapo WebDAV ali računalnik z nameščeno tipkovnico Syntax, ki je seznanjena z obema.</string>
     <string name="phone_sync_kde_off">KDE Connect je izklopljen. Vklopite to orodje za sinhronizacijo s telefonom.</string>
     <string name="phone_sync_pair_title">Seznani telefon</string>
     <string name="phone_sync_status_done">Posodobljeno, zadnja sinhronizacija %1$s</string>
@@ -10076,7 +10076,7 @@
     <string name="privacy_lock_use_pin">Uporabi kodo PIN</string>
     <string name="privacy_native_downloads_confirm_action">Vklopi</string>
     <string name="privacy_native_downloads_confirm_title">Prenos datotek, ki jih F-Droid ni preveril?</string>
-    <string name="privacy_native_downloads_info">Ta različica F-Droid izpušča izvorne knjižnice, ki so potrebne za nekatere funkcije, kot sta glasovno tipkanje brez povezave in preverjanje slovnice. Če je ta nastavitev vklopljena, tipkovnica prenese knjižnico ob prvi uporabi te funkcije iz repozitorija podatkov WM Keyboard na GitHubu. Z vklopom te možnosti se odločite za obvod preverjanj F-Droida: F-Droid teh datotek ni ustvaril ali pregledal. Preden tipkovnica uporabi datoteko, jo primerja s kontrolno vsoto, ki je vgrajena v aplikaciji. Datoteke lahko uvozite tudi sami v Nastavitve › Vizitka › Shramba.</string>
+    <string name="privacy_native_downloads_info">Ta različica F-Droid izpušča izvorne knjižnice, ki so potrebne za nekatere funkcije, kot sta glasovno tipkanje brez povezave in preverjanje slovnice. Če je ta nastavitev vklopljena, tipkovnica prenese knjižnico ob prvi uporabi te funkcije iz repozitorija podatkov Syntax na GitHubu. Z vklopom te možnosti se odločite za obvod preverjanj F-Droida: F-Droid teh datotek ni ustvaril ali pregledal. Preden tipkovnica uporabi datoteko, jo primerja s kontrolno vsoto, ki je vgrajena v aplikaciji. Datoteke lahko uvozite tudi sami v Nastavitve › Vizitka › Shramba.</string>
     <string name="privacy_native_downloads_title">Prenesi knjižnice funkcij</string>
     <string name="privacy_on_device_info">Tipkanje deluje v celoti v tej napravi. Seznami besed, napovedovanje, samodejno popravljanje, transliteracija in iskanje emojijev so del aplikacije in nobeden od njih ne potrebuje omrežne povezave. Aplikacija o vas ne zbira ničesar in nima lastne analitike. Prepoznavanje rokopisa, skeniranje besedila in skeniranje QR so zgrajeni na Googlovem kompletu ML Kit, ki med uporabo pošilja lastno diagnostiko Googlu. Omrežje uporablja le orodje, in sicer v trenutku, ko ga pritisnete: prevajanje, vreme, spletno iskanje, iskanje slik, GIF-i, nalepke, iskanje v slovarju in orodja AI. Vsakega od njih lahko izklopite na zaslonu Orodja.</string>
     <string name="privacy_other_apps_group_title">Druge aplikacije</string>
@@ -10122,9 +10122,9 @@
     <string name="privacy_permissions_notifications_subtitle">Upravljanje medijev na tipkovnici in enkratne kode iz vaših obvestil</string>
     <string name="privacy_permissions_notifications_title">Dostop do obvestil</string>
     <string name="privacy_permissions_one_entry_info">Tipkovnica ponuja pet storitev za dostopnost: kretnje bralnika zaslona, branje zaslona z umetno inteligenco, razdeljen zaslon, sistemske gumbe in miško na dotik. Vsaka je ločena, da ji lahko dodelite samo tisto, kar potrebuje. Če je to omogočeno, Android namesto tega prikaže eno storitev tipkovnice WM, njena vklop pa tipkovnici hkrati omogoči vseh pet funkcij. Vsak del deluje samo takrat, ko uporabljate njegovo funkcijo.\n\n      Preklop skrije stare vnose, zato novo storitev naknadno vklopite v nastavitvah dostopnosti v sistemu Android. Če so z dovoljenjem prek Shizukuja ali skrbniških pravic (root) omogočene varne nastavitve, tipkovnica to stori namesto vas.</string>
-    <string name="privacy_permissions_one_entry_subtitle">Seznam tipkovnice WM Keyboard v nastavitvah dostopnosti sistema Android enkrat namesto enkrat na funkcijo</string>
+    <string name="privacy_permissions_one_entry_subtitle">Seznam tipkovnice Syntax v nastavitvah dostopnosti sistema Android enkrat namesto enkrat na funkcijo</string>
     <string name="privacy_permissions_one_entry_title">En dostopnostni vnos</string>
-    <string name="privacy_permissions_one_entry_turn_on">Vklopite vnos za tipkovnico WM Keyboard v nastavitvah dostopnosti v sistemu Android</string>
+    <string name="privacy_permissions_one_entry_turn_on">Vklopite vnos za tipkovnico Syntax v nastavitvah dostopnosti v sistemu Android</string>
     <string name="privacy_permissions_overlay_subtitle">Plavajoči gumb, ki odpre tipkovnico brez besedilnega polja</string>
     <string name="privacy_permissions_overlay_title">Prikaz čez druge aplikacije</string>
     <string name="privacy_permissions_runtime_group_title">Dovoljenja</string>
@@ -10148,7 +10148,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptični odziv ob pritisku na tipko</string>
     <string name="privacy_permissions_vibrate_title">Vibriranje</string>
     <string name="privacy_qualcomm_licence_accept">Sprejmi in prenesi</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Za izvajanje umetne inteligence na enoti NPU tipkovnica potrebuje izvajalno okolje Qualcomm QNN za čip vašega telefona (približno %1$s). Tipkovnica ga prenese iz Qualcommovega paketa na Maven Central, zato vam te datoteke zagotovi Qualcomm pod licenco AI Stack License, ne WM Keyboard. Licenca določa, da morate biti stari 18 let ali več in da sprejemate njene pogoje.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Za izvajanje umetne inteligence na enoti NPU tipkovnica potrebuje izvajalno okolje Qualcomm QNN za čip vašega telefona (približno %1$s). Tipkovnica ga prenese iz Qualcommovega paketa na Maven Central, zato vam te datoteke zagotovi Qualcomm pod licenco AI Stack License, ne Syntax. Licenca določa, da morate biti stari 18 let ali več in da sprejemate njene pogoje.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcommova licenca</string>
     <string name="privacy_qualcomm_licence_title">Izvajalno okolje Qualcomm NPU</string>
     <string name="privacy_qualcomm_licence_view">Ogled licence</string>
@@ -12552,7 +12552,7 @@
     </plurals>
     <string name="supporters_hero_none">Bodite prvi, ki bo prispeval</string>
     <string name="supporters_hero_tagline">Brezplačno, brez oglasov in brez plačljivih naročnin, zahvaljujoč ljudem, kot so ti.</string>
-    <string name="supporters_intro">WM Keyboard je brezplačen, brez oglasov in brez plačljivih naročnin. Ti ljudje so ga vseeno podprli. Tukaj je prikazano le ime, ki ga je vsak navedel. Seznam na spletni strani prikazuje tudi, kaj je kdo prispeval.</string>
+    <string name="supporters_intro">Syntax je brezplačen, brez oglasov in brez plačljivih naročnin. Ti ljudje so ga vseeno podprli. Tukaj je prikazano le ime, ki ga je vsak navedel. Seznam na spletni strani prikazuje tudi, kaj je kdo prispeval.</string>
     <string name="supporters_just_now">Pravkar</string>
     <string name="supporters_kind_member">Član</string>
     <string name="supporters_kind_tip">Napitnina</string>
@@ -12591,7 +12591,7 @@
     <string name="text_actions_settings_show_ask_ai">Vprašaj umetno inteligenco na plošči</string>
     <string name="text_actions_settings_show_look_up">Poišči na listu</string>
     <string name="text_actions_settings_show_note">Shrani kot opombo na listu</string>
-    <string name="text_actions_settings_show_subtitle">Pokaži ta gumb v meniju, ki ga tipkovnica WM Keyboard odpre iz menija za izbiro</string>
+    <string name="text_actions_settings_show_subtitle">Pokaži ta gumb v meniju, ki ga tipkovnica Syntax odpre iz menija za izbiro</string>
     <string name="text_actions_settings_show_translate">Prevedi na listu</string>
     <string name="text_actions_settings_translate_info">Doda WM Prevod v meni, ki ga druge aplikacije prikažejo za izbrano besedilo. Tap, ki odpre prevod izbire neposredno. Orodje Prevedi mora biti vklopljeno. Ta nastavitev je privzeto izklopljena.</string>
     <string name="text_actions_settings_translate_subtitle">Vnos, ki se odpre neposredno v prevajalniku. Potrebuje orodje Prevajalnik</string>
@@ -13631,7 +13631,7 @@
     <string name="theme_skin_remove_action">Odstrani grafiko tipk</string>
     <string name="theme_skin_section_body">Ročno narisane tipke iz datoteke: vsaka vrsta tipke je narisana kot plasti vektorskih oblik, pobarvanih z lastnimi barvami teme. Postavitev datoteke se ujema z dokumenti preobleke tipkovnice Kyng. Grafika tipk nadomesti barve tipk, material in rob.</string>
     <string name="theme_skin_section_title">Grafika tipk</string>
-    <string name="theme_skin_unreadable">Ta datoteka nima grafike tipk, ki bi jo WM Keyboard lahko prebral.</string>
+    <string name="theme_skin_unreadable">Ta datoteka nima grafike tipk, ki bi jo Syntax lahko prebral.</string>
     <string name="theme_sound_title">Zvok tipke</string>
     <string name="theme_strip_sheet_title">Vrstica s predlogi</string>
     <string name="theme_suggestion_bar_body">Barva za vrsticami nad in pod tipkami. To je vrstica s predlogi, vrstica z orodji, vrstica z emojiji, vrstica s simboli, vrstica s slovarjem, vrstica z domiselnim besedilom in makri za izbiro. Pri nastavitvi »Samodejno« vrstice prikazujejo barvo tipkovnice ali sliko oziroma preliv tipkovnice. Besede v vrstici ohranijo svojo barvo s tipkovnice. Če to barvo močno razlikujete od tipkovnice, nastavite tudi »Besedilo predlogov« v skupini »Plošče in predlogi«.</string>
@@ -13806,7 +13806,7 @@
     <string name="tool_screen_not_current">To orodje se izvaja znotraj tipkovnice WM. Nastavite tipkovnico WM za svojo privzeto tipkovnico, če ga želite odpreti tukaj.</string>
     <string name="tool_screen_starting">Zagon tipkovnice WM…</string>
     <string name="tool_shortcut_field_hint">Besedilo, ki ga tipka orodje, je tukaj</string>
-    <string name="tool_shortcut_not_current">Orodje se odpre v tipkovnici WM Keyboard, ki ni trenutno uporabljena tipkovnica</string>
+    <string name="tool_shortcut_not_current">Orodje se odpre v tipkovnici Syntax, ki ni trenutno uporabljena tipkovnica</string>
     <string name="tool_shortcut_switch_action">Preklopi tipkovnico</string>
     <string name="toolai_ai_action_append_info">Rezultat je dodan za vašim besedilom. Vaše besedilo ostane nespremenjeno. Če je to izklopljeno, rezultat nadomesti vaše besedilo.</string>
     <string name="toolai_ai_action_append_subtitle">Zamenjava doda rezultat za vaše besedilo namesto na njegovo mesto</string>
@@ -13851,7 +13851,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Uvozi iz WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Prenese dejanja storitve WM Translate. Ponovni uvoz jih posodobi.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate nima dejanj za skupno rabo.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ni odgovoril. Posodobite ga ali vklopite njegovo povezavo z WM Keyboard.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate ni odgovoril. Posodobite ga ali vklopite njegovo povezavo z Syntax.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Uvoženo %1$d dejanje iz prevajalnika WM Translate.</item>
         <item quantity="other">Uvoženih %1$d dejanj iz prevajalnika WM Translate.</item>
@@ -14111,7 +14111,7 @@
     <string name="toolai_ai_translate_to_label">Ciljni jezik za dejanje prevajanja</string>
     <string name="toolai_api_key_yours_hint">Aplikacija uporablja vaš ključ</string>
     <string name="toolai_assistant_info">Navaja tipkovnico WM med Androidovimi aplikacijami za digitalnega pomočnika. Če jo izberete, dolg pritisk na gumb za domov ali vklop/izklop oziroma poteg navzgor iz spodnjega kota odpre kratek meni čez aplikacijo, v kateri ste: povprašajte o zaslonu, ga razložite, prevedite, poiščite z glasom ali začnite klepet. Vsak odpre klepet z umetno inteligenco z modeli in orodji orodja AI, nič pa ni poslanega, dokler tega ne pošljete. Besedilo zaslona je priloženo samo takrat, ko je v nastavitvah Androidovega pomočnika vklopljena možnost »Uporabi besedilo z zaslona«. Medtem ko je tipkovnica WM pomočnik, je tudi telefonov prepoznavalnik govora, ki uporablja pogone na zaslonu za glasovno tipkanje. Vklop tega ne spremeni pomočnika: izberite tipkovnico WM pod spodnjo vrstico.</string>
-    <string name="toolai_assistant_pick_hint">Na tej strani tapnite aplikacijo Digitalni pomočnik in izberite WM Keyboard</string>
+    <string name="toolai_assistant_pick_hint">Na tej strani tapnite aplikacijo Digitalni pomočnik in izberite Syntax</string>
     <string name="toolai_assistant_pick_subtitle">Odpre nastavitve sistema Android, kjer lahko izberete tipkovnico WM</string>
     <string name="toolai_assistant_pick_title">Izberite pomočnika telefona</string>
     <string name="toolai_assistant_subtitle">Kretnja pomočnika odpre meni dejanj klepeta z umetno inteligenco</string>
@@ -14266,7 +14266,7 @@
     <string name="toolai_strip_suggest_chars_info">Koliko znakov pred kazalcem gre modelu z vsako zahtevo. Več besedila daje modelu večjo osnovo za delo in boljše predloge. Manj besedila je hitrejše in manj tega, kar napišete, je poslano.</string>
     <string name="toolai_strip_suggest_chars_subtitle">Koliko znakov pred kazalko pošlje vsaka zahteva</string>
     <string name="toolai_strip_suggest_chars_title">Besedilo za pošiljanje</string>
-    <string name="toolai_strip_suggest_chat_subtitle">Pošlje tudi zadnja sporočila na zaslonu, tako da se predlogi ujemajo s pogovorom, prazno okno za sporočilo pa dobi začetek odgovora. Zahteva storitev branja zaslona WM Keyboard AI.</string>
+    <string name="toolai_strip_suggest_chat_subtitle">Pošlje tudi zadnja sporočila na zaslonu, tako da se predlogi ujemajo s pogovorom, prazno okno za sporočilo pa dobi začetek odgovora. Zahteva storitev branja zaslona Syntax AI.</string>
     <string name="toolai_strip_suggest_chat_title">Uporabi klepet na zaslonu</string>
     <string name="toolai_strip_suggest_composing_delay_title">Počakaj pred vprašanjem sredi besede</string>
     <string name="toolai_strip_suggest_composing_info">Tipkovnica model sprašuje tudi, ko ste sredi besede, in za pretvorbo kitajskega ali japonskega branja. To pošlje veliko več zahtev, kar stane več pri plačljivem ponudniku. Model, ki pred odgovorom premisli, je za to prepočasen in se preskoči.</string>
@@ -14549,7 +14549,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Ohrani celotno sliko 4:3 namesto dela v iskalu</string>
     <string name="tooldetail_camera_fullframe_title">Pošlji celotno fotografijo</string>
     <string name="tooldetail_camera_gallery_info">Ta nastavitev je privzeto izklopljena, ker so fotografije, ki jih posnamete tukaj, običajno namenjene enkratnemu pošiljanju in ne shranjevanju. Vklopljeno: tipkovnica kopira vsako fotografijo v galerijo in jo tudi pošlje.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Fotografije shranjuj tudi v Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Fotografije shranjuj tudi v Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Shrani v galerijo</string>
     <string name="tooldetail_camera_haptics_title">Haptika</string>
     <string name="tooldetail_camera_info">Tipkovnica obreže fotografije na tisto, kar prikazuje iskalo, jih shrani v zasebni pomnilnik aplikacije in pošlje v klepet. Nič ne gre v vašo galerijo, kamera pa deluje le, ko je orodje odprto.\n\n      Vklopite »Pošlji celotno fotografijo«, če želite celotno sliko 4:3 in ne le dela v iskalu.</string>
@@ -14731,8 +14731,8 @@
     <string name="tooldetail_doc_scan_builtin_info">To odpre vgrajeni optični bralnik dokumentov tipkovnice. Najde stran na sliki kamere ali fotografiji, vam omogoči premikanje njenih kotov, jo poravna in lahko očisti do belega papirja v barvni, sivi ali črno-beli različici. Skenirane strani se vrnejo kot slike. Tipkovnica jih ob ponovnem odprtju vstavi v klepet kot fotografijo kamere. Vse deluje v vaši napravi, brez storitev Google Play.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Skenirajte z lastnim optičnim bralnikom tipkovnice namesto z Googlovim</string>
     <string name="tooldetail_doc_scan_builtin_title">Uporabi vgrajeni optični bralnik</string>
-    <string name="tooldetail_doc_scan_gallery_info">Vsako optično prebrano stran shrani tudi v Slike/WM Keyboard, tako da obdržite kopijo, potem ko je poslana. Ta nastavitev je privzeto izklopljena.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Skenirane strani shranite tudi v Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Vsako optično prebrano stran shrani tudi v Slike/Syntax, tako da obdržite kopijo, potem ko je poslana. Ta nastavitev je privzeto izklopljena.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Skenirane strani shranite tudi v Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Shrani v galerijo</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Vgrajen optični bralnik se odpre na mestu tipk, podobno kot optični bralnik besedila, aplikacija pa ostane vidna nad njim. Če je to izklopljeno, se bralnik odpre čez celoten zaslon. Ta nastavitev je privzeto vklopljena.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Vgrajeni optični bralnik se odpre namesto tipk, tako kot optični bralnik besedila. Izklopljeno: celozaslonsko</string>
@@ -15029,8 +15029,8 @@
     <string name="tooldetail_launcher_route_untested">ni preverjeno</string>
     <string name="tooldetail_launcher_route_vivo">Majhno okno vivo</string>
     <string name="tooldetail_launcher_route_xiaomi">Majhno okno Xiaomi</string>
-    <string name="tooldetail_launcher_shizuku_allow">Teče. Tapnite za dovoljenje za WM Keyboard</string>
-    <string name="tooldetail_launcher_shizuku_denied">Programu Shizuku je bilo ukazano, naj ne sprašuje več. Dovolite tipkovnici WM Keyboard v seznamu aplikacij programa Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_allow">Teče. Tapnite za dovoljenje za Syntax</string>
+    <string name="tooldetail_launcher_shizuku_denied">Programu Shizuku je bilo ukazano, naj ne sprašuje več. Dovolite tipkovnici Syntax v seznamu aplikacij programa Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Omogoča aplikacijam odpiranje v plavajočem načinu ali v razdeljenem zaslonu na telefonih, ki tega ne dopuščajo. Tapnite za pridobitev Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Dovoljeno. Plavajoča okna in razdeljen zaslon jih lahko uporabljajo tam, kjer nič drugega ne deluje</string>
     <string name="tooldetail_launcher_shizuku_start">Nameščeno, ne deluje. Tapnite, da ga odprete in zaženete</string>
@@ -15129,7 +15129,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Katere aplikacije štejejo kot glasba. Izbranih %1$d</string>
     <string name="tooldetail_mediactl_apps_title">Predvajalniki glasbe</string>
     <string name="tooldetail_mediactl_group">Nadzor medijev</string>
-    <string name="tooldetail_mediactl_info">Android omogoča aplikaciji branje predvajanja drugih aplikacij samo prek poslušalca obvestil. Poslušalec, ki ga registrira WM Keyboard, ne bere nobenih obvestil. Obstaja zato, da lahko medijsko orodje najde sejo, ki jo usmerja.</string>
+    <string name="tooldetail_mediactl_info">Android omogoča aplikaciji branje predvajanja drugih aplikacij samo prek poslušalca obvestil. Poslušalec, ki ga registrira Syntax, ne bere nobenih obvestil. Obstaja zato, da lahko medijsko orodje najde sejo, ki jo usmerja.</string>
     <string name="tooldetail_mediactl_pin_info">Pripetje je začasno. Postavi se na konec orodne vrstice, nikoli ne premakne orodij, ki ste jih pripeli sami, in izgine, ko izgine predvajalnik. Če ste medijsko orodje že pripeli, se nič ne spremeni.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Medijsko orodje postavite samostojno v orodno vrstico, ko se predvaja glasbena aplikacija</string>
     <string name="tooldetail_mediactl_pin_title">Pripni med predvajanjem glasbe</string>
@@ -15449,8 +15449,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Popravi približno 7 % poškodovane kode. Vsebuje največ besedila</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Popravi približno 15 %. Dobro za kodo na zaslonu</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Popravi približno 25 %. Dobro za kodo, ki jo natisnete</string>
-    <string name="tooldetail_qr_gen_gallery_info">Prav tako shrani vsako kodo, ki jo ustvarite, v mapo Pictures/WM Keyboard. Ta nastavitev je privzeto izklopljena.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Ustvarjene kode shranite tudi v Slike/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Prav tako shrani vsako kodo, ki jo ustvarite, v mapo Pictures/Syntax. Ta nastavitev je privzeto izklopljena.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Ustvarjene kode shranite tudi v Slike/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Shrani v galerijo</string>
     <string name="tooldetail_qr_gen_send_image_desc">Vedno navadna slika, ki jo sprejme vsaka aplikacija</string>
     <string name="tooldetail_qr_gen_send_info">Nekatere aplikacije za klepet prikažejo navadno dohodno sliko brez oblačka. To je lahko videti kot nalepka, čeprav je bila poslana kot slika. Način nalepk ponuja vrsto nalepk WhatsApp, kjer to aplikacija podpira.</string>
@@ -15674,7 +15674,7 @@
     <string name="tooldetail_speed_run_group">Zagon</string>
     <string name="tooldetail_speed_run_info">Preizkus desetkrat pošlje signal strežniku, nato opravi prenos podatkov za nastavljen čas in nazadnje še nalaganje podatkov za enak čas. Glavne številke ne upoštevajo prve petine vsakega prenosa, kjer se povezave še odpirajo.</string>
     <string name="tooldetail_speed_save_gallery_info">Kopija vsake kartice, ki jo pošljete, se shrani v Slike/Tipkovnica WM. Gumb Shrani na plošči shrani kartico ne glede na to, ali je to vklopljeno ali ne. Ta nastavitev je privzeto izklopljena.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Kopija vsake kartice, ki jo pošljete, gre v Pictures/WM Keyboard. Gumb za shranjevanje na plošči shrani eno, ne glede na to, ali je to vklopljeno ali ne.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Kopija vsake kartice, ki jo pošljete, gre v Pictures/Syntax. Gumb za shranjevanje na plošči shrani eno, ne glede na to, ali je to vklopljeno ali ne.</string>
     <string name="tooldetail_speed_save_gallery_title">Shrani poslane kartice v galerijo</string>
     <string name="tooldetail_speed_send_mode_image">Slika</string>
     <string name="tooldetail_speed_send_mode_info">Kako se pošlje kartica v velikosti nalepke. Nalepka se prikaže velika s prozornim ozadjem v aplikacijah, ki podpirajo nalepke. Slika deluje v vsaki aplikaciji. Kartice drugih velikosti se vedno pošiljajo kot slike.</string>
@@ -17748,7 +17748,7 @@
     <string name="update_action_later">Ne zdaj</string>
     <string name="update_action_notes">Kaj je novega</string>
     <string name="update_action_update">Posodobi zdaj</string>
-    <string name="update_card_available_body">Novejša različica tipkovnice WM Keyboard je na %1$s. Sami izberete, kdaj jo želite prenesti in kdaj namestiti.</string>
+    <string name="update_card_available_body">Novejša različica tipkovnice Syntax je na %1$s. Sami izberete, kdaj jo želite prenesti in kdaj namestiti.</string>
     <string name="update_card_available_body_versioned">WM tipkovnica %1$s je na %2$s. Sami izberete, kdaj jo želite prenesti in kdaj namestiti.</string>
     <string name="update_card_available_title">Posodobitev je na voljo</string>
     <string name="update_card_downloading_title">Prenašanje posodobitve</string>
@@ -18339,8 +18339,8 @@
     <string name="voice_suppress_symbols_title">Zatri simbole</string>
     <string name="voice_system_info">Prepoznavanje uporablja prepoznavalnik govora vaše naprave. V sistemu Android 12 in novejših se izvaja v vaši napravi, ko je nameščen jezikovni model. Če ni, se zvok med govorjenjem pošlje v storitev prepoznavanja. Pritisnite in držite mikrofon za govorjenje v slogu voki-tokija. Ko ga spustite, se snemanje ustavi.</string>
     <string name="voice_system_input_info">Navede tipkovnico WM med Googlovimi aplikacijami za glasovni vnos v sistemu Android, tako da lahko mikrofon v iskalnem polju brskalnika, aplikaciji za opombe ali zaganjalniku uporablja pogone, nastavljene na tem zaslonu, ne da bi bila tipkovnica odprta. Vsak jezik uporablja svoj pogon, tako kot tukaj. Vklop tega ne spremeni glasovnega vnosa v telefonu: izberite tipkovnico WM v spodnji vrstici. Z prepoznavalnikom telefona kot pogonom gredo zahteve vanj. Izklopite to in tipkovnica WM zapusti seznam.</string>
-    <string name="voice_system_input_pick_hint">Na tej strani tapnite Glasovni vnos in izberite WM Keyboard</string>
-    <string name="voice_system_input_pick_subtitle">Odpre nastavitve sistema Android, kjer lahko izberete tipkovnico WM Keyboard</string>
+    <string name="voice_system_input_pick_hint">Na tej strani tapnite Glasovni vnos in izberite Syntax</string>
+    <string name="voice_system_input_pick_subtitle">Odpre nastavitve sistema Android, kjer lahko izberete tipkovnico Syntax</string>
     <string name="voice_system_input_pick_title">Izberite glasovni vnos telefona</string>
     <string name="voice_system_input_subtitle">Ponudi glasovne pogone tipkovnice kot glasovni vnos telefona</string>
     <string name="voice_system_input_title">Glasovni vnos za druge aplikacije</string>

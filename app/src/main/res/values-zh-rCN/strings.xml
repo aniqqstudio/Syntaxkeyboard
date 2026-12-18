@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">在设备上读取二维码和条形码，无需 Google 服务（原生库）</string>
     <string name="about_community_body">Telegram 群组是提问、查看他人作品以及第一时间获取发布消息的最快途径。Bug 仍需提交至 GitHub，以便跟踪修复。长按账户即可复制其链接。</string>
     <string name="about_community_title">社区</string>
-    <string name="about_data_packs_body">当您需要时，应用会从 WM Keyboard 数据仓库下载数据包。无论您是否安装，每个数据包都保留其来源的许可协议。</string>
+    <string name="about_data_packs_body">当您需要时，应用会从 Syntax 数据仓库下载数据包。无论您是否安装，每个数据包都保留其来源的许可协议。</string>
     <string name="about_data_title">数据与诊断</string>
     <string name="about_debug_info_subtitle">前端向键盘请求的内容，用于粘贴到错误报告中</string>
     <string name="about_debug_info_title">调试信息</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">提交问题是首选方案，因为其他人可能也会遇到同样的问题。如果您的报告涉及隐私，通过电子邮件发送也是不错的选择。无论哪种方式，请在报告中附上上方的诊断文本。它包含构建版本和设备信息，且绝不会包含您输入的文本。</string>
     <string name="about_feedback_title">反馈</string>
     <string name="about_follow_subtitle">技巧、新功能和短视频</string>
-    <string name="about_follow_title">关注 WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard 是自由软件。您可以自由使用、修改并将其分发给他人。您必须保留版权声明和许可协议文本。</string>
+    <string name="about_follow_title">关注 Syntax</string>
+    <string name="about_free_software_body">Syntax 是自由软件。您可以自由使用、修改并将其分发给他人。您必须保留版权声明和许可协议文本。</string>
     <string name="about_launcher_name_info">这仅会更改应用抽屉和主屏幕上图标下方的名称。在其他任何地方（例如 Android 应用设置、键盘列表和应用商店中），应用仍会保留其全名。如果您是从图标打开的应用，更改名称后此屏幕会再次打开。您的启动器可能需要几秒钟才能显示新名称。如果图标从主屏幕消失，请从应用抽屉中重新添加。</string>
-    <string name="about_launcher_name_subtitle">在应用图标下方显示“WMK”，而不是“WM Keyboard”</string>
+    <string name="about_launcher_name_subtitle">在应用图标下方显示“WMK”，而不是“Syntax”</string>
     <string name="about_launcher_name_title">简短应用名称</string>
     <string name="about_launcher_shown_info">关闭此项以移除图标。键盘将继续工作，且您仍可通过以下方式访问这些设置：键盘上的设置键、Android 键盘设置中的键盘条目或设置链接。图标上的长按快捷方式也将随之移除。在 Android 10 及更高版本中，Android 可能会自动添加一个打开“应用信息”页面的图标，因为它会对所有没有自带图标的已安装应用执行此操作。只有手机自带的应用可以避免这种情况。若要对所有应用禁用此功能，请从电脑运行 adb shell settings put global show_hidden_icon_apps_enabled 0。</string>
     <string name="about_launcher_shown_subtitle">应用抽屉和主屏幕上的应用图标</string>
@@ -260,11 +260,11 @@
     <string name="about_setting_links_title">设置链接</string>
     <string name="about_settings_app_title">设置应用</string>
     <string name="about_share_blurb">试试 WM 键盘，这是一款非常棒的键盘应用！</string>
-    <string name="about_share_chooser_title">分享 WM Keyboard</string>
+    <string name="about_share_chooser_title">分享 Syntax</string>
     <string name="about_share_fdroid_link">分享 F-Droid 链接</string>
     <string name="about_share_github_link">分享 GitHub 链接</string>
     <string name="about_share_play_link">分享 Play 商店链接</string>
-    <string name="about_social_cd">WM Keyboard 在 %1$s，%2$s</string>
+    <string name="about_social_cd">Syntax 在 %1$s，%2$s</string>
     <string name="about_source_title">源代码</string>
     <string name="about_storage_subtitle">查看应用在您设备上保存的内容并将其删除</string>
     <string name="about_storage_title">存储</string>
@@ -389,7 +389,7 @@
         <item quantity="one">语言</item>
         <item quantity="other">语言</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">此插件需要更新版本的 WM Keyboard。</string>
+    <string name="addon_detail_needs_newer_app">此插件需要更新版本的 Syntax。</string>
     <string name="addon_detail_not_found">应用无法找到该插件。存储库可能已更改。</string>
     <string name="addon_detail_offline_body">此屏幕显示应用在安装时保存的数据。应用目前无法读取存储库，因此无法检查更新。</string>
     <string name="addon_detail_plugins_off_body">插件已关闭。请在“工具”›“插件”下开启“允许插件”。然后安装此附加组件。\n      工具栏上的“插件”工具是不同的设置。它仅控制面板打开的位置。</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">晃动</string>
     <string name="animations_zoom_label">缩放</string>
     <string name="animations_zoom_pop_label">缩放弹出</string>
-    <string name="app_name">WM 键盘</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">选择一个工具，然后确认你的启动器将其放置的位置</string>
     <string name="app_shortcuts_home_add_title">将工具添加至主屏幕</string>
     <string name="app_shortcuts_home_group">主屏幕</string>
@@ -1037,7 +1037,7 @@
     <string name="backup_android_shortcut_subtitle">快捷方式 %1$s · 点击以在 Android 中进行编辑</string>
     <string name="backup_android_shortcuts_off">当“扩展 Android 词典快捷方式”关闭时，键盘不提供这些功能</string>
     <string name="backup_android_shortcuts_title">在 Android 的个人词典中</string>
-    <string name="backup_android_unavailable_body">Android 仅与当前使用的键盘共享个人词典。请将 WM Keyboard 设置为您的当前键盘，然后重试。</string>
+    <string name="backup_android_unavailable_body">Android 仅与当前使用的键盘共享个人词典。请将 Syntax 设置为您的当前键盘，然后重试。</string>
     <string name="backup_android_unavailable_title">Android 词典不可用</string>
     <string name="backup_auto_charging_info">这是本应用的默认行为。如果您很少长时间为设备充电，请将其关闭，因为如果备份任务找不到充电器，它将永远不会运行，且不会有任何提示。备份过程仅需几秒钟的复制时间，因此几乎不耗电。</string>
     <string name="backup_auto_charging_subtitle">等待设备充电时进行</string>
@@ -1059,7 +1059,7 @@
     <string name="backup_auto_dest_imap_desc">您电子邮件账户中的一个文件夹。它需要 IMAP 服务器和密码</string>
     <string name="backup_auto_dest_mega_desc">您在 MEGA 中的一个文件夹，在此手机上加密。请使用您的电子邮件和密码登录</string>
     <string name="backup_auto_dest_nearby">附近设备</string>
-    <string name="backup_auto_dest_nearby_desc">一台安装了 WM Keyboard 的计算机，通过同一网络上的 KDE Connect 连接。在配对时创建</string>
+    <string name="backup_auto_dest_nearby_desc">一台安装了 Syntax 的计算机，通过同一网络上的 KDE Connect 连接。在配对时创建</string>
     <string name="backup_auto_dest_nfs_desc">网络上 NFS 导出中的一个文件夹。需要服务器和导出路径</string>
     <string name="backup_auto_dest_onedrive">OneDrive</string>
     <string name="backup_auto_dest_onedrive_desc">您的 Microsoft 账户，位于应用文件夹中</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">正在测试…</string>
     <string name="backup_location_type_subtitle">备份应存放在哪里？</string>
     <string name="backup_location_type_title">添加位置</string>
-    <string name="backup_locations_info">每次自动备份都会保存到您在“自动备份”中勾选的位置。同步功能使用您在“同步设备”中勾选的位置。没有任何内容会发送到 WM Keyboard 服务器。</string>
+    <string name="backup_locations_info">每次自动备份都会保存到您在“自动备份”中勾选的位置。同步功能使用您在“同步设备”中勾选的位置。没有任何内容会发送到 Syntax 服务器。</string>
     <string name="backup_locations_title">位置</string>
     <string name="backup_mega_info">与 MEGA 应用一样，MEGA 会在上传前对本手机上的每个文件进行加密。应用保留的是登录会话，而不是您的密码。要结束会话，请在 MEGA 安全设置中关闭该会话。</string>
     <string name="backup_move_word_desc">将 %1$s 移动到语言</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">家庭网络上的大多数 NAS 设备都会生成自己的安全证书，该证书未经任何权威机构签名。开启此选项后，应用将接受该证书，记住首次连接时的证书，并在以后拒绝不同的证书。对于具有受信任签名证书的服务器，请关闭此选项。</string>
     <string name="backup_nas_own_cert_subtitle">家庭网络上的大多数 NAS 设备都使用自签名证书。应用会记住首次连接的证书，并在后续连接时拒绝不同的证书。</string>
     <string name="backup_nas_own_cert_title">接受 NAS 的证书</string>
-    <string name="backup_nas_path_hint_qnap">从 NAS 的根目录开始，以共享文件夹开头，例如 /Public/WM Keyboard。应用将在该共享目录下创建文件夹。</string>
-    <string name="backup_nas_path_hint_synology">从 NAS 根目录开始。/home/Drive 是您的群晖 Drive，因此 /home/Drive/WM Keyboard 会将备份放在那里。如果文件夹不存在，应用会自动创建最末级的文件夹。</string>
+    <string name="backup_nas_path_hint_qnap">从 NAS 的根目录开始，以共享文件夹开头，例如 /Public/Syntax。应用将在该共享目录下创建文件夹。</string>
+    <string name="backup_nas_path_hint_synology">从 NAS 根目录开始。/home/Drive 是您的群晖 Drive，因此 /home/Drive/Syntax 会将备份放在那里。如果文件夹不存在，应用会自动创建最末级的文件夹。</string>
     <string name="backup_nas_server_hint_qnap">例如 nas.local 或 192.168.1.20。如果未输入端口，应用将通过 443 端口使用 HTTPS。myQNAPcloud 链接无效。</string>
     <string name="backup_nas_server_hint_synology">例如 nas.local 或 192.168.1.20:5001。如果不输入端口，应用将默认在 5001 端口上使用 HTTPS。QuickConnect 地址无效。</string>
     <string name="backup_nas_server_label">地址</string>
@@ -1629,13 +1629,13 @@
     <string name="backup_profile_code_label">配对码</string>
     <string name="backup_profile_copy">复制代码</string>
     <string name="backup_profile_copy_command">复制命令</string>
-    <string name="backup_profile_intro">在你的私密空间或工作资料中也添加一个 WM Keyboard 的“其他”资料，并为两者设置相同的代码。当两者都在运行时，它们会在这台手机上互相交换同步文件。没有任何数据会离开手机。</string>
+    <string name="backup_profile_intro">在你的私密空间或工作资料中也添加一个 Syntax 的“其他”资料，并为两者设置相同的代码。当两者都在运行时，它们会在这台手机上互相交换同步文件。没有任何数据会离开手机。</string>
     <string name="backup_profile_linked">现已链接到另一个配置文件。</string>
-    <string name="backup_profile_not_linked">当前未链接。另一个配置文件已锁定，或者那里的 WM Keyboard 未通过“其他配置文件”进行同步。</string>
+    <string name="backup_profile_not_linked">当前未链接。另一个配置文件已锁定，或者那里的 Syntax 未通过“其他配置文件”进行同步。</string>
     <string name="backup_profile_paste">粘贴代码</string>
     <string name="backup_profile_paste_failed">剪贴板中没有配对码。</string>
     <string name="backup_profile_separated">Android 17 及更高版本会将不同资料空间中的应用保持隔离。为了让两个副本能够相互访问，请使用连接了 adb 的电脑运行一次此命令。另一个资料空间会显示其专属的命令：也请运行该命令。然后重启手机。\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">另一配置文件未响应。请将其解锁，并在其中打开 WM Keyboard，并确保它通过“其他配置文件”使用相同的代码进行同步。</string>
+    <string name="backup_profile_test_failed">另一配置文件未响应。请将其解锁，并在其中打开 Syntax，并确保它通过“其他配置文件”使用相同的代码进行同步。</string>
     <string name="backup_profile_test_ok">工作正常。另一个配置文件已响应。</string>
     <string name="backup_proton_captcha">Proton 需要验证您是否为真人。请在此网络中的浏览器上登录一次 proton.me，然后在此处重试。</string>
     <string name="backup_proton_info">Proton Drive 像 Proton 应用一样加密此手机上的每个文件。Proton 尚无针对此类应用的公开接口，因此 Proton 可能会对其进行更改，从而导致备份暂停，直到应用更新为止。应用会将登录会话和您的密钥密码以受保护的形式保存，而不是保存您的密码。</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">在其他设备上同步更改</string>
     <string name="backup_sync_enabled_title">同步此设备</string>
     <string name="backup_sync_error_memory">此设备在同步时内存不足。请取消勾选同步项中的贴纸或主题，然后再次同步。</string>
-    <string name="backup_sync_error_newer">另一台设备正在运行更高版本的 WM Keyboard，其更改的加密方式与此版本不兼容。请在此设备上更新应用。</string>
+    <string name="backup_sync_error_newer">另一台设备正在运行更高版本的 Syntax，其更改的加密方式与此版本不兼容。请在此设备上更新应用。</string>
     <string name="backup_sync_error_passphrase">另一台设备使用了不同的密码。请在所有设备上使用相同的密码。</string>
     <string name="backup_sync_error_too_big">文件太大，此设备无法同步：%1$s。其余所有内容均已同步。</string>
     <string name="backup_sync_error_too_big_remote">来自另一台设备的文件太大，此设备无法读取，因此其更改已被略过。请取消勾选该设备上的贴纸或主题。</string>
@@ -1870,7 +1870,7 @@
     <string name="backup_sync_nav_subtitle">在您的所有设备上保持键盘设置一致</string>
     <string name="backup_sync_needs_target">请在“同步”中勾选一个位置。</string>
     <string name="backup_sync_paired_info">已配对的计算机将成为此处的一个位置（附近设备）并被勾选。与该设备同步功能已开启。当两台设备处于同一网络且键盘打开时，它们会互相发送同步文件。</string>
-    <string name="backup_sync_paired_subtitle">一台通过 KDE Connect 配对的运行 WM Keyboard 的电脑将与此手机同步</string>
+    <string name="backup_sync_paired_subtitle">一台通过 KDE Connect 配对的运行 Syntax 的电脑将与此手机同步</string>
     <string name="backup_sync_paired_title">与配对设备同步</string>
     <string name="backup_sync_screen_subtitle">保持您的设备内容同步</string>
     <string name="backup_sync_secrets_info">同时同步您服务的 API 密钥和密码，这样您就不必在每台设备上重新输入。它们在离开手机之前会用密码短语进行加密。此设置默认关闭。</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">主题</string>
     <string name="clink_community_loading">正在 Clink 社区页面上查找此项目…</string>
     <string name="clink_community_not_found">此项目已不在 Clink 的社区页面上，或者它在列表中的位置太靠后而无法找到。</string>
-    <string name="clink_community_not_importable">WM Keyboard 会导入 Clink 主题和布局。此类型项目在此处没有对应项，因此不会导入其文件。</string>
+    <string name="clink_community_not_importable">Syntax 会导入 Clink 主题和布局。此类型项目在此处没有对应项，因此不会导入其文件。</string>
     <string name="clink_community_open_page">打开 Clink 社区页面</string>
     <string name="clink_community_title">来自 Clink</string>
     <string name="clink_community_unknown_author">某人</string>
@@ -2259,7 +2259,7 @@
     <string name="clipboard_track_source_info">键盘通过“使用情况访问权限”在您复制时读取前台应用。某些复制操作没有来源应用，例如后台同步的复制。关于您应用使用情况的任何信息都不会离开您的设备。</string>
     <string name="clipboard_track_source_subtitle">记录剪贴内容来自哪个应用。按住剪贴内容即可查看。此功能需要“使用情况访问”权限</string>
     <string name="clipboard_track_source_title">显示来源应用</string>
-    <string name="clipboard_trim_copies_info">剪贴板历史记录会省略您复制的文本前后的空格和换行符，但系统剪贴板会保留它们，因此从应用自身的菜单中粘贴可以恢复它们。启用此设置后，系统剪贴板上的纯文本也会移除它们，无论“同时更改系统剪贴板”设置如何。多行文本只会丢失其前的空行，并保留其第一行前的空格，以便复制的代码仍然能够对齐。作为单行复制的代码会丢失其缩进。文本内部没有任何内容会更改，仅包含空格的复制会保持原样。格式化文本（会丢失格式）、图片、文件、应用未作为纯文本复制的链接、标记为密码或看起来像密码的复制、在密码字段中进行的复制以及键盘保密的复制也是如此。这仅在 WM Keyboard 是您的键盘且剪贴板历史记录处于开启状态时有效，在隐身模式暂停它或手机锁定时尚未生效。在 Android 13 及更高版本中，手机的复制预览可以更新或再次显示修剪后的文本。从 Android 12 开始，修剪后的文本算作从 WM Keyboard 复制的文本，因此将其粘贴回其来源的应用可能会显示 Android 的提示，指出应用已从您的剪贴板粘贴。此设置默认处于关闭状态。</string>
+    <string name="clipboard_trim_copies_info">剪贴板历史记录会省略您复制的文本前后的空格和换行符，但系统剪贴板会保留它们，因此从应用自身的菜单中粘贴可以恢复它们。启用此设置后，系统剪贴板上的纯文本也会移除它们，无论“同时更改系统剪贴板”设置如何。多行文本只会丢失其前的空行，并保留其第一行前的空格，以便复制的代码仍然能够对齐。作为单行复制的代码会丢失其缩进。文本内部没有任何内容会更改，仅包含空格的复制会保持原样。格式化文本（会丢失格式）、图片、文件、应用未作为纯文本复制的链接、标记为密码或看起来像密码的复制、在密码字段中进行的复制以及键盘保密的复制也是如此。这仅在 Syntax 是您的键盘且剪贴板历史记录处于开启状态时有效，在隐身模式暂停它或手机锁定时尚未生效。在 Android 13 及更高版本中，手机的复制预览可以更新或再次显示修剪后的文本。从 Android 12 开始，修剪后的文本算作从 Syntax 复制的文本，因此将其粘贴回其来源的应用可能会显示 Android 的提示，指出应用已从您的剪贴板粘贴。此设置默认处于关闭状态。</string>
     <string name="clipboard_trim_copies_subtitle">纯文本前后的空格和换行符也将从系统剪贴板中移除</string>
     <string name="clipboard_trim_copies_title">修剪复制的文本</string>
     <string name="clipboard_tuck_after_expired">当其时间耗尽时</string>
@@ -3167,7 +3167,7 @@
     <string name="emojimix_send_title">发送为</string>
     <string name="emojimix_sources_address_info">通过“添加来源”，你可以粘贴一个地址。它既可以是一个混合列表，其中给出每个混合表情的两个 Emoji 及其图片地址；也可以是单个混合图片的地址，键盘会据此算出其他地址，但也需要一个列表来了解哪些混合表情存在。它还可以是一个混音器，能够根据任意两个 Emoji 回复它们的混合结果：粘贴一个示例，或者在 Emoji 的位置写入 {left} 和 {right}。“导入文件”也会采用你保存在此手机上的列表。键盘仅会连接到你添加的来源中的地址。</string>
     <string name="emojimix_sources_empty">添加一个来源以使用此功能。</string>
-    <string name="emojimix_sources_info">WM Keyboard 不自带混合表情。来源是指获取这些表情的途径，你可以添加自己的来源。你可以导入混合表情的图片，格式为 zip 文件或文件夹。请以两个 emoji 命名每张图片，例如 1f603_1f601.png 或 😃_😁.png。导入的图片将复制到本手机中，无需联网即可使用。</string>
+    <string name="emojimix_sources_info">Syntax 不自带混合表情。来源是指获取这些表情的途径，你可以添加自己的来源。你可以导入混合表情的图片，格式为 zip 文件或文件夹。请以两个 emoji 命名每张图片，例如 1f603_1f601.png 或 😃_😁.png。导入的图片将复制到本手机中，无需联网即可使用。</string>
     <string name="emojimix_sources_title">来源</string>
     <string name="emojimix_style_chip_label">单个标签</string>
     <string name="emojimix_style_info">建议条提供表情符号合成的方式。“缩略图”在建议条本身上显示合成的小图片。“一个快捷按钮”显示一个打开合成的单一按钮。“上方行”在建议条上方添加一个单独的合成行。默认值为“缩略图”。</string>
@@ -3352,7 +3352,7 @@
     <string name="expander_text_export">导出为 .txt</string>
     <string name="expander_text_exported">已导出</string>
     <string name="expander_text_go_to_first">转到第一个</string>
-    <string name="expander_text_header_1">WM Keyboard 片段。每个片段都以类似于 === omw === 的行开头，然后是任何 @settings，最后是其文本。</string>
+    <string name="expander_text_header_1">Syntax 片段。每个片段都以类似于 === omw === 的行开头，然后是任何 @settings，最后是其文本。</string>
     <string name="expander_text_header_2">以 --- 开头的行会开始扩展相同的代码片段。此处以 # 开头的行将被跳过。</string>
     <string name="expander_text_import">打开 .txt 文件</string>
     <plurals name="expander_text_import_title">
@@ -3516,7 +3516,7 @@
     <string name="feedback_screenshot_info">当您为此应用截屏时，反馈表单将打开并附带该截屏，随时可以发送。在您按下发送之前，不会发送任何内容。此设置默认关闭。</string>
     <string name="feedback_screenshot_needs_14">需要 Android 14 或更高版本，该版本可在应用被截图时通知应用</string>
     <string name="feedback_screenshot_not_saved">在此 Android 版本上无法保存屏幕截图。请自行截取屏幕截图并附加。</string>
-    <string name="feedback_screenshot_saved">屏幕截图已保存在图库的“图片 › WM Keyboard”文件夹中。请从那里将其附加到问题中。</string>
+    <string name="feedback_screenshot_saved">屏幕截图已保存在图库的“图片 › Syntax”文件夹中。请从那里将其附加到问题中。</string>
     <string name="feedback_screenshot_subtitle">为此应用截屏会打开带有该画面的反馈表单</string>
     <string name="feedback_screenshot_title">截屏以发送反馈</string>
     <string name="feedback_send_email">电子邮件</string>
@@ -3537,7 +3537,7 @@
     <string name="feedback_text_label">您想对我们说些什么？</string>
     <string name="feedback_title">发送反馈</string>
     <string name="feedback_topic_copied">您的报告已复制。请将其粘贴到打开的主题中。</string>
-    <string name="feedback_topic_copied_with_picture">你的报告已复制，截图保存在“图片 › WM Keyboard”中。请将文本粘贴到打开的主题中，并附加该图片。</string>
+    <string name="feedback_topic_copied_with_picture">你的报告已复制，截图保存在“图片 › Syntax”中。请将文本粘贴到打开的主题中，并附加该图片。</string>
     <string name="field_name_clipboard_entities">已复制的片段</string>
     <string name="field_name_clipboard_list">剪贴板历史记录</string>
     <string name="field_name_clipboard_search">剪贴板搜索</string>
@@ -3767,7 +3767,7 @@
     <string name="floating_button_size_info">悬浮按钮的大小。较大的按钮更容易点击，但也会遮挡更多下方应用的内容。</string>
     <string name="floating_button_size_subtitle">按钮的大小</string>
     <string name="floating_button_size_title">大小</string>
-    <string name="floating_button_stay_away_info">当您选择其他键盘时，Android 会停止 WM Keyboard，悬浮按钮也会随之消失。开启此功能后，系统按钮服务将负责绘制按钮。打开键盘或其中的工具会先切换回 WM Keyboard，然后再执行您按下的操作。系统按钮和打开应用的操作则无需切换即可直接运行。</string>
+    <string name="floating_button_stay_away_info">当您选择其他键盘时，Android 会停止 Syntax，悬浮按钮也会随之消失。开启此功能后，系统按钮服务将负责绘制按钮。打开键盘或其中的工具会先切换回 Syntax，然后再执行您按下的操作。系统按钮和打开应用的操作则无需切换即可直接运行。</string>
     <string name="floating_button_stay_away_subtitle">切换到其他键盘后，让按钮继续保留在屏幕上</string>
     <string name="floating_button_stay_away_subtitle_service">需要在 Android 的无障碍设置中开启系统按钮服务</string>
     <string name="floating_button_stay_away_title">与其他键盘共存</string>
@@ -4167,7 +4167,7 @@
     <string name="gallery_tap_title">点击一张照片</string>
     <string name="gh_change_button">更改家庭</string>
     <string name="gh_choose_button">选择一个家庭</string>
-    <string name="gh_revoke_note">若要收回 Google 端的访问权限，请在您的 Google 账号的第三方应用设置中，或在 Google Home 应用的关联应用中移除 WM Keyboard。</string>
+    <string name="gh_revoke_note">若要收回 Google 端的访问权限，请在您的 Google 账号的第三方应用设置中，或在 Google Home 应用的关联应用中移除 Syntax。</string>
     <string name="gh_unavailable">此版本中不包含 Google Home API，或者此手机上缺少 Play 服务。</string>
     <string name="grammar_module_title">语法检查器</string>
     <string name="ha_ai_tools_subtitle">聊天工具包含您的家庭；每个工具在执行前都会询问</string>
@@ -4484,8 +4484,8 @@
     <string name="home_screen_theme_edit_title">编辑主题</string>
     <string name="home_screen_themes_title">键盘主题</string>
     <string name="home_search_desc">搜索设置</string>
-    <string name="home_setup_active_body">WM Keyboard 是您当前启用的键盘。</string>
-    <string name="home_setup_disabled_body">在系统设置中开启 WM Keyboard。然后将其选为您的键盘。</string>
+    <string name="home_setup_active_body">Syntax 是您当前启用的键盘。</string>
+    <string name="home_setup_disabled_body">在系统设置中开启 Syntax。然后将其选为您的键盘。</string>
     <string name="home_setup_enable_action">启用键盘</string>
     <string name="home_setup_enabled_body">WM 键盘已开启。按下下方按钮以切换至该键盘。</string>
     <string name="home_setup_switch_action">切换键盘</string>
@@ -4550,7 +4550,7 @@
     <string name="import_choose_another">选择另一个文件</string>
     <string name="import_clink_done">应用已保存 %1$s。请打开“主题”进行查看。</string>
     <string name="import_clink_file_body">这是来自 Clink 的主题。应用将其保存为您的主题，且不会自动切换至该主题。</string>
-    <string name="import_clink_protected_body">这是一个打包的 Clink 导出文件。Clink 会对其进行加密，以便只有 Clink 才能打开它们，WM Keyboard 也不会破坏这一机制。来自 GitHub 上 Clink 主题仓库的主题是纯文本文件，导入时会原样保留：您可以将其作为附加仓库添加，或者下载其 .clinktheme 文件。</string>
+    <string name="import_clink_protected_body">这是一个打包的 Clink 导出文件。Clink 会对其进行加密，以便只有 Clink 才能打开它们，Syntax 也不会破坏这一机制。来自 GitHub 上 Clink 主题仓库的主题是纯文本文件，导入时会原样保留：您可以将其作为附加仓库添加，或者下载其 .clinktheme 文件。</string>
     <string name="import_clink_unreadable_body">应用无法将其读取为 Clink 主题。在 Clink 中，打开主题菜单并选择“导出”，然后选择其保存的 .clinktheme 文件。</string>
     <string name="import_csv_body">这是一个片段表格。应用会将它们添加到您的片段中，存放在名为 %1$s 的文件夹内，以便您可以一次性关闭所有这些片段。</string>
     <string name="import_csv_folder_fallback">已导入</string>
@@ -4583,7 +4583,7 @@
     <string name="import_espanso_folder_fallback">Espanso</string>
     <string name="import_espanso_none">这是一个 Espanso 文件，但应用无法从中读取任何片段。</string>
     <string name="import_espanso_title">没有可导入的内容</string>
-    <string name="import_file_label">导入到 WM Keyboard</string>
+    <string name="import_file_label">导入到 Syntax</string>
     <string name="import_file_unreadable">应用无法读取该文件。</string>
     <string name="import_flex_language_body">此 FlorisBoard 语言包包含以下表：%1$s。应用将安装它能用于输入的第一个表（仓颉、速成或笔画）。</string>
     <string name="import_flex_language_title">来自 FlorisBoard 的语言包</string>
@@ -4741,23 +4741,23 @@
     <string name="import_language_model_done">%1$s 的上下文模型已导入</string>
     <string name="import_language_model_error">键盘无法读取此模型。它可能来自较新版本的键盘，或者已损坏。</string>
     <string name="import_layout_body">应用已将该布局添加到您的布局中。该布局保持关闭状态。要使用它进行输入，请在“语言”中将其开启。</string>
-    <string name="import_link_archive_body">此链接是一个包含多个 WM Keyboard 可导入文件的压缩包。</string>
+    <string name="import_link_archive_body">此链接是一个包含多个 Syntax 可导入文件的压缩包。</string>
     <string name="import_link_archive_title">从归档中选择文件</string>
     <string name="import_link_confirm_artifact">此链接是一个构建产物。</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub 不允许在没有账户的情况下下载制品，因此此操作将通过 %1$s 进行，这是一个 WM Keyboard 不运营的服务。若要直接使用 GitHub，请在“插件”屏幕中添加令牌。</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard 将使用您的 GitHub 令牌来获取它。</string>
-    <string name="import_link_confirm_file">WM Keyboard 将从 %2$s 下载 %1$s。</string>
-    <string name="import_link_confirm_lookup">WM Keyboard 将询问 %1$s 该链接包含的内容。在你确认之前，不会导入任何数据。</string>
-    <string name="import_link_confirm_signal">此链接是一个 Signal 贴纸包。WM Keyboard 将从 %1$s 获取该贴纸包并向您展示。在您确认之前，不会添加任何内容。</string>
-    <string name="import_link_confirm_telegram">此链接为 Telegram 贴纸包。WM Keyboard 将使用您的机器人令牌从 %1$s 获取该贴纸包并向您展示。在您确认之前，不会添加任何内容。</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub 不允许在没有账户的情况下下载制品，因此此操作将通过 %1$s 进行，这是一个 Syntax 不运营的服务。若要直接使用 GitHub，请在“插件”屏幕中添加令牌。</string>
+    <string name="import_link_confirm_artifact_token">Syntax 将使用您的 GitHub 令牌来获取它。</string>
+    <string name="import_link_confirm_file">Syntax 将从 %2$s 下载 %1$s。</string>
+    <string name="import_link_confirm_lookup">Syntax 将询问 %1$s 该链接包含的内容。在你确认之前，不会导入任何数据。</string>
+    <string name="import_link_confirm_signal">此链接是一个 Signal 贴纸包。Syntax 将从 %1$s 获取该贴纸包并向您展示。在您确认之前，不会添加任何内容。</string>
+    <string name="import_link_confirm_telegram">此链接为 Telegram 贴纸包。Syntax 将使用您的机器人令牌从 %1$s 获取该贴纸包并向您展示。在您确认之前，不会添加任何内容。</string>
     <string name="import_link_error_download">下载未完成。</string>
-    <string name="import_link_error_insecure">WM Keyboard 仅支持从 https 地址导入。</string>
-    <string name="import_link_error_network">WM Keyboard 无法访问此链接。</string>
+    <string name="import_link_error_insecure">Syntax 仅支持从 https 地址导入。</string>
+    <string name="import_link_error_network">Syntax 无法访问此链接。</string>
     <string name="import_link_error_not_a_link">您分享的内容中不包含网址。</string>
-    <string name="import_link_error_nothing">此链接中不包含 WM Keyboard 可导入的内容。</string>
+    <string name="import_link_error_nothing">此链接中不包含 Syntax 可导入的内容。</string>
     <string name="import_link_field_label">链接</string>
     <string name="import_link_label">从链接导入</string>
-    <string name="import_link_pick_other_body">这些都不是 WM Keyboard 自有的格式。您仍然可以选择其中一个，WM Keyboard 将读取它以识别其内容。</string>
+    <string name="import_link_pick_other_body">这些都不是 Syntax 自有的格式。您仍然可以选择其中一个，Syntax 将读取它以识别其内容。</string>
     <string name="import_link_pick_title">选择一个文件</string>
     <string name="import_link_progress_bytes">%1$s / %2$s</string>
     <string name="import_link_progress_title">正在获取文件</string>
@@ -4767,7 +4767,7 @@
     <string name="import_link_row_subtitle">粘贴主题、布局、包或仓库的地址</string>
     <string name="import_link_row_title">从链接导入</string>
     <string name="import_link_title">从链接导入？</string>
-    <string name="import_link_token_body">令牌（Token）是可选的。WM Keyboard 仅在处理构建产物以及私有仓库中的文件时需要它。它仅会被发送至 GitHub，绝不会被放入备份中，且您可以随时在此处将其移除。</string>
+    <string name="import_link_token_body">令牌（Token）是可选的。Syntax 仅在处理构建产物以及私有仓库中的文件时需要它。它仅会被发送至 GitHub，绝不会被放入备份中，且您可以随时在此处将其移除。</string>
     <string name="import_link_token_label">令牌</string>
     <string name="import_link_token_set">设置</string>
     <string name="import_link_token_title">GitHub 令牌</string>
@@ -4794,7 +4794,7 @@
     <string name="import_name_title">导入 %1$s？</string>
     <string name="import_not_a_backup">该文件不是 WM 键盘备份。</string>
     <string name="import_not_a_plugin">该文件不是 WM 键盘插件。</string>
-    <string name="import_not_a_settings_backup">该文件不是 WM Keyboard 设置备份。</string>
+    <string name="import_not_a_settings_backup">该文件不是 Syntax 设置备份。</string>
     <string name="import_not_a_sticker_pack">该文件不是 WM 键盘贴纸包。</string>
     <string name="import_offline_app_language_body">%1$s 包含该应用的其他语言文本。导入即可安装，以便应用显示该语言。</string>
     <string name="import_offline_app_language_title">安装界面语言？</string>
@@ -4871,7 +4871,7 @@
     <string name="import_signal_downloading">正在下载 %1$d / %2$d</string>
     <string name="import_signal_error_bad_key">此链接中的密钥无法打开该包。请重新获取链接。</string>
     <string name="import_signal_error_not_found">Signal 没有包含此链接的表情包。该表情包已被移除，或者链接不完整。</string>
-    <string name="import_signal_gallery_subtitle">在浏览器中打开社区图库。在其中一个表情包上按“添加到 Signal”，然后选择 WM Keyboard。</string>
+    <string name="import_signal_gallery_subtitle">在浏览器中打开社区图库。在其中一个表情包上按“添加到 Signal”，然后选择 Syntax。</string>
     <string name="import_signal_gallery_title">在 signalstickers.org 上查找贴纸包</string>
     <string name="import_signal_link_body">粘贴表情包链接。表情包链接以 signal.art/addstickers 开头。应用会在添加表情包前显示预览。</string>
     <string name="import_signal_link_error">这不是 Signal 表情包的链接。</string>
@@ -5143,7 +5143,7 @@
     <string name="import_telegram_bot_section_title">您的机器人</string>
     <string name="import_telegram_botfather_subtitle">在 Telegram 或浏览器中打开 @BotFather</string>
     <string name="import_telegram_botfather_title">使用 @BotFather 创建机器人</string>
-    <string name="import_telegram_caption">Telegram 仅通过机器人向其他应用提供其贴纸集。机器人是为程序提供的免费 Telegram 账户，您可以在一分钟内创建一个。WM Keyboard 使用您的机器人来获取贴纸集。它不会使用您自己的 Telegram 账户，也不会对机器人进行其他操作。动画和视频贴纸将变为您可以在每个应用中发送的动画贴纸。您添加的贴纸集将成为您自己的贴纸包。贴纸仍属于其创作者，因此请仅添加您可以使用的贴纸集。</string>
+    <string name="import_telegram_caption">Telegram 仅通过机器人向其他应用提供其贴纸集。机器人是为程序提供的免费 Telegram 账户，您可以在一分钟内创建一个。Syntax 使用您的机器人来获取贴纸集。它不会使用您自己的 Telegram 账户，也不会对机器人进行其他操作。动画和视频贴纸将变为您可以在每个应用中发送的动画贴纸。您添加的贴纸集将成为您自己的贴纸包。贴纸仍属于其创作者，因此请仅添加您可以使用的贴纸集。</string>
     <string name="import_telegram_chooser_label">将贴纸添加到 WM 键盘</string>
     <string name="import_telegram_downloading">正在下载 %1$d / %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram 不接受您的机器人令牌。请从 @BotFather 重新复制。</string>
@@ -5321,7 +5321,7 @@
     <string name="kdeconnect_devices_nearby">附近</string>
     <string name="kdeconnect_devices_nearby_empty">正在查找……请在电脑上打开 KDE Connect</string>
     <string name="kdeconnect_devices_off">开启 KDE Connect 以查找计算机</string>
-    <string name="kdeconnect_devices_pair_code_info">运行 WMK Desktop 的计算机将在“备份与恢复”›“同步设备”›“配对手机”下显示配对码。请用此手机的摄像头扫描该代码并打开链接：WM Keyboard 将在此处打开并完成配对，无需核对代码。</string>
+    <string name="kdeconnect_devices_pair_code_info">运行 WMK Desktop 的计算机将在“备份与恢复”›“同步设备”›“配对手机”下显示配对码。请用此手机的摄像头扫描该代码并打开链接：Syntax 将在此处打开并完成配对，无需核对代码。</string>
     <string name="kdeconnect_devices_paired">已配对</string>
     <string name="kdeconnect_devices_screen_subtitle">已配对的计算机以及附近的计算机</string>
     <string name="kdeconnect_devices_subtitle">已配对 %1$d 台</string>
@@ -5392,8 +5392,8 @@
     <string name="kdeconnect_pipeline_info">关闭：计算机发送的内容将原样输入。开启：桌面上的拉丁键盘通过 Avro 输入孟加拉语，并应用建议和自动更正。</string>
     <string name="kdeconnect_pipeline_subtitle">像使用硬件键盘一样，通过此键盘的布局输入按键</string>
     <string name="kdeconnect_pipeline_title">使用键盘语言</string>
-    <string name="kdeconnect_receive_files_info">配对计算机发送的文件将保存在“下载”文件夹中的 WM Keyboard 文件夹内，并添加到剪贴板历史记录中。此设置默认处于开启状态。</string>
-    <string name="kdeconnect_receive_files_subtitle">已保存至“下载”文件夹（WM Keyboard 中），并已添加到剪贴板历史记录</string>
+    <string name="kdeconnect_receive_files_info">配对计算机发送的文件将保存在“下载”文件夹中的 Syntax 文件夹内，并添加到剪贴板历史记录中。此设置默认处于开启状态。</string>
+    <string name="kdeconnect_receive_files_subtitle">已保存至“下载”文件夹（Syntax 中），并已添加到剪贴板历史记录</string>
     <string name="kdeconnect_receive_files_title">接收文件</string>
     <string name="kdeconnect_refresh">刷新</string>
     <string name="kdeconnect_remote_typing_info">允许已配对电脑的键盘在此手机的文本框中输入。只要此键盘处于显示状态，并且在隐藏之后只要您打开它的文本框保持选中状态，它就会一直工作，因此终端可以使用整个屏幕。打开另一个应用或文本框会结束此状态，直到键盘再次显示。在手机锁定期间它绝不工作。</string>
@@ -5406,7 +5406,7 @@
     <string name="kdeconnect_share_connecting">正在查找您的计算机……</string>
     <string name="kdeconnect_share_label">发送到计算机</string>
     <string name="kdeconnect_share_none">无法连接到已配对的计算机</string>
-    <string name="kdeconnect_share_off">KDE Connect 在 WM Keyboard 中已关闭</string>
+    <string name="kdeconnect_share_off">KDE Connect 在 Syntax 中已关闭</string>
     <string name="kdeconnect_share_sending">正在发送至 %1$s…</string>
     <string name="kdeconnect_share_sent">已发送至 %1$s</string>
     <string name="kdeconnect_share_sheet_info">将您已配对的计算机添加到其他应用的分享菜单中，以便您可以从任何应用向其发送文件或链接。它仅在配对计算机后显示。此设置默认开启。</string>
@@ -5862,7 +5862,7 @@
     <string name="langemoji_emoji_grid_size_info">表情符号面板会根据宽度容纳尽可能多的列，每个单元格至少有此宽度。较小的尺寸可以在一个屏幕上显示更多表情符号。较大的尺寸会将它们分散开，并且每个表情符号都更容易点击。当下面的表情符号大小需要更多空间时，单元格会自动增大以适应。</string>
     <string name="langemoji_emoji_grid_size_subtitle">表情符号网格中每个单元格的最小宽度。较小的尺寸可以容纳更多的列</string>
     <string name="langemoji_emoji_grid_size_title">网格大小</string>
-    <string name="langemoji_emoji_hide_unrenderable_info">较旧的设备或某些品牌手机的表情符号字体版本较旧，无法显示最新表情，这些表情会显示为空白的“豆腐块”。此设置将隐藏设备表情字体无法渲染的所有表情。若要查看所有表情，请将上方的表情字体设置为“Google”（Noto Color Emoji）。您也可以从插件中安装完整的表情字体，例如 Twemoji 或 OpenMoji。WM Keyboard 本身不包含表情字体，它使用您在此处选择的字体。</string>
+    <string name="langemoji_emoji_hide_unrenderable_info">较旧的设备或某些品牌手机的表情符号字体版本较旧，无法显示最新表情，这些表情会显示为空白的“豆腐块”。此设置将隐藏设备表情字体无法渲染的所有表情。若要查看所有表情，请将上方的表情字体设置为“Google”（Noto Color Emoji）。您也可以从插件中安装完整的表情字体，例如 Twemoji 或 OpenMoji。Syntax 本身不包含表情字体，它使用您在此处选择的字体。</string>
     <string name="langemoji_emoji_hide_unrenderable_own_font_info">您上方选择的字体仅涵盖其内置的表情符号。通常只有最新版本才包含最新的表情符号。键盘不会隐藏这些表情符号。它会使用您设备上的表情符号字体来绘制每一个符号，因此您仍然可以看到它们，但样式会有所不同。</string>
     <string name="langemoji_emoji_hide_unrenderable_subtitle">跳过在面板、搜索和建议中显示为空白框的表情符号</string>
     <string name="langemoji_emoji_hide_unrenderable_title">隐藏您的设备无法显示的表情符号</string>
@@ -6055,7 +6055,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">添加语言</string>
     <string name="langemoji_lang_app_name_first_info">这会将应用名称放在切换器标签中的语言之前。Android 系统决定标签和应用名称的样式，例如哪一个加粗或显示为灰色。此设置仅更改标签文本，不更改样式。</string>
-    <string name="langemoji_lang_app_name_first_subtitle">标签显示为“WM Keyboard · &lt;language&gt;”</string>
+    <string name="langemoji_lang_app_name_first_subtitle">标签显示为“Syntax · &lt;language&gt;”</string>
     <string name="langemoji_lang_app_name_first_title">优先显示应用名称</string>
     <string name="langemoji_lang_app_rule_add">为应用设置语言</string>
     <string name="langemoji_lang_app_rule_info">选择一个应用及其实际打开时使用的语言，或选择“记住上一次”。应用特定规则会覆盖该应用的“记住语言”设置。您仍然可以在该应用中打字时更改语言，且下次从其他应用切换回来时，规则将再次生效。</string>
@@ -6084,7 +6084,7 @@
     <string name="langemoji_lang_keymaps_title">按键布局</string>
     <string name="langemoji_lang_metered_subtitle">在非 Wi-Fi 环境下确认语言下载</string>
     <string name="langemoji_lang_metered_title">在使用移动数据下载前询问</string>
-    <string name="langemoji_lang_os_switcher_info">键盘会将您开启的每种布局注册为 Android 输入法子类型。系统随后会在“选择输入法”界面中列出这些布局，您可以在该界面中进行切换。关闭此选项可将语言切换限制在键盘内部，仅通过 🌐 键、空格键滑动或选择器进行操作。此时，键盘不会向系统提供任何子类型，系统界面中只会显示为“WM Keyboard”，而不会显示为具体的语言名称。\n\n      注册语言和使其可切换是两回事。Android 仅列出已启用的语言。在此之前，Android 会根据您设备上的语言自动选择，通常会选择一种。在 Android 14 及更高版本中，键盘会自动为您开启所有语言。在旧版本中，请使用下方的一行在系统设置中手动选择。</string>
+    <string name="langemoji_lang_os_switcher_info">键盘会将您开启的每种布局注册为 Android 输入法子类型。系统随后会在“选择输入法”界面中列出这些布局，您可以在该界面中进行切换。关闭此选项可将语言切换限制在键盘内部，仅通过 🌐 键、空格键滑动或选择器进行操作。此时，键盘不会向系统提供任何子类型，系统界面中只会显示为“Syntax”，而不会显示为具体的语言名称。\n\n      注册语言和使其可切换是两回事。Android 仅列出已启用的语言。在此之前，Android 会根据您设备上的语言自动选择，通常会选择一种。在 Android 14 及更高版本中，键盘会自动为您开启所有语言。在旧版本中，请使用下方的一行在系统设置中手动选择。</string>
     <string name="langemoji_lang_os_switcher_subtitle">将每种语言添加到系统的输入法切换器中</string>
     <string name="langemoji_lang_os_switcher_title">在 Android 切换器中列出语言</string>
     <string name="langemoji_lang_per_app_title">各应用语言</string>
@@ -6547,7 +6547,7 @@
     <string name="languages_phonetic_english_switch_title">在建议栏上切换</string>
     <string name="languages_phonetic_english_title">以英语方式输入英语单词</string>
     <string name="languages_phonetic_guide_action">打开指南</string>
-    <string name="languages_phonetic_guide_subtitle">WM Keyboard网站上有每一条规则及示例</string>
+    <string name="languages_phonetic_guide_subtitle">Syntax网站上有每一条规则及示例</string>
     <string name="languages_phonetic_guide_title">完整指南</string>
     <string name="languages_phonetic_siblings_info">罗马化输入比较宽松，因此当您按下空格键时，键盘可能会用发音相同的字典词替换您输入的内容。例如，输入 asi 会变成 আছি，这是人们通常想要表达的词。即使关闭自动更正，这种情况也会发生，因为这是 %1$s 输入方式的一部分。关闭此项可始终获得完全符合输入规则的拼写。字典词仍会显示在建议栏中，因此您可以点击选择。已知的拼写有其上方的单独设置。</string>
     <string name="languages_phonetic_siblings_row_subtitle">输入 asi 以获得 আছি 而不是 আসি</string>
@@ -6761,7 +6761,7 @@
     <string name="languages_zawgyi_allowed_subtitle">缅甸语布局上的 Zawgyi 按钮可为 Zawgyi 字体编写文本</string>
     <string name="languages_zawgyi_allowed_title">允许 Zawgyi 输出</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">为 Zawgyi 设置的手机会用 Zawgyi 字体代替缅甸语字体，而该字体显示的 Unicode 字符顺序是错误的。键盘的按键和建议均基于 Unicode，因此在此类手机上可能会显示异常。开启此功能后，无论手机使用何种字体，键盘都会使用其自带的 Noto Sans Myanmar（一种 Unicode 字体）来绘制缅甸语。该字体在按键首次需要时从 WM Keyboard 的数据库下载（195 KB）。您在“外观”中选择的缅甸语字体仍将优先使用。</string>
+    <string name="languages_zawgyi_key_font_info">为 Zawgyi 设置的手机会用 Zawgyi 字体代替缅甸语字体，而该字体显示的 Unicode 字符顺序是错误的。键盘的按键和建议均基于 Unicode，因此在此类手机上可能会显示异常。开启此功能后，无论手机使用何种字体，键盘都会使用其自带的 Noto Sans Myanmar（一种 Unicode 字体）来绘制缅甸语。该字体在按键首次需要时从 Syntax 的数据库下载（195 KB）。您在“外观”中选择的缅甸语字体仍将优先使用。</string>
     <string name="languages_zawgyi_key_font_subtitle">使用 Noto Sans Myanmar 绘制缅甸语按键，适用于自身字体为 Zawgyi 的手机</string>
     <string name="languages_zawgyi_key_font_title">Unicode 键盘字体</string>
     <string name="launcherappicons_caption">点按某个应用，从已安装的任何图标包中为其挑选另一个图标。包本身为应用提供的图标排在前面。</string>
@@ -7258,7 +7258,7 @@
     <string name="layout_editor_import_done_on_message">应用已导入 %1$s 并将其启用。滑动空格键或按住地球仪键即可切换到该布局。</string>
     <string name="layout_editor_import_subtitle">打开他人分享的 .wmlayout.json 文件</string>
     <string name="layout_editor_import_title">导入布局</string>
-    <string name="layout_editor_import_wrong_file_error">该文件不是 WM Keyboard 布局。</string>
+    <string name="layout_editor_import_wrong_file_error">该文件不是 Syntax 布局。</string>
     <string name="layout_editor_inherited_layer_caption">这是 %1$s 层的内置网格。如果您在此处进行任何更改，此布局将获得其自身的副本。</string>
     <string name="layout_editor_insert_key_action">在之后添加键</string>
     <string name="layout_editor_json_applied_title">已应用，包含更改</string>
@@ -7971,13 +7971,13 @@
     <string name="lookup_settings_anki_auto">自动</string>
     <string name="lookup_settings_anki_auto_desc">当 AnkiDroid 允许 WM 键盘添加时直接添加到牌组，否则填充到 AnkiDroid 的编辑器中</string>
     <string name="lookup_settings_anki_direct">直接发送到牌组</string>
-    <string name="lookup_settings_anki_direct_desc">直接发送到牌组。首次使用时，WM Keyboard 会请求 AnkiDroid 的权限。</string>
+    <string name="lookup_settings_anki_direct_desc">直接发送到牌组。首次使用时，Syntax 会请求 AnkiDroid 的权限。</string>
     <string name="lookup_settings_anki_editor">AnkiDroid 编辑器</string>
     <string name="lookup_settings_anki_editor_desc">打开 AnkiDroid 的笔记编辑器并自动填充内容，您可以在其中保存笔记。无需任何权限。</string>
     <string name="lookup_settings_anki_info">词语如何作为闪卡进入 AnkiDroid。直接添加到牌组可直接添加卡片而无需其他步骤，并在首次使用时请求 AnkiDroid 权限。AnkiDroid 编辑器会打开填好内容的笔记，供您检查和保存。当 AnkiDroid 允许时，自动模式会优先使用第一种方式，否则使用编辑器。默认值为自动。</string>
     <string name="lookup_settings_anki_subtitle">单词如何发送至 AnkiDroid</string>
     <string name="lookup_settings_anki_title">添加到 Anki</string>
-    <string name="lookup_settings_deck_hint">首次使用时创建。同时会创建一个名为“WM Keyboard Look-up”的笔记类型。</string>
+    <string name="lookup_settings_deck_hint">首次使用时创建。同时会创建一个名为“Syntax Look-up”的笔记类型。</string>
     <string name="lookup_settings_deck_title">AnkiDroid 牌组</string>
     <string name="lookup_settings_forvo_hint">可选。请在 api.forvo.com 获取密钥以添加 Forvo 语音。密钥绝不会包含在备份中。</string>
     <string name="lookup_settings_forvo_title">Forvo API 密钥</string>
@@ -8947,7 +8947,7 @@
         <item quantity="other">%1$d 个地址，以列表形式</item>
     </plurals>
     <string name="offline_import_avro_done">桌面版 Avro 词典，用于孟加拉语候选词列表</string>
-    <string name="offline_import_bergamot_browser_note">这些链接指向 WM Keyboard 在 GitHub 上的 Mozilla 文件副本，可在任何浏览器中打开。</string>
+    <string name="offline_import_bergamot_browser_note">这些链接指向 Syntax 在 GitHub 上的 Mozilla 文件副本，可在任何浏览器中打开。</string>
     <string name="offline_import_bergamot_subtitle">在一个设备上一次性获取某个方向的三个或四个文件</string>
     <string name="offline_import_bergamot_waiting">已为 %1$s 保留。它仍需要其其他文件或 Firefox 翻译库</string>
     <string name="offline_import_busy">相同内容的下载正在进行中。请在下载完成后重试。</string>
@@ -9131,7 +9131,7 @@
     <string name="onboarding_persona_title">打造专属体验</string>
     <string name="onboarding_recommended_badge">推荐</string>
     <string name="onboarding_restore_action">恢复备份</string>
-    <string name="onboarding_restore_info">从其他手机或键盘迁移？使用来自 WM Keyboard、HeliBoard、LeanType、FUTO Keyboard、FlorisBoard、CleverKeys 或 AnySoftKeyboard 的备份即可完成所有设置，并跳过初始设置向导。</string>
+    <string name="onboarding_restore_info">从其他手机或键盘迁移？使用来自 Syntax、HeliBoard、LeanType、FUTO Keyboard、FlorisBoard、CleverKeys 或 AnySoftKeyboard 的备份即可完成所有设置，并跳过初始设置向导。</string>
     <string name="onboarding_restored_info">备份已恢复。请开启上方的键盘，然后点击“完成”。</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">快速滑动即可移动光标。按住并滑动可更改语言</string>
     <string name="onboarding_spacebar_cursor_language_title">光标和语言</string>
@@ -9262,7 +9262,7 @@
     <string name="phone_sync_status_reachable">当前可连接，已是最新状态</string>
     <string name="phone_sync_status_sent">已发送 %1$s，等待确认</string>
     <string name="phone_sync_status_waiting">来自 %1$s 的更改正在等待处理</string>
-    <string name="phone_sync_subtitle">与运行 WM Keyboard 的另一部手机直接同步，中间无需服务器</string>
+    <string name="phone_sync_subtitle">与运行 Syntax 的另一部手机直接同步，中间无需服务器</string>
     <string name="phone_sync_title">通过 KDE Connect 连接手机</string>
     <string name="phoneformats_add_action">添加格式</string>
     <string name="phoneformats_add_body">输入一个您经常复制的电话号码。键盘会根据它生成一种格式。您也可以自行编写格式：X 代表任意数字，您输入的数字必须与格式匹配。</string>
@@ -9744,7 +9744,7 @@
         <item quantity="one">应用已导入 %1$s，包含 %2$d 个图标。</item>
         <item quantity="other">应用已导入 %1$s，包含 %2$d 个图标。</item>
     </plurals>
-    <string name="plugins_icons_import_not_a_pack_error">该文件不是 WM Keyboard 图标包。</string>
+    <string name="plugins_icons_import_not_a_pack_error">该文件不是 Syntax 图标包。</string>
     <string name="plugins_icons_import_read_error">应用无法读取该文件。</string>
     <string name="plugins_icons_import_repairs_intro">应用在导入过程中对此进行了更改：</string>
     <string name="plugins_icons_import_subtitle">打开他人共享的 .wmicons 文件</string>
@@ -10072,7 +10072,7 @@
     <string name="privacy_lock_use_pin">使用 PIN 码</string>
     <string name="privacy_native_downloads_confirm_action">开启</string>
     <string name="privacy_native_downloads_confirm_title">下载 F-Droid 未经检查的文件？</string>
-    <string name="privacy_native_downloads_info">此 F-Droid 构建版本省略了某些功能背后的原生库，例如离线语音输入和语法检查。开启此设置后，键盘会在功能首次需要时从 GitHub 上的 WM Keyboard 数据存储库下载库。开启此功能即表示您选择绕过 F-Droid 的检查：F-Droid 未构建或审查这些文件。在键盘使用文件之前，它会将文件与此应用程序内置的校验和进行比较。您也可以从“设置”&gt;“关于”&gt;“存储”中自行导入文件。</string>
+    <string name="privacy_native_downloads_info">此 F-Droid 构建版本省略了某些功能背后的原生库，例如离线语音输入和语法检查。开启此设置后，键盘会在功能首次需要时从 GitHub 上的 Syntax 数据存储库下载库。开启此功能即表示您选择绕过 F-Droid 的检查：F-Droid 未构建或审查这些文件。在键盘使用文件之前，它会将文件与此应用程序内置的校验和进行比较。您也可以从“设置”&gt;“关于”&gt;“存储”中自行导入文件。</string>
     <string name="privacy_native_downloads_title">下载功能库</string>
     <string name="privacy_on_device_info">输入功能完全在本设备上运行。词库、预测、自动更正、转写和表情符号搜索都是应用的一部分，无需网络连接。该应用没有遥测和分析功能。只有工具会在您按下时使用网络：翻译、天气、网页搜索、图片搜索、GIF、贴纸、词典查询和 AI 工具。您可以在“工具”屏幕上关闭其中的每一项。</string>
     <string name="privacy_other_apps_group_title">其他应用</string>
@@ -10117,8 +10117,8 @@
     <string name="privacy_permissions_network_state_title">网络状态</string>
     <string name="privacy_permissions_notifications_subtitle">键盘上的媒体控制，以及来自通知的一次性验证码</string>
     <string name="privacy_permissions_notifications_title">通知访问权限</string>
-    <string name="privacy_permissions_one_entry_info">键盘拥有五个无障碍服务：屏幕朗读手势、AI 屏幕朗读、分屏、系统按钮和触控鼠标。每一项都是独立的，以便你仅授予其所需的权限。开启此选项后，Android 会改为列出一个 WM Keyboard 服务，开启它将一次性赋予键盘全部五项权限。各个部分依然只有在你使用其功能时才会生效。\n\n      切换会隐藏旧的条目，因此请随后在 Android 的无障碍设置中开启新条目。如果通过 Shizuku 或 root 授予了“写入安全设置”权限，键盘将为你自动完成此操作。</string>
-    <string name="privacy_permissions_one_entry_subtitle">在 Android 的无障碍设置中仅列出 WM Keyboard 一次，而不是每个功能各列一次</string>
+    <string name="privacy_permissions_one_entry_info">键盘拥有五个无障碍服务：屏幕朗读手势、AI 屏幕朗读、分屏、系统按钮和触控鼠标。每一项都是独立的，以便你仅授予其所需的权限。开启此选项后，Android 会改为列出一个 Syntax 服务，开启它将一次性赋予键盘全部五项权限。各个部分依然只有在你使用其功能时才会生效。\n\n      切换会隐藏旧的条目，因此请随后在 Android 的无障碍设置中开启新条目。如果通过 Shizuku 或 root 授予了“写入安全设置”权限，键盘将为你自动完成此操作。</string>
+    <string name="privacy_permissions_one_entry_subtitle">在 Android 的无障碍设置中仅列出 Syntax 一次，而不是每个功能各列一次</string>
     <string name="privacy_permissions_one_entry_title">一个无障碍入口</string>
     <string name="privacy_permissions_one_entry_turn_on">在 Android 的无障碍设置中开启 WM 键盘条目</string>
     <string name="privacy_permissions_overlay_subtitle">在没有文本框的情况下打开键盘的悬浮按钮</string>
@@ -10144,7 +10144,7 @@
     <string name="privacy_permissions_vibrate_subtitle">按键时的触觉反馈</string>
     <string name="privacy_permissions_vibrate_title">振动</string>
     <string name="privacy_qualcomm_licence_accept">接受并下载</string>
-    <string name="privacy_qualcomm_licence_dialog_body">要在 NPU 上运行 AI，键盘需要你手机芯片对应的 Qualcomm QNN 运行时（约 %1$s）。键盘会从 Maven Central 上的 Qualcomm 官方包中下载它，因此 Qualcomm 根据其 AI Stack 许可协议（而非 WM Keyboard）向你提供这些文件。许可协议规定你必须年满 18 岁并接受其条款。</string>
+    <string name="privacy_qualcomm_licence_dialog_body">要在 NPU 上运行 AI，键盘需要你手机芯片对应的 Qualcomm QNN 运行时（约 %1$s）。键盘会从 Maven Central 上的 Qualcomm 官方包中下载它，因此 Qualcomm 根据其 AI Stack 许可协议（而非 Syntax）向你提供这些文件。许可协议规定你必须年满 18 岁并接受其条款。</string>
     <string name="privacy_qualcomm_licence_dialog_title">高通许可协议</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU 运行时</string>
     <string name="privacy_qualcomm_licence_view">查看许可协议</string>
@@ -13165,9 +13165,9 @@
         <item quantity="other">正在导入主题：已读取 %d 个</item>
     </plurals>
     <string name="theme_import_clink_subtitle">一个 .clinktheme 文件</string>
-    <string name="theme_import_damaged_error">这是一个 WM Keyboard 主题，但文件已损坏或不完整。请重新导出，然后发送文件本身而不是其中的文本。</string>
+    <string name="theme_import_damaged_error">这是一个 Syntax 主题，但文件已损坏或不完整。请重新导出，然后发送文件本身而不是其中的文本。</string>
     <string name="theme_import_done_message">应用已导入 %1$s。</string>
-    <string name="theme_import_file_subtitle">WM Keyboard 主题，或包含多个主题的 ZIP 压缩包</string>
+    <string name="theme_import_file_subtitle">Syntax 主题，或包含多个主题的 ZIP 压缩包</string>
     <string name="theme_import_file_title">主题文件</string>
     <string name="theme_import_floris_action">FlorisBoard</string>
     <string name="theme_import_floris_subtitle">.flex 主题文件</string>
@@ -13628,7 +13628,7 @@
     <string name="theme_skin_remove_action">移除主视觉图</string>
     <string name="theme_skin_section_body">来自文件的手绘按键：每种按键均绘制为矢量形状图层，并使用主题自身的颜色着色。文件布局与 Kyng 键盘的外观文档相匹配。按键艺术效果将替代按键颜色、材质和边框。</string>
     <string name="theme_skin_section_title">按键艺术</string>
-    <string name="theme_skin_unreadable">此文件没有 WM Keyboard 可以读取的按键艺术。</string>
+    <string name="theme_skin_unreadable">此文件没有 Syntax 可以读取的按键艺术。</string>
     <string name="theme_sound_title">按键音</string>
     <string name="theme_strip_sheet_title">建议栏</string>
     <string name="theme_suggestion_bar_body">按键上方和下方栏后的颜色。这是建议条、工具栏行、表情符号行、符号行、字典栏、花式文本栏和选择宏。设置为“自动”时，这些栏将显示键盘颜色、键盘图像或渐变。建议条上的文字将保持其在键盘上的颜色。如果您使此颜色与键盘颜色差异很大，请同时在“面板和建议”组中设置“建议文本”颜色。</string>
@@ -14109,7 +14109,7 @@
     <string name="toolai_api_key_yours_hint">该应用使用您的密钥</string>
     <string name="toolai_assistant_info">将 WM 键盘列入 Android 的数字助手应用中。选中后，长按主屏幕或电源按钮，或者从底部角落向上滑动，即可在当前应用上方打开一个简短的菜单：询问屏幕相关内容、解释屏幕内容、翻译屏幕内容、语音提问或开始聊天。每个选项都会使用 AI 工具的模型和工具打开 AI 聊天，在您发送之前不会发送任何内容。只有在 Android 助手设置中启用了“使用屏幕上的文本”时，屏幕文本才会一同发送。当 WM 键盘作为助手时，它也是手机的语音识别器，使用“语音输入”屏幕上的引擎。开启此功能不会改变助手：请在下方行中选择 WM 键盘。</string>
     <string name="toolai_assistant_pick_hint">在此页面上点击数字助手应用并选择 WM 键盘</string>
-    <string name="toolai_assistant_pick_subtitle">打开 Android 设置，在此处可选择 WM Keyboard</string>
+    <string name="toolai_assistant_pick_subtitle">打开 Android 设置，在此处可选择 Syntax</string>
     <string name="toolai_assistant_pick_title">选择手机的助手</string>
     <string name="toolai_assistant_subtitle">助手手势可打开人工智能聊天操作菜单</string>
     <string name="toolai_assistant_title">用作手机助手</string>
@@ -14546,7 +14546,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">保留完整的 4:3 画面，而非取景器中的部分</string>
     <string name="tooldetail_camera_fullframe_title">发送完整照片</string>
     <string name="tooldetail_camera_gallery_info">此设置默认关闭，因为您在此处拍摄的照片通常是一次性发送的，无需保留。开启后：键盘会将每张照片复制到图库中并同时发送。</string>
-    <string name="tooldetail_camera_gallery_subtitle">同时将照片保留在 Pictures/WM Keyboard 中</string>
+    <string name="tooldetail_camera_gallery_subtitle">同时将照片保留在 Pictures/Syntax 中</string>
     <string name="tooldetail_camera_gallery_title">保存到相册</string>
     <string name="tooldetail_camera_haptics_title">触觉反馈</string>
     <string name="tooldetail_camera_info">键盘会将照片裁剪至取景器显示的范围，将其保存在应用的私有存储空间中，并发送到聊天中。照片不会进入您的相册，且相机仅在工具打开时运行。\n\n      如果您想要完整的 4:3 照片而非仅取景器中的部分，请开启“发送整张照片”。</string>
@@ -14728,8 +14728,8 @@
     <string name="tooldetail_doc_scan_builtin_info">此功能可打开键盘自带的文档扫描仪。它能从相机画面或照片中找到页面，允许您移动边角、展平页面，并可将其清理为彩色、灰度或黑白的白纸效果。扫描后的页面将作为图片返回。当键盘再次打开时，它会像相机照片一样将图片放入聊天中。所有处理均在您的设备上运行，无需 Google Play 服务。</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">使用键盘自带的扫描仪而非 Google 的扫描仪</string>
     <string name="tooldetail_doc_scan_builtin_title">使用内置扫描仪</string>
-    <string name="tooldetail_doc_scan_gallery_info">同时将每个扫描的页面保存到 Pictures/WM Keyboard，以便在发送后保留副本。此设置默认关闭。</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">同时将扫描的页面保存在 Pictures/WM Keyboard 中</string>
+    <string name="tooldetail_doc_scan_gallery_info">同时将每个扫描的页面保存到 Pictures/Syntax，以便在发送后保留副本。此设置默认关闭。</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">同时将扫描的页面保存在 Pictures/Syntax 中</string>
     <string name="tooldetail_doc_scan_gallery_title">保存到相册</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">内置扫描仪会像文本扫描仪一样在键盘的位置打开，并且应用会保持在上方可见。关闭此选项后，扫描仪将全屏打开。此设置默认处于开启状态。</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">内置扫描仪在按键位置打开，类似于文本扫描仪。关闭：全屏</string>
@@ -14816,7 +14816,7 @@
     <string name="tooldetail_grammar_giella_installed">版本 %1$s，%2$s。当键盘处于此语言时首先进行检查。</string>
     <string name="tooldetail_grammar_giella_module_info">GiellaLT 语法检查是键盘的附加组件。它会随您下载的第一个语法检查程序一起获取。</string>
     <string name="tooldetail_grammar_giella_size">%1$s 下载，%2$s</string>
-    <string name="tooldetail_grammar_info">语法检查在您的设备上使用 Harper 引擎运行，该引擎与 harper-ls 背后的引擎相同。它完全离线工作，不会上传您输入的任何内容。在书写时打开该工具，即可查看问题并一键修复。面板上的方言选项卡也可以更改方言。\n\n      Harper 还可以作为 Android 的系统拼写检查器。其他应用内的下划线和更正菜单也将由其提供。上方的按钮可打开系统拼写检查器屏幕。请在那里选择 WM Keyboard。它将遵循您在上方选择的方言。如果您的设备隐藏了该屏幕，按钮将改为打开输入法设置。</string>
+    <string name="tooldetail_grammar_info">语法检查在您的设备上使用 Harper 引擎运行，该引擎与 harper-ls 背后的引擎相同。它完全离线工作，不会上传您输入的任何内容。在书写时打开该工具，即可查看问题并一键修复。面板上的方言选项卡也可以更改方言。\n\n      Harper 还可以作为 Android 的系统拼写检查器。其他应用内的下划线和更正菜单也将由其提供。上方的按钮可打开系统拼写检查器屏幕。请在那里选择 Syntax。它将遵循您在上方选择的方言。如果您的设备隐藏了该屏幕，按钮将改为打开输入法设置。</string>
     <string name="tooldetail_grammar_no_suggestions_info">拼写错误会被下划线标出，点击它们不会显示带有更正的弹出窗口。如果您只想看到错误并自行修复，请使用此功能。此设置默认关闭。</string>
     <string name="tooldetail_grammar_no_suggestions_subtitle">标记拼写错误但不提供更正建议</string>
     <string name="tooldetail_grammar_no_suggestions_title">仅下划线，无修复弹窗</string>
@@ -15126,7 +15126,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">哪些应用被视为音乐应用。已选择 %1$d 个</string>
     <string name="tooldetail_mediactl_apps_title">音乐播放器</string>
     <string name="tooldetail_mediactl_group">媒体控制</string>
-    <string name="tooldetail_mediactl_info">Android 仅允许应用通过通知监听器读取其他应用的播放状态。WM Keyboard 注册的监听器不会读取任何通知。它的存在是为了让媒体工具能够找到它所控制的会话。</string>
+    <string name="tooldetail_mediactl_info">Android 仅允许应用通过通知监听器读取其他应用的播放状态。Syntax 注册的监听器不会读取任何通知。它的存在是为了让媒体工具能够找到它所控制的会话。</string>
     <string name="tooldetail_mediactl_pin_info">此固定是临时的。它会出现在工具栏末尾，不会移动您自己固定的工具，并且会在播放器消失时随之消失。如果您已经固定了媒体工具，则不会有任何变化。</string>
     <string name="tooldetail_mediactl_pin_subtitle">当音乐应用播放时，将媒体工具单独放置在工具栏上</string>
     <string name="tooldetail_mediactl_pin_title">播放音乐时固定</string>
@@ -15446,8 +15446,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">修复约 7% 的损坏代码。可容纳最多文本</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">可修复约 15% 的损坏。适合屏幕上的二维码</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">可修复约 25% 的损坏。适合打印的二维码</string>
-    <string name="tooldetail_qr_gen_gallery_info">还会将您制作的每个代码保存到 Pictures/WM Keyboard。此设置默认处于关闭状态。</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">同时将生成的代码保存在 Pictures/WM Keyboard 中</string>
+    <string name="tooldetail_qr_gen_gallery_info">还会将您制作的每个代码保存到 Pictures/Syntax。此设置默认处于关闭状态。</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">同时将生成的代码保存在 Pictures/Syntax 中</string>
     <string name="tooldetail_qr_gen_gallery_title">保存到相册</string>
     <string name="tooldetail_qr_gen_send_image_desc">始终作为普通图片发送，所有应用均可接收</string>
     <string name="tooldetail_qr_gen_send_info">某些聊天应用会将传入的图片显示为普通图片，而不带气泡。即使它是作为图片发送的，看起来也可能像贴纸。在应用支持的情况下，贴纸模式会提供 WhatsApp 贴纸类型。</string>
@@ -15525,7 +15525,7 @@
     <string name="tooldetail_remote_pair_code_field">电视上的验证码</string>
     <string name="tooldetail_remote_pair_connecting">正在连接…</string>
     <string name="tooldetail_remote_pair_done">已配对。遥控器位于键盘的“遥控器”面板中。</string>
-    <string name="tooldetail_remote_pair_lg">看着电视：它会询问是否接受 WM Keyboard。请使用电视自带的遥远器选择“接受”。</string>
+    <string name="tooldetail_remote_pair_lg">看着电视：它会询问是否接受 Syntax。请使用电视自带的遥远器选择“接受”。</string>
     <string name="tooldetail_remote_pair_refused">电视拒绝了连接。请重试并在电视上接受。</string>
     <string name="tooldetail_remote_pair_roku_blocked">Roku 拒绝了遥控器。在 Roku 上打开“设置”、“系统”、“高级系统设置”、“通过移动应用控制”，然后允许网络访问。</string>
     <string name="tooldetail_remote_pair_samsung">请看电视：它会询问是否允许 WM 键盘。请使用电视自带的遥控器选择“允许”。</string>
@@ -15670,8 +15670,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">无法获取列表。请在“设置”中输入服务器地址。</string>
     <string name="tooldetail_speed_run_group">运行</string>
     <string name="tooldetail_speed_run_info">运行测试会向服务器发送十次 Ping，然后按此处设置的时间进行下载，再按相同时间进行上传。标题数字排除了每次传输的前五分之一，因为此时连接仍在建立中。</string>
-    <string name="tooldetail_speed_save_gallery_info">你发送的每一张卡片的副本都会保存到 Pictures/WM Keyboard。无论此功能是否开启，面板上的“保存”按钮都会保存卡片。此设置默认关闭。</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">您发送的每张卡片的副本都会保存到 Pictures/WM Keyboard 中。无论此选项是否开启，面板的“保存”按钮都会保存一张卡片。</string>
+    <string name="tooldetail_speed_save_gallery_info">你发送的每一张卡片的副本都会保存到 Pictures/Syntax。无论此功能是否开启，面板上的“保存”按钮都会保存卡片。此设置默认关闭。</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">您发送的每张卡片的副本都会保存到 Pictures/Syntax 中。无论此选项是否开启，面板的“保存”按钮都会保存一张卡片。</string>
     <string name="tooldetail_speed_save_gallery_title">将发送的卡片保存到图库</string>
     <string name="tooldetail_speed_send_mode_image">图片</string>
     <string name="tooldetail_speed_send_mode_info">如何发送贴纸大小的卡片。在支持贴纸的应用中，贴纸会以大图形式显示且背景透明。图片则适用于所有应用。其他尺寸的卡片始终作为图片发送。</string>
@@ -17284,7 +17284,7 @@
     <string name="typing_smart_chips_info">当工具可以回答您输入的内容时，建议栏会提供答案而非单词候选。点击答案即可输入结果。点击右侧按钮可打开包含相同数字的完整工具。键盘会识别您设备上的所有内容。它仅在您输入货币金额后才会下载汇率。</string>
     <string name="typing_smart_chips_subtitle">在建议栏中回答算术题、进行单位换算并显示工具关键词</string>
     <string name="typing_smart_chips_title">智能建议栏</string>
-    <string name="typing_smart_colours_info">在您所写内容的末尾输入带 # 的十六进制代码，或诸如 rgb() 或 oklch() 的 CSS 颜色，它将被发送到 WM Chroma，后者会对其进行命名并以您在此处选择的格式进行编写。轻触即可用它替换代码，按住则会显示下一个。完全由字母组成的十六进制（如 #bad 或 #cafe）将被读作标签。如果未安装 WM Chroma 且未开启其“与 WM Keyboard 一起工作”开关，则不会发生任何事情。</string>
+    <string name="typing_smart_colours_info">在您所写内容的末尾输入带 # 的十六进制代码，或诸如 rgb() 或 oklch() 的 CSS 颜色，它将被发送到 WM Chroma，后者会对其进行命名并以您在此处选择的格式进行编写。轻触即可用它替换代码，按住则会显示下一个。完全由字母组成的十六进制（如 #bad 或 #cafe）将被读作标签。如果未安装 WM Chroma 且未开启其“与 Syntax 一起工作”开关，则不会发生任何事情。</string>
     <string name="typing_smart_colours_subtitle">输入 #3b82f6，文本条会以另一种命名格式提供它。需要 WM Chroma</string>
     <string name="typing_smart_colours_title">转换颜色代码</string>
     <string name="typing_smart_contact_message_ask">每次询问</string>
@@ -17747,8 +17747,8 @@
     <string name="update_action_later">以后再说</string>
     <string name="update_action_notes">新功能</string>
     <string name="update_action_update">立即更新</string>
-    <string name="update_card_available_body">Play 商店中已有 WM Keyboard 的更新版本。它会在后台下载，您可以自行选择安装时间。</string>
-    <string name="update_card_available_body_versioned">WM Keyboard %1$s 版本为 %2$s。您可以自行选择下载和安装的时间。</string>
+    <string name="update_card_available_body">Play 商店中已有 Syntax 的更新版本。它会在后台下载，您可以自行选择安装时间。</string>
+    <string name="update_card_available_body_versioned">Syntax %1$s 版本为 %2$s。您可以自行选择下载和安装的时间。</string>
     <string name="update_card_available_title">有可用更新</string>
     <string name="update_card_downloading_title">正在下载更新</string>
     <string name="update_card_installing_body">应用即将重启。</string>
@@ -18337,7 +18337,7 @@
     <string name="voice_suppress_symbols_subtitle">去掉识别器写入的符号，例如 @、$ 和 %</string>
     <string name="voice_suppress_symbols_title">消除符号</string>
     <string name="voice_system_info">识别功能使用您设备的语音识别器。在 Android 12 及更高版本上，如果安装了语言模型，它会在您的设备上运行。如果没有安装，音频会在您说话时发送到识别服务。按住麦克风即可像使用对讲机一样说话。松开时即停止。</string>
-    <string name="voice_system_input_info">将 WM Keyboard 列入 Android 的语音输入应用中，这样浏览器搜索框、备忘录应用或启动器中的麦克风就可以使用在此屏幕上设置的引擎，而无需打开键盘。每种语言都使用自己的引擎，如同此处一样。开启此功能不会更改手机的语音输入：请在下方选择 WM Keyboard。如果使用手机的识别器作为引擎，请求将发送给它。将其关闭，WM Keyboard 将从列表中移除。</string>
+    <string name="voice_system_input_info">将 Syntax 列入 Android 的语音输入应用中，这样浏览器搜索框、备忘录应用或启动器中的麦克风就可以使用在此屏幕上设置的引擎，而无需打开键盘。每种语言都使用自己的引擎，如同此处一样。开启此功能不会更改手机的语音输入：请在下方选择 Syntax。如果使用手机的识别器作为引擎，请求将发送给它。将其关闭，Syntax 将从列表中移除。</string>
     <string name="voice_system_input_pick_hint">在此页面上点击语音输入并选择 WM 键盘</string>
     <string name="voice_system_input_pick_subtitle">打开 Android 设置，在此处选择 WM 键盘</string>
     <string name="voice_system_input_pick_title">选择手机的语音输入</string>

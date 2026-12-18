@@ -159,7 +159,7 @@
     <string name="about_follow_title">WM కీబోర్డ్‌ను అనుసరించండి</string>
     <string name="about_free_software_body">WM కీబోర్డ్ ఉచిత సాఫ్ట్‌వేర్. మీరు దీన్ని ఉపయోగించవచ్చు, మార్చవచ్చు మరియు ఇతర వ్యక్తులకు ఇవ్వవచ్చు. మీరు కాపీరైట్ నోటీసును మరియు లైసెన్స్ వచనాన్ని దానితో పాటు ఉంచాలి.</string>
     <string name="about_launcher_name_info">ఇది మీ యాప్ డ్రాయర్ మరియు హోమ్ స్క్రీన్‌లోని ఐకాన్ కింద ఉన్న పేరును మాత్రమే మారుస్తుంది. ఆండ్రాయిడ్ యాప్ సెట్టింగ్‌లు, కీబోర్డ్ జాబితా మరియు యాప్ స్టోర్‌ల వంటి ఇతర చోట్ల, యాప్ దాని పూర్తి పేరునే కలిగి ఉంటుంది. మీరు యాప్‌ను దాని ఐకాన్ నుండి తెరిచినట్లయితే, మీరు పేరు మార్చినప్పుడు ఈ స్క్రీన్ మళ్ళీ తెరుచుకుంటుంది. మీ లాంచర్ కొత్త పేరును చూపించడానికి కొన్ని సెకన్లు పట్టవచ్చు. ఒకవేళ ఐకాన్ మీ హోమ్ స్క్రీన్ నుండి తొలగిపోతే, యాప్ డ్రాయర్ నుండి దాన్ని మళ్ళీ జోడించండి.</string>
-    <string name="about_launcher_name_subtitle">యాప్ ఐకాన్ కింద \"WM Keyboard\" అని కాకుండా \"WMK\" అని చూపించు</string>
+    <string name="about_launcher_name_subtitle">యాప్ ఐకాన్ కింద \"Syntax\" అని కాకుండా \"WMK\" అని చూపించు</string>
     <string name="about_launcher_name_title">చిన్న యాప్ పేరు</string>
     <string name="about_launcher_shown_info">ఐకాన్‌ని తొలగించడానికి దీన్ని ఆఫ్ చేయండి. కీబోర్డ్ పనిచేస్తూనే ఉంటుంది మరియు ఈ సెట్టింగ్‌లు కేవలం ఒక్క ట్యాప్‌ దూరంలోనే ఉంటాయి: కీబోర్డ్‌పై ఉన్న సెట్టింగ్‌ల కీ, ఆండ్రాయిడ్ కీబోర్డ్ సెట్టింగ్‌లలో కీబోర్డ్ ఎంట్రీ లేదా సెట్టింగ్‌ల లింక్. ఐకాన్‌పై ఉన్న లాంగ్-ప్రెస్ షార్ట్‌కట్‌లు కూడా దీంతో పాటు తొలగిపోతాయి. ఆండ్రాయిడ్ 10 మరియు అంతకంటే కొత్త వెర్షన్లలో, ఆండ్రాయిడ్ దానికి బదులుగా యాప్ సమాచార పేజీని తెరిచే ఐకాన్‌ని తిరిగి ఉంచవచ్చు, ఎందుకంటే ఐకాన్ లేని ప్రతి ఇన్‌స్టాల్ చేయబడిన యాప్ కోసం అది ఇలాగే చేస్తుంది. ఫోన్‌తో వచ్చిన యాప్‌లు మాత్రమే దీని నుండి తప్పించుకోగలవు. ప్రతి యాప్ కోసం దీన్ని ఆపడానికి, కంప్యూటర్ నుండి adb shell settings put global show_hidden_icon_apps_enabled 0 అని రన్ చేయండి.</string>
     <string name="about_launcher_shown_subtitle">మీ యాప్ డ్రాయర్‌లో మరియు మీ హోమ్ స్క్రీన్‌పై ఉన్న యాప్ ఐకాన్</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">వోబుల్</string>
     <string name="animations_zoom_label">జూమ్</string>
     <string name="animations_zoom_pop_label">జూమ్ పాప్</string>
-    <string name="app_name">WM కీబోర్డ్</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">ఒక సాధనాన్ని ఎంచుకోండి, ఆపై మీ లాంచర్ దాన్ని ఎక్కడ ఉంచుతుందో నిర్ధారించండి</string>
     <string name="app_shortcuts_home_add_title">హోమ్ స్క్రీన్‌కు టూల్‌ను జోడించండి</string>
     <string name="app_shortcuts_home_group">హోమ్ స్క్రీన్</string>
@@ -1575,8 +1575,8 @@
     <string name="backup_nas_own_cert_info">హోమ్ నెట్‌వర్క్‌లోని చాలా NAS బాక్స్‌లు వాటి స్వంత భద్రతా సర్టిఫికేట్‌ను తయారు చేస్తాయి, దాన్ని ఏ అథారిటీ కూడా సంతకం చేయలేదు. ఇది ఆన్‌లో ఉన్నప్పుడు, యాప్ ఆ సర్టిఫికేట్‌ను అంగీకరిస్తుంది, మొదటి కనెక్షన్ నుండి వచ్చిన దాన్ని గుర్తుంచుకుంటుంది మరియు త후రు వేరేదాన్ని తిరస్కరిస్తుంది. సంతకం చేసిన సర్టిఫికేట్ ఉన్న సర్వర్ కోసం దీన్ని ఆఫ్‌లో ఉంచండి.</string>
     <string name="backup_nas_own_cert_subtitle">హోమ్ నెట్‌వర్క్‌లోని చాలా NAS బాక్స్‌లు తాము స్వయంగా తయారు చేసుకున్న సర్టిఫికెట్‌ను ఉపయోగిస్తాయి. యాప్ మొదటి కనెక్షన్ యొక్క సర్టిఫికెట్‌ను గుర్తుంచుకుంటుంది మరియు తర్వాత వేరేదాన్ని తిరస్కరిస్తుంది.</string>
     <string name="backup_nas_own_cert_title">NAS సర్టిఫికేట్‌ను అంగీకరించండి</string>
-    <string name="backup_nas_path_hint_qnap">NAS ఎగువ నుండి, షేర్ చేయబడిన ఫోల్డర్‌తో ప్రారంభించి, ఉదాహరణకు /Public/WM Keyboard. యాప్ షేర్ క్రింద ఫోల్డర్‌లను సృష్టిస్తుంది.</string>
-    <string name="backup_nas_path_hint_synology">NAS పై నుండి. /home/Drive అనేది మీ సినాలజీ డ్రైవ్, కాబట్టి /home/Drive/WM Keyboard బ్యాకప్‌లను అక్కడ ఉంచుతుంది. ఫోల్డర్‌లు లేకపోతే యాప్ వాటిని సృష్టిస్తుంది.</string>
+    <string name="backup_nas_path_hint_qnap">NAS ఎగువ నుండి, షేర్ చేయబడిన ఫోల్డర్‌తో ప్రారంభించి, ఉదాహరణకు /Public/Syntax. యాప్ షేర్ క్రింద ఫోల్డర్‌లను సృష్టిస్తుంది.</string>
+    <string name="backup_nas_path_hint_synology">NAS పై నుండి. /home/Drive అనేది మీ సినాలజీ డ్రైవ్, కాబట్టి /home/Drive/Syntax బ్యాకప్‌లను అక్కడ ఉంచుతుంది. ఫోల్డర్‌లు లేకపోతే యాప్ వాటిని సృష్టిస్తుంది.</string>
     <string name="backup_nas_server_hint_qnap">ఉదాహరణకు, nas.local లేదా 192.168.1.20. మీరు పోర్ట్ టైప్ చేయకపోతే యాప్ పోర్ట్ 443లో HTTPSని ఉపయోగిస్తుంది. myQNAPcloud లింక్‌లు పనిచేయవు.</string>
     <string name="backup_nas_server_hint_synology">ఉదాహరణకు, nas.local లేదా 192.168.1.20:5001. మీరు పోర్ట్‌ని టైప్ చేయకపోతే యాప్ పోర్ట్ 5001లో HTTPSని ఉపయోగిస్తుంది. క్విక్‌కనెక్ట్ చిరునామాలు పని చేయవు.</string>
     <string name="backup_nas_server_label">చిరునామా</string>
@@ -3511,7 +3511,7 @@
     <string name="feedback_screenshot_desc">నివేదికకు సంబంధించిన స్క్రీన్</string>
     <string name="feedback_screenshot_info">మీరు ఈ యాప్ యొక్క స్క్రీన్‌షాట్ తీసుకున్నప్పుడు, పంపడానికి సిద్ధంగా ఉన్న ఆ స్క్రీన్‌షాట్ జోడించబడి ఫీడ్‌బ్యాక్ ఫారమ్ తెరవబడుతుంది. మీరు పంపు నొక్కే వరకు ఏదీ పంపబడదు. ఈ సెట్టింగ్ డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది.</string>
     <string name="feedback_screenshot_not_saved">ఈ ఆండ్రాయిడ్ వెర్షన్‌లో స్క్రీన్ సేవ్ చేయబడలేదు. దీన్ని మీరే అటాచ్ చేయడానికి స్క్రీన్‌షాట్ తీయండి.</string>
-    <string name="feedback_screenshot_saved">స్క్రీన్ మీ గ్యాలరీలో, Pictures › WM Keyboardలో సేవ్ చేయబడింది. అక్కడి నుండి సమస్యకు దాన్ని జోడించండి.</string>
+    <string name="feedback_screenshot_saved">స్క్రీన్ మీ గ్యాలరీలో, Pictures › Syntaxలో సేవ్ చేయబడింది. అక్కడి నుండి సమస్యకు దాన్ని జోడించండి.</string>
     <string name="feedback_screenshot_subtitle">ఈ యాప్ యొక్క స్క్రీన్‌షాట్ తీయడం వలన ఆ స్క్రీన్‌తో అభిప్రాయ ఫారమ్ తెరవబడుతుంది</string>
     <string name="feedback_screenshot_title">అభిప్రాయాన్ని పంపడానికి స్క్రీన్‌షాట్</string>
     <string name="feedback_send_email">ఇమెయిల్</string>
@@ -3532,7 +3532,7 @@
     <string name="feedback_text_label">మీరు మాకు ఏమి చెప్పాలనుకుంటున్నారు?</string>
     <string name="feedback_title">అభిప్రాయాన్ని పంపండి</string>
     <string name="feedback_topic_copied">మీ నివేదిక కాపీ చేయబడింది. తెరుచుకునే అంశంలో దీన్ని అతికించండి.</string>
-    <string name="feedback_topic_copied_with_picture">మీ నివేదిక కాపీ చేయబడింది మరియు స్క్రీన్ Pictures › WM Keyboardలో ఉంది. తెరుచుకునే టాపిక్‌లో టెక్స్ట్‌ను పేస్ట్ చేయండి మరియు చిత్రాన్ని అటాచ్ చేయండి.</string>
+    <string name="feedback_topic_copied_with_picture">మీ నివేదిక కాపీ చేయబడింది మరియు స్క్రీన్ Pictures › Syntaxలో ఉంది. తెరుచుకునే టాపిక్‌లో టెక్స్ట్‌ను పేస్ట్ చేయండి మరియు చిత్రాన్ని అటాచ్ చేయండి.</string>
     <string name="field_name_clipboard_entities">కాపీ చేసిన ముక్కలు</string>
     <string name="field_name_clipboard_list">క్లిప్‌బోర్డ్ చరిత్ర</string>
     <string name="field_name_clipboard_search">క్లిప్‌బోర్డ్ శోధన</string>
@@ -14524,7 +14524,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">వ్యూఫైండర్‌లోని భాగం కాకుండా పూర్తి 4:3 చిత్రాన్ని ఉంచండి</string>
     <string name="tooldetail_camera_fullframe_title">మొత్తం ఫోటోను పంపండి</string>
     <string name="tooldetail_camera_gallery_info">ఈ సెట్టింగ్ డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది, ఎందుకంటే మీరు ఇక్కడ తీసే ఫోటోలు సాధారణంగా ఒకసారి పంపేవి మరియు దాచుకోవాల్సినవి కావు. ఆన్: కీబోర్డ్ ప్రతి ఫోటోను గ్యాలరీలోకి కాపీ చేస్తుంది మరియు పంపుతుంది.</string>
-    <string name="tooldetail_camera_gallery_subtitle">ఫోటోలను Pictures/WM Keyboardలో కూడా ఉంచండి</string>
+    <string name="tooldetail_camera_gallery_subtitle">ఫోటోలను Pictures/Syntaxలో కూడా ఉంచండి</string>
     <string name="tooldetail_camera_gallery_title">గ్యాలరీకి సేవ్ చేయండి</string>
     <string name="tooldetail_camera_haptics_title">హ్యాప్టిక్స్</string>
     <string name="tooldetail_camera_info">కీబోర్డ్ ఫోటోలను వ్యూఫైండర్ చూపించే వాటికి తగ్గించి, వాటిని యాప్ యొక్క ప్రైవేట్ స్టోరేజ్‌లో సేవ్ చేసి, చాట్‌లోకి పంపుతుంది. మీ గ్యాలరీలోకి ఏదీ వెళ్లదు మరియు సాధనం తెరిచి ఉన్నప్పుడు మాత్రమే కెమెరా రన్ అవుతుంది.\n\n      మీకు వ్యూఫైండర్‌లోని భాగం మాత్రమే కాకుండా పూర్తి 4:3 చిత్రం కావాలంటే “మొత్తం ఫోటోను పంపు” ఆన్ చేయండి.</string>
@@ -14706,8 +14706,8 @@
     <string name="tooldetail_doc_scan_builtin_info">ఇది కీబోర్డ్ యొక్క స్వంత డాక్యుమెంట్ స్కానర్‌ను తెరుస్తుంది. ఇది కెమెరా చిత్రంలో లేదా ఫోటోలో పేజీని కనుగొంటుంది, దాని మూలలను తరలించడానికి, ఫ్లాటెన్ చేయడానికి మరియు రంగు, బూడిద లేదా నలుపు మరియు తెలుపులో తెల్ల కాగితంలా శుభ్రం చేయడానికి మిమ్మల్ని అనుమతిస్తుంది. స్కాన్ చేసిన పేజీలు చిత్రాలుగా తిరిగి వస్తాయి. కీబోర్డ్ మళ్ళీ తెరిచినప్పుడు కెమెరా ఫోటోలాగే వాటిని చాట్‌లో ఉంచుతుంది. అన్నీ మీ పరికరంలోనే రన్ అవుతాయి, గూగుల్ ప్లే సర్వీసెస్ లేకుండా.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Google స్కానర్‌కు బదులుగా కీబోర్డ్ యొక్క స్వంత స్కానర్‌తో స్కాన్ చేయండి</string>
     <string name="tooldetail_doc_scan_builtin_title">ఇన్‌బిల్ట్ స్కానర్‌ను ఉపయోగించండి</string>
-    <string name="tooldetail_doc_scan_gallery_info">అలాగే స్కాన్ చేయబడిన ప్రతి పేజీని Pictures/WM Keyboard లో సేవ్ చేస్తుంది, కాబట్టి అది పంపబడిన తర్వాత మీరు ఒక కాపీని ఉంచుకుంటారు. ఈ సెట్టింగ్ డిఫాల్ట్ గా ఆఫ్ లో ఉంటుంది.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">స్కాన్ చేసిన పేజీలను Pictures/WM Keyboardలో కూడా ఉంచండి</string>
+    <string name="tooldetail_doc_scan_gallery_info">అలాగే స్కాన్ చేయబడిన ప్రతి పేజీని Pictures/Syntax లో సేవ్ చేస్తుంది, కాబట్టి అది పంపబడిన తర్వాత మీరు ఒక కాపీని ఉంచుకుంటారు. ఈ సెట్టింగ్ డిఫాల్ట్ గా ఆఫ్ లో ఉంటుంది.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">స్కాన్ చేసిన పేజీలను Pictures/Syntaxలో కూడా ఉంచండి</string>
     <string name="tooldetail_doc_scan_gallery_title">గ్యాలరీకి సేవ్ చేయండి</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">టెక్స్ట్ స్కానర్ వలె అంతర్నిర్మిత స్కానర్ కీలు ఉన్న స్థానంలో తెరుచుకుంటుంది మరియు యాప్ దాని పైన కనిపిస్తుంది. ఇది ఆఫ్‌లో ఉంటే, స్కానర్ పూర్తి స్క్రీన్‌లో తెరుచుకుంటుంది. ఈ సెట్టింగ్ డిఫాల్ట్‌గా ఆన్‌లో ఉంటుంది.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">టెక్స్ట్ స్కానర్ వలె కీస్ స్థానంలో అంతర్నిర్మిత స్కానర్ తెరుచుకుంటుంది. ఆఫ్: పూర్తి స్క్రీన్</string>
@@ -15419,8 +15419,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">పాడైన కోడ్‌లో సుమారు 7% రిపేర్ చేస్తుంది. ఎక్కువ వచనాన్ని కలిగి ఉంటుంది</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">సుమారు 15% వరకు రిపేర్ చేస్తుంది. స్క్రీన్‌పై ఉండే కోడ్‌కు ఇది మంచిది</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">సుమారు 25% వరకు రిపేర్ చేస్తుంది. మీరు ప్రింట్ చేసే కోడ్‌కు ఇది మంచిది</string>
-    <string name="tooldetail_qr_gen_gallery_info">అలాగే మీరు తయారు చేసే ప్రతి కోడ్ ని Pictures/WM Keyboard లో సేవ్ చేస్తుంది. ఈ సెట్టింగ్ డిఫాల్ట్ గా ఆఫ్ లో ఉంటుంది.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">సృష్టించిన కోడ్‌లను Pictures/WM Keyboardలో కూడా ఉంచండి</string>
+    <string name="tooldetail_qr_gen_gallery_info">అలాగే మీరు తయారు చేసే ప్రతి కోడ్ ని Pictures/Syntax లో సేవ్ చేస్తుంది. ఈ సెట్టింగ్ డిఫాల్ట్ గా ఆఫ్ లో ఉంటుంది.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">సృష్టించిన కోడ్‌లను Pictures/Syntaxలో కూడా ఉంచండి</string>
     <string name="tooldetail_qr_gen_gallery_title">గ్యాలరీకి సేవ్ చేయండి</string>
     <string name="tooldetail_qr_gen_send_image_desc">ఎల్లప్పుడూ సాధారణ చిత్రం, దీనిని ప్రతి యాప్ అంగీకరిస్తుంది</string>
     <string name="tooldetail_qr_gen_send_info">కొన్ని చాట్ యాప్‌లు ఇన్‌కమింగ్ ఇమేజ్‌ను బబుల్ లేకుండా సాధారణ చిత్రంగా చూపిస్తాయి. ఇది చిత్రంగా పంపబడినప్పటికీ, స్టిక్కర్‌లా కనిపించవచ్చు. యాప్ మద్దతు ఇచ్చే చోట, స్టిక్కర్ మోడ్ వాట్సాప్ స్టిక్కర్ రకాన్ని అందిస్తుంది.</string>
@@ -15643,8 +15643,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">జాబితాను పొందలేకపోయాము. సెటప్ కింద సర్వర్ చిరునామాను టైప్ చేయండి.</string>
     <string name="tooldetail_speed_run_group">రన్</string>
     <string name="tooldetail_speed_run_info">ఒక రన్ సర్వర్‌ను పదిసార్లు పింగ్ చేస్తుంది, తర్వాత ఇక్కడ సెట్ చేసిన సమయానికి డౌన్‌లోడ్ చేస్తుంది, ఆపై అదే సమయానికి అప్‌లోడ్ చేస్తుంది. కనెక్షన్‌లు ఇంకా తెరుచుకుంటున్న సమయంలో మొదటి ఐదవ వంతు డేటాను ప్రధాన సంఖ్యలు పరిగణనలోకి తీసుకోవు.</string>
-    <string name="tooldetail_speed_save_gallery_info">మీరు పంపే ప్రతి కార్డ్ యొక్క కాపీ Pictures/WM Keyboard లో సేవ్ చేయబడుతుంది. ఇది ఆన్ లో ఉన్నా లేకపోయినా ప్యానెల్ లోని సేవ్ బటన్ కార్డ్‌ను సేవ్ చేస్తుంది. ఈ సెట్టింగ్ డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">మీరు పంపే ప్రతి కార్డు యొక్క కాపీ Pictures/WM Keyboardలోకి వెళ్తుంది. ఇది ఆన్ చేసినా, ఆఫ్‌లో ఉన్నా ప్యానెల్‌లోని సేవ్ బటన్ ఒకదానిని సేవ్ చేస్తుంది.</string>
+    <string name="tooldetail_speed_save_gallery_info">మీరు పంపే ప్రతి కార్డ్ యొక్క కాపీ Pictures/Syntax లో సేవ్ చేయబడుతుంది. ఇది ఆన్ లో ఉన్నా లేకపోయినా ప్యానెల్ లోని సేవ్ బటన్ కార్డ్‌ను సేవ్ చేస్తుంది. ఈ సెట్టింగ్ డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">మీరు పంపే ప్రతి కార్డు యొక్క కాపీ Pictures/Syntaxలోకి వెళ్తుంది. ఇది ఆన్ చేసినా, ఆఫ్‌లో ఉన్నా ప్యానెల్‌లోని సేవ్ బటన్ ఒకదానిని సేవ్ చేస్తుంది.</string>
     <string name="tooldetail_speed_save_gallery_title">పంపిన కార్డ్‌లను గ్యాలరీకి సేవ్ చేయండి</string>
     <string name="tooldetail_speed_send_mode_image">చిత్రం</string>
     <string name="tooldetail_speed_send_mode_info">స్ట్రిక్కర్ పరిమాణం యొక్క కార్డ్ ఎలా పంపబడుతుంది. స్టికర్‌లను తీసుకునే యాప్‌లలో క్లియర్ బ్యాక్‌గ్రౌండ్‌తో స్ట్రిక్కర్ పెద్దదిగా కనిపిస్తుంది. ప్రతి యాప్‌లోనూ పిక్చర్ పని చేస్తుంది. ఇతర పరిమాణాల కార్డ్‌లు ఎల్లప్పుడూ చిత్రాలుగా పంపబడతాయి.</string>

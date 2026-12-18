@@ -143,7 +143,7 @@
     <string name="about_bundled_zxingcpp_used">Nolasa QR kodus un svītrkodus ierīcē bez Google pakalpojumiem (vietējā bibliotēka)</string>
     <string name="about_community_body">Telegram grupa ir ātrākā vieta, kur uzdot jautājumu, redzēt, ko citi ir izveidojuši, un pirmajam uzzināt par laidienu. Kļūdas joprojām jāziņo GitHub, kur tās var izsekot līdz labojumam. Pieskarieties un turiet kontu, lai kopētu tā saiti.</string>
     <string name="about_community_title">Kopiena</string>
-    <string name="about_data_packs_body">Lietotne lejupielādē datu pakotnes no WM Keyboard datu krātuves, kad tās ir nepieciešamas. Katra pakotne saglabā sava avota licenci neatkarīgi no tā, vai to instalējat vai nē.</string>
+    <string name="about_data_packs_body">Lietotne lejupielādē datu pakotnes no Syntax datu krātuves, kad tās ir nepieciešamas. Katra pakotne saglabā sava avota licenci neatkarīgi no tā, vai to instalējat vai nē.</string>
     <string name="about_data_title">Dati un diagnostika</string>
     <string name="about_debug_info_subtitle">Tas, ko priekšplānā esošais lauks pieprasīja no tastatūras, lai ielīmētu kļūdu pārskatā</string>
     <string name="about_debug_info_title">Atkļūdošanas informācija</string>
@@ -156,10 +156,10 @@
     <string name="about_feedback_body">Problēmas ziņošana ir labāka pirmā izvēle. Citam lietotājam var būt tāda pati problēma. E-pasts ir arī labs risinājums, ja jūsu ziņojums ir privāts. Abos gadījumos kopā ar ziņojumu nosūtiet iepriekš minēto diagnostikas tekstu. Tajā ir norādīts, kura versija un kura ierīce tā ir, un tas nekad nesatur jūsu ievadīto tekstu.</string>
     <string name="about_feedback_title">Atsauksmes</string>
     <string name="about_follow_subtitle">Padomi, jaunas funkcijas un īsi video</string>
-    <string name="about_follow_title">Sekot WM Keyboard</string>
-    <string name="about_free_software_body">WM Keyboard ir brīvā programmatūra. Jūs varat to izmantot, mainīt un nodot citiem. Jums ir jāsaglabā autortiesību paziņojums un licences teksts kopā ar to.</string>
+    <string name="about_follow_title">Sekot Syntax</string>
+    <string name="about_free_software_body">Syntax ir brīvā programmatūra. Jūs varat to izmantot, mainīt un nodot citiem. Jums ir jāsaglabā autortiesību paziņojums un licences teksts kopā ar to.</string>
     <string name="about_launcher_name_info">Tas maina tikai nosaukumu zem ikonas, lietotņu izvēlnē un sākuma ekrānā. Visur citur, piemēram, Android lietotņu iestatījumos, tastatūru sarakstā un lietotņu veikalos, lietotne saglabā savu pilno nosaukumu. Ja atvērāt lietotni no tās ikonas, šis ekrāns atkal atvērsies, kad mainīsiet nosaukumu. Palaidējam var būt nepieciešamas dažas sekundes, lai parādītu jauno nosaukumu. Ja ikona pazūd no sākuma ekrāna, pievienojiet to vēlreiz no lietotņu izvēlnes.</string>
-    <string name="about_launcher_name_subtitle">Rādīt \"WMK\" zem lietotnes ikonas, nevis \"WM Keyboard\"</string>
+    <string name="about_launcher_name_subtitle">Rādīt \"WMK\" zem lietotnes ikonas, nevis \"Syntax\"</string>
     <string name="about_launcher_name_title">Īss lietotnes nosaukums</string>
     <string name="about_launcher_shown_info">Izslēdziet to, lai noņemtu ikonu. Tastatūra turpina darboties, un šie iestatījumi joprojām ir pieejami ar vienu pieskārienu: iestatījumu taustiņš uz tastatūras, tastatūras ieraksts Android tastatūras iestatījumos vai iestatījumu saite. Ilgstošas nospiešanas saīsnes uz ikonas pazūd kopā ar to. Android 10 un jaunākās versijās Android var atlikt atpakaļ ikonu, kas atver lietotnes informācijas lapu, jo tas notiek ar katru instalēto lietotni, kurai nav savas ikonas. Tikai lietotnes, kas bija tālrunī, no tā izvairās. Lai to apturētu visām lietotnēm, no datora palaidiet adb shell settings put global show_hidden_icon_apps_enabled 0.</string>
     <string name="about_launcher_shown_subtitle">Lietotnes ikona jūsu lietotņu atvilktnē un sākuma ekrānā</string>
@@ -259,8 +259,8 @@
     <string name="about_setting_links_subtitle">Kopēt tīmekļa saiti, kas atver vienu iestatījumu</string>
     <string name="about_setting_links_title">Iestatījumu saites</string>
     <string name="about_settings_app_title">Iestatījumu lietotne</string>
-    <string name="about_share_blurb">Izmēģiniet WM Keyboard, ļoti labu tastatūras lietotni!</string>
-    <string name="about_share_chooser_title">Kopīgot WM Keyboard</string>
+    <string name="about_share_blurb">Izmēģiniet Syntax, ļoti labu tastatūras lietotni!</string>
+    <string name="about_share_chooser_title">Kopīgot Syntax</string>
     <string name="about_share_fdroid_link">Kopīgot F-Droid saiti</string>
     <string name="about_share_github_link">Kopīgot GitHub saiti</string>
     <string name="about_share_play_link">Kopīgot Play Store saiti</string>
@@ -389,7 +389,7 @@
         <item quantity="one">Valoda</item>
         <item quantity="other">Valodas</item>
     </plurals>
-    <string name="addon_detail_needs_newer_app">Šim papildinājumam ir nepieciešama jaunāka WM Keyboard versija.</string>
+    <string name="addon_detail_needs_newer_app">Šim papildinājumam ir nepieciešama jaunāka Syntax versija.</string>
     <string name="addon_detail_not_found">Lietotne nevar atrast šo papildinājumu. Iespējams, repozitorijs ir mainījies.</string>
     <string name="addon_detail_offline_body">Šajā ekrānā redzami dati, kurus lietotne saglabāja instalēšanas laikā. Lietotne pašlaik nevar nolasīt repozitoriju, tāpēc nevar pārbaudīt atjauninājumus.</string>
     <string name="addon_detail_plugins_off_body">Spraudņi ir izslēgti. Ieslēdziet “Atļaut spraudņus” sadaļā Rīki › Spraudņi. Pēc tam instalējiet šo papildinājumu.\n      Spraudņu rīks rīkjoslā ir cits iestatījums. Tas tikai kontrolē, kur atveras panelis.</string>
@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Ļodzīšanās</string>
     <string name="animations_zoom_label">Tālummaiņa</string>
     <string name="animations_zoom_pop_label">Tālummaiņas uznirstošais logs</string>
-    <string name="app_name">WM tastatūra</string>
+    <string name="app_name">Syntax</string>
     <string name="app_shortcuts_home_add_subtitle">Izvēlieties rīku, pēc tam apstipriniet, kur to ievieto jūsu palaidējs</string>
     <string name="app_shortcuts_home_add_title">Pievienot rīku sākuma ekrānam</string>
     <string name="app_shortcuts_home_group">Sākumekrāns</string>
@@ -1554,7 +1554,7 @@
     <string name="backup_location_testing">Testē…</string>
     <string name="backup_location_type_subtitle">Kur vajadzētu saglabāt dublējumus?</string>
     <string name="backup_location_type_title">Pievienot atrašanās vietu</string>
-    <string name="backup_locations_info">Katra automātiskā dublējumkopija tiek saglabāta vietās, kuras atzīmējat sadaļā Automātiskā dublēšana. Sinhronizācija izmanto vietas, kuras atzīmējat sadaļā Sinhronizācijas ierīces. Nekas netiek nosūtīts uz WM Keyboard serveri.</string>
+    <string name="backup_locations_info">Katra automātiskā dublējumkopija tiek saglabāta vietās, kuras atzīmējat sadaļā Automātiskā dublēšana. Sinhronizācija izmanto vietas, kuras atzīmējat sadaļā Sinhronizācijas ierīces. Nekas netiek nosūtīts uz Syntax serveri.</string>
     <string name="backup_locations_title">Atrašanās vietas</string>
     <string name="backup_mega_info">MEGAšifrē katru šī tālruņa failu pirms tā augšupielādes, tāpat kā to dara MEGA lietotne. Lietotne saglabā pieteikšanās sesiju, nevis jūsu paroli. Lai to pabeigtu, aizveriet sesiju MEGA drošības iestatījumos.</string>
     <string name="backup_move_word_desc">Pārvietot %1$s uz valodu</string>
@@ -1578,8 +1578,8 @@
     <string name="backup_nas_own_cert_info">Lielākā daļa NAS kastu mājas tīklā izveido savu drošības sertifikātu, ko neviena iestāde nav parakstījusi. Kad tas ir ieslēgts, lietotne pieņem šo sertifikātu, atceras to no pirmā savienojuma un vēlāk atsakās no cita. Atstājiet šo izslēgtu serverim, kuram ir parakstīts sertifikāts.</string>
     <string name="backup_nas_own_cert_subtitle">Lielākā daļa NAS ierīču mājas tīklā izmanto pašizveidotu sertifikātu. Lietotne atceras pirmā savienojuma sertifikātu un vēlāk atsakās no cita.</string>
     <string name="backup_nas_own_cert_title">Pieņemt NAS sertifikātu</string>
-    <string name="backup_nas_path_hint_qnap">No NAS augšdaļas, sākot ar koplietotu mapi, piemēram, /Public/WM Keyboard. Lietotne izveido mapes zem koplietojuma.</string>
-    <string name="backup_nas_path_hint_synology">No NAS augšdaļas. /home/Drive ir jūsu Synology Drive, tāpēc /home/Drive/WM Keyboard ievieto dublējumus tur. Lietotne izveido trūkstošās mapes.</string>
+    <string name="backup_nas_path_hint_qnap">No NAS augšdaļas, sākot ar koplietotu mapi, piemēram, /Public/Syntax. Lietotne izveido mapes zem koplietojuma.</string>
+    <string name="backup_nas_path_hint_synology">No NAS augšdaļas. /home/Drive ir jūsu Synology Drive, tāpēc /home/Drive/Syntax ievieto dublējumus tur. Lietotne izveido trūkstošās mapes.</string>
     <string name="backup_nas_server_hint_qnap">Piemēram, nas.local vai 192.168.1.20. Ja nenorādīsiet portu, lietotne izmantos HTTPS portā 443. myQNAPcloud saites nedarbojas.</string>
     <string name="backup_nas_server_hint_synology">Piemēram, nas.local vai 192.168.1.20:5001. Lietotne izmanto HTTPS 5001. portā nenorādot portu. QuickConnect adreses nedarbojas.</string>
     <string name="backup_nas_server_label">Adrese</string>
@@ -1622,20 +1622,20 @@
     </plurals>
     <string name="backup_pick_words_title">Dzēst vārdus</string>
     <string name="backup_pick_words_unlisted">Tikai vārdi, kuru nav nevienā sarakstā</string>
-    <string name="backup_profile_clips_subtitle">Katrs šeit nokopētais teksts uzreiz nonāk WM Keyboard starplaikatuvē otrā profilā, kamēr abi ir saistīti. Paroles un citi slēptie klipi nekad netiek pārsūtīti. Bez tā klipi tiek pārsūtīti nākamajā sinhronizācijā, kad sadaļā \"Kas tiek sinhronizēts\" ir atzīmēta starpliktuve.</string>
+    <string name="backup_profile_clips_subtitle">Katrs šeit nokopētais teksts uzreiz nonāk Syntax starplaikatuvē otrā profilā, kamēr abi ir saistīti. Paroles un citi slēptie klipi nekad netiek pārsūtīti. Bez tā klipi tiek pārsūtīti nākamajā sinhronizācijā, kad sadaļā \"Kas tiek sinhronizēts\" ir atzīmēta starpliktuve.</string>
     <string name="backup_profile_clips_title">Sūtīt katru kopiju uzreiz</string>
     <string name="backup_profile_code_hint">Abos profilos izmantojiet vienu un to pašu kodu. Kopējiet šo uz otru profilu vai ielīmējiet kodu no turienes.</string>
     <string name="backup_profile_code_invalid">Kodam ir jābūt 20 burtiem un cipariem. Nokopējiet to no otra profila un ielīmējiet šeit.</string>
     <string name="backup_profile_code_label">Savienošanas pārī kods</string>
     <string name="backup_profile_copy">Kopēt kodu</string>
     <string name="backup_profile_copy_command">Kopēt komandu</string>
-    <string name="backup_profile_intro">Pievienojiet citu profilu WM Keyboard savā privātajā telpā vai darba profilā un iestatiet abiem vienu un to pašu kodu. Kamēr abi darbojas, tie apmainās ar sinhronizācijas failiem šajā tālrunī. Nekas netiek nosūtīts prom no tālruņa.</string>
+    <string name="backup_profile_intro">Pievienojiet citu profilu Syntax savā privātajā telpā vai darba profilā un iestatiet abiem vienu un to pašu kodu. Kamēr abi darbojas, tie apmainās ar sinhronizācijas failiem šajā tālrunī. Nekas netiek nosūtīts prom no tālruņa.</string>
     <string name="backup_profile_linked">Tagad savienots ar citu profilu.</string>
-    <string name="backup_profile_not_linked">Pašlaik nav savienots. Otrs profils ir bloķēts, vai arī tur esošā WM Keyboard neveic sinhronizāciju, izmantojot opciju \"Cits profils\".</string>
+    <string name="backup_profile_not_linked">Pašlaik nav savienots. Otrs profils ir bloķēts, vai arī tur esošā Syntax neveic sinhronizāciju, izmantojot opciju \"Cits profils\".</string>
     <string name="backup_profile_paste">Ielīmēt kodu</string>
     <string name="backup_profile_paste_failed">Starpliktuvē nav savienojuma koda.</string>
     <string name="backup_profile_separated">Android 17 un jaunākas versijas glabā lietotnes dažādos profilos atsevišķi. Lai abas kopijas varētu sasniegt viena otru, palaidiet šo komandu vienu reizi no datora ar adb. Otrs profils parāda savu komandu: palaidiet arī to. Pēc tam restartējiet tālruni.\n\n      %1$s</string>
-    <string name="backup_profile_test_failed">Otrs profils neatbildēja. Atbloķējiet to, tur atveriet WM Keyboard un pārliecinieties, ka tas sinhronizējas, izmantojot opciju \"Other profile\" ar to pašu kodu.</string>
+    <string name="backup_profile_test_failed">Otrs profils neatbildēja. Atbloķējiet to, tur atveriet Syntax un pārliecinieties, ka tas sinhronizējas, izmantojot opciju \"Other profile\" ar to pašu kodu.</string>
     <string name="backup_profile_test_ok">Tas darbojas. Cits profils atbildēja.</string>
     <string name="backup_proton_captcha">Proton vēlas pārbaudīt, vai esat cilvēks. Vienreiz pierakstieties vietnē proton.me pārlūkprogrammā šajā tīklā un pēc tam mēģiniet vēlreiz šeit.</string>
     <string name="backup_proton_info">Proton Drive šifrē katru failu šajā tālrunī, tāpat kā citas Proton lietotnes. Proton vēl nav publiskas saskarnes šādām lietotnēm, tāpēc Proton to var mainīt, un dublējumi var tikt apturēti, līdz lietotne tiek atjaunināta. Lietotne saglabā pieteikšanās sesiju un atslēgas paroli aizsargātā formā, nevis jūsu paroli.</string>
@@ -1828,7 +1828,7 @@
     <string name="backup_sync_enabled_subtitle">Kopīgojiet izmaiņas ar citām ierīcēm</string>
     <string name="backup_sync_enabled_title">Sinhronizēt šo ierīci</string>
     <string name="backup_sync_error_memory">Sinhronizācijas laikā šai ierīcei beidzās atmiņa. Noņemiet atzīmi no uzlīmēm vai motīviem sinhronizētajos vienumos un pēc tam sinhronizējiet vēlreiz.</string>
-    <string name="backup_sync_error_newer">Cita ierīce izmanto jaunāku WM Keyboard versiju, un tās izmaiņas ir noslēgtas tādā veidā, ko šī versija nevar atvērt. Atjauniniet lietotni šajā ierīcē.</string>
+    <string name="backup_sync_error_newer">Cita ierīce izmanto jaunāku Syntax versiju, un tās izmaiņas ir noslēgtas tādā veidā, ko šī versija nevar atvērt. Atjauniniet lietotni šajā ierīcē.</string>
     <string name="backup_sync_error_passphrase">Cita ierīce izmanto citu paroli. Izmantojiet vienu un to pašu paroli visās ierīcēs.</string>
     <string name="backup_sync_error_too_big">Pārāk liels, lai šī ierīce to sinhronizētu: %1$s. Viss pārējais ir sinhronizēts.</string>
     <string name="backup_sync_error_too_big_remote">Fails no citas ierīces ir pārāk liels, lai šī ierīce to nolasītu, tāpēc tā izmaiņas tika izlaistas. Noņemiet atzīmi no uzlīmēm vai tēmām šajā ierīcē.</string>
@@ -1926,7 +1926,7 @@
     <string name="backup_word_weight_label">Svars</string>
     <string name="bergamot_module_title">Firefox tulkošanas dzinis</string>
     <string name="chewing_module_title">Chewing Zhuyin dzinējs</string>
-    <string name="clink_community_file_body">Clink kopienas vienumus nodod tikai lietotnei Clink, tāpēc WM Keyboard nevar šo lejupielādēt. Eksportējiet to no Clink (vai lūdziet failu personai, kura to kopīgoja) un pēc tam importējiet šo failu šeit.</string>
+    <string name="clink_community_file_body">Clink kopienas vienumus nodod tikai lietotnei Clink, tāpēc Syntax nevar šo lejupielādēt. Eksportējiet to no Clink (vai lūdziet failu personai, kura to kopīgoja) un pēc tam importējiet šo failu šeit.</string>
     <string name="clink_community_file_group">Importēšana</string>
     <string name="clink_community_import_subtitle">.clinktheme vai .clinklayout fails, vai Clink JSON</string>
     <string name="clink_community_import_title">Importēt Clink failu</string>
@@ -1939,7 +1939,7 @@
     <string name="clink_community_kind_theme">Tēma</string>
     <string name="clink_community_loading">Meklē vienumu pakalpojumā Clink kopienas lapā…</string>
     <string name="clink_community_not_found">Šis vienums vairs nav atrodams Clink kopienas lapā vai arī tas sarakstā atrodas pārāk tālu lejā.</string>
-    <string name="clink_community_not_importable">WM Keyboard importē Clink tēmas un izkārtojumus. Šim vienuma veidam šeit nav atbilstības, tāpēc tā fails netiks importēts.</string>
+    <string name="clink_community_not_importable">Syntax importē Clink tēmas un izkārtojumus. Šim vienuma veidam šeit nav atbilstības, tāpēc tā fails netiks importēts.</string>
     <string name="clink_community_open_page">Atvērt Clink kopienas lapu</string>
     <string name="clink_community_title">No Clink</string>
     <string name="clink_community_unknown_author">kāds</string>
@@ -2262,7 +2262,7 @@
     <string name="clipboard_track_source_info">Tastatūra nolasa priekšplānā esošo lietotni kopēšanas brīdī, izmantojot lietošanas piekļuvi. Dažām kopijām nav avota lietotnes, piemēram, kopijai no fona sinhronizācijas. Nekāda informācija par jūsu lietotņu izmantošanu neatstāj ierīci.</string>
     <string name="clipboard_track_source_subtitle">Ierakstīt, no kuras lietotnes nāk klips. Nospiediet un turiet klipu, lai to redzētu. Tam ir nepieciešama piekļuve lietojuma datiem.</string>
     <string name="clipboard_track_source_title">Rādīt avota lietotni</string>
-    <string name="clipboard_trim_copies_info">Starpliktuves vēsture izlaiž atstarpes un rindiņu pārtraukumus ap kopēto tekstu, bet sistēmas starpliktuve tos saglabā, tāpēc ielīmēšana no pašas lietotnes izvēlnes var tos atgriezt. Ieslēdzot šo iestatījumu, tie tiek noņemti arī no vienkāršā teksta sistēmas starpliktuvē neatkarīgi no iestatījuma “Mainīt arī sistēmas starpliktuvi”. Teksts ar vairāk nekā vienu rindiņu zaudē tikai tukšās rindiņas pirms tā un saglabā atstarpes pirms pirmās rindiņas, lai kopētais kods joprojām sakārtotos rindās. Kods, kas kopēts kā viena rindiņa, zaudē savu atkāpi. Nekas tekstā nemainās, un tikai atstarpju kopija paliek tāda, kāda tā ir. Tāpat arī formatēts teksts, kas zaudētu savu formatējumu, attēli, faili, saites, kuras lietotne nekopē kā vienkāršu tekstu, kopijas, kas ir atzīmētas vai izskatās pēc paroles, paroles laukā veiktās kopijas un kopijas, ko tastatūra saglabā privātas. Tas darbojas tikai tad, kad WM Keyboard ir jūsu tastatūra un starpliktuves vēsture ir ieslēgta, nevis tad, kad inkognito režīms to pauzē vai tālrunis ir bloķēts. Sākot no Android 13 un jaunākām versijām, tālruņa kopēšanas priekšskatījums var atjaunināties vai parādīties no jauna ar apgriezto tekstu. Sākot no Android 12, apgrieztais teksts tiek uzskatīts par kopētu no WM Keyboard, tāpēc tā ielīmēšana atpakaļ lietotnē, no kuras tas nāca, var parādīt Android ziņojumu, ka lietotne ir ielīmējusi no jūsu starpliktuves. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
+    <string name="clipboard_trim_copies_info">Starpliktuves vēsture izlaiž atstarpes un rindiņu pārtraukumus ap kopēto tekstu, bet sistēmas starpliktuve tos saglabā, tāpēc ielīmēšana no pašas lietotnes izvēlnes var tos atgriezt. Ieslēdzot šo iestatījumu, tie tiek noņemti arī no vienkāršā teksta sistēmas starpliktuvē neatkarīgi no iestatījuma “Mainīt arī sistēmas starpliktuvi”. Teksts ar vairāk nekā vienu rindiņu zaudē tikai tukšās rindiņas pirms tā un saglabā atstarpes pirms pirmās rindiņas, lai kopētais kods joprojām sakārtotos rindās. Kods, kas kopēts kā viena rindiņa, zaudē savu atkāpi. Nekas tekstā nemainās, un tikai atstarpju kopija paliek tāda, kāda tā ir. Tāpat arī formatēts teksts, kas zaudētu savu formatējumu, attēli, faili, saites, kuras lietotne nekopē kā vienkāršu tekstu, kopijas, kas ir atzīmētas vai izskatās pēc paroles, paroles laukā veiktās kopijas un kopijas, ko tastatūra saglabā privātas. Tas darbojas tikai tad, kad Syntax ir jūsu tastatūra un starpliktuves vēsture ir ieslēgta, nevis tad, kad inkognito režīms to pauzē vai tālrunis ir bloķēts. Sākot no Android 13 un jaunākām versijām, tālruņa kopēšanas priekšskatījums var atjaunināties vai parādīties no jauna ar apgriezto tekstu. Sākot no Android 12, apgrieztais teksts tiek uzskatīts par kopētu no Syntax, tāpēc tā ielīmēšana atpakaļ lietotnē, no kuras tas nāca, var parādīt Android ziņojumu, ka lietotne ir ielīmējusi no jūsu starpliktuves. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
     <string name="clipboard_trim_copies_subtitle">Atstarpes un rindiņu pārtraukumi ap parastu tekstu tiek noņemti arī no sistēmas starpliktuves</string>
     <string name="clipboard_trim_copies_title">Apgriezt kopēto tekstu</string>
     <string name="clipboard_tuck_after_expired">Kad beidzas tā laiks</string>
@@ -3519,7 +3519,7 @@
     <string name="feedback_screenshot_info">Uzņemot šīs lietotnes ekrānuzņēmumu, atveras atsauksmju veidlapa ar pievienotu ekrānuzņēmumu, kas ir gatavs nosūtīšanai. Nekas netiek nosūtīts, kamēr nospiedīsiet pogu Nosūtīt. Pēc noklusējuma šis iestatījums ir izslēgts.</string>
     <string name="feedback_screenshot_needs_14">Nepieciešama Android 14 vai jaunāka versija, kas informē lietotni, kad tiek uzņemts ekrānuzņēmums</string>
     <string name="feedback_screenshot_not_saved">Ekrānuzņēmumu nevarēja saglabāt šajā Android versijā. Uzņemiet ekrānuzņēmumu, lai to pievienotu pats.</string>
-    <string name="feedback_screenshot_saved">Ekrānuzņēmums ir saglabāts jūsu galerijā, mapē Pictures › WM Keyboard. Pievienojiet to problēmai no turienes.</string>
+    <string name="feedback_screenshot_saved">Ekrānuzņēmums ir saglabāts jūsu galerijā, mapē Pictures › Syntax. Pievienojiet to problēmai no turienes.</string>
     <string name="feedback_screenshot_subtitle">Uzņemot šīs lietotnes ekrānuzņēmumu, tiek atvērta atsauksmju veidlapa ar šo ekrānu</string>
     <string name="feedback_screenshot_title">Ekrānuzņēmums atsauksmju nosūtīšanai</string>
     <string name="feedback_send_email">E-pasts</string>
@@ -3540,7 +3540,7 @@
     <string name="feedback_text_label">Ko jūs vēlaties mums pateikt?</string>
     <string name="feedback_title">Nosūtīt atsauksmi</string>
     <string name="feedback_topic_copied">Jūsu ziņojums ir nokopēts. Ielīmējiet to tēmā, kas tiks atvērta.</string>
-    <string name="feedback_topic_copied_with_picture">Jūsu ziņojums ir kopēts, un ekrānuzņēmums atrodas mapē Attēli › WM Keyboard. Ielīmējiet tekstu tēmā, kas tiek atvērta, un pievienojiet attēlu.</string>
+    <string name="feedback_topic_copied_with_picture">Jūsu ziņojums ir kopēts, un ekrānuzņēmums atrodas mapē Attēli › Syntax. Ielīmējiet tekstu tēmā, kas tiek atvērta, un pievienojiet attēlu.</string>
     <string name="field_name_clipboard_entities">Nokopētie fragmenti</string>
     <string name="field_name_clipboard_list">Starpliktuves vēsture</string>
     <string name="field_name_clipboard_search">Starpliktuves meklēšana</string>
@@ -3575,7 +3575,7 @@
     <string name="files_servers_backups_too">Automātiskie dublējumi nonāk arī šeit</string>
     <string name="files_servers_files_only">Tikai faili, bez automātiskām dublējumkopijām</string>
     <string name="files_servers_group">Serveri un mākoņi</string>
-    <string name="files_servers_info">Failu rīks tos uzskaita sadaļā Vietas, kur varat atvērt, pievienot, pārdēvēt un pārvietot tajos esošos failus. Tie koplieto vienu sarakstu ar dublējuma vietām: dublēšanai iestatītā vieta tiek rādīta šeit, un šeit pievienotā vieta saņem automātiskus dublējumus tikai tad, ja atzīmējat to sadaļā Automātiskā dublēšana. Nekas nenonāk uz WM Keyboard servera.</string>
+    <string name="files_servers_info">Failu rīks tos uzskaita sadaļā Vietas, kur varat atvērt, pievienot, pārdēvēt un pārvietot tajos esošos failus. Tie koplieto vienu sarakstu ar dublējuma vietām: dublēšanai iestatītā vieta tiek rādīta šeit, un šeit pievienotā vieta saņem automātiskus dublējumus tikai tad, ja atzīmējat to sadaļā Automātiskā dublēšana. Nekas nenonāk uz Syntax servera.</string>
     <string name="files_servers_remove_body">Lietotne aizmirst, kā tajā pierakstīties, un pārtrauc to izmantot failiem un dublējumiem. Nekas no servera netiek dzēsts.</string>
     <string name="files_servers_subtitle">Jūsu pašu serveri un mākoņdati sadaļā “Vietas” rīkā “Faili”</string>
     <string name="files_servers_title">Serveri un mākoņi</string>
@@ -4170,7 +4170,7 @@
     <string name="gallery_tap_title">Pieskarieties fotoattēlam</string>
     <string name="gh_change_button">Mainīt sākuma lapu</string>
     <string name="gh_choose_button">Izvēlieties mājas lapu</string>
-    <string name="gh_revoke_note">Lai atsauktu piekļuvi Google pusē, noņemiet WM Keyboard savā Google konta trešo pušu lietotņu sadaļā vai Google Home lietotnes saistītajās lietotnēs.</string>
+    <string name="gh_revoke_note">Lai atsauktu piekļuvi Google pusē, noņemiet Syntax savā Google konta trešo pušu lietotņu sadaļā vai Google Home lietotnes saistītajās lietotnēs.</string>
     <string name="gh_unavailable">Google Home API nav šajā būvējumā, vai arī šajā tālrunī trūkst Play pakalpojumu.</string>
     <string name="grammar_module_title">Gramatikas pārbaudītājs</string>
     <string name="ha_ai_tools_subtitle">Tērzēšanas rīkos ir iekļautas jūsu mājas; katrs no tiem pirms darbības veikšanas prasa apstiprinājumu</string>
@@ -4488,7 +4488,7 @@
     <string name="home_screen_theme_edit_title">Rediģēt motīvu</string>
     <string name="home_screen_themes_title">Tastatūras motīvi</string>
     <string name="home_search_desc">Meklēšanas iestatījumi</string>
-    <string name="home_setup_active_body">WM Keyboard ir jūsu aktīvā tastatūra.</string>
+    <string name="home_setup_active_body">Syntax ir jūsu aktīvā tastatūra.</string>
     <string name="home_setup_disabled_body">Ieslēdziet WM tastatūru sistēmas iestatījumos. Pēc tam atlasiet to kā savu tastatūru.</string>
     <string name="home_setup_enable_action">Ieslēgt tastatūru</string>
     <string name="home_setup_enabled_body">WM tastatūra ir ieslēgta. Nospiediet zemāk esošo pogu, lai pārslēgtos uz to.</string>
@@ -4529,7 +4529,7 @@
     <string name="home_voice_subtitle">Atpazīšanas dzinējs, mikrofona skats, runas pieturzīmes</string>
     <string name="home_voice_title">Balss ievade</string>
     <string name="home_welcome_body">Atlasiet sadaļu kreisajā pusē, lai to atvērtu šeit.</string>
-    <string name="home_welcome_title">WM Keyboard iestatījumi</string>
+    <string name="home_welcome_title">Syntax iestatījumi</string>
     <string name="hue_find_searching">Meklē Hue tiltu šajā tīklā… vai ierakstiet tā adresi.</string>
     <string name="hue_find_title">Tilti šajā tīklā</string>
     <string name="hue_pair_again_button">Savienot vēlreiz</string>
@@ -4554,7 +4554,7 @@
     <string name="import_choose_another">Izvēlēties citu failu</string>
     <string name="import_clink_done">Lietotne saglabāja %1$s. Atveriet tēmas, lai to apskatītu.</string>
     <string name="import_clink_file_body">Šī ir tēma no Clink. Lietotne to saglabā kā jūsu tēmu un nepārslēdzas uz to.</string>
-    <string name="import_clink_protected_body">Šī ir komplektēta Clink eksportēšana. Clink šifrē šos datus, lai tos varētu atvērt tikai Clink, un WM Keyboard to nemaina. Tēmas no Clink tēmu krātuvēm vietnē GitHub ir vienkārši faili un tiek importēti tādi, kādi tie ir: pievienojiet vienu kā papildinājumu krātuvi vai lejupielādējiet tās .clinktheme failu.</string>
+    <string name="import_clink_protected_body">Šī ir komplektēta Clink eksportēšana. Clink šifrē šos datus, lai tos varētu atvērt tikai Clink, un Syntax to nemaina. Tēmas no Clink tēmu krātuvēm vietnē GitHub ir vienkārši faili un tiek importēti tādi, kādi tie ir: pievienojiet vienu kā papildinājumu krātuvi vai lejupielādējiet tās .clinktheme failu.</string>
     <string name="import_clink_unreadable_body">Lietotne nevar nolasīt to kā Clink tēmu. Lietotnē Clink atveriet tēmu izvēlni un atlasiet Eksportēt, pēc tam izvēlieties saglabāto .clinktheme failu.</string>
     <string name="import_csv_body">Šī ir fragmentu tabula. Lietotne pievieno tos jūsu fragmentiem mapē ar nosaukumu %1$s, lai jūs varētu tos visus vienlaikus izslēgt.</string>
     <string name="import_csv_folder_fallback">Importēts</string>
@@ -4581,7 +4581,7 @@
     <string name="import_encrypted_body">Šo dublējumu aizsargā parole. Lietotne nevar parādīt saturu, kamēr to neatverat. Pēc atvēršanas lietotne vēlreiz vaicās, pirms veiks jebkādas izmaiņas.</string>
     <string name="import_encrypted_failed">Lietotne nevarēja atvērt dublējumu. Parole ir nepareiza vai fails ir bojāts. Jūsu ierīcē nekas nav mainījies.</string>
     <string name="import_encrypted_label">Parole</string>
-    <string name="import_encrypted_newer">Šo dublējumu izveidoja jaunāka WM Keyboard versija, kas to noslēdz veidā, ko šī versija nevar atvērt. Atjauniniet lietotni un importējiet to vēlreiz. Jūsu ierīcē nekas nav mainījies.</string>
+    <string name="import_encrypted_newer">Šo dublējumu izveidoja jaunāka Syntax versija, kas to noslēdz veidā, ko šī versija nevar atvērt. Atjauniniet lietotni un importējiet to vēlreiz. Jūsu ierīcē nekas nav mainījies.</string>
     <string name="import_encrypted_title">Atvērt rezerves kopiju?</string>
     <string name="import_espanso_body">Šis ir Espanso fails. Lietotne pievieno savus fragmentus jūsu fragmentiem mapē ar nosaukumu %1$s, lai jūs varētu tos visus vienlaikus izslēgt.</string>
     <string name="import_espanso_folder_fallback">Espanso</string>
@@ -4745,23 +4745,23 @@
     <string name="import_language_model_done">Konteksta modelis priekš %1$s importēts</string>
     <string name="import_language_model_error">Tastatūra nevar nolasīt šo modeli. Tas var būt no jaunākas tastatūras versijas vai bojāts.</string>
     <string name="import_layout_body">Lietotne pievieno izkārtojumu jūsu izkārtojumiem. Izkārtojums paliek izslēgts. Lai ar to rakstītu, ieslēdziet to sadaļā Valodas.</string>
-    <string name="import_link_archive_body">Šī saite ir arhīvs ar vairāk nekā vienu failu, ko WM Keyboard var importēt.</string>
+    <string name="import_link_archive_body">Šī saite ir arhīvs ar vairāk nekā vienu failu, ko Syntax var importēt.</string>
     <string name="import_link_archive_title">Izvēlieties failu no arhīva</string>
     <string name="import_link_confirm_artifact">Šī saite ir būvējuma artefakts.</string>
-    <string name="import_link_confirm_artifact_nightly">GitHub neļauj lietotnei lejupielādēt artefaktu bez konta, tāpēc tas notiek caur %1$s — pakalpojumu, kuru WM Keyboard nepārvalda. Lai izmantotu GitHub tieši, pievienojiet pilnvaru (token) papildinājumu ekrānā.</string>
-    <string name="import_link_confirm_artifact_token">WM Keyboard izmantos jūsu GitHub pilnvaru, lai to iegūtu.</string>
-    <string name="import_link_confirm_file">WM Keyboard lejupielādēs %1$s no %2$s.</string>
-    <string name="import_link_confirm_lookup">WM Keyboard jautās %1$s, ko šī saite satur. Nekas netiek importēts, kamēr jūs to neapstiprināt.</string>
+    <string name="import_link_confirm_artifact_nightly">GitHub neļauj lietotnei lejupielādēt artefaktu bez konta, tāpēc tas notiek caur %1$s — pakalpojumu, kuru Syntax nepārvalda. Lai izmantotu GitHub tieši, pievienojiet pilnvaru (token) papildinājumu ekrānā.</string>
+    <string name="import_link_confirm_artifact_token">Syntax izmantos jūsu GitHub pilnvaru, lai to iegūtu.</string>
+    <string name="import_link_confirm_file">Syntax lejupielādēs %1$s no %2$s.</string>
+    <string name="import_link_confirm_lookup">Syntax jautās %1$s, ko šī saite satur. Nekas netiek importēts, kamēr jūs to neapstiprināt.</string>
     <string name="import_link_confirm_signal">Šī saite ir Signal uzlīmju paka. WM tastatūra iegūs paku no %1$s un parādīs to jums. Nekas netiek pievienots, kamēr neesat to apstiprinājis.</string>
-    <string name="import_link_confirm_telegram">Šī saite ir Telegram uzlīmju komplekts. WM Keyboard iegūs komplektu no %1$s ar jūsu bota pilnvaru un parādīs to jums. Nekas netiek pievienots, kamēr neesat to apstiprinājis.</string>
+    <string name="import_link_confirm_telegram">Šī saite ir Telegram uzlīmju komplekts. Syntax iegūs komplektu no %1$s ar jūsu bota pilnvaru un parādīs to jums. Nekas netiek pievienots, kamēr neesat to apstiprinājis.</string>
     <string name="import_link_error_download">Lejupielāde netika pabeigta.</string>
-    <string name="import_link_error_insecure">WM Keyboard importē tikai no https adresēm.</string>
-    <string name="import_link_error_network">WM Keyboard nevar piekļūt šai saitei.</string>
+    <string name="import_link_error_insecure">Syntax importē tikai no https adresēm.</string>
+    <string name="import_link_error_network">Syntax nevar piekļūt šai saitei.</string>
     <string name="import_link_error_not_a_link">Kopīgotajā saturā nav tīmekļa adreses.</string>
-    <string name="import_link_error_nothing">Šī saite nesatur neko tādu, ko WM Keyboard varētu importēt.</string>
+    <string name="import_link_error_nothing">Šī saite nesatur neko tādu, ko Syntax varētu importēt.</string>
     <string name="import_link_field_label">Saite</string>
     <string name="import_link_label">Importēt no saites</string>
-    <string name="import_link_pick_other_body">Neviens no šiem nav WM Keyboard formāts. Jūs joprojām varat izvēlēties vienu, un WM Keyboard to nolasīs, lai redzētu, kas tas ir.</string>
+    <string name="import_link_pick_other_body">Neviens no šiem nav Syntax formāts. Jūs joprojām varat izvēlēties vienu, un Syntax to nolasīs, lai redzētu, kas tas ir.</string>
     <string name="import_link_pick_title">Izvēlieties failu</string>
     <string name="import_link_progress_bytes">%1$s no %2$s</string>
     <string name="import_link_progress_title">Iegūst failu</string>
@@ -4771,7 +4771,7 @@
     <string name="import_link_row_subtitle">Ielīmējiet motīva, izkārtojuma, pakotnes vai repozitorija adresi</string>
     <string name="import_link_row_title">Importēt no saites</string>
     <string name="import_link_title">Importēt no saites?</string>
-    <string name="import_link_token_body">Marķieris nav obligāts. WM Keyboard tas ir nepieciešams tikai būvējuma artefaktiem un failiem privātā repozitorijā. Tas tiek nosūtīts tikai uz GitHub, nekad netiek iekļauts dublējumā, un jūs to jebkurā laikā varat noņemt šeit.</string>
+    <string name="import_link_token_body">Marķieris nav obligāts. Syntax tas ir nepieciešams tikai būvējuma artefaktiem un failiem privātā repozitorijā. Tas tiek nosūtīts tikai uz GitHub, nekad netiek iekļauts dublējumā, un jūs to jebkurā laikā varat noņemt šeit.</string>
     <string name="import_link_token_label">Pilnvara</string>
     <string name="import_link_token_set">Iestatīts</string>
     <string name="import_link_token_title">GitHub pilnvara</string>
@@ -4796,10 +4796,10 @@
     <string name="import_multiling_title">No Multiling O tastatūras</string>
     <string name="import_name_label">Nosaukums</string>
     <string name="import_name_title">Importēt %1$s?</string>
-    <string name="import_not_a_backup">Šis fails nav WM Keyboard rezerves kopija.</string>
-    <string name="import_not_a_plugin">Šis fails nav WM Keyboard spraudnis.</string>
-    <string name="import_not_a_settings_backup">Šis fails nav WM Keyboard iestatījumu dublējums.</string>
-    <string name="import_not_a_sticker_pack">Šis fails nav WM Keyboard uzlīmju pakotne.</string>
+    <string name="import_not_a_backup">Šis fails nav Syntax rezerves kopija.</string>
+    <string name="import_not_a_plugin">Šis fails nav Syntax spraudnis.</string>
+    <string name="import_not_a_settings_backup">Šis fails nav Syntax iestatījumu dublējums.</string>
+    <string name="import_not_a_sticker_pack">Šis fails nav Syntax uzlīmju pakotne.</string>
     <string name="import_offline_app_language_body">%1$s satur lietotnes tekstu citā valodā. Importēšana to instalē, lai lietotne varētu parādīt šo valodu.</string>
     <string name="import_offline_app_language_title">Instalēt saskarnes valodu?</string>
     <string name="import_offline_body">%1$s satur failus, kurus tastatūra parasti lejupielādē, piemēram, vārdu sarakstus, vārdu pārus vai emocijzīmju nosaukumus. Importēšana tos instalē.</string>
@@ -5147,7 +5147,7 @@
     <string name="import_telegram_bot_section_title">Jūsu bots</string>
     <string name="import_telegram_botfather_subtitle">Atver @BotFather Telegram vai jūsu pārlūkprogrammā</string>
     <string name="import_telegram_botfather_title">Izveidojiet robotu ar @BotFather</string>
-    <string name="import_telegram_caption">Telegram savas uzlīmju kopas citām lietotnēm sniedz tikai ar bota starpniecību. Bots ir bezmaksas Telegram konts programmām, un jūs to varat izveidot minūtes laikā. WM Keyboard izmanto jūsu botu, lai iegūtu kopu. Tas neizmanto jūsu personīgo Telegram kontu un neko citu ar šo botu nedara. Animētās un video uzlīmes kļūst par animētām uzlīmēm, kuras varat sūtīt jebkurā lietotnē. Pievienotā kopa kļūst par vienu no jūsu pašu pakotnēm. Uzlīmes paliek to autora īpašums, tāpēc pievienojiet tikai tās kopas, kuras drīkstat izmantot.</string>
+    <string name="import_telegram_caption">Telegram savas uzlīmju kopas citām lietotnēm sniedz tikai ar bota starpniecību. Bots ir bezmaksas Telegram konts programmām, un jūs to varat izveidot minūtes laikā. Syntax izmanto jūsu botu, lai iegūtu kopu. Tas neizmanto jūsu personīgo Telegram kontu un neko citu ar šo botu nedara. Animētās un video uzlīmes kļūst par animētām uzlīmēm, kuras varat sūtīt jebkurā lietotnē. Pievienotā kopa kļūst par vienu no jūsu pašu pakotnēm. Uzlīmes paliek to autora īpašums, tāpēc pievienojiet tikai tās kopas, kuras drīkstat izmantot.</string>
     <string name="import_telegram_chooser_label">Pievienot uzlīmes WM tastatūrai</string>
     <string name="import_telegram_downloading">Lejupielādē %1$d no %2$d</string>
     <string name="import_telegram_error_bad_token">Telegram nepieņem jūsu bota pilnvaru. Nokopējiet to vēlreiz no @BotFather.</string>
@@ -5309,7 +5309,7 @@
     <string name="kdeconnect_clipboard_send_info">Paroles un kodi nekad netiek sūtīti paši par sevi. Nekas netiek sūtīts no paroles lauka vai kamēr inkognito režīms aptur starpliktuvi. Cilne Sūtīt joprojām var nosūtīt starpliktuvi, kad jūs to pieprasāt.</string>
     <string name="kdeconnect_clipboard_send_subtitle">Šeit kopētais teksts ir gatavs ielīmēšanai tur</string>
     <string name="kdeconnect_clipboard_send_title">Nosūtīt šī tālruņa starpliktuvi</string>
-    <string name="kdeconnect_codes_info">Kad paziņojumā tiek saņemts kods, tālrunis uz sapāroto datoru nosūta tikai pašu kodu, nevis ziņojumu, kurā tas tika saņemts. WM Keyboard datorā to piedāvā virs kursora, un KDE Connect darbvirsmā tas tiek parādīts kā paziņojums. Viss paliek jūsu lokālajā tīklā. Lai tas darbotos, sadaļā \"Rakstīšana\" ir jābūt ieslēgtai funkcijai \"Kodi no paziņojumiem\", jo tieši tā nolasa paziņojumus.</string>
+    <string name="kdeconnect_codes_info">Kad paziņojumā tiek saņemts kods, tālrunis uz sapāroto datoru nosūta tikai pašu kodu, nevis ziņojumu, kurā tas tika saņemts. Syntax datorā to piedāvā virs kursora, un KDE Connect darbvirsmā tas tiek parādīts kā paziņojums. Viss paliek jūsu lokālajā tīklā. Lai tas darbotos, sadaļā \"Rakstīšana\" ir jābūt ieslēgtai funkcijai \"Kodi no paziņojumiem\", jo tieši tā nolasa paziņojumus.</string>
     <string name="kdeconnect_codes_subtitle">Šeit saņemtais verifikācijas kods tiek piedāvāts arī datorā</string>
     <string name="kdeconnect_codes_title">Sūtīt vienreizējos kodus</string>
     <string name="kdeconnect_device_battery">Akumulatora atskaite</string>
@@ -5325,7 +5325,7 @@
     <string name="kdeconnect_devices_nearby">Tuvumā</string>
     <string name="kdeconnect_devices_nearby_empty">Meklē… Atveriet KDE Connect datorā</string>
     <string name="kdeconnect_devices_off">Ieslēdziet KDE Connect, lai meklētu datorus</string>
-    <string name="kdeconnect_devices_pair_code_info">Dators ar WMK Desktop parāda savienošanas kodu sadaļā Dublēšana un atjaunošana › Sinhronizēt ierīces › Savienot tālruni. Pavērsiet šī tālruņa kameru pret to un atveriet saiti: WM Keyboard atveras šeit un izveido savienojumu bez nepieciešamības salīdzināt kodu.</string>
+    <string name="kdeconnect_devices_pair_code_info">Dators ar WMK Desktop parāda savienošanas kodu sadaļā Dublēšana un atjaunošana › Sinhronizēt ierīces › Savienot tālruni. Pavērsiet šī tālruņa kameru pret to un atveriet saiti: Syntax atveras šeit un izveido savienojumu bez nepieciešamības salīdzināt kodu.</string>
     <string name="kdeconnect_devices_paired">Sapārots</string>
     <string name="kdeconnect_devices_screen_subtitle">Sapārotie datori un tuvumā esošie</string>
     <string name="kdeconnect_devices_subtitle">%1$d sapārots</string>
@@ -5396,7 +5396,7 @@
     <string name="kdeconnect_pipeline_info">Izslēgts: tas, ko dators sūta, tiek ievadīts precīzi. Ieslēgts: latīņu tastatūra uz galda raksta bengāļu valodā, izmantojot Avro, un tiek piemēroti ieteikumi un automātiskā labošana.</string>
     <string name="kdeconnect_pipeline_subtitle">Palaidiet tās taustiņus caur šīs tastatūras izkārtojumu, tāpat kā aparatūras tastatūru</string>
     <string name="kdeconnect_pipeline_title">Izmantot tastatūras valodu</string>
-    <string name="kdeconnect_receive_files_info">Faili, ko nosūta sapārots dators, tiek saglabāti mapē Downloads, mapē WM Keyboard, un pievienoti starpliktuves vēsturei. Šis iestatījums pēc noklusējuma ir ieslēgts.</string>
+    <string name="kdeconnect_receive_files_info">Faili, ko nosūta sapārots dators, tiek saglabāti mapē Downloads, mapē Syntax, un pievienoti starpliktuves vēsturei. Šis iestatījums pēc noklusējuma ir ieslēgts.</string>
     <string name="kdeconnect_receive_files_subtitle">Saglabāts mapē Lejupielādes, WM tastatūrā un pievienots starpliktuves vēsturei</string>
     <string name="kdeconnect_receive_files_title">Saņemt failus</string>
     <string name="kdeconnect_refresh">Atsvaidzināt</string>
@@ -6059,7 +6059,7 @@
     </plurals>
     <string name="langemoji_lang_add_title">Pievienot valodu</string>
     <string name="langemoji_lang_app_name_first_info">Tas novieto lietotnes nosaukumu pirms valodas pārslēdzēja etiķetē. Android izlemj, kā veidot etiķeti un lietotnes nosaukumu, piemēram, kurš no tiem ir treknrakstā vai pelēks. Šis iestatījums maina tikai etiķetes tekstu, nevis šo stilu.</string>
-    <string name="langemoji_lang_app_name_first_subtitle">Etiķetē rakstīts \"WM Keyboard · &lt;language&gt;\"</string>
+    <string name="langemoji_lang_app_name_first_subtitle">Etiķetē rakstīts \"Syntax · &lt;language&gt;\"</string>
     <string name="langemoji_lang_app_name_first_title">Vispirms rādīt lietotnes nosaukumu</string>
     <string name="langemoji_lang_app_rule_add">Iestatīt lietotnes valodu</string>
     <string name="langemoji_lang_app_rule_info">Izvēlieties lietotni un valodu, kurā tai vajadzētu atvērties, vai Atcerēties pēdējo. Šim noteikumam ir priekšroka attiecībā pret valodas atcerēšanos katrai lietotnei atsevišķi. Jūs joprojām varat mainīt valodu, kamēr tur rakstāt, un noteikums atkal stāsies spēkā nākamajā reizē, kad atgriezīsieties no citas lietotnes.</string>
@@ -6088,7 +6088,7 @@
     <string name="langemoji_lang_keymaps_title">Taustiņu izkārtojumi</string>
     <string name="langemoji_lang_metered_subtitle">Iestatīts datu taupīšanas režīmā kopā ar citām lejupielādēm</string>
     <string name="langemoji_lang_metered_title">Lejupielādes, izmantojot mobilos datus</string>
-    <string name="langemoji_lang_os_switcher_info">Tastatūra reģistrē katru izkārtojumu, ko ieslēdzat, kā Android ievades metodes apakštipu. Sistēmas \"Izvēlēties ievades metodi\" lapa tos uzskaita, un tur varat pārslēgties starp tiem. Izslēdziet šo, lai saglabātu valodas pārslēgšanu tikai tastatūrā, izmantojot 🌐 taustiņu, atstarpes taustiņa vilkšanu vai atlasītāju. Tad tastatūra nesniedz sistēmai nekādus apakštipus, un lapa to uzskaita kā \"WM Keyboard\", nevis kā vienu valodas nosaukumu. Valodas reģistrēšana un tās padarīšana pārslēdzamu ir divas dažādas lietas. Android uzskaita tikai tās valodas, kuras kaut kas ieslēdz. Līdz tam Android tās atlasa pats no jūsu ierīces valodām, un parasti atlasa vienu. Android 14 un jaunākās versijās tastatūra tās visas ieslēdz jūsu vietā. Vecākās versijās atlasiet tās manuāli sistēmas iestatījumos, izmantojot zemāk esošo rindu.</string>
+    <string name="langemoji_lang_os_switcher_info">Tastatūra reģistrē katru izkārtojumu, ko ieslēdzat, kā Android ievades metodes apakštipu. Sistēmas \"Izvēlēties ievades metodi\" lapa tos uzskaita, un tur varat pārslēgties starp tiem. Izslēdziet šo, lai saglabātu valodas pārslēgšanu tikai tastatūrā, izmantojot 🌐 taustiņu, atstarpes taustiņa vilkšanu vai atlasītāju. Tad tastatūra nesniedz sistēmai nekādus apakštipus, un lapa to uzskaita kā \"Syntax\", nevis kā vienu valodas nosaukumu. Valodas reģistrēšana un tās padarīšana pārslēdzamu ir divas dažādas lietas. Android uzskaita tikai tās valodas, kuras kaut kas ieslēdz. Līdz tam Android tās atlasa pats no jūsu ierīces valodām, un parasti atlasa vienu. Android 14 un jaunākās versijās tastatūra tās visas ieslēdz jūsu vietā. Vecākās versijās atlasiet tās manuāli sistēmas iestatījumos, izmantojot zemāk esošo rindu.</string>
     <string name="langemoji_lang_os_switcher_subtitle">Pievienot katru valodu sistēmas ievades metodes pārslēdzējam</string>
     <string name="langemoji_lang_os_switcher_title">Uzskaitīt valodas Android pārslēdzējā</string>
     <string name="langemoji_lang_per_app_title">Valoda katrai lietotnei</string>
@@ -6551,7 +6551,7 @@
     <string name="languages_phonetic_english_switch_title">Slēdzis ieteikumu joslā</string>
     <string name="languages_phonetic_english_title">Rakstīt angļu vārdus kā angļu valodā</string>
     <string name="languages_phonetic_guide_action">Atvērt ceļvedi</string>
-    <string name="languages_phonetic_guide_subtitle">Visi noteikumi ar piemēriem WM Keyboard vietnē</string>
+    <string name="languages_phonetic_guide_subtitle">Visi noteikumi ar piemēriem Syntax vietnē</string>
     <string name="languages_phonetic_guide_title">Pilna rokasgrāmata</string>
     <string name="languages_phonetic_siblings_info">Romanizētā rakstība ir brīva, tāpēc, nospiežot atstarpi, tastatūra var aizstāt ierakstīto ar vārdnīcas vārdu, kas skan tāpat. asi kļūst par আছি, vārdu, ko cilvēki parasti domā. Tas notiek pat tad, ja automātiskā labošana ir izslēgta, jo tā ir daļa no tā, kā tiek rakstīts %1$s. Izslēdziet to, lai vienmēr iegūtu tieši to, ko rakstīšanas noteikumi paredz. Vārdnīcas vārdi joprojām parādās ieteikumu joslā, tāpēc varat uz tiem uzspiest. Zināmajiem pareizrakstības variantiem ir savs iestatījums augstāk.</string>
     <string name="languages_phonetic_siblings_row_subtitle">Ierakstiet asi, lai iegūtu আছি, nevis আসি</string>
@@ -6765,7 +6765,7 @@
     <string name="languages_zawgyi_allowed_subtitle">Zawgyi poga Birmas izkārtojumos raksta tekstu Zawgyi fontiem</string>
     <string name="languages_zawgyi_allowed_title">Atļaut Zawgyi izvadi</string>
     <string name="languages_zawgyi_group">Zawgyi</string>
-    <string name="languages_zawgyi_key_font_info">Tālrunī, kas iestatīts Zawgyi, Zawgyi fonts aizstāj Mjanmas fontu, un šis fonts parāda unikoda burtus nepareizā secībā. Tastatūras taustiņi un ieteikumi ir unikodā, tāpēc šādā tālrunī tie var izskatīties bojāti. Kad šī opcija ir ieslēgta, tastatūra attēlo birmiešu valodu savā Noto Sans Myanmar kopijā — unikoda fontā, neatkarīgi no tā, kādu fontu izmanto tālrunis. Fonts tiek lejupielādēts vienu reizi no WM Keyboard datu repozitorija (195 KB) pirmajā reizē, kad taustiņiem tas ir nepieciešams. Mjanmas fonts, kuru izvēlējāties sadaļā Izskats, joprojām tiek rādīts pirmais.</string>
+    <string name="languages_zawgyi_key_font_info">Tālrunī, kas iestatīts Zawgyi, Zawgyi fonts aizstāj Mjanmas fontu, un šis fonts parāda unikoda burtus nepareizā secībā. Tastatūras taustiņi un ieteikumi ir unikodā, tāpēc šādā tālrunī tie var izskatīties bojāti. Kad šī opcija ir ieslēgta, tastatūra attēlo birmiešu valodu savā Noto Sans Myanmar kopijā — unikoda fontā, neatkarīgi no tā, kādu fontu izmanto tālrunis. Fonts tiek lejupielādēts vienu reizi no Syntax datu repozitorija (195 KB) pirmajā reizē, kad taustiņiem tas ir nepieciešams. Mjanmas fonts, kuru izvēlējāties sadaļā Izskats, joprojām tiek rādīts pirmais.</string>
     <string name="languages_zawgyi_key_font_subtitle">Attēlot birmiešu taustiņus Noto Sans Myanmar fontā tālrunim, kura noklusējuma fonts ir Zawgyi</string>
     <string name="languages_zawgyi_key_font_title">Unicode atslēgas fonts</string>
     <string name="launcherappicons_caption">Pieskarieties lietotnei, lai izvēlētos tai citu ikonu no jebkuras instalētās pakotnes. Ikonas, ko lietotnei nodrošina pati pakotne, ir pirmajā vietā.</string>
@@ -7865,8 +7865,8 @@
     <string name="link_update_available_versioned">Versija %1$s ir %2$s. Atjauniniet un pēc tam atveriet saiti vēlreiz.</string>
     <string name="link_update_check_failed">Jaunākas versijas pārbaude neizdevās.</string>
     <string name="link_update_checking">Meklē jaunāku versiju…</string>
-    <string name="link_update_lead_row">Šī saite atver iestatījumu, kura nav WM Keyboard %1$s.</string>
-    <string name="link_update_lead_screen">Šī saite atver ekrānu, kura WM Keyboard %1$s nav.</string>
+    <string name="link_update_lead_row">Šī saite atver iestatījumu, kura nav Syntax %1$s.</string>
+    <string name="link_update_lead_screen">Šī saite atver ekrānu, kura Syntax %1$s nav.</string>
     <string name="link_update_missing_body">Saitē teikts, ka versijai %1$s tas jau ir, tāpēc atjaunināšana nelīdz. Saitē var būt kļūda vai arī iestatījums ir pārvietots vai noņemts.</string>
     <string name="link_update_no_updater">Šī lietotnes kopija nevar pārbaudīt atjauninājumus. Meklējiet jaunāku versiju tur, kur ieguvāt lietotni, vai GitHub laidienos.</string>
     <string name="link_update_no_updater_versioned">Šī lietotnes kopija nevar pārbaudīt atjauninājumus. Iegūstiet versiju %1$s vai jaunāku tur, kur ieguvāt lietotni, vai no laidieniem vietnē GitHub.</string>
@@ -7974,13 +7974,13 @@
     <string name="lookup_settings_anki_auto">Automātiski</string>
     <string name="lookup_settings_anki_auto_desc">Tieši uz klāju, kad AnkiDroid ļauj WM tastatūrai tajā pievienot, pretējā gadījumā — AnkiDroid redaktorā, aizpildīts</string>
     <string name="lookup_settings_anki_direct">Tieši uz komplektu</string>
-    <string name="lookup_settings_anki_direct_desc">Tieši uz komplektu. Pirmajā reizē WM Keyboard pieprasīs AnkiDroid atļauju.</string>
+    <string name="lookup_settings_anki_direct_desc">Tieši uz komplektu. Pirmajā reizē Syntax pieprasīs AnkiDroid atļauju.</string>
     <string name="lookup_settings_anki_editor">AnkiDroid redaktors</string>
     <string name="lookup_settings_anki_editor_desc">Atveras AnkiDroid piezīmju redaktors, aizpildīts, un jūs tur saglabājat piezīmi. Nav nepieciešama atļauja.</string>
     <string name="lookup_settings_anki_info">Kā vārds nonāk AnkiDroid kā kartīte. Taisni uz kāršu kavu pievieno kartīti bez papildu soļiem, un pirmajā reizē pieprasa AnkiDroid atļauju. AnkiDroid redaktors atver aizpildītu piezīmi, lai jūs to pārbaudītu un saglabātu. Automātiski izmanto pirmo, kad AnkiDroid to atļauj, un redaktoru pretējā gadījumā. Noklusējums ir Automātiski.</string>
     <string name="lookup_settings_anki_subtitle">Kā vārds nonāk AnkiDroid</string>
     <string name="lookup_settings_anki_title">Pievienot Anki</string>
-    <string name="lookup_settings_deck_hint">Izveidots pirmajā lietošanas reizē. Tiek izveidots arī piezīmju veids ar nosaukumu WM Keyboard Look-up.</string>
+    <string name="lookup_settings_deck_hint">Izveidots pirmajā lietošanas reizē. Tiek izveidots arī piezīmju veids ar nosaukumu Syntax Look-up.</string>
     <string name="lookup_settings_deck_title">AnkiDroid komplekts</string>
     <string name="lookup_settings_forvo_hint">Pēc izvēles. Iegūstiet atslēgu vietnē api.forvo.com, lai pievienotu Forvo balsis. Tā nekad netiek iekļauta dublējumā.</string>
     <string name="lookup_settings_forvo_title">Forvo API atslēga</string>
@@ -8950,7 +8950,7 @@
         <item quantity="other">%1$d adreses saraksta veidā</item>
     </plurals>
     <string name="offline_import_avro_done">Darbvirsmas Avro vārdnīca bengāļu valodas kandidātu sarakstam</string>
-    <string name="offline_import_bergamot_browser_note">Šīs saites ved uz WM Keyboard Mozilla failu kopiju GitHub, kas tiek atvērta jebkurā pārlūkprogrammā.</string>
+    <string name="offline_import_bergamot_browser_note">Šīs saites ved uz Syntax Mozilla failu kopiju GitHub, kas tiek atvērta jebkurā pārlūkprogrammā.</string>
     <string name="offline_import_bergamot_subtitle">Virziena trīs vai četri faili, kas iegūti citā ierīcē vienlaikus</string>
     <string name="offline_import_bergamot_waiting">Saglabāts priekš %1$s. Tai joprojām ir nepieciešami citi faili vai Firefox Translations bibliotēka</string>
     <string name="offline_import_busy">Tā pati lejupielāde jau notiek. Mēģiniet vēlreiz, kad tā būs pabeigta.</string>
@@ -9134,7 +9134,7 @@
     <string name="onboarding_persona_title">Padariet to par savu</string>
     <string name="onboarding_recommended_badge">Ieteicams</string>
     <string name="onboarding_restore_action">Atjaunot dublējumu</string>
-    <string name="onboarding_restore_info">Pārejat no cita tālruņa vai tastatūras? Dublējums no WM Keyboard, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys vai AnySoftKeyboard visu iestata, un lietotne izlaiž jautājumus.</string>
+    <string name="onboarding_restore_info">Pārejat no cita tālruņa vai tastatūras? Dublējums no Syntax, HeliBoard, LeanType, FUTO Keyboard, FlorisBoard, CleverKeys vai AnySoftKeyboard visu iestata, un lietotne izlaiž jautājumus.</string>
     <string name="onboarding_restored_info">Jūsu dublējums ir atjaunots. Ieslēdziet tastatūru augstāk un pēc tam nospiediet Pabeigt.</string>
     <string name="onboarding_spacebar_cursor_language_subtitle">Ātra pārvilkšana pārvieto kursoru. Nospiediet un turiet, pēc tam pārvelciet, lai mainītu valodu</string>
     <string name="onboarding_spacebar_cursor_language_title">Kursors un valoda</string>
@@ -9265,7 +9265,7 @@
     <string name="phone_sync_status_reachable">Tagad sasniedzams, jaunākā informācija</string>
     <string name="phone_sync_status_sent">Nosūtīts %1$s, gaida apstiprinājumu</string>
     <string name="phone_sync_status_waiting">Izmaiņas no %1$s gaida to</string>
-    <string name="phone_sync_subtitle">Sinhronizējiet tieši ar citu tālruni, kurā darbojas WM Keyboard, bez starpposma servera</string>
+    <string name="phone_sync_subtitle">Sinhronizējiet tieši ar citu tālruni, kurā darbojas Syntax, bez starpposma servera</string>
     <string name="phone_sync_title">Tālruņi, izmantojot KDE Connect</string>
     <string name="phoneformats_add_action">Pievienot formātu</string>
     <string name="phoneformats_add_body">Ierakstiet tālruņa numuru, kuru bieži kopējat. Tastatūra izveidos no tā formātu. Varat arī pats uzrakstīt formātu: X ir jebkurš cipars, un ievadītajam ciparam ir jāatbilst.</string>
@@ -10075,7 +10075,7 @@
     <string name="privacy_lock_use_pin">Izmantot PIN</string>
     <string name="privacy_native_downloads_confirm_action">Ieslēgt</string>
     <string name="privacy_native_downloads_confirm_title">Lejupielādēt failus, kurus F-Droid nav pārbaudījis?</string>
-    <string name="privacy_native_downloads_info">Šajā F-Droid versijā nav iekļautas vietējās bibliotēkas, kas nodrošina dažas funkcijas, piemēram, balss ievadi bezsaistē un gramatikas pārbaudi. Ja šis iestatījums ir ieslēgts, tastatūra lejupielādē bibliotēku pirmo reizi, kad funkcijai tā ir nepieciešama, no WM Keyboard datu repozitorija vietnē GitHub. Ieslēdzot to, jūs izvēlaties apiet F-Droid pārbaudes: F-Droid nav izveidojis vai pārbaudījis šos failus. Pirms tastatūra izmanto failu, tā salīdzina failu ar kontrolsummu, kas ir iegulta šajā lietotnē. Varat arī importēt failus pats, dodoties uz Iestatījumi › Par › Krātuve.</string>
+    <string name="privacy_native_downloads_info">Šajā F-Droid versijā nav iekļautas vietējās bibliotēkas, kas nodrošina dažas funkcijas, piemēram, balss ievadi bezsaistē un gramatikas pārbaudi. Ja šis iestatījums ir ieslēgts, tastatūra lejupielādē bibliotēku pirmo reizi, kad funkcijai tā ir nepieciešama, no Syntax datu repozitorija vietnē GitHub. Ieslēdzot to, jūs izvēlaties apiet F-Droid pārbaudes: F-Droid nav izveidojis vai pārbaudījis šos failus. Pirms tastatūra izmanto failu, tā salīdzina failu ar kontrolsummu, kas ir iegulta šajā lietotnē. Varat arī importēt failus pats, dodoties uz Iestatījumi › Par › Krātuve.</string>
     <string name="privacy_native_downloads_title">Lejupielādēt funkciju bibliotēkas</string>
     <string name="privacy_on_device_info">Rakstīšana pilnībā darbojas šajā ierīcē. Vārdu saraksti, prognozēšana, automātiskā labošana, transliterācija un emocijzīmju meklēšana ir lietotnes daļa, un nevienai no tām nav nepieciešams tīkla savienojums. Lietotne par jums neko nevāc, un tai nav savas analītikas. Rokraksta atpazīšana, teksta skenēšana un QR skenēšana ir balstīta uz Google ML Kit, kas ziņo par savu diagnostiku Google, kamēr jūs tos izmantojat. Tikai rīks izmanto tīklu, un tikai tajā brīdī, kad to nospiežat: tulkošana, laikapstākļi, meklēšana tīmeklī, attēlu meklēšana, GIF, uzlīmes, vārdnīcas uzmeklēšana un AI rīki. Katru no tiem varat izslēgt rīku ekrānā.</string>
     <string name="privacy_other_apps_group_title">Citas lietotnes</string>
@@ -10123,7 +10123,7 @@
     <string name="privacy_permissions_one_entry_info">Tastatūrai ir pieci pieejamības pakalpojumi: ekrāna lasītāja žesti, AI ekrāna lasīšana, dalīts ekrāns, sistēmas pogas un skārienjūtīgā pele. Katrs no tiem ir atsevišķs, lai jūs varētu tam piešķirt tikai nepieciešamās tiesības. Ja šī opcija ir ieslēgta, Android sarakstā rāda vienu WM tastatūras pakalpojumu, un tā iespējošana piešķir tastatūrai visas piecas tiesības uzreiz. Katra daļa joprojām darbojas tikai tad, kad izmantojat tās funkciju.\n\n      Pārslēgšana paslēpj vecos ierakstus, tāpēc pēc tam ieslēdziet jauno ierakstu Android pieejamības iestatījumos. Ja ar Shizuku vai root tiesībām ir piešķirta atļauja \"Write secure settings\", tastatūra to izdarīs jūsu vietā.</string>
     <string name="privacy_permissions_one_entry_subtitle">Uzskaitīt WM tastatūru Android pieejamības iestatījumos vienu reizi, nevis pa vienai katrai funkcijai</string>
     <string name="privacy_permissions_one_entry_title">Viens piekļuves ieraksts</string>
-    <string name="privacy_permissions_one_entry_turn_on">Ieslēdziet WM Keyboard ierakstu Android pieejamības iestatījumos</string>
+    <string name="privacy_permissions_one_entry_turn_on">Ieslēdziet Syntax ierakstu Android pieejamības iestatījumos</string>
     <string name="privacy_permissions_overlay_subtitle">Peldošā poga, kas atver tastatūru bez teksta lauka</string>
     <string name="privacy_permissions_overlay_title">Rādīt virs citām lietotnēm</string>
     <string name="privacy_permissions_runtime_group_title">Atļaujas</string>
@@ -10147,7 +10147,7 @@
     <string name="privacy_permissions_vibrate_subtitle">Haptiskā atgriezeniskā saite, nospiežot taustiņu</string>
     <string name="privacy_permissions_vibrate_title">Vibrācija</string>
     <string name="privacy_qualcomm_licence_accept">Pieņemt un lejupielādēt</string>
-    <string name="privacy_qualcomm_licence_dialog_body">Lai palaistu AI uz NPU, tastatūrai ir nepieciešama Qualcomm QNN izpildlaika vide jūsu tālruņa mikroshēmai (apmēram %1$s). Tastatūra to lejupielādē no Qualcomm pakotnes vietnē Maven Central, tāpēc Qualcomm sniedz jums šos failus saskaņā ar savu AI Stack licenci, nevis WM Keyboard. Licencē ir teikts, ka jums jābūt vismaz 18 gadus vecam un jāpiekrīt tās noteikumiem.</string>
+    <string name="privacy_qualcomm_licence_dialog_body">Lai palaistu AI uz NPU, tastatūrai ir nepieciešama Qualcomm QNN izpildlaika vide jūsu tālruņa mikroshēmai (apmēram %1$s). Tastatūra to lejupielādē no Qualcomm pakotnes vietnē Maven Central, tāpēc Qualcomm sniedz jums šos failus saskaņā ar savu AI Stack licenci, nevis Syntax. Licencē ir teikts, ka jums jābūt vismaz 18 gadus vecam un jāpiekrīt tās noteikumiem.</string>
     <string name="privacy_qualcomm_licence_dialog_title">Qualcomm licence</string>
     <string name="privacy_qualcomm_licence_title">Qualcomm NPU izpildlaiks</string>
     <string name="privacy_qualcomm_licence_view">Skatīt licenci</string>
@@ -12551,7 +12551,7 @@
     </plurals>
     <string name="supporters_hero_none">Esiet pirmais, kas sniedz ieguldījumu</string>
     <string name="supporters_hero_tagline">Bezmaksas, bez reklāmām un bez maksas līmeņiem, pateicoties tādiem cilvēkiem kā šie.</string>
-    <string name="supporters_intro">WM Keyboard ir bezmaksas, bez reklāmām un bez maksas līmeņiem. Šie cilvēki to tik un tā atbalstīja. Šeit ir redzams tikai katra norādītais vārds. Sarakstā tīmekļa vietnē ir redzams arī tas, ko katrs ziedoja.</string>
+    <string name="supporters_intro">Syntax ir bezmaksas, bez reklāmām un bez maksas līmeņiem. Šie cilvēki to tik un tā atbalstīja. Šeit ir redzams tikai katra norādītais vārds. Sarakstā tīmekļa vietnē ir redzams arī tas, ko katrs ziedoja.</string>
     <string name="supporters_just_now">Tikko</string>
     <string name="supporters_kind_member">Biedrs</string>
     <string name="supporters_kind_tip">Dzeramnauda</string>
@@ -12590,7 +12590,7 @@
     <string name="text_actions_settings_show_ask_ai">Jautāt AI lapā</string>
     <string name="text_actions_settings_show_look_up">Meklēt lapā</string>
     <string name="text_actions_settings_show_note">Saglabāt kā piezīmi lapā</string>
-    <string name="text_actions_settings_show_subtitle">Rādīt šo pogu lapā, ko WM Keyboard atver no atlases izvēlnes</string>
+    <string name="text_actions_settings_show_subtitle">Rādīt šo pogu lapā, ko Syntax atver no atlases izvēlnes</string>
     <string name="text_actions_settings_show_translate">Tulkot lapiņā</string>
     <string name="text_actions_settings_translate_info">Pievieno WM Translate izvēlnē, ko citas lietotnes rāda atlasītam tekstam. Pieskāriens tieši atver atlasītā teksta tulkojumu. Tulkotāja rīkam ir jābūt ieslēgtam. Pēc noklusējuma šis iestatījums ir izslēgts.</string>
     <string name="text_actions_settings_translate_subtitle">Ieraksts, kas tiek atvērts tieši tulkojumā. Nepieciešams tulkošanas rīks</string>
@@ -13630,7 +13630,7 @@
     <string name="theme_skin_remove_action">Noņemt tastatūras noformējumu</string>
     <string name="theme_skin_section_body">Ar roku zīmēti taustiņi no faila: katrs taustiņa veids zīmēts kā vektora formu slāņi, krāsoti ar tēmas savām krāsām. Failes izkārtojums atbilst Kyng tastatūras apvalka dokumentiem. Taustiņu māksla aizvieto taustiņu krāsas, materiālu un apmali.</string>
     <string name="theme_skin_section_title">Taustiņu māksla</string>
-    <string name="theme_skin_unreadable">Šim failam nav taustiņu grafikas, ko WM Keyboard varētu nolasīt.</string>
+    <string name="theme_skin_unreadable">Šim failam nav taustiņu grafikas, ko Syntax varētu nolasīt.</string>
     <string name="theme_sound_title">Taustiņu skaņa</string>
     <string name="theme_strip_sheet_title">Ieteikumu josla</string>
     <string name="theme_suggestion_bar_body">Krāsa aiz joslām virs un zem taustiņiem. Šī ir ieteikumu josla, rīkjoslas rinda, emocijzīmju rinda, simbolu rinda, vārdnīcas josla, izsmalcinātā teksta josla un atlases makro. Iestatījumā \"Automātiski\" joslas rāda tastatūras krāsu, attēlu vai gradientu. Vārdi joslā saglabā savu krāsu no tastatūras. Ja padarāt šo krāsu ļoti atšķirīgu no tastatūras, iestatiet arī \"Ieteikumu teksts\" grupā \"Paneļi un ieteikumi\".</string>
@@ -13795,7 +13795,7 @@
     <string name="tool_dashboard_use_title">Pēdējo reizi lietots</string>
     <string name="tool_dashboard_used_by">Izmanto %1$s</string>
     <string name="tool_dashboard_uses">Izmanto %1$s</string>
-    <string name="tool_icon_menu_subtitle">Rinda izvēlnē, ko atver nospiešana un pieturēšana uz WM Keyboard ikonas</string>
+    <string name="tool_icon_menu_subtitle">Rinda izvēlnē, ko atver nospiešana un pieturēšana uz Syntax ikonas</string>
     <string name="tool_icon_menu_title">Lietotnes ikonas izvēlnē</string>
     <string name="tool_open_action">Atvērt</string>
     <string name="tool_open_box_subtitle">Paša teksta lodziņā, ar paceltu tastatūru un atvērtu rīku</string>
@@ -13850,7 +13850,7 @@
     <string name="toolai_ai_actions_import_wmtranslate">Importēt no WM Translate</string>
     <string name="toolai_ai_actions_import_wmtranslate_desc">Pārnes WM Translate darbības. Importēšana atkārtoti tās atjaunina.</string>
     <string name="toolai_ai_actions_import_wmtranslate_none">WM Translate nav kopīgojamu darbību.</string>
-    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate neatbildēja. Atjauniniet to vai ieslēdziet tā WM Keyboard savienojumu.</string>
+    <string name="toolai_ai_actions_import_wmtranslate_off">WM Translate neatbildēja. Atjauniniet to vai ieslēdziet tā Syntax savienojumu.</string>
     <plurals name="toolai_ai_actions_imported">
         <item quantity="one">Importēta %1$d darbība no WM Translate.</item>
         <item quantity="other">Importētas %1$d darbības no WM Translate.</item>
@@ -14109,9 +14109,9 @@
     <string name="toolai_ai_translate_to_hint">Piemēram, angļu, bengāļu, japāņu</string>
     <string name="toolai_ai_translate_to_label">Tulkošanas darbības mērķa valoda</string>
     <string name="toolai_api_key_yours_hint">Lietotne izmanto jūsu atslēgu</string>
-    <string name="toolai_assistant_info">Uzskaita WM Keyboard starp Android digitālā asistenta lietotnēm. Kad tā ir izvēlēta, ilgstoši nospiežot sākuma vai barošanas pogu vai velkot uz augšu no apakšējā stūra, tiek atvērta īsa izvēne virs lietotnes, kurā atrodaties: jautājiet par ekrānu, izskaidrojiet to, iztulkojiet, jautājiet ar balsi vai sāciet tērzēšanu. Katra no tām atver AI tērzēšanu ar AI rīka modeļiem un rīkiem, un nekas netiek nosūtīts, kamēr jūs to neiesniedzat. Ekrāna teksts tiek pārsūtīts tikai tad, ja Android asistenta iestatījumos ir ieslēgta opcija \"Izmantot tekstu no ekrāna\". Kamēr WM Keyboard ir asistents, tā ir arī tālruņa runas atpazīšanas ierīce, kas izmanto dzinējus balss rakstīšanas ekrānā. Šīs funkcijas ieslēgšana nemaina asistentu: izvēlieties WM Keyboard zemāk esošajā rindā.</string>
-    <string name="toolai_assistant_pick_hint">Pieskarieties Digitālā asistenta lietotnei šajā lapā un izvēlieties WM Keyboard</string>
-    <string name="toolai_assistant_pick_subtitle">Atver Android iestatījumus, kur var izvēlēties WM Keyboard</string>
+    <string name="toolai_assistant_info">Uzskaita Syntax starp Android digitālā asistenta lietotnēm. Kad tā ir izvēlēta, ilgstoši nospiežot sākuma vai barošanas pogu vai velkot uz augšu no apakšējā stūra, tiek atvērta īsa izvēne virs lietotnes, kurā atrodaties: jautājiet par ekrānu, izskaidrojiet to, iztulkojiet, jautājiet ar balsi vai sāciet tērzēšanu. Katra no tām atver AI tērzēšanu ar AI rīka modeļiem un rīkiem, un nekas netiek nosūtīts, kamēr jūs to neiesniedzat. Ekrāna teksts tiek pārsūtīts tikai tad, ja Android asistenta iestatījumos ir ieslēgta opcija \"Izmantot tekstu no ekrāna\". Kamēr Syntax ir asistents, tā ir arī tālruņa runas atpazīšanas ierīce, kas izmanto dzinējus balss rakstīšanas ekrānā. Šīs funkcijas ieslēgšana nemaina asistentu: izvēlieties Syntax zemāk esošajā rindā.</string>
+    <string name="toolai_assistant_pick_hint">Pieskarieties Digitālā asistenta lietotnei šajā lapā un izvēlieties Syntax</string>
+    <string name="toolai_assistant_pick_subtitle">Atver Android iestatījumus, kur var izvēlēties Syntax</string>
     <string name="toolai_assistant_pick_title">Izvēlieties tālruņa asistentu</string>
     <string name="toolai_assistant_subtitle">Asistenta žests atver MI tērzēšanas darbību izvēlni</string>
     <string name="toolai_assistant_title">Izmantot kā tālruņa asistentu</string>
@@ -14548,7 +14548,7 @@
     <string name="tooldetail_camera_fullframe_subtitle">Saglabāt pilnu 4:3 attēlu, nevis tikai skatu meklētājā redzamo daļu</string>
     <string name="tooldetail_camera_fullframe_title">Sūtīt visu fotoattēlu</string>
     <string name="tooldetail_camera_gallery_info">Šis iestatījums pēc noklusējuma ir izslēgts, jo šeit uzņemtie fotoattēli parasti ir vienreizēji sūtījumi, nevis saglabājami fotoattēli. Ieslēgts: tastatūra kopē katru fotoattēlu galerijā un arī nosūta to.</string>
-    <string name="tooldetail_camera_gallery_subtitle">Saglabāt fotoattēlus arī mapē Pictures/WM Keyboard</string>
+    <string name="tooldetail_camera_gallery_subtitle">Saglabāt fotoattēlus arī mapē Pictures/Syntax</string>
     <string name="tooldetail_camera_gallery_title">Saglabāt galerijā</string>
     <string name="tooldetail_camera_haptics_title">Haptika</string>
     <string name="tooldetail_camera_info">Tastatūra apgriež fotoattēlus līdz tam, ko rāda skatu meklētājs, saglabā tos lietotnes privātajā krātuvē un nosūta uz tērzēšanu. Nekas nenonāk jūsu galerijā, un kamera darbojas tikai tad, kad rīks ir atvērts.\n\n      Ieslēdziet “Sūtīt visu fotoattēlu”, ja vēlaties pilnu 4:3 attēlu, nevis tikai to daļu, kas redzama skatu meklētājā.</string>
@@ -14730,8 +14730,8 @@
     <string name="tooldetail_doc_scan_builtin_info">Šī funkcija atver tastatūras iebūvēto dokumentu skeneri. Tas atrod lapu kameras attēlā vai fotoattēlā, ļauj pārvietot tās stūrus, iztaisnot to un var to notīrīt, padarot par baltu papīru krāsainā, pelēkā vai melnbaltā krāsā. Skenētās lapas tiek atgrieztas kā attēli. Tastatūra ievieto tos tērzēšanā kā kameras fotoattēlu, kad tā tiek atvērta atkārtoti. Viss darbojas jūsu ierīcē bez Google Play pakalpojumiem.</string>
     <string name="tooldetail_doc_scan_builtin_subtitle">Skenējiet ar tastatūras iebūvēto skeneri, nevis Google skeneri</string>
     <string name="tooldetail_doc_scan_builtin_title">Izmantot iebūvēto skeneri</string>
-    <string name="tooldetail_doc_scan_gallery_info">Arī saglabā katru noskenēto lapu mapē Attēli/WM Keyboard, lai pēc nosūtīšanas jūs saglabātu kopiju. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
-    <string name="tooldetail_doc_scan_gallery_subtitle">Saglabāt skenētās lapas arī mapē Pictures/WM Keyboard</string>
+    <string name="tooldetail_doc_scan_gallery_info">Arī saglabā katru noskenēto lapu mapē Attēli/Syntax, lai pēc nosūtīšanas jūs saglabātu kopiju. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
+    <string name="tooldetail_doc_scan_gallery_subtitle">Saglabāt skenētās lapas arī mapē Pictures/Syntax</string>
     <string name="tooldetail_doc_scan_gallery_title">Saglabāt galerijā</string>
     <string name="tooldetail_doc_scan_in_keyboard_info">Iebūvētais skeneris atveras taustiņu vietā, tāpat kā teksta skeneris, un lietotne paliek redzama virs tā. Ja šis iestatījums ir izslēgts, skeneris atveras pilnekrāna režīmā. Šis iestatījums pēc noklusējuma ir ieslēgts.</string>
     <string name="tooldetail_doc_scan_in_keyboard_subtitle">Iebūvētais skeneris atveras taustiņu vietā, tāpat kā teksta skeneris. Izslēgts: pilnekrāna režīmā</string>
@@ -15029,7 +15029,7 @@
     <string name="tooldetail_launcher_route_vivo">vivo mazais logs</string>
     <string name="tooldetail_launcher_route_xiaomi">Xiaomi mazais logs</string>
     <string name="tooldetail_launcher_shizuku_allow">Darbojas. Pieskarieties, lai atļautu WM tastatūru</string>
-    <string name="tooldetail_launcher_shizuku_denied">Shizuku saņēma norādījumu vairs nejautāt. Atļaujiet WM Keyboard lietotņu sarakstā Shizuku.</string>
+    <string name="tooldetail_launcher_shizuku_denied">Shizuku saņēma norādījumu vairs nejautāt. Atļaujiet Syntax lietotņu sarakstā Shizuku.</string>
     <string name="tooldetail_launcher_shizuku_get">Ļauj lietotnēm atvērt peldošo vai sadalīto skatu tālruņos, kas to liedz. Pieskarieties, lai iegūtu Shizuku</string>
     <string name="tooldetail_launcher_shizuku_on">Atļauts. Peldošie logi un sadalītais ekrāns var to izmantot tur, kur nekas cits nedarbojas</string>
     <string name="tooldetail_launcher_shizuku_start">Instalēts, nedarbojas. Pieskarieties, lai to atvērtu un palaistu</string>
@@ -15128,7 +15128,7 @@
     <string name="tooldetail_mediactl_apps_subtitle">Kuras lietotnes tiek uzskatītas par mūzikas lietotnēm. Atlasītas %1$d</string>
     <string name="tooldetail_mediactl_apps_title">Mūzikas atskaņotāji</string>
     <string name="tooldetail_mediactl_group">Multivides vadība</string>
-    <string name="tooldetail_mediactl_info">Android ļauj lietotnei nolasīt citu lietotņu atskaņošanu tikai caur paziņojumu klausītāju. WM Keyboard klausītājs nelasa nekādus paziņojumus. Tas pastāv, lai multivides rīks varētu atrast sesiju, kuru tas vada.</string>
+    <string name="tooldetail_mediactl_info">Android ļauj lietotnei nolasīt citu lietotņu atskaņošanu tikai caur paziņojumu klausītāju. Syntax klausītājs nelasa nekādus paziņojumus. Tas pastāv, lai multivides rīks varētu atrast sesiju, kuru tas vada.</string>
     <string name="tooldetail_mediactl_pin_info">Piespraudums ir pagaidu. Tas atrodas rīkjoslas beigās, tas nekad nepārvieto jūsu pašu piespraustos rīkus un pazūd, kad pazūd atskaņotājs. Ja jau esat piespraudis multivides rīku, nekas nemainās.</string>
     <string name="tooldetail_mediactl_pin_subtitle">Novietojiet multivides rīku rīkjoslā atsevišķi, kamēr tiek atskaņota mūzikas lietotne</string>
     <string name="tooldetail_mediactl_pin_title">Piespraust, kamēr skan mūzika</string>
@@ -15448,8 +15448,8 @@
     <string name="tooldetail_qr_gen_ecc_l_desc">Labo aptuveni 7% bojāta koda. Satur visvairāk teksta</string>
     <string name="tooldetail_qr_gen_ecc_m_desc">Labo aptuveni 15%. Piemērots kodam uz ekrāna</string>
     <string name="tooldetail_qr_gen_ecc_q_desc">Labo aptuveni 25%. Piemērots kodam, kuru drukājat</string>
-    <string name="tooldetail_qr_gen_gallery_info">Saglabā arī katru jūsu izveidoto kodu mapē Pictures/WM Keyboard. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
-    <string name="tooldetail_qr_gen_gallery_subtitle">Saglabāt arī ģenerētos kodus mapē Pictures/WM Keyboard</string>
+    <string name="tooldetail_qr_gen_gallery_info">Saglabā arī katru jūsu izveidoto kodu mapē Pictures/Syntax. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
+    <string name="tooldetail_qr_gen_gallery_subtitle">Saglabāt arī ģenerētos kodus mapē Pictures/Syntax</string>
     <string name="tooldetail_qr_gen_gallery_title">Saglabāt galerijā</string>
     <string name="tooldetail_qr_gen_send_image_desc">Vienmēr vienkāršs attēls, ko pieņem visas lietotnes</string>
     <string name="tooldetail_qr_gen_send_info">Dažas tērzēšanas lietotnes attēlo ienākošo attēlu bez burbuļa. Tas var izskatīties kā uzlīme, lai gan tas tika nosūtīts kā attēls. Uzlīmju režīms piedāvā WhatsApp uzlīmes veidu, kur lietotne to atbalsta.</string>
@@ -15527,10 +15527,10 @@
     <string name="tooldetail_remote_pair_code_field">Kods televizorā</string>
     <string name="tooldetail_remote_pair_connecting">Notiek savienojuma izveide…</string>
     <string name="tooldetail_remote_pair_done">Savienots pārī. Tālvadības pults atrodas tastatūras tālvadības panelī.</string>
-    <string name="tooldetail_remote_pair_lg">Skatieties televizorā: tiek prasīts, vai apstiprināt WM Keyboard. Izvēlieties Accept (Apstiprināt) ar paša televizora tālvadības pulti.</string>
+    <string name="tooldetail_remote_pair_lg">Skatieties televizorā: tiek prasīts, vai apstiprināt Syntax. Izvēlieties Accept (Apstiprināt) ar paša televizora tālvadības pulti.</string>
     <string name="tooldetail_remote_pair_refused">Televizors noraidīja pieprasījumu. Mēģiniet vēlreiz un apstipriniet televizorā.</string>
     <string name="tooldetail_remote_pair_roku_blocked">Roku ierīce atsakās pieņemt pultis. Ierīcē Roku atveriet iestatījumus (Settings), sistēmu (System), papildu sistēmas iestatījumus (Advanced system settings), vadību, izmantojot mobilās lietotnes (Control by mobile apps), un atļaujiet piekļuvi tīklam.</string>
-    <string name="tooldetail_remote_pair_samsung">Paskatieties uz televizoru: tas jautā, vai atļaut WM Keyboard. Izvēlieties Atļaut, izmantojot TV savu tālvadības pulti.</string>
+    <string name="tooldetail_remote_pair_samsung">Paskatieties uz televizoru: tas jautā, vai atļaut Syntax. Izvēlieties Atļaut, izmantojot TV savu tālvadības pulti.</string>
     <string name="tooldetail_remote_pair_timed_out">Neviens savlaicīgi neatbildēja televizorā. Mēģiniet vēlreiz un apstipriniet uzaicinājumu.</string>
     <string name="tooldetail_remote_pair_title">Savienot pārī %1$s</string>
     <string name="tooldetail_remote_pair_unreachable">Šajā adresē neviens neatbildēja. Pārbaudiet, vai televizors ir ieslēgts un savienots ar to pašu Wi-Fi tīklu, kurā ir šis tālrunis.</string>
@@ -15672,8 +15672,8 @@
     <string name="tooldetail_speed_librespeed_unavailable">Sarakstu neizdevās iegūt. Tā vietā ievadiet servera adresi sadaļā Iestatīšana.</string>
     <string name="tooldetail_speed_run_group">Izpilde</string>
     <string name="tooldetail_speed_run_info">Izpilde desmit reizes pingos serveri, pēc tam lejupielādēs šeit iestatīto laiku, tad augšupielādēs tikpat ilgi. Virsraksta skaitļi neietver katras pārsūtīšanas pirmo piekto daļu, kurā savienojumi vēl tikai atveras.</string>
-    <string name="tooldetail_speed_save_gallery_info">Katra nosūtītā kartīte tiek saglabāta mapē Pictures/WM Keyboard. Poga Saglabāt panelī saglabā kartīti neatkarīgi no tā, vai šis iestatījums ir ieslēgts vai nē. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
-    <string name="tooldetail_speed_save_gallery_subtitle">Katra nosūtītā kartīte tiek saglabāta mapē Pictures/WM Keyboard. Paneļa poga Saglabāt saglabā kartīti neatkarīgi no tā, vai šī funkcija ir ieslēgta.</string>
+    <string name="tooldetail_speed_save_gallery_info">Katra nosūtītā kartīte tiek saglabāta mapē Pictures/Syntax. Poga Saglabāt panelī saglabā kartīti neatkarīgi no tā, vai šis iestatījums ir ieslēgts vai nē. Šis iestatījums pēc noklusējuma ir izslēgts.</string>
+    <string name="tooldetail_speed_save_gallery_subtitle">Katra nosūtītā kartīte tiek saglabāta mapē Pictures/Syntax. Paneļa poga Saglabāt saglabā kartīti neatkarīgi no tā, vai šī funkcija ir ieslēgta.</string>
     <string name="tooldetail_speed_save_gallery_title">Saglabāt nosūtītās kartītes galerijā</string>
     <string name="tooldetail_speed_send_mode_image">Attēls</string>
     <string name="tooldetail_speed_send_mode_info">Kā tiek nosūtīta uzlīmes izmēra kartīte. Uzlīme tiek rādīta liela ar caurspīdīgu fonu lietotnēs, kas atbalsta uzlīmes. Attēls darbojas jebkurā lietotnē. Pārējo izmēru kartītes vienmēr tiek nosūtītas kā attēli.</string>
@@ -17747,7 +17747,7 @@
     <string name="update_action_later">Ne tagad</string>
     <string name="update_action_notes">Kas jauns</string>
     <string name="update_action_update">Atjaunināt tūlīt</string>
-    <string name="update_card_available_body">Jaunāka WM Keyboard versija ir pieejama %1$s. Jūs izvēlaties, kad to lejupielādēt un kad instalēt.</string>
+    <string name="update_card_available_body">Jaunāka Syntax versija ir pieejama %1$s. Jūs izvēlaties, kad to lejupielādēt un kad instalēt.</string>
     <string name="update_card_available_body_versioned">WM tastatūra %1$s ir versijā %2$s. Jūs izvēlaties, kad to lejupielādēt un kad instalēt.</string>
     <string name="update_card_available_title">Pieejams atjauninājums</string>
     <string name="update_card_downloading_title">Notiek atjauninājuma lejupielāde</string>
@@ -18159,8 +18159,8 @@
     <string name="voice_input_error_no_engine">Šai valodai nav gatavs neviens balss dzinējs. Lejupielādējiet modeli vai iestatiet serveri sadaļā Balss rakstīšana.</string>
     <string name="voice_input_error_no_speech">Nekas netika sadzirdēts</string>
     <string name="voice_input_error_other">Neizdevās noteikt vārdus</string>
-    <string name="voice_input_error_permission">WM Keyboard ir nepieciešama mikrofona atļauja</string>
-    <string name="voice_input_label">WM Keyboard balss ievade</string>
+    <string name="voice_input_error_permission">Syntax ir nepieciešama mikrofona atļauja</string>
+    <string name="voice_input_label">Syntax balss ievade</string>
     <string name="voice_input_listening">Klausās…</string>
     <string name="voice_input_mic">Mikrofons. Pieskarieties, lai pabeigtu</string>
     <string name="voice_input_retry">Mēģināt vēlreiz</string>
@@ -18337,9 +18337,9 @@
     <string name="voice_suppress_symbols_subtitle">Izslēgt simbolus, ko rakstītājs raksta, piemēram, @ $ un %</string>
     <string name="voice_suppress_symbols_title">Nomākt simbolus</string>
     <string name="voice_system_info">Atpazīšanai tiek izmantots jūsu ierīces runas atpazīšanas rīks. Android 12 un jaunākās versijās tas darbojas jūsu ierīcē, kad ir instalēts valodas modelis. Ja tas nav instalēts, audio tiek nosūtīts uz atpazīšanas pakalpojumu, kamēr jūs runājat. Nospiediet un turiet mikrofonu, lai runātu rācijas stilā. Tas apstājas, kad atlaižat pogu.</string>
-    <string name="voice_system_input_info">Iekļauj WM Keyboard Android balss ievades lietotņu sarakstā, lai mikrofons pārlūkprogrammas meklēšanas lodziņā, piezīmju lietotnē vai palaidējā varētu izmantot šajā ekrānā iestatītos dzinējus bez atvērtas tastatūras. Katra valoda izmanto savu dzinēju, tāpat kā šeit. Šīs funkcijas ieslēgšana nemaina tālruņa balss ievadi: izvēlieties WM Keyboard zemāk redzamajā rindā. Ja dzinējs ir tālruņa atpazīstējs, tam tiek nosūtīti pieprasījumi. Izslēdziet šo, un WM Keyboard pazudīs no saraksta.</string>
-    <string name="voice_system_input_pick_hint">Šajā lapā pieskarieties Balss ievade un izvēlieties WM Keyboard</string>
-    <string name="voice_system_input_pick_subtitle">Atver Android iestatījumus, kur var izvēlēties WM Keyboard</string>
+    <string name="voice_system_input_info">Iekļauj Syntax Android balss ievades lietotņu sarakstā, lai mikrofons pārlūkprogrammas meklēšanas lodziņā, piezīmju lietotnē vai palaidējā varētu izmantot šajā ekrānā iestatītos dzinējus bez atvērtas tastatūras. Katra valoda izmanto savu dzinēju, tāpat kā šeit. Šīs funkcijas ieslēgšana nemaina tālruņa balss ievadi: izvēlieties Syntax zemāk redzamajā rindā. Ja dzinējs ir tālruņa atpazīstējs, tam tiek nosūtīti pieprasījumi. Izslēdziet šo, un Syntax pazudīs no saraksta.</string>
+    <string name="voice_system_input_pick_hint">Šajā lapā pieskarieties Balss ievade un izvēlieties Syntax</string>
+    <string name="voice_system_input_pick_subtitle">Atver Android iestatījumus, kur var izvēlēties Syntax</string>
     <string name="voice_system_input_pick_title">Izvēlēties tālruņa balss ievadi</string>
     <string name="voice_system_input_subtitle">Piedāvāt tastatūras balss dzinējus kā tālruņa balss ievadi</string>
     <string name="voice_system_input_title">Balss ievade citām lietotnēm</string>
